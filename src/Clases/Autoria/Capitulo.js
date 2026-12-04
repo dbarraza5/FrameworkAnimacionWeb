@@ -10,7 +10,7 @@
 //   const blob = await exportarCapitulo({plan, ancho, fps, fundido, pista, progreso, cancelado});
 import {GestionEvento} from "../EditorEvento/GestionEvento";
 import {dibujarCuadro, tamanoSalida} from "./Render";
-import {Mp4, par} from "./Mp4";
+import {Mp4, par, avisoFormato} from "./Mp4";
 import {mezclar} from "../Sonido/Mezcla";
 
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -129,5 +129,5 @@ export async function exportarCapitulo({plan, ancho = 720, fps = 30, fundido = 0
         if (i % 3 === 2) await esperar(0);            // dejar respirar a la pagina
     }
     if (pista) await video.audio(pista);
-    return {blob: await video.terminar(), w, h, cuadros: total};
+    return {blob: await video.terminar(), w, h, cuadros: total, formato: video.formato, aviso: avisoFormato(video)};
 }

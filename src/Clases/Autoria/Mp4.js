@@ -10,20 +10,45 @@ import {Muxer, ArrayBufferTarget} from "mp4-muxer";
 export const par = (n) => Math.max(2, Math.floor(n / 2) * 2);
 
 export const mp4Disponible = () => typeof window !== "undefined" && "VideoEncoder" in window && "VideoFrame" in window;
+// por que no se puede exportar MP4 (para mostrarlo junto al boton bloqueado), o "" si se puede. Los navegadores solo
+// dan WebCodecs en contextos seguros: https o localhost (abrir la pagina por la IP de la maquina lo desactiva)
+export const motivoSinMp4 = () => {
+    if (mp4Disponible()) return "";
+    if (typeof window !== "undefined" && window.isSecureContext === false)
+        return `El navegador solo permite crear video en una dirección segura. Abre la página desde http://localhost:${window.location.port || "3000"} (o con https), no desde ${window.location.hostname}.`;
+    return "Este navegador no puede crear MP4 (le falta WebCodecs). Usa Chrome o Edge actualizados.";
+};
 
-// Perfiles de menor a mayor nivel: se usa el primero que el navegador acepta para ese tamano
-const CODECS = ["avc1.42001f", "avc1.4d0028", "avc1.640028", "avc1.640033"];
+// Perfiles en orden de preferencia: High, Main y al final Baseline (cada uno con nivel 4.0 y 5.1, para 1080p).
+// Antes se probaba primero Baseline 3.1: en algunos navegadores (sin codificador por hardware) salia un H.264
+// Baseline con parametros raros que el reproductor de Windows, Instagram y TikTok rechazan.
+const CODECS = ["avc1.640028", "avc1.640033", "avc1.4d0028", "avc1.4d0033", "avc1.42e028", "avc1.42001f"];
+const PERFIL = {"64": "High", "4d": "Main", "42": "Baseline"};
+// El MP4 "estandar" (lo abren Windows, Instagram, TikTok, WhatsApp) es H.264 + AAC. Si el navegador no tiene
+// codificador AAC (p. ej. Opera, o Chrome/Edge sin los codecs de Windows) el audio sale en Opus: VLC lo abre, pero
+// esas apps no. avisoFormato(video) explica que hacer.
+export const avisoFormato = (video) => {
+    const f = video && video.formato;
+    if (!f || f.compatible) return "";
+    return f.audio === "opus"
+        ? "Ojo: este navegador no codifica audio AAC y el sonido salió en Opus. VLC lo abre, pero el reproductor de Windows, Instagram y TikTok no. Exporta desde Chrome o Edge actualizados, o convierte el archivo a H.264 + AAC."
+        : `Ojo: el video salió en H.264 ${f.perfil}; algunas apps podrían no abrirlo. Prueba exportar desde Chrome o Edge actualizados.`;
+};
 
 export class Mp4 {
     static async crear(w, h, fps, {bitrate, audio} = {}) {
         if (!mp4Disponible()) throw new Error("este navegador no puede codificar video (falta WebCodecs); usa Chrome o Edge");
         if (w % 2 || h % 2) throw new Error("ancho y alto deben ser pares");
         const tasa = bitrate || Math.round(w * h * fps * 0.15);     // ~2,5 Mbit/s a 640x360x30
+        // primero con el codificador de la tarjeta de video (sale un H.264 mas estandar); si no hay, el que tenga el navegador
         let config = null;
-        for (const codec of CODECS) {
-            const c = {codec, width: w, height: h, bitrate: tasa, framerate: fps};
-            const s = await VideoEncoder.isConfigSupported(c).catch(() => null);
-            if (s && s.supported) { config = c; break; }
+        for (const hardwareAcceleration of ["prefer-hardware", "no-preference"]) {
+            for (const codec of CODECS) {
+                const c = {codec, width: w, height: h, bitrate: tasa, framerate: fps, hardwareAcceleration, avc: {format: "avc"}};
+                const s = await VideoEncoder.isConfigSupported(c).catch(() => null);
+                if (s && s.supported) { config = c; break; }
+            }
+            if (config) break;
         }
         if (!config) throw new Error(`el navegador no codifica H.264 a ${w}×${h}`);
         let config_audio = null;
@@ -35,7 +60,11 @@ export class Mp4 {
             }
             if (!config_audio) throw new Error("el navegador no codifica audio (AAC ni Opus); exporta sin sonido");
         }
-        return new Mp4(w, h, fps, config, config_audio);
+        const video = new Mp4(w, h, fps, config, config_audio);
+        const perfil = PERFIL[config.codec.slice(5, 7)] || config.codec;
+        video.formato = {video: config.codec, perfil, hardware: config.hardwareAcceleration === "prefer-hardware", audio: config_audio ? config_audio.contenedor : null,
+            compatible: perfil !== "Baseline" && (!config_audio || config_audio.contenedor === "aac")};
+        return video;
     }
 
     constructor(w, h, fps, config, config_audio = null) {

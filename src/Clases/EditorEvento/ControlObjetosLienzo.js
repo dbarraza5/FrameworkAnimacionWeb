@@ -305,7 +305,14 @@ export default class ControlObjetosLienzo {
         }
 
         // --- clic sobre un objeto (el de mas arriba primero) ---
-        const objetos = this.seleccionables(ev).slice().reverse();
+        // Lo ya seleccionado tiene prioridad: si el clic cae dentro de su recuadro,
+        // se arrastra eso aunque otro objeto este delante (p. ej. una parte chica
+        // elegida desde la lista y tapada por otra mas grande).
+        const todos = this.seleccionables(ev).slice().reverse();
+        const objetos = [
+            ...todos.filter((n) => this.seleccion.includes(n)),
+            ...todos.filter((n) => !this.seleccion.includes(n)),
+        ];
         for (const nombre of objetos) {
             const geo = this.geometria(ev, nombre);
             if (geo && this.contiene(geo, m)) {

@@ -2,7 +2,7 @@ import React, {useRef, useState} from "react";
 import {GIFEncoder, quantize, applyPalette} from "gifenc";
 import {dibujarCuadro, tamanoSalida} from "../../Clases/Autoria/Render";
 import {Zip} from "../../Clases/Autoria/Zip";
-import {Mp4, mp4Disponible, par} from "../../Clases/Autoria/Mp4";
+import {Mp4, mp4Disponible, par, avisoFormato} from "../../Clases/Autoria/Mp4";
 import {mezclar, wav} from "../../Clases/Sonido/Mezcla";
 import {crearEstimador, textoEstimacion, formatoDuracion} from "../../Clases/Autoria/Estimador";
 
@@ -79,7 +79,7 @@ export default function ModalExportarVideo({refEvento, nombre, onCerrar, audio})
                 if (pista) await video.audio(pista);
                 const blob = await video.terminar();
                 descargar(blob, `${base}.mp4`);
-                setMensaje(`Listo en ${formatoDuracion(estimador.current.actualizar(1).transcurrido)}: MP4 de ${total} cuadros, ${w}×${h} a ${fps} cuadros por segundo${pista ? ", con sonido" : ""} (${Math.round(blob.size / 1024)} KB).`);
+                setMensaje(`Listo en ${formatoDuracion(estimador.current.actualizar(1).transcurrido)}: MP4 de ${total} cuadros, ${w}×${h} a ${fps} cuadros por segundo${pista ? ", con sonido" : ""} (${Math.round(blob.size / 1024)} KB, H.264 ${video.formato.perfil}${video.formato.audio ? " + " + video.formato.audio.toUpperCase() : ""}).${avisoFormato(video) ? " " + avisoFormato(video) : ""}`);
                 return;
             }
             if (formato === "zip") {

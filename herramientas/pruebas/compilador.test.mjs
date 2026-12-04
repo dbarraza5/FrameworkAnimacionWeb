@@ -389,3 +389,20 @@ test("temblor que empieza en 0: sin claves repetidas", () => {
     const r = Compilador.compilar({tipo: "escena", nombre: "t0", duracion: 3000, camara: {centro: [100, 100], temblor: {desde: 0, hasta: 2000, amplitud: 5}}, objetos: []}, buscar, buscarSon);
     assert.deepEqual(r.errores, []);
 });
+
+test("aviso: una parte en bucle que no cierra con la duracion del asset (salta al reiniciarse)", () => {
+    const ola = (dur, periodo) => ({tipo: "asset", nombre: "Ola", ...(dur ? {duracion: dur} : {}), partes: [{nombre: "agua", partes: [
+        {nombre: "cresta", rect: [0, 0, 10, 10], claves: {x: [[0, 0], [periodo, -800]]}, bucle: "repetir"}]}]});
+    contiene(Compilador.compilarAsset(ola(1000, 2400), buscarSon).avisos, "agua › cresta: el bucle dura 2400 ms y no cierra con la duracion del asset (1000 ms)");
+    assert.deepEqual(Compilador.compilarAsset(ola(4800, 2400), buscarSon).avisos, [], "multiplo: no avisa");
+    contiene(Compilador.compilarAsset(ola(5000, 2400), buscarSon).avisos, "Pone duracion: 2400");
+    // sin duracion: toma el minimo comun multiplo de sus bucles (y al menos 1 s)
+    const r = Compilador.compilarAsset(ola(null, 2400), buscarSon);
+    assert.deepEqual(r.avisos, []);
+    assert.equal(r.resultado.eventos[0].tiempo_final, 2400);
+    const dos = {tipo: "asset", nombre: "Dos", partes: [{nombre: "a", rect: [0, 0, 1, 1], claves: {x: [[0, 0], [600, 1]]}, bucle: "repetir"},
+        {nombre: "b", rect: [0, 0, 1, 1], claves: {y: [[0, 0], [400, 1]]}, bucle: "repetir"}]};
+    assert.equal(Compilador.compilarAsset(dos, buscarSon).resultado.eventos[0].tiempo_final, 1200, "mcm(600, 400) = 1200");
+    const sin = {tipo: "asset", nombre: "Quieto", partes: [{nombre: "a", rect: [0, 0, 1, 1]}]};
+    assert.equal(Compilador.compilarAsset(sin, buscarSon).resultado.eventos[0].tiempo_final, 1000, "sin bucles: 1000 como antes");
+});

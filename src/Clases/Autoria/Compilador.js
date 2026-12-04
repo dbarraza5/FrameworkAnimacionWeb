@@ -427,7 +427,7 @@ function compilarAcciones(lista, asset, nombre, donde, E) {
 }
 
 const ESTILOS_DIALOGO = ["dialogo", "grito", "pensamiento", "narrador", "texto"];
-const CAMPOS_TEXTO = ["en", "tamano", "color", "fuente", "ancho", "alinear", "vertical", "cursor", "resplandor", "entrada"];
+const CAMPOS_TEXTO = ["en", "tamano", "color", "fuente", "ancho", "alinear", "vertical", "cursor", "resplandor", "entrada", "salida"];
 function compilarDialogos(lista, porNombre, dur, E) {
     if (lista === undefined) return null;
     if (!Array.isArray(lista)) { E.error("dialogos", "dialogos es una lista de {quien, texto, desde, hasta}"); return null; }
@@ -469,6 +469,7 @@ function compilarDialogos(lista, porNombre, dur, E) {
             if (d.cursor !== undefined && typeof d.cursor !== "boolean") E.error(donde, "texto: cursor es true o false");
             if (d.resplandor !== undefined && !(num(d.resplandor) && d.resplandor >= 0)) E.error(donde, "texto: resplandor es px (>= 0)");
             if (d.entrada !== undefined && !(num(d.entrada) && d.entrada >= 0)) E.error(donde, "texto: entrada es el fundido de aparicion en ms (0 = de golpe)");
+            if (d.salida !== undefined && !(num(d.salida) && d.salida >= 0)) E.error(donde, "texto: salida es el fundido final en ms (0 = desaparece de golpe; sirve para contadores)");
         }
         const g = d.quien !== undefined ? porNombre.get(d.quien) : null;
         if (esTexto && d.quien !== undefined && !g) E.error(donde, `quien "${d.quien}" no es un objeto de la escena`);
@@ -597,7 +598,11 @@ export function compilarAsset(def, buscarSonido) {
     if (grupos.length === 1) E.error("asset", "no tiene partes");
     validarFormas(grupos, E);
     validarIk(grupos, E);
-    const dur = def && num(def.duracion) ? def.duracion : 1000;
+    // sin duracion ni eventos: dura lo que tarden en cerrar todos sus bucles juntos (minimo comun multiplo), asi el
+    // reinicio del asset no corta ninguno; si no hay bucles, o el multiplo es enorme, 1000 ms como antes
+    const mcmBucles = def && !def.eventos && !num(def.duracion) ? mcm(periodosDeBucle(def.partes)) : 0;
+    const dur = def && num(def.duracion) ? def.duracion : (mcmBucles && mcmBucles <= MAX_DURACION_BUCLES ? mcmBucles * Math.ceil(1000 / mcmBucles) : 1000);
+    if (def && !def.eventos) avisarBuclesQueNoCierran(def.partes, dur, !num(def.duracion), E);
     const eventos = def && def.eventos ? JSON.parse(JSON.stringify(def.eventos)) : [eventoGeneral(dur)];
     const escena = {};
     if (def && (def.sonidos || def.marcas || def.reacciones)) {
@@ -617,6 +622,44 @@ export function compilarAsset(def, buscarSonido) {
     }
     return {ok: !E.errores.length, errores: E.errores, avisos: E.avisos,
         resultado: {nombre: def && def.nombre, grupos_figuras: grupos, eventos, escena}};
+}
+
+// Un asset sin eventos se reproduce en bucle con la duracion del asset (1000 ms por defecto). Una parte con claves en bucle
+// cuyo periodo no entra un numero entero de veces en esa duracion se corta al reiniciarse el asset: salta (olas que
+// "parpadean" al cerrar el bucle). Avisa con el periodo para que la duracion sea un multiplo.
+const MAX_DURACION_BUCLES = 120000;
+// periodo (ms, entero) del bucle de las claves de una parte, o 0 si no tiene bucle
+function periodoDeBucle(p) {
+    if (!p || !p.bucle || p.bucle === "mantener" || !p.claves || typeof p.claves !== "object") return 0;
+    let t0 = Infinity, t1 = -Infinity;
+    for (const l of Object.values(p.claves)) if (Array.isArray(l)) for (const k of l) if (Array.isArray(k) && num(k[0])) { t0 = Math.min(t0, k[0]); t1 = Math.max(t1, k[0]); }
+    return t1 > t0 ? Math.round((p.bucle === "ida_vuelta" ? 2 : 1) * (t1 - t0)) : 0;
+}
+function periodosDeBucle(partes, lista = []) {
+    for (const p of partes || []) {
+        if (!p || typeof p !== "object") continue;
+        const per = periodoDeBucle(p);
+        if (per) lista.push(per);
+        periodosDeBucle(p.partes, lista);
+    }
+    return lista;
+}
+const mcd = (a, b) => (b ? mcd(b, a % b) : a);
+// minimo comun multiplo (0 si no hay periodos; corta en cuanto pasa del maximo)
+function mcm(lista) {
+    let m = 0;
+    for (const p of lista) { m = m ? m / mcd(m, p) * p : p; if (m > MAX_DURACION_BUCLES) return m; }
+    return m;
+}
+function avisarBuclesQueNoCierran(partes, dur, porDefecto, E, ruta = "") {
+    for (const p of partes || []) {
+        if (!p || typeof p !== "object") continue;
+        const donde = ruta ? `${ruta} › ${p.nombre}` : `${p.nombre}`;
+        const periodo = periodoDeBucle(p);
+        if (periodo > 0 && (periodo > dur || dur % periodo !== 0))
+            E.aviso(donde, `el bucle dura ${periodo} ms y no cierra con la duracion del asset (${dur} ms${porDefecto ? ", la de por defecto" : ""}): al reiniciarse el asset salta. Pone duracion: ${periodo} (o un multiplo)`);
+        avisarBuclesQueNoCierran(p.partes, dur, porDefecto, E, donde);
+    }
 }
 
 // IA-4: enganches de un asset {"<nombre>": {parte, en?: [x, y]}}: en es relativo al ORIGEN DE LA PARTE (como el

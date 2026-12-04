@@ -101,7 +101,9 @@ export function estadoTexto(d, t) {
     const escrito = vel <= 0 ? total : Math.min(total, Math.floor(dt * vel / 1000));
     // entrada: ms del fundido de aparicion (120 por defecto; 0 = de golpe, p. ej. el gancho del primer cuadro)
     const entrada = typeof d.entrada === "number" && d.entrada >= 0 ? d.entrada : 120;
-    const alfa = Math.max(0, Math.min(1, entrada > 0 ? dt / entrada : 1, (d.hasta - t) / SALIDA_MS));
+    // salida: ms del fundido final (220 por defecto; 0 = desaparece de golpe, p. ej. los valores de un contador)
+    const salida = typeof d.salida === "number" && d.salida >= 0 ? d.salida : SALIDA_MS;
+    const alfa = Math.max(0, Math.min(1, entrada > 0 ? dt / entrada : 1, salida > 0 ? (d.hasta - t) / salida : 1));
     // mientras escribe, el cursor queda fijo; al terminar, parpadea
     const fin = vel <= 0 ? 0 : total * 1000 / vel;
     const cursor = !!d.cursor && (dt < fin || Math.floor((dt - fin) / CURSOR_MS) % 2 === 0);
@@ -133,11 +135,14 @@ function dibujarTexto(ctx, d, e, ox, oy, cajaDe, pantalla) {
     alinear = alinear || "izquierda";
     ctx.save();
     ctx.globalAlpha *= e.alfa;
-    ctx.font = `${tam}px ${FUENTES_TEXTO[d.fuente] || FUENTES_TEXTO.sans}`;
+    const familia = FUENTES_TEXTO[d.fuente] || FUENTES_TEXTO.sans;
     ctx.textBaseline = "middle";
     ctx.textAlign = "left";
     const medir = (s) => ctx.measureText(s).width;
-    const lineas = d.ancho ? cortarLineas(d.texto, d.ancho * k, medir) : String(d.texto).split("\n");
+    // (las lineas se cortan al tamano base, sin el zoom: asi no cambian de un cuadro a otro mientras la camara se mueve)
+    ctx.font = `${d.tamano}px ${familia}`;
+    const lineas = d.ancho ? cortarLineas(d.texto, d.ancho, medir) : String(d.texto).split("\n");
+    ctx.font = `${tam}px ${familia}`;
     const alto = tam * 1.25;
     // vertical: sin el, la primera linea centrada en el punto; arriba: el texto cuelga; abajo: crece hacia arriba
     if (vertical === "arriba") y += alto / 2;
@@ -368,11 +373,15 @@ export function dibujarDialogos(m, ctx, ox, oy, t, cajaDe = (n) => cajaMundo(m, 
         const estilo = ESTILOS_GLOBO.includes(d.estilo) ? d.estilo : "dialogo";
         const col = COLORES[estilo];
         const fuente = estilo === "grito" ? M.fuente * 1.15 : M.fuente;
-        ctx.font = `${estilo === "grito" ? "bold " : estilo === "narrador" ? "italic " : ""}${fuente}px ${FUENTE}`;
+        const tipo = estilo === "grito" ? "bold " : estilo === "narrador" ? "italic " : "";
         const medir = (s) => ctx.measureText(s).width;
         // (el pensamiento, mas angosto: la nube queda redonda y no aplastada)
         const ancho_max = estilo === "narrador" ? r.w - M.margen * 2 - M.relleno * 2 : estilo === "pensamiento" ? M.ancho_max * 0.72 : M.ancho_max;
-        const lineas = cortarLineas(d.texto, ancho_max, medir);
+        // las lineas se cortan SIEMPRE al tamano base (sin el zoom, k = 1): las medidas de una fuente no escalan exacto, y
+        // cortando a la letra escalada, con la camara en zoom una palabra cambiaba de linea de un cuadro a otro (temblaba)
+        ctx.font = `${tipo}${fuente / k}px ${FUENTE}`;
+        const lineas = cortarLineas(d.texto, ancho_max / k, medir);
+        ctx.font = `${tipo}${fuente}px ${FUENTE}`;
         const w_texto = Math.max(...lineas.map(medir), fuente);
         const w = (estilo === "narrador" ? r.w - M.margen * 2 : w_texto + M.relleno * 2);
         const h = lineas.length * M.linea + M.relleno * 1.4;

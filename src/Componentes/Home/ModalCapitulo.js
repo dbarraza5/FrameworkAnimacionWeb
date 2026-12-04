@@ -2,7 +2,7 @@
 // (documento/planeacion_zorro_cuervo.md, fase 5). Lo abre HistoriaEscenas.js desde un capitulo.
 import {useEffect, useRef, useState} from "react";
 import {prepararEscena, planCapitulo, mezclaCapitulo, cuadroCapitulo, exportarCapitulo, escenaEn, tamanoCapitulo} from "../../Clases/Autoria/Capitulo";
-import {mp4Disponible} from "../../Clases/Autoria/Mp4";
+import {mp4Disponible, motivoSinMp4} from "../../Clases/Autoria/Mp4";
 import {crearEstimador, textoEstimacion, formatoDuracion} from "../../Clases/Autoria/Estimador";
 import {MotorAudio} from "../../Clases/Sonido/MotorAudio";
 import {listarSonidos, cargarArchivo} from "../Sonido/apiSonido";
@@ -123,7 +123,7 @@ function ModalCapitulo({titulo, escenas, id_proyecto, peticion, onCerrar}) {
             if (!r) { setMensaje("Cancelado."); return; }
             const nombre = (titulo || "capitulo").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Za-z0-9_-]+/g, "_");
             descargar(r.blob, `${nombre}.mp4`);
-            setMensaje(`Listo en ${formatoDuracion(est.actualizar(1).transcurrido)}: ${nombre}.mp4, ${r.w}×${r.h}, ${seg(plan.total)} a ${opc.fps} cuadros por segundo${p ? ", con sonido" : ""} (${(r.blob.size / 1048576).toFixed(1)} MB).`);
+            setMensaje(`Listo en ${formatoDuracion(est.actualizar(1).transcurrido)}: ${nombre}.mp4, ${r.w}×${r.h}, ${seg(plan.total)} a ${opc.fps} cuadros por segundo${p ? ", con sonido" : ""} (${(r.blob.size / 1048576).toFixed(1)} MB, H.264 ${r.formato.perfil}${r.formato.audio ? " + " + r.formato.audio.toUpperCase() : ""}).${r.aviso ? " " + r.aviso : ""}`);
         } catch (e) {
             setMensaje("No se pudo exportar: " + (e && e.message ? e.message : e));
         } finally {
@@ -203,6 +203,7 @@ function ModalCapitulo({titulo, escenas, id_proyecto, peticion, onCerrar}) {
                                         <i className="bi bi-download me-1"/>Exportar MP4</button>
                                     : <button className="btn btn-outline-danger btn-sm" onClick={() => { cancelar.current = true; }}>Cancelar</button>}
                             </div>
+                            {!mp4Disponible() && <div className="alert alert-warning small py-1 px-2 mt-2 mb-0">{motivoSinMp4()}</div>}
                             {exportando && <div className="progress mt-2" style={{height: 8}}><div className="progress-bar" style={{width: `${Math.round(progreso * 100)}%`}}/></div>}
                             {exportando && <div className="small mt-1"><b>{Math.round(progreso * 100)}%</b> · {textoEstimacion(estimacion)}</div>}
                             {carga && <div className="small text-muted mt-1">{carga}</div>}

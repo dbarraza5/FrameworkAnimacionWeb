@@ -122,6 +122,15 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
     - Las cadenas se arman con segmentos anidados, cada uno con su pivote.
     - **No** se le ponen claves a lo que cuelga: reacciona solo al movimiento con claves de la escena y de sus padres.
     - Ejemplo: `herramientas/ejemplos/inercia/`.
+  - **Bucles dentro de un asset** (olas, nubes, estrellas, llamas; Sam, 2026-11-25):
+    - **Por qué saltan:** un asset sin eventos se reproduce en bucle con su `duracion`. Si una parte en bucle (`bucle: "repetir"`) dura algo que no entra un número entero de veces en esa duración, al reiniciarse el asset la parte salta y "parpadea".
+    - **Qué hace el compilador:**
+      - sin `duracion`, el asset dura el mínimo común múltiplo de sus bucles (antes eran siempre 1000 ms);
+      - con una `duracion` que no cierra, avisa: "el bucle dura … y no cierra con la duracion del asset".
+    - **Cómo hacer algo que avanza** (agua, nubes, pasto): dibujarlo periódico, más ancho que la vista en un período, y **desplazarlo un período entero** con claves `x`. El último cuadro queda idéntico al primero. Interpolar entre unas pocas `formas` hace que "lata". Ejemplo: las olas de `ejemplos/sam/generar.mjs` (`asset_olas`).
+  - **Sonido en bucle por un tramo** (epidemia de baile, 2026-11-26):
+    - **La trampa:** en un clip con `bucle: true` y `recorte: [a, b]`, el motor repite el trozo `[a, b]` **hasta el final de la escena** (o del evento). El recorte no corta el clip en el tiempo.
+    - **Cómo hacerlo:** para que un sonido en bucle suene solo entre t0 y t1, poner copias seguidas **sin** `bucle`, cada una con `recorte: [0, largo]` y la última recortada. Es la función `tramo` en `ejemplos/baile/sonido.mjs`.
   - **Cosas que tienen que encajar entre sí** (un bote sobre una ola, un sedal entre la caña y el pez, fase 9, `ejemplos/pesca/`): escribir el movimiento como funciones del tiempo en el generador y **muestrearlas en claves** (cada 50 ms, `lineal`).
     - Un "hilo" entre dos puntos que se mueven es un rect con pivote en un extremo y claves de `x`, `y`, `rotacion` y `escala_y`.
   - **Alas o mecanismos articulados** (fase 8, `ejemplos/dragon/`): una función genera las poses (con la misma cantidad de puntos por parte) y el morphing pasa de una a otra en bucle.
@@ -254,7 +263,8 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
   - El tamaño del texto se calcula sobre lo que ve la cámara: con zoom se lee igual.
   - El compilador avisa si un texto no alcanza a escribirse y quedar 0,8 s antes de `hasta`.
 - **Texto en la escena** (estilo `"texto"`): letras que viven en el mundo, sin globo, como un monitor, un holograma o palabras en el aire.
-  - `{estilo: "texto", texto, desde, hasta, en: [x, y], tamano, color?, fuente?: "sans" | "serif" | "mono", ancho?, alinear?: "izquierda" | "centro" | "derecha", cursor?: true, resplandor?: px, velocidad?}`.
+  - `{estilo: "texto", texto, desde, hasta, en: [x, y], tamano, color?, fuente?: "sans" | "serif" | "mono", ancho?, alinear?: "izquierda" | "centro" | "derecha", cursor?: true, resplandor?: px, velocidad?, entrada?: ms, salida?: ms}`.
+  - **Fundidos:** `entrada` (120 ms por defecto) y `salida` (220 ms por defecto) son los fundidos de aparición y de desaparición; con 0 el corte es de golpe. Para un **contador** (un texto por valor, cada uno de ~100 ms) usar `entrada: 0, salida: 0`, o no se ve nunca entero. Ver `contador()` en `herramientas/ejemplos/comun/papel.mjs`.
   - **Coordenadas:** sin `quien`, `en` es una posición del dibujo. Con `quien` (y `parte`), es relativa al centro de la caja de ese objeto o parte, y el texto lo sigue.
   - **Tamaño:** `tamano` y `ancho` están en px del dibujo, así que el texto se agranda con el zoom, como cualquier objeto (los globos, en cambio, se leen siempre igual).
   - **Cursor:** `cursor: true` dibuja un bloque que sigue a la última letra y parpadea cuando termina de escribirse.
