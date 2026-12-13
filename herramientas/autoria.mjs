@@ -8,6 +8,10 @@
 //   AUTORIA_LLAVE=...       node herramientas/autoria.mjs crear    escena.json [--capitulo "Capítulo 1"]   (la escena queda al final de ese capitulo; se crea si no existe)
 //   AUTORIA_LLAVE=...       node herramientas/autoria.mjs capitulo "<escena>" "Capítulo 2" | --sin-capitulo   (mover una escena de capitulo)
 //   AUTORIA_LLAVE=...       node herramientas/autoria.mjs actualizar escena.json --id <id_eventos>   (respaldo automatico)
+//   AUTORIA_LLAVE=...       node herramientas/autoria.mjs subir a.json b.json ... [--capitulo "Cap"] [--crear-pendientes]
+//                           (por NOMBRE EXACTO: actualiza lo que ya existe y crea lo nuevo; primero los assets, despues las escenas)
+//   AUTORIA_LLAVE=...       node herramientas/autoria.mjs subir-sonido musica.wav --nombre "Música: tema" [--nota "..."]
+//                           (WAV hasta 5 MB; si ya existe con ese nombre, solo lo reemplaza la misma llave que lo creo)
 //   AUTORIA_LLAVE=...       node herramientas/autoria.mjs compilar escena.json [--salida x.json]
 //   AUTORIA_LLAVE=...       node herramientas/autoria.mjs descompilar "<nombre>" | --id <id> [--salida x.json]   (editor -> formato simple)
 //   AUTORIA_LLAVE=...       node herramientas/autoria.mjs borrar --id <id_eventos> [--forzar]   (solo lo que creo esa llave)
@@ -151,6 +155,28 @@ async function compilarArchivo(archivo, cat, sonidos, formato) {
 // nombres de sonidos que faltan, sacados de los errores del compilador
 const sonidosQueFaltan = (errores) => [...new Set(errores.map((e) => (e.match(/no existe el sonido "([^"]+)"/) || [])[1]).filter(Boolean))];
 
+// duracion y forma de onda (picos 0..1, hasta 400) de un WAV PCM; solo 16 bits para los picos
+function leerWav(b) {
+    if (b.length < 44 || b.toString("ascii", 0, 4) !== "RIFF" || b.toString("ascii", 8, 12) !== "WAVE") throw new Error("no es un WAV (convertir antes, p. ej. con ffmpeg)");
+    let i = 12, fmt = null, datos = null;
+    while (i + 8 <= b.length) {
+        const id = b.toString("ascii", i, i + 4), n = b.readUInt32LE(i + 4);
+        if (id === "fmt ") fmt = {canales: b.readUInt16LE(i + 10), muestreo: b.readUInt32LE(i + 12), porSeg: b.readUInt32LE(i + 16), bits: b.readUInt16LE(i + 22)};
+        if (id === "data") { datos = {ini: i + 8, n: Math.min(n, b.length - i - 8)}; break; }
+        i += 8 + n + (n % 2);
+    }
+    if (!fmt || !datos) throw new Error("WAV sin fmt o data");
+    const duracion_ms = Math.round(datos.n / fmt.porSeg * 1000);
+    if (fmt.bits !== 16) return {duracion_ms};
+    const muestras = Math.floor(datos.n / 2 / fmt.canales), N = Math.min(400, Math.max(1, muestras)), por = Math.max(1, Math.floor(muestras / N));
+    const picos = Array.from({length: N}, (_, k) => {
+        let m = 0;
+        for (let j = k * por; j < Math.min(muestras, (k + 1) * por); j += 4) m = Math.max(m, Math.abs(b.readInt16LE(datos.ini + j * 2 * fmt.canales)));
+        return Math.round(m / 32768 * 1000) / 1000;
+    });
+    return {duracion_ms, picos};
+}
+
 function informar(r) {
     for (const e of r.errores) salida(`ERROR  ${e}`);
     for (const a of r.avisos) salida(`aviso  ${a}`);
@@ -163,7 +189,7 @@ function informar(r) {
 async function principal() {
     const a = argumentos(process.argv.slice(2));
     const [cmd, archivo] = a._;
-    const comandos = ["catalogo", "generadores", "validar", "compilar", "descompilar", "crear", "actualizar", "borrar", "sonidos", "sonido-pendiente", "capitulo"];
+    const comandos = ["catalogo", "generadores", "validar", "compilar", "descompilar", "crear", "actualizar", "borrar", "sonidos", "sonido-pendiente", "capitulo", "subir", "subir-sonido"];
     if (cmd === "generadores") {
         const {Generadores} = await cargarMotor();
         for (const [n, g] of Object.entries(Generadores.GENERADORES)) salida(`${n.padEnd(10)} ${g.descripcion}
@@ -248,6 +274,50 @@ async function principal() {
         const texto = JSON.stringify(def, null, 1);
         if (a.salida) { fs.writeFileSync(a.salida, texto); salida(`escrito ${a.salida}${dif.length ? "" : " (vuelta exacta)"}`); }
         else salida(texto);
+        return;
+    }
+    if (cmd === "subir-sonido") {
+        // un WAV (musica, efecto o voz hecha afuera, p. ej. con ElevenLabs) como sonido del proyecto
+        if (!(c instanceof ViaApi)) throw new Error("subir-sonido solo funciona con llave");
+        if (!archivo || typeof a.nombre !== "string") throw new Error('uso: autoria.mjs subir-sonido <archivo.wav> --nombre "<nombre>" [--nota "..."]');
+        const wav = fs.readFileSync(archivo);
+        const info = leerWav(wav);
+        const d = await c.pedir("POST", "/sonidos/voz", {nombre: a.nombre, nota: typeof a.nota === "string" ? a.nota : "subido con autoria.mjs",
+            wav: wav.toString("base64"), duracion_ms: info.duracion_ms, ...(info.picos ? {picos: info.picos} : {})});
+        salida(`SONIDO "${d.nombre}" ${d._id} (revision ${d.revision}, ${info.duracion_ms} ms)`);
+        return;
+    }
+    if (cmd === "subir") {
+        // por nombre exacto: actualizar si existe, crear si no. Los assets primero (las escenas los buscan en el catalogo)
+        const archivos = a._.slice(1);
+        if (!archivos.length) throw new Error('uso: autoria.mjs subir a.json b.json ... [--capitulo "<capitulo>"]');
+        const tipoDe = (f) => { try { return JSON.parse(fs.readFileSync(f, "utf8")).tipo; } catch (e) { return "?"; } };
+        const orden = [...archivos].sort((x, y) => (tipoDe(x) === "asset" ? 0 : 1) - (tipoDe(y) === "asset" ? 0 : 1));
+        let catalogo = cat, fallas = 0;
+        for (const f of orden) {
+            let r = await compilarArchivo(f, catalogo, sonidos);
+            const faltanS = sonidosQueFaltan(r.errores || []);
+            if (faltanS.length && a["crear-pendientes"]) {
+                for (const n of faltanS) { await c.crearPendiente(n, ""); salida(`PENDIENTE "${n}" (creado; falta subir el audio)`); }
+                sonidos = await c.sonidos();
+                r = await compilarArchivo(f, catalogo, sonidos);
+            }
+            if (!r.ok) { fallas++; salida(`ERROR  ${f}: ${r.errores.slice(0, 3).join("; ")}`); continue; }
+            const nombre = r.resultado.nombre, fila = catalogo.get(nombre);
+            try {
+                if (fila) {
+                    const d = await c.actualizar(fila.id, r.resultado);
+                    salida(`ACTUALIZADO "${nombre}" ${d.id_eventos} (respaldo: version ${d.respaldo.numero})`);
+                } else {
+                    const capitulo = r.def.tipo === "escena" && typeof a.capitulo === "string" ? a.capitulo : null;
+                    const d = await c.crear(r.def.tipo, r.resultado, capitulo);
+                    salida(`CREADO "${nombre}" ${d.id_eventos}${d.capitulo ? ` (capitulo "${d.capitulo}")` : ""}`);
+                    if (r.def.tipo === "asset") catalogo = await c.catalogo();   // la escena que sigue lo encuentra
+                }
+            } catch (e) { fallas++; salida(`ERROR  "${nombre}": ${e.message}`); }
+        }
+        salida(fallas ? `${fallas} con ERROR (de ${orden.length})` : `todo subido (${orden.length})`);
+        if (fallas) process.exitCode = 1;
         return;
     }
     if (!archivo) throw new Error(`uso: autoria.mjs ${cmd} <archivo.json>`);

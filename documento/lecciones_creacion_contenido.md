@@ -92,7 +92,7 @@ Cada lección dice **qué pasó**, **la regla** y, cuando hace falta, **cómo co
 - Usar `MSYS_NO_PATHCONV=1` con `docker exec` en Git Bash.
 - **En Windows no hay Python:** usar `node` para transformar archivos.
 - **No confiar en `| tail -1` para saber si algo falló.** El código de salida de una tubería es el del último comando, así que un error queda oculto. Buscar "ERROR" o "ACTUALIZADO" en la salida completa.
-- **Llaves de autoría:** se crean por fase y se revocan al terminar (`fase_proyecto.js revocar`). Nunca se muestran.
+- **Llaves de autoría:** se crean por fase y se revocan al terminar (`backend/herramientas/llave_fase.js`; al terminar, `llave_fase.js revocar`). Nunca se muestran.
 - **No mostrar claves ni el email del usuario, ni subir material privado a repositorios públicos** (adaptaciones de Asimov, Refugio, Ferro, P.U.L.S.E.).
 - **Descargas de internet:** pedir permiso explícito, indicando el nombre, el origen y el tamaño. Revisar la licencia y anotar el crédito.
 - **El MP4 que exporta el navegador puede no abrirse en Windows ni subirse a TikTok.** Si el navegador no tiene codificador AAC, el audio sale en Opus, y el H.264 de WebCodecs trae parámetros raros. Antes de publicar, recodificar con ffmpeg (en `chatterbox_container`): `ffmpeg -i in.mp4 -c:v libx264 -preset medium -crf 19 -profile:v high -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -movflags +faststart out.mp4`.

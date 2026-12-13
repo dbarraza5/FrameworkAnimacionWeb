@@ -7,10 +7,37 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ```bash
 npm start   # react-scripts start --browser=opera -- launches CRA dev server on :3000, tries to open Opera
 npm run build
-npm test    # react-scripts test -- no test files currently exist in the repo
+npm test    # react-scripts test -- no hay pruebas de React
+npm run pruebas   # pruebas del motor y la autoria (node --test herramientas/pruebas/); correr DENTRO del contenedor
 ```
 
 The backend URL is hardcoded in `src/config.js` (`SERVIDOR_BACKEND: "http://127.0.0.1:5000"`), not read from an env var.
+
+## Crear animaciones (para una IA que toma el proyecto)
+
+El uso principal del repo hoy es que un asistente **cree animaciones completas sin el editor**: escribe generadores
+(JavaScript) que producen JSON en un formato simple, los revisa renderizando en memoria y los sube por una API con una
+llave temporal. Leer, en este orden:
+
+1. [`documento/guia_armar_escenas.md`](documento/guia_armar_escenas.md): la guia. La **seccion 0 es la receta de un proyecto
+   completo** (de la idea al MP4); despues, el modelo, el formato, los comandos, como verificar y las trampas conocidas.
+2. [`documento/lecciones_creacion_contenido.md`](documento/lecciones_creacion_contenido.md): errores que ya se cometieron
+   con el usuario (guion, estilo, animacion, audio, ElevenLabs, exportar) y la lista de control antes de entregar.
+3. La cabecera de `src/Clases/Autoria/Compilador.js`: la referencia completa del formato simple.
+4. Un proyecto de ejemplo entero: `herramientas/ejemplos/everest/` (`mundo.mjs` + `generar.mjs` + `escenas.mjs`), con su
+   plan `documento/planeacion_everest.md` y su guion `documento/guion_everest.md`.
+
+Reglas que no se negocian:
+- **Todo corre dentro de Docker** (`docker exec frontend_container ...`; el binario de `canvas` es de Linux). En Git Bash,
+  anteponer `MSYS_NO_PATHCONV=1`.
+- **Llaves de autoria temporales:** se crean con `backend/herramientas/llave_fase.js`, viven solo en `/tmp/llave` del
+  contenedor (permisos 600), nunca se muestran ni se escriben en el repo, y se **revocan** al terminar.
+- **Trabajo por fases:** un plan en `documento/planeacion_<proyecto>.md`, una fase a la vez, y esperar la revision del usuario.
+  Anotar el resultado de cada fase en el plan.
+- **Los repos son publicos:** las adaptaciones privadas y los proyectos marcados como privados quedan fuera de los commits
+  (ver lecciones, seccion 7). Commits y push solo cuando el usuario los pide, con mensajes en español.
+- **Un campo nuevo del motor** se agrega en el compilador, el descompilador, **el esquema del backend**
+  (`backend/modelo/Animacion.js`; si no, la base lo descarta en silencio), las pruebas y la guia; y se corre la regresion visual.
 
 ## Architecture
 

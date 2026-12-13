@@ -3,6 +3,82 @@
 > Fase A0 de [`planeacion_autoria_asistida.md`](planeacion_autoria_asistida.md). Leer **antes** de crear o modificar assets o escenas a pedido del usuario. Se actualiza en cada fase de autoría (A1: formato simple, A2: API, A3: render…).
 > Detalle completo del editor: [`../Manual.md`](../Manual.md). Plan del editor: [`planeacion_escena_objetos.md`](planeacion_escena_objetos.md).
 
+## 0. Receta: un proyecto completo, de la idea al MP4
+
+Ejemplo entero para copiar: el Everest (`herramientas/ejemplos/everest/`: `mundo.mjs`, `generar.mjs` y `escenas.mjs`), con su plan
+[`planeacion_everest.md`](planeacion_everest.md) y su guion [`guion_everest.md`](guion_everest.md). Leer también
+[`lecciones_creacion_contenido.md`](lecciones_creacion_contenido.md) antes de empezar.
+
+1. **Plan.** Escribir `documento/planeacion_<proyecto>.md` con las decisiones del usuario (formato, duración, estilo, voces), la lista
+   de escenas y una tabla de fases. Se hace **una fase a la vez**, se espera la revisión del usuario y el resultado se anota en el plan.
+2. **Guion.** `documento/guion_<proyecto>.md`. Si es una historia real, verificar los datos con fuentes. El gancho va en el segundo 0.
+   Para medir el largo: unos 13 caracteres de narración por segundo.
+3. **Proyecto y llave temporal.** El usuario puede crear la llave en *Proyecto → pestaña Asistente*. Si no, con el script del backend
+   (la llave nunca se muestra):
+   ```bash
+   docker exec backend_container sh -c 'cd /home/app && node herramientas/llave_fase.js "<Proyecto>" --como "<otro proyecto del usuario>"'
+   docker exec backend_container cat /tmp/llave | docker exec -i frontend_container sh -c 'umask 077; cat > /tmp/llave'
+   docker exec backend_container rm /tmp/llave
+   # al terminar la fase:
+   docker exec backend_container sh -c 'cd /home/app && node herramientas/llave_fase.js revocar'
+   docker exec frontend_container rm -f /tmp/llave
+   ```
+   Sin `--como`, la llave es para un proyecto que ya existe con ese nombre.
+4. **Estilo.** Dibujar las piezas una vez, vestirlas con 2 o 3 estilos de `comun/estilos.mjs` y subir una escena de prueba por
+   estilo, para que el usuario elija.
+5. **Mundo** (`mundo.mjs`): las piezas **sin estilo**:
+   - personajes con `conAcciones` (ver "Piezas comunes", más abajo);
+   - objetos;
+   - fondos en coordenadas del cuadro vertical (x de 0 a 720, y de 0 a 1280), con la línea del piso de cada uno.
+   `generar.mjs` los viste y escribe `asset_NN.json`, además de galerías ("0. Galería de personajes", "0. Galería de lugares") para revisar.
+   **Los assets nuevos se agregan al final de la lista**, así no cambia la numeración de los que ya están subidos.
+6. **Escenas** (`escenas.mjs`): una función por escena que escribe `escena_N.json`.
+   - Cada lugar está en el mismo mundo, separado por `LUGAR` (4000 px): `L(k) = 360 + k·LUGAR`.
+   - Cámara con `camaraPlanos` (cortes secos entre planos).
+   - Textos con `narrador` y con `estilo: "texto"`.
+   - Los tiempos de la narración son estimados hasta que estén las voces.
+7. **Revisar sin guardar nada:**
+   - `node herramientas/pruebas/render_memoria.mjs <carpeta> --escena escena_1.json --t 0,2000,5000 --hoja /tmp/render/x.png --ancho 240`;
+   - `docker cp frontend_container:/tmp/render/x.png <scratchpad>/` y mirar la imagen;
+   - `reporte.mjs --carpeta <carpeta> --escena escena_1.json`.
+   Revisar cada plano: que nada flote, que nada se encime, el contraste y los bordes de las capas.
+8. **Subir:** `autoria.mjs subir <carpeta>/asset_*.json <carpeta>/escena_*.json --capitulo "<capítulo>"`. Busca por nombre exacto:
+   actualiza lo que existe (con respaldo) y crea lo nuevo, primero los assets.
+   - Las escenas guardan una copia de sus assets: si cambia un asset, **volver a subir las escenas que lo usan**.
+   - Después, **renderizar desde la base** (`npm run render -- "<escena>" --t ...`) y compararlo con el render en memoria. Así se ve
+     si el backend descartó algún campo.
+9. **Audio:**
+   - **Voces:** `voces.mjs` (Kokoro local, o ElevenLabs con el audio generado afuera y dejado en la caché). Con `--reubicar` corre
+     los tiempos para que las voces no se pisen.
+   - **Música y efectos:** estimar los créditos y avisar antes de generar. Convertir a WAV y subir con
+     `autoria.mjs subir-sonido x.wav --nombre "Música: ..."`.
+   - **Colocar los sonidos** con un script que lea los tiempos reales de cada escena (ejemplo: `ejemplos/baile/sonido.mjs`).
+10. **Cerrar la fase:** revocar la llave y anotar el resultado en el plan. Al final, el usuario exporta el MP4 con *Ver y exportar* a
+    1080×1920. Si no se abre en Windows o TikTok, recodificar con ffmpeg (ver lecciones, sección 7).
+11. **Entregar:** qué se creó, cómo verlo y **qué no se probó**.
+
+## Piezas comunes (`herramientas/ejemplos/comun/`)
+
+- **`papel.mjs`:**
+  - **Personajes animados:** `conAcciones(nombre, partes, acciones, neutro, extra?)` arma un asset con un evento por acción.
+    - `acciones`: `[{nombre, dur, pose: (tl, dur) => ({<parte>: {rotacion?, x?, y?, opacidad?, escala_x?, ...}})}]`.
+    - `neutro`: la pose base de **todas** las partes que se animan.
+    - Pone claves cada 50 ms. En la escena, la instancia elige la acción con `acciones: [[t, "Nombre", bucle?]]` (`false` = una sola vez).
+  - **Persona de perfil** en papel recortado: `persona(r)` (ropa, pelo, gorros y accesorios en `r`), con `NEUTRO` y `ACCIONES_BASE`.
+  - **Cámara y lugares:**
+    - `camaraPlanos([{t, de: [x, y, zoom], a?: [...]}], fin)`: cámara vertical por planos, con cortes secos;
+    - `VERT` (720×1280), `ZONA` (zona segura de TikTok), `LUGAR` (4000) y `SUELO` (1000).
+  - **Textos:**
+    - `narrador(texto, desde, hasta, velocidad?)`;
+    - `titulo(...)`;
+    - `contador(v0, v1, desde, hasta, base, {fmt})`: un número que cambia.
+  - **Efectos de imagen:** `vineta` y `plano` (fundidos a color).
+  - **Dibujo:** `rect`, `trazo`, `aro`, `lineal` y `radial` (degradados), `T0` (borde transparente), `digitos` y `letras`.
+- **`estilos.mjs`:**
+  - `const E = estilos({fondo: /regex de capas grandes/})`, y después `E.<estilo>.partes(partes)` devuelve las partes vestidas.
+  - Estilos: cartoon, papel, acuarela, antiguo, pizarra y plano.
+  - Para filtros de imagen de toda la escena: `escena.estilo` (papel, acuarela, paleta con tramado...).
+
 ## 1. Modelo en una página
 
 - **Proyecto** → tiene **dibujos** (colección `animacions`, editor `/animacion/:id`) y **documentos de eventos** (colección `eventos`, editor `/evento/:id`).
@@ -75,7 +151,7 @@ Proyecto `6af48d71b2479cd1dfc94dea`. Caja = extremos del dibujo, en coordenadas 
 
 Se escribe un **JSON simple** y lo compila `src/Clases/Autoria/Compilador.js` (la referencia completa del formato está en la cabecera de ese archivo). Ejemplos en `herramientas/ejemplos/`: `molino.json` (asset con aspas que giran) y `calle_molino.json` (escena).
 
-Todo se ejecuta **dentro del contenedor del frontend** (Node 18). La escritura va por la **API `/autoria` con una llave del proyecto**, que el usuario crea en *Proyecto → pestaña Asistente* y me da. La llave define el proyecto; se pasa en la variable `AUTORIA_LLAVE` (no escribirla en archivos del repo ni repetirla en el chat; si hay que guardarla, en `/tmp` del contenedor con `chmod 600`, y borrarla al terminar).
+Todo se ejecuta **dentro del contenedor del frontend** (Node 18). La escritura va por la **API `/autoria` con una llave del proyecto**, que el usuario crea en *Proyecto → pestaña Asistente* y me da, o que se crea con `backend/herramientas/llave_fase.js` (ver la sección 0). La llave define el proyecto; se pasa en la variable `AUTORIA_LLAVE` (no escribirla en archivos del repo ni repetirla en el chat; si hay que guardarla, en `/tmp` del contenedor con `chmod 600`, y borrarla al terminar).
 
 ```bash
 # una vez: guardar la llave que dio el usuario en el contenedor (fuera del repo)
@@ -88,6 +164,8 @@ $H "$K npm run autoria -- crear    herramientas/ejemplos/molino.json"  # asset =
 $H "$K npm run autoria -- crear    escena.json --capitulo \"Capítulo 1\""   # la escena queda al final del capítulo (se crea si no existe)
 $H "$K npm run autoria -- capitulo \"<escena>\" \"Capítulo 2\""           # mover de capítulo (o --sin-capitulo); solo escenas
 $H "$K npm run autoria -- actualizar escena.json --id <id_eventos>"   # guarda antes un RESPALDO (versión congelada)
+$H "$K npm run autoria -- subir dir/asset_*.json dir/escena_*.json --capitulo \"Cap\""   # por nombre exacto: actualiza o crea
+$H "$K npm run autoria -- subir-sonido musica.wav --nombre \"Música: tema\""         # WAV como sonido del proyecto
 $H "$K npm run autoria -- borrar --id <id_eventos>"                  # solo lo que creó esta llave; la escena antes que su asset
 $H "$K npm run autoria -- descompilar \"<nombre>\" --salida /tmp/x.json" # escena o asset existente -> formato simple (vuelta exacta)
 $H "$K npm run render -- \"<escena>\" --t 0,2000,4000 --hoja /tmp/render/x.png --ancho 480"   # lee por la API
@@ -199,7 +277,7 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
   - Escena: `sonidos: [{sonido, t, volumen?, bucle?, evento?}]` (sin `evento`, a la pista de la escena) y `sonido: "lleva" | "no_lleva"`.
   - Objetos y efectos: `sonidos`, `reacciones` (`"al_disparar": "Bang"`; disparo: `al_disparar` y `al_impactar`; explosión: `al_detonar`; objetos con física: `al_soltarse` y `al_tocar_suelo` con `max`) y `sonido` (marca).
   - Instancias: `audio: {volumen, silencio}`. Asset: `sonidos` (con `evento`), `reacciones` (las heredan sus instancias) y `marcas: {evento: marca}`.
-  - **No subo audio:** si falta un sonido, `crear` o `actualizar` con `--crear-pendientes` lo deja **pendiente** (o `autoria sonido-pendiente "Ladrido" --nota "corto y seco"`), y el seguimiento le avisa al usuario que lo suba.
+  - **Si el usuario no pidió generar el audio:** si falta un sonido, `crear` o `actualizar` con `--crear-pendientes` lo deja **pendiente** (o `autoria sonido-pendiente "Ladrido" --nota "corto y seco"`), y el seguimiento le avisa al usuario que lo suba.
   - Marcar `"no_lleva"` lo que no debe sonar, para que el seguimiento no avise.
   - `reporte.mjs` lista los clips con sus instantes, incluidos los de la física.
 - **Validar siempre antes de crear:** los errores dicen qué parte falla y qué valores son válidos.
@@ -237,6 +315,27 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
    | Tornado | 1300 | 240 | elevación 3000 |
 
 6. Al terminar, comprobar que los documentos originales siguen iguales (cantidad de grupos, `countDocuments`).
+7. **Trampas del formato y de la autoría:**
+   - **Claves x/y de una PARTE:** si la parte tiene `en` (un círculo, por ejemplo), son su **posición** en el asset. Si es un polígono
+     sin `en`, son un **desplazamiento**. Para animar algo pequeño que se mueve (vaho, chispas), usar polígonos sin `en`.
+   - **La caja de una parte incluye a sus hijas invisibles** (opacidad 0). El globo que apunta a "cabeza" se corre si la cabeza tiene
+     un haz de luz apagado. Usar `parte: "<otra>"` en el diálogo.
+   - **Dos claves con el mismo t** dan error ("dos claves de x en t=0"). Al armar claves en un bucle, no repetir el primer instante.
+   - **`actualizar` necesita el id exacto.** `subir` lo busca solo. A mano: en `catalogo`, la línea es
+     `asset  <nombre>  <id>` (las escenas: `escena <nombre>  <id>`); buscar `"  <nombre>  "`, con los dos espacios, para no
+     confundir "Alpinista Hall" con "Alpinista Hall (campamento)".
+   - **Un sonido lo reemplaza solo la llave que lo creó.** Con llaves temporales, un sonido de otra fase no se puede pisar: subirlo
+     con otro nombre.
+   - **`| tail -1` esconde los errores**: buscar "ERROR" en la salida completa.
+8. **Agregar un campo nuevo al motor** (una capacidad general, no un truco para un caso):
+   1. el motor (`src/Clases/...`);
+   2. el compilador (validación con mensajes claros y doc en su cabecera) y el descompilador (`CONOCIDOS` y la vuelta);
+   3. **el esquema del backend**, `backend/modelo/Animacion.js` (`grupoFigurasSchema`). **Si no, la base lo descarta en silencio**:
+      el render en memoria lo muestra y el de la base no. Pasó con `tres_d` y con `paralaje`;
+   4. una prueba en `herramientas/pruebas/` (`npm run pruebas`);
+   5. la regresión visual: antes del cambio, `node herramientas/pruebas/regresion.mjs guardar /tmp/base.json`; después,
+      `... comparar /tmp/base.json`. Lo que ya existía no debe cambiar;
+   6. esta guía.
 
 ## 6. Al entregar
 - Decir qué se creó (nombres e ids) y cómo verlo (desde la lista de eventos del proyecto; Cámara → Vista de cámara → ▶).
