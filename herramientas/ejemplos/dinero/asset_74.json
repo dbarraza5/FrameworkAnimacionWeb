@@ -1,0 +1,242 @@
+{
+ "tipo": "asset",
+ "nombre": "Papas (plano)",
+ "partes": [
+  {
+   "nombre": "papas_todo",
+   "partes": [
+    {
+     "nombre": "papa0",
+     "en": [
+      -24,
+      -8
+     ],
+     "elipse": [
+      10,
+      7
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#c59363"
+       ],
+       [
+        1,
+        "#a97543"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "papa1",
+     "en": [
+      -8,
+      -8
+     ],
+     "elipse": [
+      10,
+      7
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#d39f6c"
+       ],
+       [
+        1,
+        "#b7814c"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "papa2",
+     "en": [
+      8,
+      -8
+     ],
+     "elipse": [
+      10,
+      7
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#c59363"
+       ],
+       [
+        1,
+        "#a97543"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "papa3",
+     "en": [
+      24,
+      -8
+     ],
+     "elipse": [
+      10,
+      7
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#d39f6c"
+       ],
+       [
+        1,
+        "#b7814c"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "papa4",
+     "en": [
+      -24,
+      -20
+     ],
+     "elipse": [
+      10,
+      7
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#c59363"
+       ],
+       [
+        1,
+        "#a97543"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "papa5",
+     "en": [
+      -8,
+      -20
+     ],
+     "elipse": [
+      10,
+      7
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#d39f6c"
+       ],
+       [
+        1,
+        "#b7814c"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "papa6",
+     "en": [
+      8,
+      -20
+     ],
+     "elipse": [
+      10,
+      7
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#c59363"
+       ],
+       [
+        1,
+        "#a97543"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

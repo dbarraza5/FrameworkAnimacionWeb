@@ -1,0 +1,104 @@
+{
+ "tipo": "asset",
+ "nombre": "Medalla",
+ "partes": [
+  {
+   "nombre": "medalla",
+   "partes": [
+    {
+     "nombre": "medalla_cinta1",
+     "color": "#1f3f8a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -16,
+       -110
+      ],
+      [
+       0,
+       -110
+      ],
+      [
+       10,
+       -40
+      ],
+      [
+       -6,
+       -40
+      ]
+     ]
+    },
+    {
+     "nombre": "medalla_cinta2",
+     "color": "#c4302b",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       0,
+       -110
+      ],
+      [
+       16,
+       -110
+      ],
+      [
+       6,
+       -40
+      ],
+      [
+       -10,
+       -40
+      ]
+     ]
+    },
+    {
+     "nombre": "medalla_disco",
+     "en": [
+      0,
+      -20
+     ],
+     "circulo": {
+      "r": 26,
+      "lados": 28
+     },
+     "color": "#d9b44a",
+     "borde": "rgba(0,0,0,0)",
+     "partes": [
+      {
+       "nombre": "medalla_relieve",
+       "circulo": {
+        "r": 18,
+        "lados": 24
+       },
+       "color": "#c9a23c",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "medalla_brillo",
+       "color": "rgba(255,250,220,0.6)",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -14,
+         -10
+        ],
+        [
+         -6,
+         -18
+        ],
+        [
+         -2,
+         -14
+        ],
+        [
+         -10,
+         -6
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

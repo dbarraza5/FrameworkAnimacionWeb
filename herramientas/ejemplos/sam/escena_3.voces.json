@@ -1,0 +1,1180 @@
+{
+ "tipo": "escena",
+ "nombre": "3. El Cossack",
+ "duracion": 17156,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "temblor": {
+   "desde": 12700,
+   "hasta": 13600,
+   "amplitud": 10
+  },
+  "claves": {
+   "x": [
+    [
+     0,
+     500,
+     "suave"
+    ],
+    [
+     4731,
+     500,
+     "mantener"
+    ],
+    [
+     4732,
+     4360,
+     "mantener"
+    ],
+    [
+     10420,
+     4360,
+     "mantener"
+    ],
+    [
+     10421,
+     8360,
+     "mantener"
+    ],
+    [
+     15855,
+     8360,
+     "mantener"
+    ],
+    [
+     15856,
+     12360
+    ]
+   ],
+   "y": [
+    [
+     0,
+     860,
+     "suave"
+    ],
+    [
+     2300,
+     800,
+     "suave"
+    ],
+    [
+     4731,
+     800,
+     "mantener"
+    ],
+    [
+     4732,
+     850,
+     "mantener"
+    ],
+    [
+     10420,
+     850,
+     "mantener"
+    ],
+    [
+     10421,
+     790,
+     "mantener"
+    ],
+    [
+     15855,
+     790,
+     "mantener"
+    ],
+    [
+     15856,
+     820,
+     "suave"
+    ],
+    [
+     17156,
+     810
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     2,
+     "suave"
+    ],
+    [
+     2300,
+     2.1,
+     "suave"
+    ],
+    [
+     4731,
+     2.1,
+     "mantener"
+    ],
+    [
+     4732,
+     1.12,
+     "suave"
+    ],
+    [
+     10420,
+     1.2,
+     "mantener"
+    ],
+    [
+     10421,
+     1.15,
+     "mantener"
+    ],
+    [
+     15855,
+     1.15,
+     "mantener"
+    ],
+    [
+     15856,
+     2,
+     "suave"
+    ],
+    [
+     17156,
+     1.8
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo mar día",
+   "nombre": "fondo_mar_día_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Cossack",
+   "nombre": "cossack",
+   "en": [
+    510,
+    960
+   ],
+   "escala": 1.5,
+   "plano": -3,
+   "evento": "Quieto"
+  },
+  {
+   "instancia": "Marinero",
+   "nombre": "marinero",
+   "padre": "cossack",
+   "enganche": "cubierta",
+   "escala": 0.6,
+   "espejo": true,
+   "capa": 50,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     200,
+     "Sacar",
+     false
+    ]
+   ],
+   "claves_partes": {
+    "boca": {
+     "escala_y": [
+      [
+       2649,
+       0.6,
+       "lineal"
+      ],
+      [
+       2650,
+       0.6,
+       "lineal"
+      ],
+      [
+       2690,
+       0.88,
+       "lineal"
+      ],
+      [
+       2730,
+       1.42,
+       "lineal"
+      ],
+      [
+       2770,
+       1.56,
+       "lineal"
+      ],
+      [
+       2810,
+       1.36,
+       "lineal"
+      ],
+      [
+       2850,
+       1.1,
+       "lineal"
+      ],
+      [
+       2890,
+       0.98,
+       "lineal"
+      ],
+      [
+       2930,
+       1.56,
+       "lineal"
+      ],
+      [
+       2970,
+       1.78,
+       "lineal"
+      ],
+      [
+       3010,
+       1.76,
+       "lineal"
+      ],
+      [
+       3050,
+       1.7,
+       "lineal"
+      ],
+      [
+       3090,
+       1.58,
+       "lineal"
+      ],
+      [
+       3130,
+       1.32,
+       "lineal"
+      ],
+      [
+       3170,
+       1.34,
+       "lineal"
+      ],
+      [
+       3210,
+       1.62,
+       "lineal"
+      ],
+      [
+       3250,
+       2.36,
+       "lineal"
+      ],
+      [
+       3290,
+       2.12,
+       "lineal"
+      ],
+      [
+       3330,
+       2.02,
+       "lineal"
+      ],
+      [
+       3370,
+       2.32,
+       "lineal"
+      ],
+      [
+       3410,
+       1.54,
+       "lineal"
+      ],
+      [
+       3450,
+       1.12,
+       "lineal"
+      ],
+      [
+       3490,
+       1,
+       "lineal"
+      ],
+      [
+       3530,
+       2.2,
+       "lineal"
+      ],
+      [
+       3570,
+       2.36,
+       "lineal"
+      ],
+      [
+       3610,
+       2.54,
+       "lineal"
+      ],
+      [
+       3650,
+       2.22,
+       "lineal"
+      ],
+      [
+       3690,
+       1.8,
+       "lineal"
+      ],
+      [
+       3730,
+       1.26,
+       "lineal"
+      ],
+      [
+       3770,
+       0.96,
+       "lineal"
+      ],
+      [
+       3810,
+       0.8,
+       "lineal"
+      ],
+      [
+       3850,
+       0.6,
+       "lineal"
+      ]
+     ],
+     "peso": [
+      [
+       2589,
+       0,
+       "lineal"
+      ],
+      [
+       2649,
+       1,
+       "lineal"
+      ],
+      [
+       3850,
+       1,
+       "lineal"
+      ],
+      [
+       3910,
+       0,
+       "lineal"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "nombre": "gancho",
+   "padre": "marinero",
+   "enganche": "mano",
+   "girar": false,
+   "partes": []
+  },
+  {
+   "instancia": "Balde",
+   "nombre": "balde",
+   "padre": "gancho",
+   "escala": 1.111,
+   "en": [
+    0,
+    227.778
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      227.778
+     ],
+     [
+      200,
+      227.778,
+      "suave"
+     ],
+     [
+      2300,
+      105.556
+     ]
+    ]
+   },
+   "claves_partes": {
+    "balde_soga": {
+     "escala_y": [
+      [
+       0,
+       0.488
+      ],
+      [
+       200,
+       0.488,
+       "suave"
+      ],
+      [
+       2300,
+       0.226
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam_balde",
+   "padre": "balde",
+   "enganche": "dentro",
+   "escala": 0.62,
+   "evento": "Mojado"
+  },
+  {
+   "instancia": "Olas día",
+   "nombre": "olas_a",
+   "en": [
+    360,
+    968
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Fondo cubierta",
+   "nombre": "fondo_cubierta_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Marinero",
+   "nombre": "marinero_b",
+   "en": [
+    4170,
+    1000
+   ],
+   "escala": 1.1,
+   "evento": "Quieto"
+  },
+  {
+   "instancia": "Marinero viejo",
+   "nombre": "viejo_b",
+   "en": [
+    4575,
+    1000
+   ],
+   "escala": 1.1,
+   "espejo": true,
+   "evento": "Quieto"
+  },
+  {
+   "instancia": "Pescado",
+   "nombre": "pescado",
+   "en": [
+    4470,
+    1004
+   ],
+   "escala": 1.6
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam_b",
+   "en": [
+    4350,
+    1000
+   ],
+   "escala": 1.6,
+   "evento": "Comer"
+  },
+  {
+   "instancia": "Gorra de Sam",
+   "nombre": "gorra",
+   "padre": "sam_b",
+   "enganche": "cabeza_pie"
+  },
+  {
+   "instancia": "Fondo mar noche",
+   "nombre": "fondo_mar_noche_8360",
+   "en": [
+    8360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Cossack",
+   "nombre": "cossack_c",
+   "en": [
+    8440,
+    860
+   ],
+   "escala": 0.55,
+   "plano": -3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     13621,
+     "Partirse",
+     false
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      860
+     ],
+     [
+      14021,
+      860,
+      "entrar"
+     ],
+     [
+      15856,
+      900
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "mar_c",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -2,
+   "rect": [
+    7660,
+    862,
+    9060,
+    1762
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     862
+    ],
+    "a": [
+     0,
+     1562
+    ],
+    "colores": [
+     [
+      0,
+      "#1c2b4d"
+     ],
+     [
+      0.3,
+      "#15213b"
+     ],
+     [
+      1,
+      "#070d1c"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Torpedo",
+   "nombre": "torpedo",
+   "en": [
+    7900,
+    900
+   ],
+   "escala": 0.8,
+   "plano": -1,
+   "evento": "Andar",
+   "claves": {
+    "x": [
+     [
+      0,
+      7900
+     ],
+     [
+      10621,
+      7900
+     ],
+     [
+      13621,
+      8408
+     ]
+    ],
+    "y": [
+     [
+      10621,
+      900
+     ],
+     [
+      13621,
+      872
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      10620,
+      0,
+      "mantener"
+     ],
+     [
+      10621,
+      0.85
+     ],
+     [
+      13620,
+      0.85,
+      "mantener"
+     ],
+     [
+      13621,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "columna_c",
+   "en": [
+    8418,
+    862
+   ],
+   "plano": 0,
+   "pivote": [
+    0,
+    0
+   ],
+   "partes": [
+    {
+     "nombre": "columna_c_agua",
+     "color": "rgba(235,242,248,0.9)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -16,
+       0
+      ],
+      [
+       -12,
+       -132
+      ],
+      [
+       -6,
+       -198
+      ],
+      [
+       0,
+       -220
+      ],
+      [
+       7,
+       -187
+      ],
+      [
+       12,
+       -110
+      ],
+      [
+       17,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "columna_c_base",
+     "en": [
+      0,
+      0
+     ],
+     "elipse": [
+      34,
+      7
+     ],
+     "color": "rgba(255,255,255,0.8)",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "escala_y": [
+     [
+      0,
+      0.01
+     ],
+     [
+      13620,
+      0.01,
+      "mantener"
+     ],
+     [
+      13621,
+      0.2
+     ],
+     [
+      13901,
+      1,
+      "suave"
+     ],
+     [
+      14721,
+      1.15
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      13620,
+      0,
+      "mantener"
+     ],
+     [
+      13621,
+      1
+     ],
+     [
+      14321,
+      0.9,
+      "suave"
+     ],
+     [
+      14921,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "impacto_c",
+   "en": [
+    8418,
+    850
+   ],
+   "plano": 1,
+   "mezcla": "suma",
+   "circulo": {
+    "r": 110,
+    "lados": 24
+   },
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 110,
+    "colores": [
+     [
+      0,
+      "rgba(255,240,180,1)"
+     ],
+     [
+      0.4,
+      "rgba(255,170,60,0.85)"
+     ],
+     [
+      1,
+      "rgba(255,90,20,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      13620,
+      0,
+      "mantener"
+     ],
+     [
+      13621,
+      1
+     ],
+     [
+      13781,
+      0.9
+     ],
+     [
+      14321,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      13621,
+      0.5
+     ],
+     [
+      13921,
+      1.3
+     ]
+    ],
+    "escala_y": [
+     [
+      13621,
+      0.5
+     ],
+     [
+      13921,
+      1.3
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo mar noche",
+   "nombre": "fondo_mar_noche_12360",
+   "en": [
+    12360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "nombre": "restos_d",
+   "en": [
+    12120,
+    930
+   ],
+   "plano": 3,
+   "partes": [
+    {
+     "nombre": "restos_d_0",
+     "color": "#8a5a32",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       0,
+       -3
+      ],
+      [
+       22,
+       -5
+      ],
+      [
+       24,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "nombre": "restos_d_1",
+     "color": "#6e4a2a",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       52,
+       1
+      ],
+      [
+       74,
+       -1
+      ],
+      [
+       76,
+       5
+      ],
+      [
+       54,
+       6
+      ]
+     ]
+    },
+    {
+     "nombre": "restos_d_2",
+     "color": "#8a5a32",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       104,
+       -3
+      ],
+      [
+       126,
+       -5
+      ],
+      [
+       128,
+       1
+      ],
+      [
+       108,
+       2
+      ]
+     ]
+    }
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      930,
+      "suave"
+     ],
+     [
+      1200,
+      933,
+      "suave"
+     ],
+     [
+      2400,
+      930
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "instancia": "Tabla",
+   "nombre": "tabla_d",
+   "en": [
+    12360,
+    912
+   ],
+   "escala": 1.6,
+   "evento": "Flotar",
+   "plano": 4
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam_d",
+   "padre": "tabla_d",
+   "enganche": "encima",
+   "acciones": [
+    [
+     0,
+     "Mojado"
+    ]
+   ]
+  },
+  {
+   "instancia": "Olas noche",
+   "nombre": "olas_d",
+   "en": [
+    12360,
+    906
+   ],
+   "plano": 5
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "goteo_balde",
+   "en": [
+    470,
+    965
+   ],
+   "inicio": 400,
+   "fin": 620,
+   "tasa": 90,
+   "vida": 900,
+   "velocidad": 115,
+   "angulo": -90,
+   "dispersion": 55,
+   "gravedad": 520,
+   "tam_ini": 2,
+   "tam_fin": 1,
+   "color_ini": "#ffffff",
+   "color_fin": "#a6d4f5",
+   "opacidad": 0.9
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "humo_c",
+   "en": [
+    8418,
+    830
+   ],
+   "inicio": 13721,
+   "fin": 15856,
+   "tasa": 9,
+   "vida": 3600,
+   "velocidad": 26.599999999999998,
+   "angulo": -100,
+   "dispersion": 18,
+   "gravedad": -8,
+   "tam_ini": 7,
+   "tam_fin": 32.199999999999996,
+   "color_ini": "#2e2e34",
+   "color_fin": "#7c8086",
+   "opacidad": 0.55
+  }
+ ],
+ "dialogos": [
+  {
+   "quien": "marinero",
+   "texto": "¡Es un gato!",
+   "desde": 2500,
+   "hasta": 4532,
+   "estilo": "grito",
+   "velocidad": 11
+  },
+  {
+   "texto": "Lo adoptaron. Era el prisionero de guerra más pequeño del barco.",
+   "desde": 5032,
+   "hasta": 10221,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "Octubre de 1941",
+   "desde": 10521,
+   "hasta": 13621,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 22,
+   "resplandor": 7
+  },
+  {
+   "texto": "Cinco meses después, un torpedo partió el Cossack en dos.",
+   "desde": 10721,
+   "hasta": 15756,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "marinero": {
+   "motor": "elevenlabs",
+   "voz": "JIfdwGbJNfJKbPNRYqP2",
+   "boca": {
+    "parte": "boca",
+    "prop": "escala_y",
+    "cerrada": 0.6,
+    "abierta": 2.6
+   }
+  },
+  "viejo": {
+   "motor": "elevenlabs",
+   "voz": "ZqUOogETML4VGeWGLFLf",
+   "boca": {
+    "parte": "boca",
+    "prop": "escala_y",
+    "cerrada": 0.6,
+    "abierta": 2.6
+   }
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz marinero bb255df1",
+   "t": 2650,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 45550f52",
+   "t": 5032,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador f92480b4",
+   "t": 10721,
+   "volumen": 1
+  },
+  {
+   "sonido": "Oleaje",
+   "t": 0,
+   "volumen": 0.35,
+   "bucle": true,
+   "recorte": [
+    0,
+    4732
+   ],
+   "fundido": {
+    "entrada": 300,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Oleaje",
+   "t": 10421,
+   "volumen": 0.3,
+   "bucle": true,
+   "recorte": [
+    0,
+    6735
+   ],
+   "fundido": {
+    "entrada": 300,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Chapuzón",
+   "t": 500,
+   "volumen": 0.55
+  },
+  {
+   "sonido": "Maullido",
+   "t": 2400,
+   "volumen": 0.75
+  },
+  {
+   "sonido": "Explosión de torpedo",
+   "t": 13621,
+   "volumen": 0.9
+  },
+  {
+   "sonido": "Maullido",
+   "t": 16556,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Música: Sam",
+   "t": 0,
+   "volumen": 0.32,
+   "recorte": [
+    25652,
+    42808
+   ],
+   "fundido": {
+    "entrada": 80,
+    "salida": 80
+   }
+  }
+ ]
+}

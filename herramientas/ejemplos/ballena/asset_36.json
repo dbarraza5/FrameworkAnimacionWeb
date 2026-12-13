@@ -1,0 +1,1007 @@
+{
+ "tipo": "asset",
+ "nombre": "Auto (plano)",
+ "duracion": 2300,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2300,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Quieto",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Aplastarse",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 2100,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "au_cabina",
+   "pivote": [
+    0,
+    -110
+   ],
+   "partes": [
+    {
+     "nombre": "au_techo",
+     "poligono": [
+      [
+       -170,
+       -110
+      ],
+      [
+       -120,
+       -186
+      ],
+      [
+       110,
+       -186
+      ],
+      [
+       170,
+       -110
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -186
+      ],
+      "a": [
+       0,
+       -110
+      ],
+      "colores": [
+       [
+        0,
+        "#499e94"
+       ],
+       [
+        1,
+        "#278076"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_vidrio1",
+     "poligono": [
+      [
+       -150,
+       -114
+      ],
+      [
+       -110,
+       -176
+      ],
+      [
+       -10,
+       -176
+      ],
+      [
+       -10,
+       -114
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -176
+      ],
+      "a": [
+       0,
+       -114
+      ],
+      "colores": [
+       [
+        0,
+        "#c4e8f3"
+       ],
+       [
+        1,
+        "#a8ced9"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_vidrio2",
+     "poligono": [
+      [
+       4,
+       -114
+      ],
+      [
+       4,
+       -176
+      ],
+      [
+       100,
+       -176
+      ],
+      [
+       150,
+       -114
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -176
+      ],
+      "a": [
+       0,
+       -114
+      ],
+      "colores": [
+       [
+        0,
+        "#c4e8f3"
+       ],
+       [
+        1,
+        "#a8ced9"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_cartel",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -136,
+       -172
+      ],
+      [
+       -22,
+       -172
+      ],
+      [
+       -22,
+       -118
+      ],
+      [
+       -136,
+       -118
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -172
+      ],
+      "a": [
+       0,
+       -118
+      ],
+      "colores": [
+       [
+        0,
+        "#fff24e"
+       ],
+       [
+        1,
+        "#f3d82c"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_raja",
+     "partes": [
+      {
+       "nombre": "au_raja1",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         59.45,
+         -150.83
+        ],
+        [
+         29.11,
+         -130.45
+        ],
+        [
+         43.35,
+         -117.24
+        ],
+        [
+         44.65,
+         -118.76
+        ],
+        [
+         30.89,
+         -129.55
+        ],
+        [
+         60.55,
+         -149.17
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -150.83
+        ],
+        "a": [
+         0,
+         -117.24
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "au_raja2",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         60.47,
+         -149.12
+        ],
+        [
+         89.83,
+         -165.01
+        ],
+        [
+         117.32,
+         -139.27
+        ],
+        [
+         118.68,
+         -140.73
+        ],
+        [
+         90.17,
+         -166.99
+        ],
+        [
+         59.53,
+         -150.88
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -166.99
+        ],
+        "a": [
+         0,
+         -139.27
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "claves": {
+      "opacidad": [
+       [
+        0,
+        0,
+        "lineal"
+       ],
+       [
+        1000,
+        0,
+        "lineal"
+       ],
+       [
+        1200,
+        0,
+        "lineal"
+       ],
+       [
+        1250,
+        0.33,
+        "lineal"
+       ],
+       [
+        1300,
+        0.67,
+        "lineal"
+       ],
+       [
+        1350,
+        1,
+        "lineal"
+       ],
+       [
+        2100,
+        1,
+        "lineal"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "escala_y": [
+     [
+      0,
+      1,
+      "lineal"
+     ],
+     [
+      1000,
+      1,
+      "lineal"
+     ],
+     [
+      1200,
+      1,
+      "lineal"
+     ],
+     [
+      1250,
+      0.78,
+      "lineal"
+     ],
+     [
+      1300,
+      0.56,
+      "lineal"
+     ],
+     [
+      1350,
+      0.34,
+      "lineal"
+     ],
+     [
+      1400,
+      0.37,
+      "lineal"
+     ],
+     [
+      1450,
+      0.34,
+      "lineal"
+     ],
+     [
+      1500,
+      0.33,
+      "lineal"
+     ],
+     [
+      1550,
+      0.34,
+      "lineal"
+     ],
+     [
+      1600,
+      0.35,
+      "lineal"
+     ],
+     [
+      1650,
+      0.34,
+      "lineal"
+     ],
+     [
+      2100,
+      0.34,
+      "lineal"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "au_carroceria",
+   "pivote": [
+    0,
+    -30
+   ],
+   "partes": [
+    {
+     "nombre": "au_cuerpo",
+     "poligono": [
+      [
+       -290,
+       -40
+      ],
+      [
+       -292,
+       -96
+      ],
+      [
+       -260,
+       -112
+      ],
+      [
+       250,
+       -116
+      ],
+      [
+       292,
+       -96
+      ],
+      [
+       296,
+       -40
+      ],
+      [
+       270,
+       -30
+      ],
+      [
+       -270,
+       -30
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -116
+      ],
+      "a": [
+       0,
+       -30
+      ],
+      "colores": [
+       [
+        0,
+        "#4cb4a7"
+       ],
+       [
+        1,
+        "#2a978a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_franja",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -288,
+       -78
+      ],
+      [
+       292,
+       -78
+      ],
+      [
+       292,
+       -70
+      ],
+      [
+       -288,
+       -70
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -78
+      ],
+      "a": [
+       0,
+       -70
+      ],
+      "colores": [
+       [
+        0,
+        "#f0e7cd"
+       ],
+       [
+        1,
+        "#d6cdb1"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_paragolpe1",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       286,
+       -52
+      ],
+      [
+       302,
+       -52
+      ],
+      [
+       302,
+       -36
+      ],
+      [
+       286,
+       -36
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -52
+      ],
+      "a": [
+       0,
+       -36
+      ],
+      "colores": [
+       [
+        0,
+        "#d2d5dc"
+       ],
+       [
+        1,
+        "#b7bac1"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_paragolpe2",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -300,
+       -52
+      ],
+      [
+       -284,
+       -52
+      ],
+      [
+       -284,
+       -36
+      ],
+      [
+       -300,
+       -36
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -52
+      ],
+      "a": [
+       0,
+       -36
+      ],
+      "colores": [
+       [
+        0,
+        "#d2d5dc"
+       ],
+       [
+        1,
+        "#b7bac1"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_faro",
+     "en": [
+      284,
+      -88
+     ],
+     "elipse": [
+      8,
+      10
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#fffac1"
+       ],
+       [
+        1,
+        "#ede0a5"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_luz",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -292,
+       -92
+      ],
+      [
+       -282,
+       -92
+      ],
+      [
+       -282,
+       -80
+      ],
+      [
+       -292,
+       -80
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -92
+      ],
+      "a": [
+       0,
+       -80
+      ],
+      "colores": [
+       [
+        0,
+        "#f65945"
+       ],
+       [
+        1,
+        "#dc3723"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_puerta",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -11,
+       -112
+      ],
+      [
+       -11,
+       -40
+      ],
+      [
+       -9,
+       -40
+      ],
+      [
+       -9,
+       -112
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -112
+      ],
+      "a": [
+       0,
+       -40
+      ],
+      "colores": [
+       [
+        0,
+        "#428d82"
+       ],
+       [
+        1,
+        "#206e63"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_manija",
+     "color": "#cbcfd6",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       20,
+       -98
+      ],
+      [
+       44,
+       -98
+      ],
+      [
+       44,
+       -94
+      ],
+      [
+       20,
+       -94
+      ]
+     ]
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "escala_y": [
+     [
+      0,
+      1,
+      "lineal"
+     ],
+     [
+      1000,
+      1,
+      "lineal"
+     ],
+     [
+      1200,
+      1,
+      "lineal"
+     ],
+     [
+      1250,
+      0.94,
+      "lineal"
+     ],
+     [
+      1300,
+      0.88,
+      "lineal"
+     ],
+     [
+      1350,
+      0.82,
+      "lineal"
+     ],
+     [
+      2100,
+      0.82,
+      "lineal"
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      0.67,
+      "lineal"
+     ],
+     [
+      1300,
+      1.33,
+      "lineal"
+     ],
+     [
+      1350,
+      2,
+      "lineal"
+     ],
+     [
+      2100,
+      2,
+      "lineal"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "au_rueda1",
+   "en": [
+    -190,
+    -36
+   ],
+   "partes": [
+    {
+     "nombre": "au_rueda1_goma",
+     "circulo": {
+      "r": 36,
+      "lados": 20
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -36
+      ],
+      "a": [
+       0,
+       36
+      ],
+      "colores": [
+       [
+        0,
+        "#49494d"
+       ],
+       [
+        1,
+        "#27272b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_rueda1_llanta",
+     "circulo": {
+      "r": 18,
+      "lados": 14
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -18
+      ],
+      "a": [
+       0,
+       18
+      ],
+      "colores": [
+       [
+        0,
+        "#d2d5dc"
+       ],
+       [
+        1,
+        "#b7bac1"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "nombre": "au_rueda2",
+   "en": [
+    190,
+    -36
+   ],
+   "partes": [
+    {
+     "nombre": "au_rueda2_goma",
+     "circulo": {
+      "r": 36,
+      "lados": 20
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -36
+      ],
+      "a": [
+       0,
+       36
+      ],
+      "colores": [
+       [
+        0,
+        "#49494d"
+       ],
+       [
+        1,
+        "#27272b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "au_rueda2_llanta",
+     "circulo": {
+      "r": 18,
+      "lados": 14
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -18
+      ],
+      "a": [
+       0,
+       18
+      ],
+      "colores": [
+       [
+        0,
+        "#d2d5dc"
+       ],
+       [
+        1,
+        "#b7bac1"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)"
+  }
+ ]
+}

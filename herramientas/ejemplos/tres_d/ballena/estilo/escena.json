@@ -1,0 +1,718 @@
+{
+ "tipo": "escena",
+ "nombre": "Ballena 3D: estilo",
+ "duracion": 6000,
+ "sonido": "no_lleva",
+ "tres_d": {
+  "cerca": 40,
+  "luz": {
+   "direccion": [
+    0.6,
+    0.9,
+    0.8
+   ],
+   "color": "#fff4e0",
+   "intensidad": 0.7,
+   "ambiente": 0.45,
+   "cartones": true
+  }
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   870
+  ],
+  "mira": [
+   400,
+   870,
+   1250
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     210,
+     "suave"
+    ],
+    [
+     6000,
+     510
+    ]
+   ],
+   "z": [
+    [
+     0,
+     620,
+     "suave"
+    ],
+    [
+     6000,
+     760
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "nombre": "cielo",
+   "en": [
+    360,
+    1100
+   ],
+   "z": 30000,
+   "rect": [
+    -60000,
+    -80000,
+    60000,
+    3000
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -40000
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#7cc4ec"
+     ],
+     [
+      1,
+      "#d8f0fa"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "sol",
+   "en": [
+    -8640,
+    -19900
+   ],
+   "z": 28000,
+   "circulo": {
+    "r": 1800,
+    "lados": 40
+   },
+   "color": "#fff1b8",
+   "borde": "#fff1b8"
+  },
+  {
+   "nombre": "mar",
+   "en": [
+    360,
+    1102
+   ],
+   "z": 3200,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 40000,
+    "fondo": 22000
+   },
+   "color": "#2f86c4"
+  },
+  {
+   "nombre": "arena",
+   "en": [
+    360,
+    1100
+   ],
+   "z": -1200,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 9000,
+    "fondo": 4600
+   },
+   "color": "#f2d398"
+  },
+  {
+   "nombre": "dunas",
+   "en": [
+    -940,
+    1100
+   ],
+   "z": 1900,
+   "rot_y": 70,
+   "sombra3d": {
+    "opacidad": 0.25
+   },
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      -1400,
+      0
+     ],
+     [
+      -1000,
+      -180
+     ],
+     [
+      -600,
+      -110
+     ],
+     [
+      -150,
+      -300
+     ],
+     [
+      300,
+      -160
+     ],
+     [
+      800,
+      -260
+     ],
+     [
+      1400,
+      0
+     ]
+    ],
+    "fondo": 500
+   },
+   "color": "#e6bf7c"
+  },
+  {
+   "nombre": "ballena",
+   "en": [
+    620,
+    1100
+   ],
+   "z": 2300,
+   "rot_y": -34,
+   "sombra3d": {
+    "opacidad": 0.3
+   },
+   "partes": [
+    {
+     "nombre": "cuerpo",
+     "solido": {
+      "tipo": "extruir",
+      "forma": [
+       [
+        -980,
+        -10
+       ],
+       [
+        -1130,
+        -120
+       ],
+       [
+        -1070,
+        -20
+       ],
+       [
+        -1120,
+        30
+       ],
+       [
+        -960,
+        0
+       ],
+       [
+        -700,
+        0
+       ],
+       [
+        -200,
+        0
+       ],
+       [
+        500,
+        0
+       ],
+       [
+        940,
+        0
+       ],
+       [
+        985,
+        -60
+       ],
+       [
+        990,
+        -230
+       ],
+       [
+        960,
+        -330
+       ],
+       [
+        700,
+        -370
+       ],
+       [
+        200,
+        -340
+       ],
+       [
+        -300,
+        -260
+       ],
+       [
+        -700,
+        -130
+       ]
+      ],
+      "fondo": 360,
+      "caras": {
+       "costado": "#7b8ba5"
+      }
+     },
+     "color": "#9fb0c8"
+    },
+    {
+     "nombre": "ojo",
+     "en": [
+      800,
+      -150
+     ],
+     "z": -182,
+     "circulo": {
+      "r": 16,
+      "lados": 14
+     },
+     "color": "#1f2633",
+     "borde": "#1f2633"
+    },
+    {
+     "nombre": "boca",
+     "en": [
+      620,
+      -36
+     ],
+     "z": -182,
+     "rect": [
+      -260,
+      -5,
+      340,
+      5
+     ],
+     "color": "#7b8ba5",
+     "borde": "#7b8ba5"
+    },
+    {
+     "nombre": "vientre",
+     "en": [
+      300,
+      -14
+     ],
+     "z": -181,
+     "poligono": [
+      [
+       -900,
+       14
+      ],
+      [
+       600,
+       14
+      ],
+      [
+       640,
+       -40
+      ],
+      [
+       -700,
+       -30
+      ]
+     ],
+     "color": "#c9d2de",
+     "borde": "#c9d2de"
+    }
+   ]
+  },
+  {
+   "nombre": "camioneta",
+   "en": [
+    740,
+    1100
+   ],
+   "z": 1250,
+   "rot_y": 35,
+   "sombra3d": {
+    "opacidad": 0.35
+   },
+   "partes": [
+    {
+     "nombre": "caja_camioneta",
+     "en": [
+      -60,
+      -30
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 230,
+      "alto": 80,
+      "fondo": 150
+     },
+     "color": "#f0a33a"
+    },
+    {
+     "nombre": "cabina_camioneta",
+     "en": [
+      115,
+      -30
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 120,
+      "alto": 140,
+      "fondo": 150,
+      "caras": {
+       "derecha": "#bfe3f2"
+      }
+     },
+     "color": "#f5f1e6"
+    },
+    {
+     "nombre": "rueda_c1",
+     "en": [
+      -110,
+      -19.5
+     ],
+     "z": -60,
+     "rot_x": 90,
+     "pivote": [
+      0,
+      -10.5
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 30,
+      "alto": 21,
+      "lados": 18,
+      "caras": {
+       "abajo": "#c9ced6"
+      }
+     },
+     "color": "#2b2b33"
+    },
+    {
+     "nombre": "rueda_c2",
+     "en": [
+      120,
+      -19.5
+     ],
+     "z": -60,
+     "rot_x": 90,
+     "pivote": [
+      0,
+      -10.5
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 30,
+      "alto": 21,
+      "lados": 18,
+      "caras": {
+       "abajo": "#c9ced6"
+      }
+     },
+     "color": "#2b2b33"
+    },
+    {
+     "nombre": "rueda_c3",
+     "en": [
+      -110,
+      -19.5
+     ],
+     "z": 60,
+     "rot_x": 90,
+     "pivote": [
+      0,
+      -10.5
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 30,
+      "alto": 21,
+      "lados": 18,
+      "caras": {
+       "arriba": "#c9ced6"
+      }
+     },
+     "color": "#2b2b33"
+    },
+    {
+     "nombre": "rueda_c4",
+     "en": [
+      120,
+      -19.5
+     ],
+     "z": 60,
+     "rot_x": 90,
+     "pivote": [
+      0,
+      -10.5
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 30,
+      "alto": 21,
+      "lados": 18,
+      "caras": {
+       "arriba": "#c9ced6"
+      }
+     },
+     "color": "#2b2b33"
+    }
+   ]
+  },
+  {
+   "nombre": "auto",
+   "en": [
+    60,
+    1100
+   ],
+   "z": 760,
+   "rot_y": -20,
+   "sombra3d": {
+    "opacidad": 0.35
+   },
+   "partes": [
+    {
+     "nombre": "carroceria",
+     "en": [
+      0,
+      -24
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 320,
+      "alto": 56,
+      "fondo": 150
+     },
+     "color": "#2ba59a"
+    },
+    {
+     "nombre": "techo",
+     "en": [
+      -20,
+      -80
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 170,
+      "alto": 50,
+      "fondo": 130,
+      "caras": {
+       "izquierda": "#bfe3f2",
+       "derecha": "#bfe3f2"
+      }
+     },
+     "color": "#2ba59a"
+    },
+    {
+     "nombre": "rueda_a1",
+     "en": [
+      -105,
+      -16.9
+     ],
+     "z": -58,
+     "rot_x": 90,
+     "pivote": [
+      0,
+      -9.1
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 26,
+      "alto": 18.2,
+      "lados": 18,
+      "caras": {
+       "abajo": "#c9ced6"
+      }
+     },
+     "color": "#2b2b33"
+    },
+    {
+     "nombre": "rueda_a2",
+     "en": [
+      105,
+      -16.9
+     ],
+     "z": -58,
+     "rot_x": 90,
+     "pivote": [
+      0,
+      -9.1
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 26,
+      "alto": 18.2,
+      "lados": 18,
+      "caras": {
+       "abajo": "#c9ced6"
+      }
+     },
+     "color": "#2b2b33"
+    },
+    {
+     "nombre": "rueda_a3",
+     "en": [
+      -105,
+      -16.9
+     ],
+     "z": 58,
+     "rot_x": 90,
+     "pivote": [
+      0,
+      -9.1
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 26,
+      "alto": 18.2,
+      "lados": 18,
+      "caras": {
+       "arriba": "#c9ced6"
+      }
+     },
+     "color": "#2b2b33"
+    },
+    {
+     "nombre": "rueda_a4",
+     "en": [
+      105,
+      -16.9
+     ],
+     "z": 58,
+     "rot_x": 90,
+     "pivote": [
+      0,
+      -9.1
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 26,
+      "alto": 18.2,
+      "lados": 18,
+      "caras": {
+       "arriba": "#c9ced6"
+      }
+     },
+     "color": "#2b2b33"
+    }
+   ]
+  },
+  {
+   "instancia": "Cartel de carretera (plano)",
+   "nombre": "cartel",
+   "en": [
+    190,
+    1100
+   ],
+   "z": 1450,
+   "escala": 0.8,
+   "sombra3d": {
+    "opacidad": 0.3
+   }
+  },
+  {
+   "instancia": "Detonador (plano)",
+   "nombre": "detonador",
+   "en": [
+    430,
+    1100
+   ],
+   "z": 430,
+   "sombra3d": {
+    "opacidad": 0.3
+   }
+  },
+  {
+   "instancia": "Trabajador (plano)",
+   "nombre": "trabajador",
+   "en": [
+    510,
+    1100
+   ],
+   "z": 450,
+   "sombra3d": {
+    "opacidad": 0.3
+   }
+  },
+  {
+   "instancia": "Curioso 1 (plano)",
+   "nombre": "curioso",
+   "en": [
+    300,
+    1100
+   ],
+   "z": 1650,
+   "evento": "Taparse la nariz",
+   "sombra3d": {
+    "opacidad": 0.3
+   }
+  },
+  {
+   "instancia": "Público 1 (plano)",
+   "nombre": "publico",
+   "en": [
+    400,
+    1100
+   ],
+   "z": 1750,
+   "sombra3d": {
+    "opacidad": 0.3
+   }
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gaviota",
+   "en": [
+    280,
+    1100
+   ],
+   "z": 420,
+   "evento": "Picotear",
+   "sombra3d": {
+    "opacidad": 0.3
+   }
+  },
+  {
+   "nombre": "franja_rotulo",
+   "en": [
+    360,
+    166
+   ],
+   "pantalla": true,
+   "rect": [
+    -300,
+    -40,
+    300,
+    40
+   ],
+   "color": "rgba(20, 30, 45, 0.78)",
+   "borde": "rgba(20, 30, 45, 0.78)"
+  }
+ ],
+ "dialogos": [
+  {
+   "estilo": "texto",
+   "texto": "1970 · FLORENCE, OREGÓN",
+   "desde": 0,
+   "hasta": 6000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0
+  }
+ ]
+}

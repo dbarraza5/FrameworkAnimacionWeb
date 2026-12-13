@@ -1,0 +1,189 @@
+{
+ "tipo": "asset",
+ "nombre": "Canasta (plano)",
+ "partes": [
+  {
+   "nombre": "canasta_todo",
+   "partes": [
+    {
+     "nombre": "ca_cesta",
+     "poligono": [
+      [
+       -22,
+       -24
+      ],
+      [
+       22,
+       -24
+      ],
+      [
+       16,
+       0
+      ],
+      [
+       -16,
+       0
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -24
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#e0b46f"
+       ],
+       [
+        1,
+        "#c5974e"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ca_trama0",
+     "color": "#bd8a39",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -20,
+       -18
+      ],
+      [
+       20,
+       -18
+      ],
+      [
+       20,
+       -16
+      ],
+      [
+       -20,
+       -16
+      ]
+     ]
+    },
+    {
+     "nombre": "ca_trama1",
+     "color": "#bd8a39",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -19,
+       -12
+      ],
+      [
+       19,
+       -12
+      ],
+      [
+       19,
+       -10
+      ],
+      [
+       -19,
+       -10
+      ]
+     ]
+    },
+    {
+     "nombre": "ca_trama2",
+     "color": "#bd8a39",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -18,
+       -6
+      ],
+      [
+       18,
+       -6
+      ],
+      [
+       18,
+       -4
+      ],
+      [
+       -18,
+       -4
+      ]
+     ]
+    },
+    {
+     "nombre": "ca_pan",
+     "en": [
+      -4,
+      -26
+     ],
+     "elipse": [
+      14,
+      7
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#f2ae5e"
+       ],
+       [
+        1,
+        "#d8913d"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ca_pan2",
+     "en": [
+      9,
+      -27
+     ],
+     "elipse": [
+      9,
+      6
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -6
+      ],
+      "a": [
+       0,
+       6
+      ],
+      "colores": [
+       [
+        0,
+        "#f8bb66"
+       ],
+       [
+        1,
+        "#de9e45"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

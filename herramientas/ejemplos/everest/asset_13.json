@@ -1,0 +1,104 @@
+{
+ "tipo": "asset",
+ "nombre": "Botella de oxígeno",
+ "partes": [
+  {
+   "nombre": "bo_cuerpo",
+   "poligono": [
+    [
+     -34,
+     -32
+    ],
+    [
+     30,
+     -32
+    ],
+    [
+     36,
+     -24
+    ],
+    [
+     36,
+     -8
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     -34,
+     0
+    ]
+   ],
+   "color": "#d69742",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -16
+    ],
+    "a": [
+     0,
+     16
+    ],
+    "colores": [
+     [
+      0,
+      "#e9ae5c"
+     ],
+     [
+      1,
+      "#b27b35"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "bo_franja",
+   "poligono": [
+    [
+     -10,
+     -32
+    ],
+    [
+     -2,
+     -32
+    ],
+    [
+     -2,
+     0
+    ],
+    [
+     -10,
+     0
+    ]
+   ],
+   "color": "#f4f2ec",
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "nombre": "bo_valvula",
+   "poligono": [
+    [
+     36,
+     -22
+    ],
+    [
+     48,
+     -22
+    ],
+    [
+     48,
+     -10
+    ],
+    [
+     36,
+     -10
+    ]
+   ],
+   "color": "#9ba0a4",
+   "borde": "rgba(0,0,0,0)"
+  }
+ ]
+}

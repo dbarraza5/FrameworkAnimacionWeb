@@ -1,0 +1,813 @@
+{
+ "tipo": "asset",
+ "nombre": "Patrulla",
+ "duracion": 2600,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2600,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Quieto",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1200,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Andar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1400,
+   "tiempo_final": 2400,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "patrulla",
+   "partes": [
+    {
+     "nombre": "carroceria",
+     "color": "#d4d6da",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -150,
+       -20
+      ],
+      [
+       -152,
+       -52
+      ],
+      [
+       -140,
+       -60
+      ],
+      [
+       -70,
+       -62
+      ],
+      [
+       -44,
+       -88
+      ],
+      [
+       40,
+       -88
+      ],
+      [
+       70,
+       -62
+      ],
+      [
+       140,
+       -56
+      ],
+      [
+       152,
+       -40
+      ],
+      [
+       150,
+       -20
+      ]
+     ]
+    },
+    {
+     "nombre": "franja",
+     "color": "#1e2a48",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -150,
+       -44
+      ],
+      [
+       150,
+       -44
+      ],
+      [
+       150,
+       -32
+      ],
+      [
+       -150,
+       -32
+      ]
+     ]
+    },
+    {
+     "nombre": "ventana_tras",
+     "color": "#1a2030",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -62,
+       -62
+      ],
+      [
+       -40,
+       -84
+      ],
+      [
+       -6,
+       -84
+      ],
+      [
+       -6,
+       -62
+      ]
+     ]
+    },
+    {
+     "nombre": "ventana_del",
+     "color": "#1a2030",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       0,
+       -62
+      ],
+      [
+       0,
+       -84
+      ],
+      [
+       36,
+       -84
+      ],
+      [
+       60,
+       -62
+      ]
+     ]
+    },
+    {
+     "nombre": "escudo",
+     "en": [
+      -40,
+      -48
+     ],
+     "circulo": {
+      "r": 7,
+      "lados": 10
+     },
+     "color": "#c8b06a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "faro",
+     "color": "#f0e6b8",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       142,
+       -52
+      ],
+      [
+       150,
+       -52
+      ],
+      [
+       150,
+       -44
+      ],
+      [
+       142,
+       -44
+      ]
+     ]
+    },
+    {
+     "nombre": "piloto",
+     "color": "#a8222a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -152,
+       -52
+      ],
+      [
+       -146,
+       -52
+      ],
+      [
+       -146,
+       -44
+      ],
+      [
+       -152,
+       -44
+      ]
+     ]
+    },
+    {
+     "nombre": "parachoques",
+     "color": "#5a5e66",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -156,
+       -24
+      ],
+      [
+       156,
+       -24
+      ],
+      [
+       156,
+       -18
+      ],
+      [
+       -156,
+       -18
+      ]
+     ]
+    },
+    {
+     "nombre": "barra",
+     "color": "#2a2d33",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -24,
+       -90
+      ],
+      [
+       24,
+       -90
+      ],
+      [
+       24,
+       -88
+      ],
+      [
+       -24,
+       -88
+      ]
+     ]
+    },
+    {
+     "nombre": "luz_roja",
+     "color": "#ff2a32",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -26,
+       -98
+      ],
+      [
+       2,
+       -98
+      ],
+      [
+       2,
+       -90
+      ],
+      [
+       -26,
+       -90
+      ]
+     ],
+     "claves": {
+      "opacidad": [
+       [
+        0,
+        1,
+        "mantener"
+       ],
+       [
+        300,
+        0.15,
+        "mantener"
+       ],
+       [
+        600,
+        1
+       ]
+      ]
+     },
+     "bucle": "repetir"
+    },
+    {
+     "nombre": "luz_azul",
+     "color": "#3a6cff",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -2,
+       -98
+      ],
+      [
+       26,
+       -98
+      ],
+      [
+       26,
+       -90
+      ],
+      [
+       -2,
+       -90
+      ]
+     ],
+     "claves": {
+      "opacidad": [
+       [
+        0,
+        0.15,
+        "mantener"
+       ],
+       [
+        300,
+        1,
+        "mantener"
+       ],
+       [
+        600,
+        0.15
+       ]
+      ]
+     },
+     "bucle": "repetir"
+    },
+    {
+     "nombre": "halo_rojo",
+     "en": [
+      -12,
+      -94
+     ],
+     "circulo": {
+      "r": 70,
+      "lados": 24
+     },
+     "mezcla": "suma",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 70,
+      "colores": [
+       [
+        0,
+        "rgba(255,42,50,0.5)"
+       ],
+       [
+        1,
+        "rgba(0,0,0,0)"
+       ]
+      ]
+     },
+     "claves": {
+      "opacidad": [
+       [
+        0,
+        1,
+        "mantener"
+       ],
+       [
+        300,
+        0,
+        "mantener"
+       ],
+       [
+        600,
+        1
+       ]
+      ]
+     },
+     "bucle": "repetir"
+    },
+    {
+     "nombre": "halo_azul",
+     "en": [
+      12,
+      -94
+     ],
+     "circulo": {
+      "r": 70,
+      "lados": 24
+     },
+     "mezcla": "suma",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 70,
+      "colores": [
+       [
+        0,
+        "rgba(58,108,255,0.5)"
+       ],
+       [
+        1,
+        "rgba(0,0,0,0)"
+       ]
+      ]
+     },
+     "claves": {
+      "opacidad": [
+       [
+        0,
+        0,
+        "mantener"
+       ],
+       [
+        300,
+        1,
+        "mantener"
+       ],
+       [
+        600,
+        0
+       ]
+      ]
+     },
+     "bucle": "repetir"
+    },
+    {
+     "nombre": "rueda_tras",
+     "en": [
+      -92,
+      -22
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "partes": [
+      {
+       "nombre": "cubierta_tras",
+       "circulo": {
+        "r": 22,
+        "lados": 20
+       },
+       "color": "#0c0c0e",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "llanta_tras",
+       "circulo": {
+        "r": 11,
+        "lados": 12
+       },
+       "color": "#6a6e76",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "rayo_tras",
+       "color": "#3a3d44",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -2,
+         -10
+        ],
+        [
+         2,
+         -10
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         -2,
+         10
+        ]
+       ]
+      }
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        0,
+        "lineal"
+       ],
+       [
+        1200,
+        0,
+        "lineal"
+       ],
+       [
+        1400,
+        0,
+        "lineal"
+       ],
+       [
+        1450,
+        18,
+        "lineal"
+       ],
+       [
+        1500,
+        36,
+        "lineal"
+       ],
+       [
+        1550,
+        54,
+        "lineal"
+       ],
+       [
+        1600,
+        72,
+        "lineal"
+       ],
+       [
+        1650,
+        90,
+        "lineal"
+       ],
+       [
+        1700,
+        108,
+        "lineal"
+       ],
+       [
+        1750,
+        126,
+        "lineal"
+       ],
+       [
+        1800,
+        144,
+        "lineal"
+       ],
+       [
+        1850,
+        162,
+        "lineal"
+       ],
+       [
+        1900,
+        180,
+        "lineal"
+       ],
+       [
+        1950,
+        198,
+        "lineal"
+       ],
+       [
+        2000,
+        216,
+        "lineal"
+       ],
+       [
+        2050,
+        234,
+        "lineal"
+       ],
+       [
+        2100,
+        252,
+        "lineal"
+       ],
+       [
+        2150,
+        270,
+        "lineal"
+       ],
+       [
+        2200,
+        288,
+        "lineal"
+       ],
+       [
+        2250,
+        306,
+        "lineal"
+       ],
+       [
+        2300,
+        324,
+        "lineal"
+       ],
+       [
+        2350,
+        342,
+        "lineal"
+       ],
+       [
+        2400,
+        360,
+        "lineal"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "rueda_del",
+     "en": [
+      96,
+      -22
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "partes": [
+      {
+       "nombre": "cubierta_del",
+       "circulo": {
+        "r": 22,
+        "lados": 20
+       },
+       "color": "#0c0c0e",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "llanta_del",
+       "circulo": {
+        "r": 11,
+        "lados": 12
+       },
+       "color": "#6a6e76",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "rayo_del",
+       "color": "#3a3d44",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -2,
+         -10
+        ],
+        [
+         2,
+         -10
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         -2,
+         10
+        ]
+       ]
+      }
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        0,
+        "lineal"
+       ],
+       [
+        1200,
+        0,
+        "lineal"
+       ],
+       [
+        1400,
+        0,
+        "lineal"
+       ],
+       [
+        1450,
+        18,
+        "lineal"
+       ],
+       [
+        1500,
+        36,
+        "lineal"
+       ],
+       [
+        1550,
+        54,
+        "lineal"
+       ],
+       [
+        1600,
+        72,
+        "lineal"
+       ],
+       [
+        1650,
+        90,
+        "lineal"
+       ],
+       [
+        1700,
+        108,
+        "lineal"
+       ],
+       [
+        1750,
+        126,
+        "lineal"
+       ],
+       [
+        1800,
+        144,
+        "lineal"
+       ],
+       [
+        1850,
+        162,
+        "lineal"
+       ],
+       [
+        1900,
+        180,
+        "lineal"
+       ],
+       [
+        1950,
+        198,
+        "lineal"
+       ],
+       [
+        2000,
+        216,
+        "lineal"
+       ],
+       [
+        2050,
+        234,
+        "lineal"
+       ],
+       [
+        2100,
+        252,
+        "lineal"
+       ],
+       [
+        2150,
+        270,
+        "lineal"
+       ],
+       [
+        2200,
+        288,
+        "lineal"
+       ],
+       [
+        2250,
+        306,
+        "lineal"
+       ],
+       [
+        2300,
+        324,
+        "lineal"
+       ],
+       [
+        2350,
+        342,
+        "lineal"
+       ],
+       [
+        2400,
+        360,
+        "lineal"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

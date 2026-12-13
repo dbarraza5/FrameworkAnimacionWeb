@@ -1,0 +1,432 @@
+{
+ "tipo": "escena",
+ "nombre": "2. La cena",
+ "duracion": 9765,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     4002,
+     360,
+     "mantener"
+    ],
+    [
+     4003,
+     4380,
+     "suave"
+    ],
+    [
+     9765,
+     4380,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     820,
+     "suave"
+    ],
+    [
+     4002,
+     830,
+     "mantener"
+    ],
+    [
+     4003,
+     870,
+     "suave"
+    ],
+    [
+     9765,
+     880,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.1,
+     "suave"
+    ],
+    [
+     4002,
+     1.15,
+     "mantener"
+    ],
+    [
+     4003,
+     1.5,
+     "suave"
+    ],
+    [
+     9765,
+     1.75,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo granja atardecer (papel)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Mike con cabeza (papel) (sombra)",
+   "nombre": "mike_a_sombra",
+   "en": [
+    476,
+    1004
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Picotear"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Mike con cabeza (papel)",
+   "nombre": "mike_a",
+   "en": [
+    470,
+    1000
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Picotear"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Olsen (papel) (sombra)",
+   "nombre": "olsen_a_sombra",
+   "en": [
+    126,
+    1004
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     2600,
+     "Quieto"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      66
+     ],
+     [
+      2600,
+      266
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Olsen (papel)",
+   "nombre": "olsen_a",
+   "en": [
+    120,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     2600,
+     "Quieto"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      60
+     ],
+     [
+      2600,
+      260
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo granja atardecer (papel)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Mike con cabeza (papel) (sombra)",
+   "nombre": "mike_b_sombra",
+   "en": [
+    4486,
+    1004
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Mike con cabeza (papel)",
+   "nombre": "mike_b",
+   "en": [
+    4480,
+    1000
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Olsen (papel) (sombra)",
+   "nombre": "olsen_b_sombra",
+   "en": [
+    4306,
+    1004
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     4303,
+     "Levantar hacha",
+     false
+    ],
+    [
+     8365,
+     "Hachazo",
+     false
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Olsen (papel)",
+   "nombre": "olsen_b",
+   "en": [
+    4300,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     4303,
+     "Levantar hacha",
+     false
+    ],
+    [
+     8365,
+     "Hachazo",
+     false
+    ]
+   ]
+  },
+  {
+   "nombre": "negro2",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 20,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#000000",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8535,
+      1,
+      "mantener"
+     ],
+     [
+      9765,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Era septiembre, en Fruita, Colorado.",
+   "desde": 300,
+   "hasta": 3803,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "FRUITA, COLORADO · SEPTIEMBRE DE 1945",
+   "desde": 500,
+   "hasta": 3400,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 24,
+   "color": "#5a3020",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "El granjero Lloyd Olsen iba a cocinarlo para la cena.",
+   "desde": 4203,
+   "hasta": 8365,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "¡TOC!",
+   "desde": 8535,
+   "hasta": 9665,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "centro"
+   },
+   "tamano": 90,
+   "color": "#f4ecd8",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 98fb06ab",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 19dc3bed",
+   "t": 4203,
+   "volumen": 1
+  },
+  {
+   "sonido": "Gallinas del corral",
+   "t": 0,
+   "volumen": 0.3,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 300,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Gallinas del corral",
+   "t": 5200,
+   "volumen": 0.3,
+   "recorte": [
+    0,
+    3315
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 80
+   }
+  },
+  {
+   "sonido": "Hachazo",
+   "t": 8485,
+   "volumen": 0.95
+  },
+  {
+   "sonido": "Música: Sneaky Snitch",
+   "t": 0,
+   "volumen": 0.26,
+   "recorte": [
+    8368,
+    18133
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

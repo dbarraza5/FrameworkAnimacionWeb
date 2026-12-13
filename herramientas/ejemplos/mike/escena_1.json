@@ -1,0 +1,255 @@
+{
+ "tipo": "escena",
+ "nombre": "1. El gancho",
+ "duracion": 6200,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     300,
+     "suave"
+    ],
+    [
+     6200,
+     430
+    ]
+   ],
+   "y": [
+    [
+     0,
+     880,
+     "suave"
+    ],
+    [
+     6200,
+     860
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.45,
+     "suave"
+    ],
+    [
+     6200,
+     1.3
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo corral (papel)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Gallina (papel) (sombra)",
+   "nombre": "gallina1_sombra",
+   "en": [
+    476,
+    1034
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Picotear"
+    ],
+    [
+     1700,
+     "Espanto",
+     false
+    ],
+    [
+     2600,
+     "Quieto"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Gallina (papel)",
+   "nombre": "gallina1",
+   "en": [
+    470,
+    1030
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Picotear"
+    ],
+    [
+     1700,
+     "Espanto",
+     false
+    ],
+    [
+     2600,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Gallina (papel) (sombra)",
+   "nombre": "gallina2_sombra",
+   "en": [
+    606,
+    984
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     2600,
+     "Espanto",
+     false
+    ],
+    [
+     3500,
+     "Picotear"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Gallina (papel)",
+   "nombre": "gallina2",
+   "en": [
+    600,
+    980
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     2600,
+     "Espanto",
+     false
+    ],
+    [
+     3500,
+     "Picotear"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Mike (papel) (sombra)",
+   "nombre": "mike_sombra",
+   "en": [
+    126,
+    1014
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      126
+     ],
+     [
+      6200,
+      566
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mike (papel)",
+   "nombre": "mike",
+   "en": [
+    120,
+    1010
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      120
+     ],
+     [
+      6200,
+      560
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "En 1945, a un pollo le cortaron la cabeza… y vivió 18 meses más.",
+   "desde": 300,
+   "hasta": 6000,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "MIKE, EL POLLO SIN CABEZA",
+   "desde": 3600,
+   "hasta": 6200,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#5a3020",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

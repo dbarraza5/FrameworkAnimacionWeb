@@ -1,0 +1,275 @@
+{
+ "tipo": "asset",
+ "nombre": "Globo de deuda (plano)",
+ "partes": [
+  {
+   "nombre": "globo_de_deuda_todo",
+   "partes": [
+    {
+     "nombre": "gd_bolita1",
+     "en": [
+      0,
+      -6
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 10
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -5
+      ],
+      "a": [
+       0,
+       5
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "gd_bolita2",
+     "en": [
+      8,
+      -22
+     ],
+     "circulo": {
+      "r": 8,
+      "lados": 12
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -8
+      ],
+      "a": [
+       0,
+       8
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "gd_nube0",
+     "en": [
+      24,
+      -78
+     ],
+     "circulo": {
+      "r": 34,
+      "lados": 18
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -34
+      ],
+      "a": [
+       0,
+       34
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "gd_nube1",
+     "en": [
+      -4,
+      -72
+     ],
+     "circulo": {
+      "r": 24,
+      "lados": 18
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -24
+      ],
+      "a": [
+       0,
+       24
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "gd_nube2",
+     "en": [
+      52,
+      -72
+     ],
+     "circulo": {
+      "r": 24,
+      "lados": 18
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -24
+      ],
+      "a": [
+       0,
+       24
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "gd_nube3",
+     "en": [
+      8,
+      -100
+     ],
+     "circulo": {
+      "r": 24,
+      "lados": 18
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -24
+      ],
+      "a": [
+       0,
+       24
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "gd_nube4",
+     "en": [
+      40,
+      -102
+     ],
+     "circulo": {
+      "r": 24,
+      "lados": 18
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -24
+      ],
+      "a": [
+       0,
+       24
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "gd_nube5",
+     "en": [
+      24,
+      -56
+     ],
+     "circulo": {
+      "r": 26,
+      "lados": 18
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -26
+      ],
+      "a": [
+       0,
+       26
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

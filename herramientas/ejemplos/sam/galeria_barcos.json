@@ -1,0 +1,352 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería de barcos",
+ "duracion": 15000,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "mantener"
+    ],
+    [
+     3000,
+     1560,
+     "mantener"
+    ],
+    [
+     6000,
+     2760,
+     "mantener"
+    ],
+    [
+     9000,
+     3960,
+     "mantener"
+    ],
+    [
+     12000,
+     5160,
+     "mantener"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo mar gris",
+   "nombre": "fondo_0",
+   "en": [
+    360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Bismarck",
+   "nombre": "barco_0",
+   "en": [
+    360,
+    780
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     600,
+     "Disparar",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Olas gris",
+   "nombre": "olas_0",
+   "en": [
+    360,
+    790
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Fondo mar gris",
+   "nombre": "fondo_1",
+   "en": [
+    1560,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Bismarck",
+   "nombre": "barco_1",
+   "en": [
+    1560,
+    780
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     3600,
+     "Arder",
+     true
+    ]
+   ]
+  },
+  {
+   "instancia": "Olas gris",
+   "nombre": "olas_1",
+   "en": [
+    1560,
+    790
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Fondo mar gris",
+   "nombre": "fondo_2",
+   "en": [
+    2760,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Cossack",
+   "nombre": "barco_2",
+   "en": [
+    2760,
+    780
+   ],
+   "escala": 0.85,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     6600,
+     "Partirse",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Olas gris",
+   "nombre": "olas_2",
+   "en": [
+    2760,
+    790
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Fondo mar gris",
+   "nombre": "fondo_3",
+   "en": [
+    3960,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Ark Royal",
+   "nombre": "barco_3",
+   "en": [
+    3960,
+    780
+   ],
+   "escala": 0.62
+  },
+  {
+   "instancia": "Olas gris",
+   "nombre": "olas_3",
+   "en": [
+    3960,
+    790
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Fondo mar día",
+   "nombre": "fondo_x",
+   "en": [
+    5160,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Bote",
+   "nombre": "bote",
+   "en": [
+    5000,
+    820
+   ],
+   "escala": 1.3,
+   "evento": "Remar"
+  },
+  {
+   "instancia": "Marinero viejo",
+   "nombre": "remero",
+   "padre": "bote",
+   "enganche": "asiento",
+   "evento": "Remar"
+  },
+  {
+   "instancia": "Tabla",
+   "nombre": "tabla",
+   "en": [
+    5340,
+    830
+   ],
+   "escala": 1.3,
+   "evento": "Flotar"
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam_tabla",
+   "padre": "tabla",
+   "enganche": "encima",
+   "evento": "Mojado"
+  },
+  {
+   "instancia": "Balde",
+   "nombre": "balde",
+   "en": [
+    5400,
+    560
+   ],
+   "escala": 1.2
+  },
+  {
+   "instancia": "Torpedo",
+   "nombre": "torpedo",
+   "en": [
+    4960,
+    1040
+   ],
+   "escala": 1.6,
+   "evento": "Andar",
+   "claves": {
+    "x": [
+     [
+      12000,
+      4900
+     ],
+     [
+      15000,
+      5400
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Olas día",
+   "nombre": "olas_x",
+   "en": [
+    5160,
+    840
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Cartel",
+   "nombre": "cartel",
+   "en": [
+    5160,
+    380
+   ],
+   "escala": 1.2
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Bismarck: Disparar",
+   "desde": 100,
+   "hasta": 2900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Bismarck: Arder",
+   "desde": 3100,
+   "hasta": 5900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Cossack: Partirse",
+   "desde": 6100,
+   "hasta": 8900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Ark Royal",
+   "desde": 9100,
+   "hasta": 11900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Bote, tabla, balde, torpedo y cartel",
+   "desde": 12100,
+   "hasta": 14900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  }
+ ]
+}

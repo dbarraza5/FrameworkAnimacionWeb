@@ -1,0 +1,527 @@
+{
+ "tipo": "escena",
+ "nombre": "Desplegable: estilo calido",
+ "duracion": 4000,
+ "sonido": "no_lleva",
+ "tres_d": {
+  "cerca": 60,
+  "luz": {
+   "direccion": [
+    0.5,
+    1,
+    0.9
+   ],
+   "color": "#ffe7c2",
+   "intensidad": 0.7,
+   "ambiente": 0.45
+  }
+ },
+ "camara": {
+  "centro": [
+   640,
+   180
+  ],
+  "z": 1100,
+  "mira": [
+   640,
+   520,
+   420
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     520,
+     "suave"
+    ],
+    [
+     4000,
+     760
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "nombre": "pared",
+   "en": [
+    640,
+    560
+   ],
+   "z": 2600,
+   "rect": [
+    -6000,
+    -6000,
+    6000,
+    200
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -2500
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#1d1a22"
+     ],
+     [
+      1,
+      "#2b2530"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "mesa",
+   "en": [
+    640,
+    560
+   ],
+   "z": -900,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 3400,
+    "fondo": 3200
+   },
+   "color": "#6b4a32"
+  },
+  {
+   "nombre": "lampara",
+   "en": [
+    310,
+    560
+   ],
+   "z": 580,
+   "partes": [
+    {
+     "nombre": "lampara_base",
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 46,
+      "alto": 12,
+      "lados": 20
+     },
+     "color": "#c9a24a"
+    },
+    {
+     "nombre": "lampara_poste",
+     "en": [
+      0,
+      -12
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 10,
+      "alto": 250,
+      "fondo": 10
+     },
+     "color": "#c9a24a"
+    },
+    {
+     "nombre": "lampara_brazo",
+     "en": [
+      36,
+      -262
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 82,
+      "alto": 10,
+      "fondo": 10
+     },
+     "color": "#c9a24a"
+    },
+    {
+     "nombre": "lampara_pantalla",
+     "en": [
+      70,
+      -212
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 42,
+      "alto": 46,
+      "lados": 20,
+      "caras": {
+       "abajo": "#fff2c4"
+      }
+     },
+     "color": "#c9a24a"
+    },
+    {
+     "nombre": "foco",
+     "en": [
+      70,
+      -200
+     ],
+     "circulo": {
+      "r": 26,
+      "lados": 20
+     },
+     "color": "#fff2c4",
+     "borde": "#fff2c4",
+     "mezcla": "suma",
+     "opacidad": 0.9
+    }
+   ]
+  },
+  {
+   "nombre": "libro",
+   "en": [
+    640,
+    560
+   ],
+   "z": 420,
+   "piso": true,
+   "partes": [
+    {
+     "nombre": "tapa_izq",
+     "en": [
+      -152,
+      0
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 308,
+      "alto": 4,
+      "fondo": 242
+     },
+     "color": "#8a3b2e"
+    },
+    {
+     "nombre": "tapa_der",
+     "en": [
+      152,
+      0
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 308,
+      "alto": 4,
+      "fondo": 242
+     },
+     "color": "#8a3b2e"
+    },
+    {
+     "nombre": "hojas_izq",
+     "en": [
+      -150,
+      -4
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 300,
+      "alto": 14,
+      "fondo": 230
+     },
+     "color": "#f4ead5"
+    },
+    {
+     "nombre": "hojas_der",
+     "en": [
+      150,
+      -4
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 300,
+      "alto": 14,
+      "fondo": 230
+     },
+     "color": "#f4ead5"
+    },
+    {
+     "nombre": "lomo",
+     "en": [
+      0,
+      -2
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 10,
+      "alto": 16,
+      "fondo": 242
+     },
+     "color": "#6e2c22"
+    }
+   ]
+  },
+  {
+   "nombre": "casita",
+   "en": [
+    490,
+    542
+   ],
+   "z": 430,
+   "sombra3d": {
+    "opacidad": 0.35,
+    "desenfoque": 2
+   },
+   "rot_y": 18,
+   "partes": [
+    {
+     "nombre": "casita_cuerpo",
+     "solido": {
+      "tipo": "extruir",
+      "forma": [
+       [
+        -46,
+        0
+       ],
+       [
+        46,
+        0
+       ],
+       [
+        46,
+        -48
+       ],
+       [
+        0,
+        -80
+       ],
+       [
+        -46,
+        -48
+       ]
+      ],
+      "fondo": 70,
+      "caras": {
+       "costado": "#d65f4a"
+      }
+     },
+     "color": "#f2d7a6"
+    },
+    {
+     "nombre": "casita_ventana",
+     "en": [
+      -20.7,
+      -29.759999999999998
+     ],
+     "z": -36,
+     "rect": [
+      -9,
+      -9,
+      9,
+      9
+     ],
+     "color": "#3b3145",
+     "borde": "#3b3145"
+    },
+    {
+     "nombre": "casita_puerta",
+     "en": [
+      18.400000000000002,
+      0
+     ],
+     "z": -36,
+     "rect": [
+      -8,
+      -24,
+      8,
+      0
+     ],
+     "color": "#d65f4a",
+     "borde": "#d65f4a"
+    }
+   ]
+  },
+  {
+   "nombre": "arbol_a",
+   "en": [
+    730,
+    542
+   ],
+   "z": 470,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 2
+   },
+   "partes": [
+    {
+     "nombre": "arbol_a_tronco",
+     "rect": [
+      -6,
+      -30,
+      6,
+      0
+     ],
+     "color": "#7a5132",
+     "borde": "#7a5132"
+    },
+    {
+     "nombre": "arbol_a_copa",
+     "poligono": [
+      [
+       -38.4,
+       -24
+      ],
+      [
+       38.4,
+       -24
+      ],
+      [
+       19.2,
+       -66
+      ],
+      [
+       31.200000000000003,
+       -66
+      ],
+      [
+       0,
+       -120
+      ],
+      [
+       -31.200000000000003,
+       -66
+      ],
+      [
+       -19.2,
+       -66
+      ]
+     ],
+     "color": "#4f8c4c",
+     "borde": "#4f8c4c"
+    }
+   ]
+  },
+  {
+   "nombre": "arbol_b",
+   "en": [
+    830,
+    542
+   ],
+   "z": 400,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 2
+   },
+   "partes": [
+    {
+     "nombre": "arbol_b_tronco",
+     "rect": [
+      -4.75,
+      -23.75,
+      4.75,
+      0
+     ],
+     "color": "#7a5132",
+     "borde": "#7a5132"
+    },
+    {
+     "nombre": "arbol_b_copa",
+     "poligono": [
+      [
+       -30.400000000000002,
+       -19
+      ],
+      [
+       30.400000000000002,
+       -19
+      ],
+      [
+       15.200000000000001,
+       -52.25000000000001
+      ],
+      [
+       24.7,
+       -52.25000000000001
+      ],
+      [
+       0,
+       -95
+      ],
+      [
+       -24.7,
+       -52.25000000000001
+      ],
+      [
+       -15.200000000000001,
+       -52.25000000000001
+      ]
+     ],
+     "color": "#4f8c4c",
+     "borde": "#4f8c4c"
+    }
+   ]
+  },
+  {
+   "nombre": "cartel",
+   "en": [
+    760,
+    542
+   ],
+   "z": 350,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 2
+   },
+   "partes": [
+    {
+     "nombre": "cartel_poste",
+     "rect": [
+      -3,
+      -70,
+      3,
+      0
+     ],
+     "color": "#7a5132",
+     "borde": "#7a5132"
+    },
+    {
+     "nombre": "cartel_tabla",
+     "rect": [
+      -34,
+      -92,
+      34,
+      -58
+     ],
+     "color": "#e8c35a",
+     "borde": "#e8c35a"
+    },
+    {
+     "nombre": "cartel_flecha",
+     "poligono": [
+      [
+       -20,
+       -78
+      ],
+      [
+       8,
+       -78
+      ],
+      [
+       8,
+       -84
+      ],
+      [
+       20,
+       -75
+      ],
+      [
+       8,
+       -66
+      ],
+      [
+       8,
+       -72
+      ],
+      [
+       -20,
+       -72
+      ]
+     ],
+     "color": "#7a5132",
+     "borde": "#7a5132"
+    }
+   ]
+  }
+ ]
+}

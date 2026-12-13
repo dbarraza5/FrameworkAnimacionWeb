@@ -1,0 +1,82 @@
+[
+ {
+  "i": 0,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Así que no te dan la pizza por el papel.",
+  "archivo": "elevenlabs_9bf1ab5c.wav"
+ },
+ {
+  "i": 1,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Te la dan porque con ese papel estás cobrando lo que la sociedad te debe.",
+  "archivo": "elevenlabs_f3a6bd2a.wav"
+ },
+ {
+  "i": 2,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Ahora te toca a ti.",
+  "archivo": "elevenlabs_747a8897.wav"
+ },
+ {
+  "i": 3,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "La próxima vez que alguien te pregunte qué es el dinero, ya sabes qué responder.",
+  "archivo": "elevenlabs_2343f206.wav"
+ },
+ {
+  "i": 37,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Pero si te pregunta: ¿por qué hace diez años esa misma pizza costaba menos, si la pizza no cambió?",
+  "archivo": "elevenlabs_89ba19d2.wav"
+ },
+ {
+  "i": 40,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Si el banco central puede imprimir billetes, ¿por qué no imprime para todos?",
+  "archivo": "elevenlabs_d9a325ae.wav"
+ },
+ {
+  "i": 42,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Y cuando pagas con tarjeta, sin tocar un billete… ¿qué es lo que se mueve?",
+  "archivo": "elevenlabs_7b789da0.wav"
+ },
+ {
+  "i": 45,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Y si detrás de las criptomonedas no hay ningún país ni ningún banco… ¿en quién está confiando la gente?",
+  "archivo": "elevenlabs_ece70b8b.wav"
+ },
+ {
+  "i": 47,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "…Mejor suscríbete, porque eso viene en los próximos episodios.",
+  "archivo": "elevenlabs_fd8f055b.wav"
+ },
+ {
+  "i": 48,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Esto recién empieza.",
+  "archivo": "elevenlabs_f17bab97.wav"
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo oscuro (pizarra)",
+ "partes": [
+  {
+   "nombre": "fondo_oscuro_todo",
+   "partes": [
+    {
+     "nombre": "os_fondo",
+     "rect": [
+      -1100,
+      -1500,
+      1100,
+      1100
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       1100
+      ],
+      "colores": [
+       [
+        0,
+        "#1b372b"
+       ],
+       [
+        1,
+        "#193328"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

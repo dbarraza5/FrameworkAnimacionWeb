@@ -1,0 +1,140 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo valle (lejos)",
+ "partes": [
+  {
+   "nombre": "fondo_valle_lejos_",
+   "partes": [
+    {
+     "nombre": "fv_cielo",
+     "poligono": [
+      [
+       -140,
+       -80
+      ],
+      [
+       860,
+       -80
+      ],
+      [
+       860,
+       1100
+      ],
+      [
+       -140,
+       1100
+      ]
+     ],
+     "color": "#648dbd",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       0
+      ],
+      "a": [
+       0,
+       950
+      ],
+      "colores": [
+       [
+        0,
+        "#385582"
+       ],
+       [
+        0.6,
+        "#648dbd"
+       ],
+       [
+        1,
+        "#d5e2ed"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "fv_lhotse_sombra_papel",
+     "poligono": [
+      [
+       165,
+       767
+      ],
+      [
+       365,
+       427
+      ],
+      [
+       445,
+       387
+      ],
+      [
+       565,
+       527
+      ],
+      [
+       705,
+       767
+      ]
+     ],
+     "color": "rgba(38,43,57,0.26)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fv_lhotse",
+     "poligono": [
+      [
+       160,
+       760
+      ],
+      [
+       360,
+       420
+      ],
+      [
+       440,
+       380
+      ],
+      [
+       560,
+       520
+      ],
+      [
+       700,
+       760
+      ]
+     ],
+     "color": "#8d9aaf",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fv_lhotse_nieve",
+     "poligono": [
+      [
+       360,
+       420
+      ],
+      [
+       440,
+       380
+      ],
+      [
+       480,
+       440
+      ],
+      [
+       430,
+       430
+      ],
+      [
+       400,
+       480
+      ]
+     ],
+     "color": "#f0f3f6",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

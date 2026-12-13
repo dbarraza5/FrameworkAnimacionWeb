@@ -1,0 +1,272 @@
+{
+ "tipo": "asset",
+ "nombre": "Imprenta (plano)",
+ "partes": [
+  {
+   "nombre": "imprenta_todo",
+   "partes": [
+    {
+     "nombre": "im_cuerpo",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -110,
+       -170
+      ],
+      [
+       110,
+       -170
+      ],
+      [
+       110,
+       0
+      ],
+      [
+       -110,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -170
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#758798"
+       ],
+       [
+        1,
+        "#55677a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "im_panel",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -96,
+       -150
+      ],
+      [
+       96,
+       -150
+      ],
+      [
+       96,
+       -100
+      ],
+      [
+       -96,
+       -100
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -150
+      ],
+      "a": [
+       0,
+       -100
+      ],
+      "colores": [
+       [
+        0,
+        "#697887"
+       ],
+       [
+        1,
+        "#485868"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "im_rodillo0",
+     "en": [
+      -40,
+      -70
+     ],
+     "circulo": {
+      "r": 26,
+      "lados": 20
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -26
+      ],
+      "a": [
+       0,
+       26
+      ],
+      "colores": [
+       [
+        0,
+        "#5d6875"
+       ],
+       [
+        1,
+        "#3c4755"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "im_rodillo1",
+     "en": [
+      40,
+      -70
+     ],
+     "circulo": {
+      "r": 26,
+      "lados": 20
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -26
+      ],
+      "a": [
+       0,
+       26
+      ],
+      "colores": [
+       [
+        0,
+        "#5d6875"
+       ],
+       [
+        1,
+        "#3c4755"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "im_bandeja",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -130,
+       -40
+      ],
+      [
+       -100,
+       -40
+      ],
+      [
+       -100,
+       -30
+      ],
+      [
+       -130,
+       -30
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -40
+      ],
+      "a": [
+       0,
+       -30
+      ],
+      "colores": [
+       [
+        0,
+        "#9caebd"
+       ],
+       [
+        1,
+        "#7e90a0"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "im_boton_base",
+     "en": [
+      0,
+      -125
+     ],
+     "elipse": [
+      40,
+      16
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -16
+      ],
+      "a": [
+       0,
+       16
+      ],
+      "colores": [
+       [
+        0,
+        "#b34a44"
+       ],
+       [
+        1,
+        "#962822"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "im_boton",
+     "en": [
+      0,
+      -130
+     ],
+     "elipse": [
+      36,
+      14
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -14
+      ],
+      "a": [
+       0,
+       14
+      ],
+      "colores": [
+       [
+        0,
+        "#ff5744"
+       ],
+       [
+        1,
+        "#ed3621"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

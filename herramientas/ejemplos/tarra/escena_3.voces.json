@@ -1,0 +1,726 @@
+{
+ "tipo": "escena",
+ "nombre": "3. La panza",
+ "duracion": 7000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     420,
+     "suave"
+    ],
+    [
+     7000,
+     450
+    ]
+   ],
+   "y": [
+    [
+     0,
+     900,
+     "suave"
+    ],
+    [
+     7000,
+     910
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.45,
+     "suave"
+    ],
+    [
+     7000,
+     1.65
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo prado (papel)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Tarra (papel) (sombra)",
+   "nombre": "tarra_sombra",
+   "en": [
+    242,
+    1006
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     1400,
+     "Rascar"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Tarra (papel)",
+   "nombre": "tarra",
+   "en": [
+    230,
+    1000
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     1400,
+     "Rascar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Bella (papel) (sombra)",
+   "nombre": "bella_sombra",
+   "en": [
+    526,
+    1004
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     1200,
+     "Panza arriba"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      566,
+      null
+     ],
+     [
+      1200,
+      426,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Bella (papel)",
+   "nombre": "bella",
+   "en": [
+    520,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     1200,
+     "Panza arriba"
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      560
+     ],
+     [
+      1200,
+      420
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cor3_0",
+   "en": [
+    412,
+    880
+   ],
+   "plano": 4,
+   "color": "#f6a8b8",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     0,
+     8
+    ],
+    [
+     -10,
+     -2
+    ],
+    [
+     -10,
+     -8
+    ],
+    [
+     -5,
+     -12
+    ],
+    [
+     0,
+     -8
+    ],
+    [
+     5,
+     -12
+    ],
+    [
+     10,
+     -8
+    ],
+    [
+     10,
+     -2
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      880
+     ],
+     [
+      2000,
+      880,
+      "suave"
+     ],
+     [
+      3600,
+      740
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      2000,
+      0,
+      "suave"
+     ],
+     [
+      2300,
+      1
+     ],
+     [
+      3200,
+      1,
+      "suave"
+     ],
+     [
+      3600,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      1.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cor3_1",
+   "en": [
+    456,
+    880
+   ],
+   "plano": 4,
+   "color": "#f28aa0",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     0,
+     8
+    ],
+    [
+     -10,
+     -2
+    ],
+    [
+     -10,
+     -8
+    ],
+    [
+     -5,
+     -12
+    ],
+    [
+     0,
+     -8
+    ],
+    [
+     5,
+     -12
+    ],
+    [
+     10,
+     -8
+    ],
+    [
+     10,
+     -2
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      880
+     ],
+     [
+      2450,
+      880,
+      "suave"
+     ],
+     [
+      4050,
+      740
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      2450,
+      0,
+      "suave"
+     ],
+     [
+      2750,
+      1
+     ],
+     [
+      3650,
+      1,
+      "suave"
+     ],
+     [
+      4050,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      1.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cor3_2",
+   "en": [
+    396,
+    880
+   ],
+   "plano": 4,
+   "color": "#f6a8b8",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     0,
+     8
+    ],
+    [
+     -10,
+     -2
+    ],
+    [
+     -10,
+     -8
+    ],
+    [
+     -5,
+     -12
+    ],
+    [
+     0,
+     -8
+    ],
+    [
+     5,
+     -12
+    ],
+    [
+     10,
+     -8
+    ],
+    [
+     10,
+     -2
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      880
+     ],
+     [
+      2900,
+      880,
+      "suave"
+     ],
+     [
+      4500,
+      740
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      2900,
+      0,
+      "suave"
+     ],
+     [
+      3200,
+      1
+     ],
+     [
+      4100,
+      1,
+      "suave"
+     ],
+     [
+      4500,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      1.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cor3_3",
+   "en": [
+    472,
+    880
+   ],
+   "plano": 4,
+   "color": "#f28aa0",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     0,
+     8
+    ],
+    [
+     -10,
+     -2
+    ],
+    [
+     -10,
+     -8
+    ],
+    [
+     -5,
+     -12
+    ],
+    [
+     0,
+     -8
+    ],
+    [
+     5,
+     -12
+    ],
+    [
+     10,
+     -8
+    ],
+    [
+     10,
+     -2
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      880
+     ],
+     [
+      3350,
+      880,
+      "suave"
+     ],
+     [
+      4950,
+      740
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      3350,
+      0,
+      "suave"
+     ],
+     [
+      3650,
+      1
+     ],
+     [
+      4550,
+      1,
+      "suave"
+     ],
+     [
+      4950,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      1.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cor3_4",
+   "en": [
+    380,
+    880
+   ],
+   "plano": 4,
+   "color": "#f6a8b8",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     0,
+     8
+    ],
+    [
+     -10,
+     -2
+    ],
+    [
+     -10,
+     -8
+    ],
+    [
+     -5,
+     -12
+    ],
+    [
+     0,
+     -8
+    ],
+    [
+     5,
+     -12
+    ],
+    [
+     10,
+     -8
+    ],
+    [
+     10,
+     -2
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      880
+     ],
+     [
+      3800,
+      880,
+      "suave"
+     ],
+     [
+      5400,
+      740
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      3800,
+      0,
+      "suave"
+     ],
+     [
+      4100,
+      1
+     ],
+     [
+      5000,
+      1,
+      "suave"
+     ],
+     [
+      5400,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      1.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.4
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Bella se ponía panza arriba… y Tarra le rascaba la barriga con la pata.",
+   "desde": 300,
+   "hasta": 6800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 46ed2d12",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "Pájaros del prado",
+   "t": 0,
+   "volumen": 0.22,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 200,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Pájaros del prado",
+   "t": 5200,
+   "volumen": 0.22,
+   "recorte": [
+    0,
+    1800
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 400
+   }
+  },
+  {
+   "sonido": "Perrita feliz",
+   "t": 1200,
+   "volumen": 0.45
+  },
+  {
+   "sonido": "Música: Heartwarming",
+   "t": 0,
+   "volumen": 0.35,
+   "recorte": [
+    21589,
+    28589
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "tipo": "escena",
+ "nombre": "1. El gancho",
+ "duracion": 8137,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     8137,
+     380
+    ]
+   ],
+   "y": [
+    [
+     0,
+     820,
+     "suave"
+    ],
+    [
+     8137,
+     800
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     2,
+     "suave"
+    ],
+    [
+     8137,
+     1.6
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo mar gris",
+   "nombre": "fondo_mar_gris_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Bismarck",
+   "nombre": "barco_lejos",
+   "en": [
+    520,
+    768
+   ],
+   "escala": 0.34,
+   "plano": -6,
+   "evento": "Arder",
+   "claves": {
+    "rotacion": [
+     [
+      0,
+      -7
+     ],
+     [
+      8137,
+      -15
+     ]
+    ],
+    "y": [
+     [
+      0,
+      768
+     ],
+     [
+      8137,
+      784
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "mar_lejos",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -5,
+   "rect": [
+    -340,
+    769,
+    1060,
+    1669
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     769
+    ],
+    "a": [
+     0,
+     1469
+    ],
+    "colores": [
+     [
+      0,
+      "#5b6a76"
+     ],
+     [
+      0.3,
+      "#46555f"
+     ],
+     [
+      1,
+      "#24303a"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "restos_1",
+   "en": [
+    220,
+    930
+   ],
+   "plano": 3,
+   "partes": [
+    {
+     "nombre": "restos_1_0",
+     "color": "#8a5a32",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       0,
+       -3
+      ],
+      [
+       22,
+       -5
+      ],
+      [
+       24,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "nombre": "restos_1_1",
+     "color": "#6e4a2a",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       52,
+       1
+      ],
+      [
+       74,
+       -1
+      ],
+      [
+       76,
+       5
+      ],
+      [
+       54,
+       6
+      ]
+     ]
+    },
+    {
+     "nombre": "restos_1_2",
+     "color": "#8a5a32",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       104,
+       -3
+      ],
+      [
+       126,
+       -5
+      ],
+      [
+       128,
+       1
+      ],
+      [
+       108,
+       2
+      ]
+     ]
+    }
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      930,
+      "suave"
+     ],
+     [
+      1200,
+      933,
+      "suave"
+     ],
+     [
+      2400,
+      930
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "instancia": "Tabla",
+   "nombre": "tabla",
+   "en": [
+    360,
+    912
+   ],
+   "escala": 1.6,
+   "evento": "Flotar",
+   "plano": 4
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam",
+   "padre": "tabla",
+   "enganche": "encima",
+   "acciones": [
+    [
+     0,
+     "Mojado"
+    ],
+    [
+     4200,
+     "Sacudirse",
+     false
+    ],
+    [
+     5300,
+     "Mojado"
+    ]
+   ]
+  },
+  {
+   "instancia": "Olas gris",
+   "nombre": "olas",
+   "en": [
+    360,
+    906
+   ],
+   "plano": 5
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "humo_barco",
+   "en": [
+    510,
+    720
+   ],
+   "inicio": 0,
+   "fin": 8137,
+   "tasa": 9,
+   "vida": 3600,
+   "velocidad": 22.8,
+   "angulo": -100,
+   "dispersion": 18,
+   "gravedad": -8,
+   "tam_ini": 6,
+   "tam_fin": 27.599999999999998,
+   "color_ini": "#2e2e34",
+   "color_fin": "#7c8086",
+   "opacidad": 0.55
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "ola_salpica",
+   "en": [
+    330,
+    905
+   ],
+   "inicio": 5220,
+   "fin": 5440,
+   "tasa": 90,
+   "vida": 900,
+   "velocidad": 299,
+   "angulo": -90,
+   "dispersion": 55,
+   "gravedad": 520,
+   "tam_ini": 5.2,
+   "tam_fin": 2.6,
+   "color_ini": "#ffffff",
+   "color_fin": "#a6d4f5",
+   "opacidad": 0.9
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "ola_salpica2",
+   "en": [
+    400,
+    905
+   ],
+   "inicio": 5280,
+   "fin": 5500,
+   "tasa": 90,
+   "vida": 900,
+   "velocidad": 230,
+   "angulo": -90,
+   "dispersion": 55,
+   "gravedad": 520,
+   "tam_ini": 4,
+   "tam_fin": 2,
+   "color_ini": "#ffffff",
+   "color_fin": "#a6d4f5",
+   "opacidad": 0.9
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "3 BARCOS HUNDIDOS",
+   "desde": 0,
+   "hasta": 7600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "centro",
+    "desplazar": [
+     0,
+     -330
+    ]
+   },
+   "tamano": 56,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 14,
+   "entrada": 0
+  },
+  {
+   "texto": "1 GATO",
+   "desde": 0,
+   "hasta": 7600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "centro",
+    "desplazar": [
+     0,
+     -245
+    ]
+   },
+   "tamano": 58,
+   "color": "#ffd84a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 10,
+   "entrada": 0
+  },
+  {
+   "texto": "Este gato sobrevivió a tres naufragios. Dicen que los gatos traen suerte. Este… solo para él.",
+   "desde": 300,
+   "hasta": 8037,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "marinero": {
+   "motor": "elevenlabs",
+   "voz": "JIfdwGbJNfJKbPNRYqP2",
+   "boca": {
+    "parte": "boca",
+    "prop": "escala_y",
+    "cerrada": 0.6,
+    "abierta": 2.6
+   }
+  },
+  "viejo": {
+   "motor": "elevenlabs",
+   "voz": "ZqUOogETML4VGeWGLFLf",
+   "boca": {
+    "parte": "boca",
+    "prop": "escala_y",
+    "cerrada": 0.6,
+    "abierta": 2.6
+   }
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 685fa91e",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "Tormenta en el mar",
+   "t": 0,
+   "volumen": 0.4,
+   "bucle": true,
+   "fundido": {
+    "entrada": 600,
+    "salida": 900
+   }
+  },
+  {
+   "sonido": "Oleaje",
+   "t": 0,
+   "volumen": 0.35,
+   "bucle": true,
+   "fundido": {
+    "entrada": 600,
+    "salida": 900
+   }
+  },
+  {
+   "sonido": "Chapuzón",
+   "t": 5220,
+   "volumen": 0.8
+  },
+  {
+   "sonido": "Maullido",
+   "t": 5920,
+   "volumen": 0.7
+  },
+  {
+   "sonido": "Música: Sam",
+   "t": 0,
+   "volumen": 0.4,
+   "recorte": [
+    0,
+    8137
+   ],
+   "fundido": {
+    "entrada": 300,
+    "salida": 80
+   }
+  }
+ ]
+}

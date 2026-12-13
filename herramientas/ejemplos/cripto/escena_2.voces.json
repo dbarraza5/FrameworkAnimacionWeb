@@ -1,0 +1,1035 @@
+{
+ "tipo": "escena",
+ "nombre": "2. La casa del abuelo",
+ "duracion": 19649,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     4038,
+     360,
+     "mantener"
+    ],
+    [
+     4039,
+     360,
+     "suave"
+    ],
+    [
+     7188,
+     360,
+     "mantener"
+    ],
+    [
+     7189,
+     360,
+     "suave"
+    ],
+    [
+     19649,
+     360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     820,
+     "suave"
+    ],
+    [
+     4038,
+     820,
+     "mantener"
+    ],
+    [
+     4039,
+     760,
+     "suave"
+    ],
+    [
+     7188,
+     760,
+     "mantener"
+    ],
+    [
+     7189,
+     880,
+     "suave"
+    ],
+    [
+     19649,
+     880,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.78,
+     "suave"
+    ],
+    [
+     4038,
+     0.82,
+     "mantener"
+    ],
+    [
+     4039,
+     1.05,
+     "suave"
+    ],
+    [
+     7188,
+     1.12,
+     "mantener"
+    ],
+    [
+     7189,
+     0.86,
+     "suave"
+    ],
+    [
+     19649,
+     0.9,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo pueblo (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Padre joven (plano)",
+   "nombre": "gen0",
+   "en": [
+    210,
+    890
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      4539,
+      0,
+      "suave"
+     ],
+     [
+      5039,
+      0.4
+     ],
+     [
+      7489,
+      0.4,
+      "suave"
+     ],
+     [
+      7989,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Abuelo (plano)",
+   "nombre": "gen1",
+   "en": [
+    340,
+    890
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5239,
+      0,
+      "suave"
+     ],
+     [
+      5739,
+      0.33
+     ],
+     [
+      7489,
+      0.33,
+      "suave"
+     ],
+     [
+      7989,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Bisabuelo (plano)",
+   "nombre": "gen2",
+   "en": [
+    470,
+    890
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5939,
+      0,
+      "suave"
+     ],
+     [
+      6439,
+      0.26
+     ],
+     [
+      7489,
+      0.26,
+      "suave"
+     ],
+     [
+      7989,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Niño del pueblo (plano)",
+   "nombre": "nino",
+   "en": [
+    300,
+    1060
+   ],
+   "escala": 0.945,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     4039,
+     "Saludar"
+    ],
+    [
+     10421,
+     "Espanto"
+    ],
+    [
+     14540,
+     "Saludar"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "x": [
+     [
+      0,
+      160
+     ],
+     [
+      4039,
+      300,
+      "suave"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino 1 (plano)",
+   "nombre": "vecino0",
+   "en": [
+    0,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     11621,
+     "Brazos cruzados"
+    ],
+    [
+     12321,
+     "Negar"
+    ],
+    [
+     14540,
+     "Quieto"
+    ]
+   ],
+   "plano": 4,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7189,
+      0,
+      "suave"
+     ],
+     [
+      7489,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina 1 (plano)",
+   "nombre": "vecino1",
+   "en": [
+    125,
+    1090
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     11741,
+     "Brazos cruzados"
+    ],
+    [
+     12321,
+     "Negar"
+    ],
+    [
+     14540,
+     "Quieto"
+    ]
+   ],
+   "plano": 4,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7389,
+      0,
+      "suave"
+     ],
+     [
+      7689,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Feriante 2 (plano)",
+   "nombre": "vecino2",
+   "en": [
+    600,
+    1080
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     11861,
+     "Brazos cruzados"
+    ],
+    [
+     12321,
+     "Negar"
+    ],
+    [
+     14540,
+     "Quieto"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7589,
+      0,
+      "suave"
+     ],
+     [
+      7889,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino 2 (plano)",
+   "nombre": "vecino3",
+   "en": [
+    725,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     11981,
+     "Brazos cruzados"
+    ],
+    [
+     12321,
+     "Negar"
+    ],
+    [
+     14540,
+     "Quieto"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7789,
+      0,
+      "suave"
+     ],
+     [
+      8089,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Forastero (plano)",
+   "nombre": "forastero",
+   "en": [
+    1060,
+    1110
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     11221,
+     "Señalar"
+    ],
+    [
+     14540,
+     "Caminar"
+    ]
+   ],
+   "plano": 5,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      1060,
+      "mantener"
+     ],
+     [
+      10121,
+      1060
+     ],
+     [
+      11221,
+      530,
+      "suave"
+     ],
+     [
+      14540,
+      530,
+      "mantener"
+     ],
+     [
+      14541,
+      530
+     ],
+     [
+      16931,
+      1120
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      -1.35,
+      "mantener"
+     ],
+     [
+      14540,
+      1.35,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Cartel MÍA (plano)",
+   "nombre": "cartel",
+   "en": [
+    420,
+    1110
+   ],
+   "escala": 0.9,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      11421,
+      0.01,
+      "suave"
+     ],
+     [
+      11641,
+      1.0080000000000002,
+      "suave"
+     ],
+     [
+      11781,
+      0.9
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      11421,
+      0.01,
+      "suave"
+     ],
+     [
+      11641,
+      1.0080000000000002,
+      "suave"
+     ],
+     [
+      11781,
+      0.9
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      11421,
+      0,
+      "suave"
+     ],
+     [
+      11521,
+      1
+     ],
+     [
+      14940,
+      1,
+      "suave"
+     ],
+     [
+      15631,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de la casa (plano)",
+   "nombre": "memoria0",
+   "en": [
+    8,
+    722.5
+   ],
+   "escala": 0.8,
+   "plano": 6,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      15931,
+      0.01,
+      "suave"
+     ],
+     [
+      16151,
+      0.8960000000000001,
+      "suave"
+     ],
+     [
+      16291,
+      0.8
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      15931,
+      0.01,
+      "suave"
+     ],
+     [
+      16151,
+      0.8960000000000001,
+      "suave"
+     ],
+     [
+      16291,
+      0.8
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de la casa (plano)",
+   "nombre": "memoria1",
+   "en": [
+    133,
+    752.5
+   ],
+   "escala": 0.8,
+   "plano": 6,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16131,
+      0.01,
+      "suave"
+     ],
+     [
+      16351,
+      0.8960000000000001,
+      "suave"
+     ],
+     [
+      16491,
+      0.8
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16131,
+      0.01,
+      "suave"
+     ],
+     [
+      16351,
+      0.8960000000000001,
+      "suave"
+     ],
+     [
+      16491,
+      0.8
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de la casa (plano)",
+   "nombre": "memoria2",
+   "en": [
+    608,
+    742.5
+   ],
+   "escala": 0.8,
+   "plano": 6,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16331,
+      0.01,
+      "suave"
+     ],
+     [
+      16551,
+      0.8960000000000001,
+      "suave"
+     ],
+     [
+      16691,
+      0.8
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16331,
+      0.01,
+      "suave"
+     ],
+     [
+      16551,
+      0.8960000000000001,
+      "suave"
+     ],
+     [
+      16691,
+      0.8
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de la casa (plano)",
+   "nombre": "memoria3",
+   "en": [
+    733,
+    722.5
+   ],
+   "escala": 0.8,
+   "plano": 6,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16531,
+      0.01,
+      "suave"
+     ],
+     [
+      16751,
+      0.8960000000000001,
+      "suave"
+     ],
+     [
+      16891,
+      0.8
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16531,
+      0.01,
+      "suave"
+     ],
+     [
+      16751,
+      0.8960000000000001,
+      "suave"
+     ],
+     [
+      16891,
+      0.8
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Antes no existían registros ni notarios.",
+   "desde": 150,
+   "hasta": 3939,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "¿Cómo sabías que tu casa era tuya?",
+   "desde": 4039,
+   "hasta": 7089,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "Porque todo el pueblo lo sabía.",
+   "desde": 7189,
+   "hasta": 10021,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "Si un extraño decía “esta casa es mía”, los vecinos se reían.",
+   "desde": 10121,
+   "hasta": 15631,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "No había papeles: había memoria.",
+   "desde": 15731,
+   "hasta": 19249,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 13
+  },
+  {
+   "texto": "Sin papeles",
+   "desde": 400,
+   "hasta": 3413,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "MÍA",
+   "desde": 11721,
+   "hasta": 14940,
+   "estilo": "texto",
+   "en": [
+    394,
+    961.8
+   ],
+   "tamano": 30,
+   "color": "#b8302a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "Con memoria",
+   "desde": 15931,
+   "hasta": 18801,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#b8302a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 4f0948b8",
+   "t": 150,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 9541dbd4",
+   "t": 4039,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador c0086fb0",
+   "t": 7189,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador d5469930",
+   "t": 10121,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 3de6be27",
+   "t": 15731,
+   "volumen": 1
+  },
+  {
+   "sonido": "Pueblo antiguo",
+   "t": 0,
+   "volumen": 0.2,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 200,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Pueblo antiguo",
+   "t": 5200,
+   "volumen": 0.2,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Pueblo antiguo",
+   "t": 10400,
+   "volumen": 0.2,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Pueblo antiguo",
+   "t": 15600,
+   "volumen": 0.2,
+   "recorte": [
+    0,
+    4049
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 400
+   }
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.18,
+   "recorte": [
+    15145,
+    34794
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

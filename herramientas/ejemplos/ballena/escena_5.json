@@ -1,0 +1,769 @@
+{
+ "tipo": "escena",
+ "nombre": "5. El final",
+ "duracion": 14600,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     340,
+     "suave"
+    ],
+    [
+     8199,
+     340,
+     "mantener"
+    ],
+    [
+     8200,
+     4360,
+     "suave"
+    ],
+    [
+     14600,
+     4360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     900,
+     "suave"
+    ],
+    [
+     8199,
+     900,
+     "mantener"
+    ],
+    [
+     8200,
+     880,
+     "suave"
+    ],
+    [
+     14600,
+     860,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.72,
+     "suave"
+    ],
+    [
+     8199,
+     0.68,
+     "mantener"
+    ],
+    [
+     8200,
+     0.8,
+     "suave"
+    ],
+    [
+     14600,
+     0.86,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo playa (plano)",
+   "nombre": "fondo_playa",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Restos de ballena (plano)",
+   "nombre": "restos",
+   "en": [
+    330,
+    960
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Oler"
+    ]
+   ]
+  },
+  {
+   "instancia": "Explosión (plano)",
+   "nombre": "humo",
+   "en": [
+    330,
+    960
+   ],
+   "escala": 1,
+   "acciones": [
+    [
+     0,
+     "Nada"
+    ]
+   ],
+   "plano": 5,
+   "claves_partes": {
+    "ex_nube": {
+     "escala_x": [
+      [
+       0,
+       1.4
+      ],
+      [
+       1800,
+       1.9
+      ]
+     ],
+     "escala_y": [
+      [
+       0,
+       1.5
+      ],
+      [
+       1800,
+       2
+      ]
+     ],
+     "opacidad": [
+      [
+       0,
+       0.85
+      ],
+      [
+       1800,
+       0,
+       "mantener"
+      ]
+     ],
+     "peso": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gaviota0",
+   "en": [
+    180,
+    805
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ],
+    [
+     1400,
+     "Volar"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      180,
+      "mantener"
+     ],
+     [
+      1400,
+      180
+     ],
+     [
+      2900,
+      -520
+     ]
+    ],
+    "y": [
+     [
+      0,
+      805,
+      "mantener"
+     ],
+     [
+      1400,
+      805
+     ],
+     [
+      2900,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gaviota1",
+   "en": [
+    430,
+    755
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Picotear"
+    ],
+    [
+     1520,
+     "Volar"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "x": [
+     [
+      0,
+      430,
+      "mantener"
+     ],
+     [
+      1520,
+      430
+     ],
+     [
+      3020,
+      1130
+     ]
+    ],
+    "y": [
+     [
+      0,
+      755,
+      "mantener"
+     ],
+     [
+      1520,
+      755
+     ],
+     [
+      3020,
+      -145
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gaviota2",
+   "en": [
+    630,
+    749
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ],
+    [
+     1640,
+     "Volar"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "x": [
+     [
+      0,
+      630,
+      "mantener"
+     ],
+     [
+      1640,
+      630
+     ],
+     [
+      3140,
+      1430
+     ]
+    ],
+    "y": [
+     [
+      0,
+      749,
+      "mantener"
+     ],
+     [
+      1640,
+      749
+     ],
+     [
+      3140,
+      -251
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cota_casi",
+   "en": [
+    296,
+    520
+   ],
+   "plano": 6,
+   "partes": [
+    {
+     "nombre": "cota_linea",
+     "color": "#2a2a3a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -474,
+       -3
+      ],
+      [
+       474,
+       -3
+      ],
+      [
+       474,
+       3
+      ],
+      [
+       -474,
+       3
+      ]
+     ]
+    },
+    {
+     "nombre": "cota_ext1",
+     "color": "#2a2a3a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -477,
+       -22
+      ],
+      [
+       -471,
+       -22
+      ],
+      [
+       -471,
+       22
+      ],
+      [
+       -477,
+       22
+      ]
+     ]
+    },
+    {
+     "nombre": "cota_ext2",
+     "color": "#2a2a3a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       471,
+       -22
+      ],
+      [
+       477,
+       -22
+      ],
+      [
+       477,
+       22
+      ],
+      [
+       471,
+       22
+      ]
+     ]
+    }
+   ],
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      3000,
+      0.01,
+      "suave"
+     ],
+     [
+      3500,
+      1
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      3000,
+      1,
+      "mantener"
+     ],
+     [
+      5400,
+      1,
+      "suave"
+     ],
+     [
+      5700,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Montículo de arena (plano)",
+   "nombre": "arena",
+   "en": [
+    296,
+    990
+   ],
+   "escala": 1,
+   "plano": 2,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      2.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.02,
+      "mantener"
+     ],
+     [
+      5700,
+      0.02,
+      "suave"
+     ],
+     [
+      7900,
+      2.6
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5700,
+      1,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trabajador con pala (plano)",
+   "nombre": "pala_a",
+   "en": [
+    -340,
+    1090
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     5800,
+     "Palear"
+    ]
+   ],
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      -340,
+      "mantener"
+     ],
+     [
+      5000,
+      -340
+     ],
+     [
+      5800,
+      40
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trabajador con pala 2 (plano)",
+   "nombre": "pala_b",
+   "en": [
+    1060,
+    1100
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     5800,
+     "Palear"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      1060,
+      "mantener"
+     ],
+     [
+      5000,
+      1060
+     ],
+     [
+      5800,
+      660
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo parque (plano)",
+   "nombre": "fondo_parque",
+   "en": [
+    4360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Cartel del parque (plano)",
+   "nombre": "cartel_parque",
+   "en": [
+    4320,
+    960
+   ],
+   "escala": 1,
+   "plano": 1
+  },
+  {
+   "instancia": "Turista con cámara (plano)",
+   "nombre": "turista",
+   "en": [
+    4660,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     9700,
+     "Foto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gaviota_final",
+   "en": [
+    4200,
+    514
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Comer con servilleta"
+    ]
+   ],
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      11600,
+      1,
+      "mantener"
+     ]
+    ],
+    "x": [
+     [
+      0,
+      3760,
+      "mantener"
+     ],
+     [
+      11600,
+      3760,
+      "suave"
+     ],
+     [
+      12200,
+      4200
+     ]
+    ],
+    "y": [
+     [
+      0,
+      300,
+      "mantener"
+     ],
+     [
+      11600,
+      300,
+      "suave"
+     ],
+     [
+      12200,
+      514
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Las gaviotas huyeron espantadas, y casi toda la ballena seguía ahí. Al final… la enterraron igual.",
+   "desde": 150,
+   "hasta": 8050,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "PLAN: FALLIDO",
+   "desde": 3000,
+   "hasta": 5000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#b8302a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "TODAVÍA CASI 14 METROS",
+   "desde": 3500,
+   "hasta": 5600,
+   "estilo": "texto",
+   "en": [
+    -4,
+    470
+   ],
+   "tamano": 48,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "Hoy, Florence tiene un parque en su honor: el Parque Memorial de la Ballena Explosiva.",
+   "desde": 8350,
+   "hasta": 14450,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "HOY",
+   "desde": 8300,
+   "hasta": 10600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "PARQUE MEMORIAL DE LA",
+   "desde": 8200,
+   "hasta": 14600,
+   "estilo": "texto",
+   "en": [
+    4100,
+    540
+   ],
+   "tamano": 22,
+   "color": "#fff4dc",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "BALLENA EXPLOSIVA",
+   "desde": 8200,
+   "hasta": 14600,
+   "estilo": "texto",
+   "en": [
+    4100,
+    574
+   ],
+   "tamano": 26,
+   "color": "#fff4dc",
+   "fuente": "serif",
+   "velocidad": 0
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

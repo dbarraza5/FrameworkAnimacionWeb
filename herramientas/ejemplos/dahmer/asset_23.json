@@ -1,0 +1,660 @@
+{
+ "tipo": "asset",
+ "nombre": "Puerta 213",
+ "duracion": 2600,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2600,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Cerrada",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Abrir",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 2400,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "puerta",
+   "partes": [
+    {
+     "nombre": "puerta_hueco",
+     "color": "#020203",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       0,
+       -488
+      ],
+      [
+       176,
+       -488
+      ],
+      [
+       176,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "puerta_luz",
+     "rect": [
+      0,
+      -488,
+      176,
+      0
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -488
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "rgba(160,180,200,0.0)"
+       ],
+       [
+        1,
+        "rgba(160,180,200,0.18)"
+       ]
+      ]
+     },
+     "claves": {
+      "opacidad": [
+       [
+        0,
+        0,
+        "lineal"
+       ],
+       [
+        1000,
+        0,
+        "lineal"
+       ],
+       [
+        1200,
+        0,
+        "lineal"
+       ],
+       [
+        1250,
+        0.16,
+        "lineal"
+       ],
+       [
+        1300,
+        0.3,
+        "lineal"
+       ],
+       [
+        1350,
+        0.42,
+        "lineal"
+       ],
+       [
+        1400,
+        0.53,
+        "lineal"
+       ],
+       [
+        1450,
+        0.62,
+        "lineal"
+       ],
+       [
+        1500,
+        0.7,
+        "lineal"
+       ],
+       [
+        1550,
+        0.77,
+        "lineal"
+       ],
+       [
+        1600,
+        0.83,
+        "lineal"
+       ],
+       [
+        1650,
+        0.88,
+        "lineal"
+       ],
+       [
+        1700,
+        0.91,
+        "lineal"
+       ],
+       [
+        1750,
+        0.94,
+        "lineal"
+       ],
+       [
+        1800,
+        0.96,
+        "lineal"
+       ],
+       [
+        1850,
+        0.98,
+        "lineal"
+       ],
+       [
+        1900,
+        0.99,
+        "lineal"
+       ],
+       [
+        1950,
+        1,
+        "lineal"
+       ],
+       [
+        2400,
+        1,
+        "lineal"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "puerta_hoja",
+     "pivote": [
+      0,
+      -244
+     ],
+     "color": "#3e3830",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       0,
+       -488
+      ],
+      [
+       176,
+       -488
+      ],
+      [
+       176,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "partes": [
+      {
+       "nombre": "puerta_chapa",
+       "color": "#6a6250",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         56,
+         -420
+        ],
+        [
+         124,
+         -420
+        ],
+        [
+         124,
+         -380
+        ],
+        [
+         56,
+         -380
+        ]
+       ]
+      },
+      {
+       "nombre": "puerta_213",
+       "partes": [
+        {
+         "nombre": "puerta_213_0a",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           64,
+           -412.32
+          ],
+          [
+           78,
+           -412.32
+          ],
+          [
+           78,
+           -415.68
+          ],
+          [
+           64,
+           -415.68
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_0b",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           76.32,
+           -414
+          ],
+          [
+           76.32,
+           -400
+          ],
+          [
+           79.68,
+           -400
+          ],
+          [
+           79.68,
+           -414
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_0g",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           64,
+           -398.32
+          ],
+          [
+           78,
+           -398.32
+          ],
+          [
+           78,
+           -401.68
+          ],
+          [
+           64,
+           -401.68
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_0e",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           62.32,
+           -400
+          ],
+          [
+           62.32,
+           -386
+          ],
+          [
+           65.68,
+           -386
+          ],
+          [
+           65.68,
+           -400
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_0d",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           64,
+           -384.32
+          ],
+          [
+           78,
+           -384.32
+          ],
+          [
+           78,
+           -387.68
+          ],
+          [
+           64,
+           -387.68
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_1b",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           91.41,
+           -414
+          ],
+          [
+           91.41,
+           -400
+          ],
+          [
+           94.77,
+           -400
+          ],
+          [
+           94.77,
+           -414
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_1c",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           91.41,
+           -400
+          ],
+          [
+           91.41,
+           -386
+          ],
+          [
+           94.77,
+           -386
+          ],
+          [
+           94.77,
+           -400
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_2a",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           106.78,
+           -412.32
+          ],
+          [
+           120.78,
+           -412.32
+          ],
+          [
+           120.78,
+           -415.68
+          ],
+          [
+           106.78,
+           -415.68
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_2b",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           119.1,
+           -414
+          ],
+          [
+           119.1,
+           -400
+          ],
+          [
+           122.46,
+           -400
+          ],
+          [
+           122.46,
+           -414
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_2g",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           106.78,
+           -398.32
+          ],
+          [
+           120.78,
+           -398.32
+          ],
+          [
+           120.78,
+           -401.68
+          ],
+          [
+           106.78,
+           -401.68
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_2c",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           119.1,
+           -400
+          ],
+          [
+           119.1,
+           -386
+          ],
+          [
+           122.46,
+           -386
+          ],
+          [
+           122.46,
+           -400
+          ]
+         ]
+        },
+        {
+         "nombre": "puerta_213_2d",
+         "color": "#151412",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           106.78,
+           -384.32
+          ],
+          [
+           120.78,
+           -384.32
+          ],
+          [
+           120.78,
+           -387.68
+          ],
+          [
+           106.78,
+           -387.68
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "puerta_pomo",
+       "en": [
+        158,
+        -240
+       ],
+       "circulo": {
+        "r": 5,
+        "lados": 8
+       },
+       "color": "#8a7a52",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "claves": {
+      "escala_x": [
+       [
+        0,
+        1,
+        "lineal"
+       ],
+       [
+        1000,
+        1,
+        "lineal"
+       ],
+       [
+        1200,
+        1,
+        "lineal"
+       ],
+       [
+        1250,
+        0.86,
+        "lineal"
+       ],
+       [
+        1300,
+        0.74,
+        "lineal"
+       ],
+       [
+        1350,
+        0.63,
+        "lineal"
+       ],
+       [
+        1400,
+        0.53,
+        "lineal"
+       ],
+       [
+        1450,
+        0.45,
+        "lineal"
+       ],
+       [
+        1500,
+        0.38,
+        "lineal"
+       ],
+       [
+        1550,
+        0.32,
+        "lineal"
+       ],
+       [
+        1600,
+        0.27,
+        "lineal"
+       ],
+       [
+        1650,
+        0.23,
+        "lineal"
+       ],
+       [
+        1700,
+        0.2,
+        "lineal"
+       ],
+       [
+        1750,
+        0.17,
+        "lineal"
+       ],
+       [
+        1800,
+        0.15,
+        "lineal"
+       ],
+       [
+        1850,
+        0.14,
+        "lineal"
+       ],
+       [
+        1900,
+        0.13,
+        "lineal"
+       ],
+       [
+        1950,
+        0.12,
+        "lineal"
+       ],
+       [
+        2400,
+        0.12,
+        "lineal"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

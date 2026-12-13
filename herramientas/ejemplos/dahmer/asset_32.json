@@ -1,0 +1,855 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo sala 213",
+ "partes": [
+  {
+   "nombre": "fondo_sala_213",
+   "partes": [
+    {
+     "nombre": "sal_pared",
+     "rect": [
+      -460,
+      -1150,
+      460,
+      0
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1150
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#14161a"
+       ],
+       [
+        1,
+        "#2c2e2c"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "sal_zocalo",
+     "color": "#1c1d1e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -460,
+       -24
+      ],
+      [
+       460,
+       -24
+      ],
+      [
+       460,
+       0
+      ],
+      [
+       -460,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_alfombra",
+     "rect": [
+      -460,
+      0,
+      460,
+      1100
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       0
+      ],
+      "a": [
+       0,
+       1100
+      ],
+      "colores": [
+       [
+        0,
+        "#2e2a26"
+       ],
+       [
+        1,
+        "#141210"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "sal_ventana",
+     "color": "#0e1420",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -620
+      ],
+      [
+       -200,
+       -620
+      ],
+      [
+       -200,
+       -360
+      ],
+      [
+       -380,
+       -360
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana0",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -616
+      ],
+      [
+       -200,
+       -616
+      ],
+      [
+       -200,
+       -606
+      ],
+      [
+       -380,
+       -606
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana1",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -592
+      ],
+      [
+       -200,
+       -592
+      ],
+      [
+       -200,
+       -582
+      ],
+      [
+       -380,
+       -582
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana2",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -568
+      ],
+      [
+       -200,
+       -568
+      ],
+      [
+       -200,
+       -558
+      ],
+      [
+       -380,
+       -558
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana3",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -544
+      ],
+      [
+       -200,
+       -544
+      ],
+      [
+       -200,
+       -534
+      ],
+      [
+       -380,
+       -534
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana4",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -520
+      ],
+      [
+       -200,
+       -520
+      ],
+      [
+       -200,
+       -510
+      ],
+      [
+       -380,
+       -510
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana5",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -496
+      ],
+      [
+       -200,
+       -496
+      ],
+      [
+       -200,
+       -486
+      ],
+      [
+       -380,
+       -486
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana6",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -472
+      ],
+      [
+       -200,
+       -472
+      ],
+      [
+       -200,
+       -462
+      ],
+      [
+       -380,
+       -462
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana7",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -448
+      ],
+      [
+       -200,
+       -448
+      ],
+      [
+       -200,
+       -438
+      ],
+      [
+       -380,
+       -438
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana8",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -424
+      ],
+      [
+       -200,
+       -424
+      ],
+      [
+       -200,
+       -414
+      ],
+      [
+       -380,
+       -414
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana9",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -400
+      ],
+      [
+       -200,
+       -400
+      ],
+      [
+       -200,
+       -390
+      ],
+      [
+       -380,
+       -390
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_persiana10",
+     "color": "#3a3c3e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -376
+      ],
+      [
+       -200,
+       -376
+      ],
+      [
+       -200,
+       -366
+      ],
+      [
+       -380,
+       -366
+      ]
+     ]
+    },
+    {
+     "nombre": "sal_sillon",
+     "partes": [
+      {
+       "nombre": "sal_sillon_respaldo",
+       "color": "#3e3a34",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -420,
+         -190
+        ],
+        [
+         -150,
+         -190
+        ],
+        [
+         -150,
+         -110
+        ],
+        [
+         -420,
+         -110
+        ]
+       ]
+      },
+      {
+       "nombre": "sal_sillon_asiento",
+       "color": "#4a453e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -430,
+         -110
+        ],
+        [
+         -140,
+         -110
+        ],
+        [
+         -140,
+         -50
+        ],
+        [
+         -430,
+         -50
+        ]
+       ]
+      },
+      {
+       "nombre": "sal_sillon_pata1",
+       "color": "#1a1816",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -420,
+         -50
+        ],
+        [
+         -404,
+         -50
+        ],
+        [
+         -404,
+         0
+        ],
+        [
+         -420,
+         0
+        ]
+       ]
+      },
+      {
+       "nombre": "sal_sillon_pata2",
+       "color": "#1a1816",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -166,
+         -50
+        ],
+        [
+         -150,
+         -50
+        ],
+        [
+         -150,
+         0
+        ],
+        [
+         -166,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "sal_pecera",
+     "partes": [
+      {
+       "nombre": "sal_pecera_mueble",
+       "color": "#2a2622",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -110,
+         -150
+        ],
+        [
+         30,
+         -150
+        ],
+        [
+         30,
+         0
+        ],
+        [
+         -110,
+         0
+        ]
+       ]
+      },
+      {
+       "nombre": "sal_pecera_agua",
+       "color": "#1e4048",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -100,
+         -260
+        ],
+        [
+         20,
+         -260
+        ],
+        [
+         20,
+         -150
+        ],
+        [
+         -100,
+         -150
+        ]
+       ]
+      },
+      {
+       "nombre": "sal_pecera_luz",
+       "en": [
+        -40,
+        -205
+       ],
+       "circulo": {
+        "r": 120,
+        "lados": 24
+       },
+       "mezcla": "suma",
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "radial",
+        "centro": [
+         0,
+         0
+        ],
+        "radio": 120,
+        "colores": [
+         [
+          0,
+          "rgba(90,170,180,0.25)"
+         ],
+         [
+          1,
+          "rgba(90,170,180,0)"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "sal_burbuja0",
+       "en": [
+        -70,
+        -160
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 8
+       },
+       "color": "rgba(200,230,235,0.6)",
+       "borde": "rgba(0,0,0,0)",
+       "claves": {
+        "y": [
+         [
+          0,
+          -160,
+          "lineal"
+         ],
+         [
+          2000,
+          -255
+         ]
+        ],
+        "opacidad": [
+         [
+          0,
+          0
+         ],
+         [
+          300,
+          1
+         ],
+         [
+          1700,
+          1
+         ],
+         [
+          2000,
+          0
+         ]
+        ]
+       },
+       "bucle": "repetir"
+      },
+      {
+       "nombre": "sal_burbuja1",
+       "en": [
+        -30,
+        -160
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 8
+       },
+       "color": "rgba(200,230,235,0.6)",
+       "borde": "rgba(0,0,0,0)",
+       "claves": {
+        "y": [
+         [
+          0,
+          -160,
+          "lineal"
+         ],
+         [
+          2000,
+          -255
+         ]
+        ],
+        "opacidad": [
+         [
+          0,
+          0
+         ],
+         [
+          300,
+          1
+         ],
+         [
+          1700,
+          1
+         ],
+         [
+          2000,
+          0
+         ]
+        ]
+       },
+       "bucle": "repetir"
+      },
+      {
+       "nombre": "sal_burbuja2",
+       "en": [
+        10,
+        -160
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 8
+       },
+       "color": "rgba(200,230,235,0.6)",
+       "borde": "rgba(0,0,0,0)",
+       "claves": {
+        "y": [
+         [
+          0,
+          -160,
+          "lineal"
+         ],
+         [
+          2000,
+          -255
+         ]
+        ],
+        "opacidad": [
+         [
+          0,
+          0
+         ],
+         [
+          300,
+          1
+         ],
+         [
+          1700,
+          1
+         ],
+         [
+          2000,
+          0
+         ]
+        ]
+       },
+       "bucle": "repetir"
+      }
+     ]
+    },
+    {
+     "nombre": "sal_lampara",
+     "partes": [
+      {
+       "nombre": "sal_lampara_pie",
+       "color": "#1e1e20",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         84,
+         -330
+        ],
+        [
+         90,
+         -330
+        ],
+        [
+         90,
+         0
+        ],
+        [
+         84,
+         0
+        ]
+       ]
+      },
+      {
+       "nombre": "sal_lampara_pantalla",
+       "color": "#8a7a58",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         60,
+         -380
+        ],
+        [
+         114,
+         -380
+        ],
+        [
+         124,
+         -330
+        ],
+        [
+         50,
+         -330
+        ]
+       ]
+      },
+      {
+       "nombre": "sal_lampara_luz",
+       "en": [
+        87,
+        -350
+       ],
+       "circulo": {
+        "r": 170,
+        "lados": 24
+       },
+       "mezcla": "suma",
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "radial",
+        "centro": [
+         0,
+         0
+        ],
+        "radio": 170,
+        "colores": [
+         [
+          0,
+          "rgba(220,180,110,0.22)"
+         ],
+         [
+          1,
+          "rgba(220,180,110,0)"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "nombre": "sal_puerta",
+     "partes": [
+      {
+       "nombre": "sal_puerta_marco",
+       "color": "#1a1a1c",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         230,
+         -560
+        ],
+        [
+         420,
+         -560
+        ],
+        [
+         420,
+         0
+        ],
+        [
+         230,
+         0
+        ]
+       ]
+      },
+      {
+       "nombre": "sal_puerta_hueco",
+       "color": "#020203",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         244,
+         -546
+        ],
+        [
+         406,
+         -546
+        ],
+        [
+         406,
+         0
+        ],
+        [
+         244,
+         0
+        ]
+       ]
+      },
+      {
+       "nombre": "sal_puerta_hoja",
+       "color": "#3a3630",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         244,
+         -546
+        ],
+        [
+         330,
+         -520
+        ],
+        [
+         330,
+         0
+        ],
+        [
+         244,
+         0
+        ]
+       ]
+      },
+      {
+       "nombre": "sal_puerta_pomo",
+       "en": [
+        318,
+        -270
+       ],
+       "circulo": {
+        "r": 5,
+        "lados": 8
+       },
+       "color": "#8a7a52",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

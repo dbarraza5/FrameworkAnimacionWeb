@@ -1,0 +1,1244 @@
+{
+ "tipo": "escena",
+ "nombre": "3. El contagio",
+ "duracion": 10000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     380,
+     "suave"
+    ],
+    [
+     10000,
+     360
+    ]
+   ],
+   "y": [
+    [
+     0,
+     800,
+     "suave"
+    ],
+    [
+     10000,
+     740
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.35,
+     "suave"
+    ],
+    [
+     10000,
+     0.92
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo plaza (siniestro)",
+   "nombre": "fondo_plaza_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Vecina joven (siniestro)",
+   "nombre": "fondo_gente0",
+   "en": [
+    30,
+    930
+   ],
+   "escala": 0.75,
+   "plano": -6,
+   "espejo": false,
+   "acciones": [
+    [
+     0,
+     "Bailar"
+    ],
+    [
+     3000,
+     "Bailar saltos"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      5500,
+      0,
+      "suave"
+     ],
+     [
+      6300,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mozo (siniestro)",
+   "nombre": "fondo_gente1",
+   "en": [
+    104,
+    912
+   ],
+   "escala": 0.69,
+   "plano": -6,
+   "espejo": true,
+   "acciones": [
+    [
+     0,
+     "Bailar giro"
+    ],
+    [
+     3400,
+     "Bailar frenético"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      5850,
+      0,
+      "suave"
+     ],
+     [
+      6650,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina (siniestro)",
+   "nombre": "fondo_gente2",
+   "en": [
+    150,
+    894
+   ],
+   "escala": 0.63,
+   "plano": -6,
+   "espejo": false,
+   "acciones": [
+    [
+     0,
+     "Bailar saltos"
+    ],
+    [
+     3800,
+     "Bailar balanceo"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      6200,
+      0,
+      "suave"
+     ],
+     [
+      7000,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino (siniestro)",
+   "nombre": "fondo_gente3",
+   "en": [
+    224,
+    930
+   ],
+   "escala": 0.75,
+   "plano": -6,
+   "espejo": true,
+   "acciones": [
+    [
+     0,
+     "Bailar frenético"
+    ],
+    [
+     4200,
+     "Agotada"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      6550,
+      0,
+      "suave"
+     ],
+     [
+      7350,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciana (siniestro)",
+   "nombre": "fondo_gente4",
+   "en": [
+    270,
+    912
+   ],
+   "escala": 0.69,
+   "plano": -6,
+   "espejo": false,
+   "acciones": [
+    [
+     0,
+     "Bailar balanceo"
+    ],
+    [
+     4600,
+     "Bailar"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      6900,
+      0,
+      "suave"
+     ],
+     [
+      7700,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino viejo (siniestro)",
+   "nombre": "fondo_gente5",
+   "en": [
+    344,
+    894
+   ],
+   "escala": 0.63,
+   "plano": -6,
+   "espejo": true,
+   "acciones": [
+    [
+     0,
+     "Agotada"
+    ],
+    [
+     5000,
+     "Bailar giro"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      7250,
+      0,
+      "suave"
+     ],
+     [
+      8050,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mozo (siniestro)",
+   "nombre": "fondo_gente6",
+   "en": [
+    390,
+    930
+   ],
+   "escala": 0.75,
+   "plano": -6,
+   "espejo": false,
+   "acciones": [
+    [
+     0,
+     "Bailar"
+    ],
+    [
+     5400,
+     "Bailar saltos"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      7600,
+      0,
+      "suave"
+     ],
+     [
+      8400,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina joven (siniestro)",
+   "nombre": "fondo_gente7",
+   "en": [
+    464,
+    912
+   ],
+   "escala": 0.69,
+   "plano": -6,
+   "espejo": true,
+   "acciones": [
+    [
+     0,
+     "Bailar giro"
+    ],
+    [
+     5800,
+     "Bailar frenético"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      7950,
+      0,
+      "suave"
+     ],
+     [
+      8750,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino (siniestro)",
+   "nombre": "fondo_gente8",
+   "en": [
+    510,
+    894
+   ],
+   "escala": 0.63,
+   "plano": -6,
+   "espejo": false,
+   "acciones": [
+    [
+     0,
+     "Bailar saltos"
+    ],
+    [
+     6200,
+     "Bailar balanceo"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      8300,
+      0,
+      "suave"
+     ],
+     [
+      9100,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina (siniestro)",
+   "nombre": "fondo_gente9",
+   "en": [
+    584,
+    930
+   ],
+   "escala": 0.75,
+   "plano": -6,
+   "espejo": true,
+   "acciones": [
+    [
+     0,
+     "Bailar frenético"
+    ],
+    [
+     6600,
+     "Agotada"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      8650,
+      0,
+      "suave"
+     ],
+     [
+      9450,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciana (siniestro)",
+   "nombre": "fondo_gente10",
+   "en": [
+    630,
+    912
+   ],
+   "escala": 0.69,
+   "plano": -6,
+   "espejo": false,
+   "acciones": [
+    [
+     0,
+     "Bailar balanceo"
+    ],
+    [
+     7000,
+     "Bailar"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      9000,
+      0,
+      "suave"
+     ],
+     [
+      9800,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mozo (siniestro)",
+   "nombre": "fondo_gente11",
+   "en": [
+    704,
+    894
+   ],
+   "escala": 0.63,
+   "plano": -6,
+   "espejo": true,
+   "acciones": [
+    [
+     0,
+     "Agotada"
+    ],
+    [
+     7400,
+     "Bailar giro"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      9350,
+      0,
+      "suave"
+     ],
+     [
+      10150,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Frau Troffea (sombra siniestra)",
+   "nombre": "troffea_sombra",
+   "en": [
+    392,
+    1006
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Agotada"
+    ],
+    [
+     2000,
+     "Bailar"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Frau Troffea (siniestro)",
+   "nombre": "troffea",
+   "en": [
+    380,
+    1000
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Agotada"
+    ],
+    [
+     2000,
+     "Bailar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecina (sombra siniestra)",
+   "nombre": "vecina_sombra",
+   "en": [
+    -88,
+    1006
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     1400,
+     "Bailar giro"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      -88,
+      null
+     ],
+     [
+      1400,
+      242,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina (siniestro)",
+   "nombre": "vecina",
+   "en": [
+    -100,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     1400,
+     "Bailar giro"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      -100
+     ],
+     [
+      1400,
+      230
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino (sombra siniestra)",
+   "nombre": "vecino_sombra",
+   "en": [
+    872,
+    1006
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     2200,
+     "Bailar frenético"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      872,
+      null
+     ],
+     [
+      2200,
+      552,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino (siniestro)",
+   "nombre": "vecino",
+   "en": [
+    860,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     2200,
+     "Bailar frenético"
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      860
+     ],
+     [
+      2200,
+      540
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mozo (sombra siniestra)",
+   "nombre": "mozo_sombra",
+   "en": [
+    -148,
+    1006
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     3600,
+     "Bailar saltos"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      -148,
+      null
+     ],
+     [
+      3600,
+      132,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mozo (siniestro)",
+   "nombre": "mozo",
+   "en": [
+    -160,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     3600,
+     "Bailar saltos"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      -160
+     ],
+     [
+      3600,
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina joven (sombra siniestra)",
+   "nombre": "joven_sombra",
+   "en": [
+    912,
+    1006
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     4300,
+     "Bailar balanceo"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      912,
+      null
+     ],
+     [
+      4300,
+      642,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina joven (siniestro)",
+   "nombre": "joven",
+   "en": [
+    900,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     4300,
+     "Bailar balanceo"
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      900
+     ],
+     [
+      4300,
+      630
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino viejo (sombra siniestra)",
+   "nombre": "viejo_sombra",
+   "en": [
+    -188,
+    1006
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     5200,
+     "Bailar"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      -188,
+      null
+     ],
+     [
+      5200,
+      52,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino viejo (siniestro)",
+   "nombre": "viejo",
+   "en": [
+    -200,
+    1000
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     5200,
+     "Bailar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      -200
+     ],
+     [
+      5200,
+      40
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciana (sombra siniestra)",
+   "nombre": "anciana_sombra",
+   "en": [
+    972,
+    1006
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     6000,
+     "Agotada"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      972,
+      null
+     ],
+     [
+      6000,
+      732,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciana (siniestro)",
+   "nombre": "anciana",
+   "en": [
+    960,
+    1000
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     6000,
+     "Agotada"
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      960
+     ],
+     [
+      6000,
+      720
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "niebla_atras_360",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -2,
+   "color": "rgba(150,156,140,0.22)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -500,
+     990
+    ],
+    [
+     -300,
+     948
+    ],
+    [
+     -60,
+     920
+    ],
+    [
+     200,
+     955
+    ],
+    [
+     460,
+     927
+    ],
+    [
+     760,
+     962
+    ],
+    [
+     1300,
+     934
+    ],
+    [
+     1300,
+     1070
+    ],
+    [
+     -500,
+     1070
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      10000,
+      160
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "niebla_frente_360",
+   "en": [
+    0,
+    0
+   ],
+   "plano": 4,
+   "color": "rgba(170,176,160,0.26)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -500,
+     1040
+    ],
+    [
+     -300,
+     986
+    ],
+    [
+     -60,
+     950
+    ],
+    [
+     200,
+     995
+    ],
+    [
+     460,
+     959
+    ],
+    [
+     760,
+     1004
+    ],
+    [
+     1300,
+     968
+    ],
+    [
+     1300,
+     1120
+    ],
+    [
+     -500,
+     1120
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      10000,
+      -220
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    740
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "1",
+   "desde": 300,
+   "hasta": 3600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     20
+    ]
+   },
+   "tamano": 90,
+   "color": "#cfc9b4",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "~30",
+   "desde": 3600,
+   "hasta": 7000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     20
+    ]
+   },
+   "tamano": 90,
+   "color": "#cfc9b4",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "~400",
+   "desde": 7200,
+   "hasta": 10000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     20
+    ]
+   },
+   "tamano": 96,
+   "color": "#b3121e",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "Al poco tiempo, otros la siguieron. En una semana eran treinta. En un mes, cientos.",
+   "desde": 300,
+   "hasta": 9800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador a99de967",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "Música: Darkest Child",
+   "t": 0,
+   "volumen": 0.6,
+   "recorte": [
+    22750,
+    32750
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  },
+  {
+   "sonido": "Ambientación oscura",
+   "t": 0,
+   "volumen": 0.2,
+   "bucle": true,
+   "fundido": {
+    "entrada": 800,
+    "salida": 900
+   }
+  },
+  {
+   "sonido": "Pasos de baile",
+   "t": 0,
+   "volumen": 0.35,
+   "recorte": [
+    0,
+    4500
+   ],
+   "fundido": {
+    "entrada": 300,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Multitud bailando",
+   "t": 2500,
+   "volumen": 0.55,
+   "recorte": [
+    0,
+    7500
+   ],
+   "fundido": {
+    "entrada": 2500,
+    "salida": 500
+   }
+  }
+ ]
+}

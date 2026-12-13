@@ -1,0 +1,1552 @@
+{
+ "tipo": "escena",
+ "nombre": "9. Cierre",
+ "duracion": 28405,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     6056,
+     360,
+     "mantener"
+    ],
+    [
+     6057,
+     360,
+     "suave"
+    ],
+    [
+     12556,
+     360,
+     "mantener"
+    ],
+    [
+     12557,
+     4360,
+     "suave"
+    ],
+    [
+     15723,
+     4360,
+     "mantener"
+    ],
+    [
+     15724,
+     8360,
+     "suave"
+    ],
+    [
+     18297,
+     8360,
+     "mantener"
+    ],
+    [
+     18298,
+     12360,
+     "suave"
+    ],
+    [
+     22427,
+     12360,
+     "mantener"
+    ],
+    [
+     22428,
+     16360,
+     "suave"
+    ],
+    [
+     28405,
+     16360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     820,
+     "suave"
+    ],
+    [
+     6056,
+     820,
+     "mantener"
+    ],
+    [
+     6057,
+     760,
+     "suave"
+    ],
+    [
+     12556,
+     760,
+     "mantener"
+    ],
+    [
+     12557,
+     860,
+     "suave"
+    ],
+    [
+     15723,
+     860,
+     "mantener"
+    ],
+    [
+     15724,
+     800,
+     "suave"
+    ],
+    [
+     18297,
+     800,
+     "mantener"
+    ],
+    [
+     18298,
+     800,
+     "suave"
+    ],
+    [
+     22427,
+     800,
+     "mantener"
+    ],
+    [
+     22428,
+     640,
+     "suave"
+    ],
+    [
+     28405,
+     640,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.82,
+     "suave"
+    ],
+    [
+     6056,
+     0.86,
+     "mantener"
+    ],
+    [
+     6057,
+     0.74,
+     "suave"
+    ],
+    [
+     12556,
+     0.78,
+     "mantener"
+    ],
+    [
+     12557,
+     0.9,
+     "suave"
+    ],
+    [
+     15723,
+     0.96,
+     "mantener"
+    ],
+    [
+     15724,
+     0.95,
+     "suave"
+    ],
+    [
+     18297,
+     1,
+     "mantener"
+    ],
+    [
+     18298,
+     0.8,
+     "suave"
+    ],
+    [
+     22427,
+     0.84,
+     "mantener"
+    ],
+    [
+     22428,
+     1,
+     "suave"
+    ],
+    [
+     28405,
+     1.1,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo casa de Florida (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "testigo0",
+   "en": [
+    0,
+    940
+   ],
+   "escala": 0.8,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8657,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 1,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8057,
+      0,
+      "suave"
+     ],
+     [
+      8357,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "testigo1",
+   "en": [
+    120,
+    940
+   ],
+   "escala": 0.8,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8747,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 1,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8137,
+      0,
+      "suave"
+     ],
+     [
+      8437,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "testigo2",
+   "en": [
+    240,
+    940
+   ],
+   "escala": 0.8,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8837,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 1,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8217,
+      0,
+      "suave"
+     ],
+     [
+      8517,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "testigo3",
+   "en": [
+    360,
+    940
+   ],
+   "escala": 0.8,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8927,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 1,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8297,
+      0,
+      "suave"
+     ],
+     [
+      8597,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "testigo4",
+   "en": [
+    480,
+    940
+   ],
+   "escala": 0.8,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     9017,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 1,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8377,
+      0,
+      "suave"
+     ],
+     [
+      8677,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "testigo5",
+   "en": [
+    600,
+    940
+   ],
+   "escala": 0.8,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     9107,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 1,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8457,
+      0,
+      "suave"
+     ],
+     [
+      8757,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "testigo6",
+   "en": [
+    720,
+    940
+   ],
+   "escala": 0.8,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     9197,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 1,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8537,
+      0,
+      "suave"
+     ],
+     [
+      8837,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Programador (plano)",
+   "nombre": "programador",
+   "en": [
+    190,
+    1080
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     1650,
+     "Dar"
+    ],
+    [
+     2850,
+     "Comer"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Repartidor (plano)",
+   "nombre": "repartidor",
+   "en": [
+    560,
+    1080
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Dar"
+    ],
+    [
+     2250,
+     "Quieto"
+    ],
+    [
+     8057,
+     "Espanto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true
+  },
+  {
+   "instancia": "Cajas de pizza (plano)",
+   "nombre": "cajas",
+   "en": [
+    464.15,
+    882.4
+   ],
+   "escala": 0.8,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      464.15,
+      "mantener"
+     ],
+     [
+      1550,
+      464.15,
+      "suave"
+     ],
+     [
+      2250,
+      285.85
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      1
+     ],
+     [
+      12257,
+      1,
+      "suave"
+     ],
+     [
+      12557,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo ciudad (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Alcantarilla (plano)",
+   "nombre": "alcantarilla",
+   "en": [
+    4230,
+    1040
+   ],
+   "escala": 1.3,
+   "plano": 1
+  },
+  {
+   "instancia": "Llave dorada (plano)",
+   "nombre": "llave",
+   "en": [
+    4230,
+    740
+   ],
+   "escala": 1.4,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      740,
+      "mantener"
+     ],
+     [
+      12957,
+      740,
+      "entrar"
+     ],
+     [
+      13457,
+      1030
+     ]
+    ],
+    "rotacion": [
+     [
+      12957,
+      0
+     ],
+     [
+      13457,
+      200
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      1
+     ],
+     [
+      13457,
+      1,
+      "mantener"
+     ],
+     [
+      13477,
+      0,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Cofre bitcoin (plano)",
+   "nombre": "cofre_b",
+   "en": [
+    4530,
+    1020
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Abierto"
+    ],
+    [
+     13657,
+     "Cerrar para siempre",
+     false
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Figura de Satoshi (plano)",
+   "nombre": "satoshi",
+   "en": [
+    8360,
+    1020
+   ],
+   "escala": 1.5525,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.5525,
+      "mantener"
+     ],
+     [
+      16424,
+      1.5525,
+      "suave"
+     ],
+     [
+      16824,
+      -1.5525
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      1
+     ],
+     [
+      17024,
+      1,
+      "suave"
+     ],
+     [
+      17724,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo pizzería (plano)",
+   "nombre": "fondo_12360",
+   "en": [
+    12360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Vitrina de monedas (plano)",
+   "nombre": "vitrina",
+   "en": [
+    12280,
+    840
+   ],
+   "escala": 0.9,
+   "plano": 1
+  },
+  {
+   "instancia": "Letrero (plano)",
+   "nombre": "letrero",
+   "en": [
+    12600,
+    860
+   ],
+   "escala": 0.95,
+   "plano": 2
+  },
+  {
+   "instancia": "Pizzero (plano)",
+   "nombre": "pizzero",
+   "en": [
+    12690,
+    1080
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Brazos cruzados"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_16360",
+   "en": [
+    16360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Botón suscribirse (plano)",
+   "nombre": "boton",
+   "en": [
+    16360,
+    660
+   ],
+   "escala": 2.2,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      23328,
+      0.01,
+      "suave"
+     ],
+     [
+      23548,
+      2.4640000000000004,
+      "suave"
+     ],
+     [
+      23688,
+      2.2
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      23328,
+      0.01,
+      "suave"
+     ],
+     [
+      23548,
+      2.4640000000000004,
+      "suave"
+     ],
+     [
+      23688,
+      2.2
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      23328,
+      0,
+      "suave"
+     ],
+     [
+      23428,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano que apunta (plano)",
+   "nombre": "mano_clic",
+   "en": [
+    16430,
+    300
+   ],
+   "escala": 1.4,
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      24228,
+      0,
+      "suave"
+     ],
+     [
+      24428,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      360,
+      "mantener"
+     ],
+     [
+      24228,
+      360,
+      "suave"
+     ],
+     [
+      24828,
+      588
+     ],
+     [
+      25028,
+      604
+     ],
+     [
+      25228,
+      588
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "En 2010, un programador de Florida pagó dos pizzas con diez mil bitcoins.",
+   "desde": 150,
+   "hasta": 5957,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Hoy valdrían unos 600 millones de dólares, y miles de testigos vieron esa compra.",
+   "desde": 6057,
+   "hasta": 12457,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Pero… ¿qué pasa si pierdes tu clave?",
+   "desde": 12557,
+   "hasta": 15624,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "¿Quién es realmente Satoshi?",
+   "desde": 15724,
+   "hasta": 18198,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "¿Y por qué casi nadie paga una pizza con bitcoin?",
+   "desde": 18298,
+   "hasta": 22328,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Si quieres saberlo, suscríbete.",
+   "desde": 22428,
+   "hasta": 25124,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Esto recién empieza.",
+   "desde": 25224,
+   "hasta": 27105,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "2010: 10.000 bitcoins = 2 pizzas",
+   "desde": 400,
+   "hasta": 5957,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "10.000 BTC",
+   "desde": 1750,
+   "hasta": 6257,
+   "estilo": "texto",
+   "en": [
+    260,
+    300
+   ],
+   "tamano": 38,
+   "color": "#c8861e",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$41",
+   "desde": 6257,
+   "hasta": 6345,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$34.178",
+   "desde": 6346,
+   "hasta": 6434,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$273.141",
+   "desde": 6435,
+   "hasta": 6523,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$921.752",
+   "desde": 6524,
+   "hasta": 6612,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$2.184.838",
+   "desde": 6613,
+   "hasta": 6700,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$4.267.223",
+   "desde": 6701,
+   "hasta": 6789,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$7.373.732",
+   "desde": 6790,
+   "hasta": 6878,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$11.709.189",
+   "desde": 6879,
+   "hasta": 6967,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$17.478.419",
+   "desde": 6968,
+   "hasta": 7056,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$24.886.248",
+   "desde": 7057,
+   "hasta": 7145,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$34.137.499",
+   "desde": 7146,
+   "hasta": 7234,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$45.436.997",
+   "desde": 7235,
+   "hasta": 7323,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$58.989.568",
+   "desde": 7324,
+   "hasta": 7412,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$75.000.036",
+   "desde": 7413,
+   "hasta": 7500,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$93.673.225",
+   "desde": 7501,
+   "hasta": 7589,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$115.213.961",
+   "desde": 7590,
+   "hasta": 7678,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$139.827.068",
+   "desde": 7679,
+   "hasta": 7767,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$167.717.371",
+   "desde": 7768,
+   "hasta": 7856,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$199.089.695",
+   "desde": 7857,
+   "hasta": 7945,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$234.148.864",
+   "desde": 7946,
+   "hasta": 8034,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$273.099.704",
+   "desde": 8035,
+   "hasta": 8123,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$316.147.038",
+   "desde": 8124,
+   "hasta": 8212,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$363.495.692",
+   "desde": 8213,
+   "hasta": 8300,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$415.350.491",
+   "desde": 8301,
+   "hasta": 8389,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$471.916.258",
+   "desde": 8390,
+   "hasta": 8478,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$533.397.820",
+   "desde": 8479,
+   "hasta": 8567,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    190,
+    330
+   ],
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "mono",
+   "texto": "$600.000.000",
+   "desde": 8568,
+   "hasta": 8657,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "texto": "Hoy: ~600 millones de dólares",
+   "desde": 8757,
+   "hasta": 12457,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "¿Y si pierdes tu clave?",
+   "desde": 12657,
+   "hasta": 15624,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "¿Quién es Satoshi?",
+   "desde": 15824,
+   "hasta": 18198,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "¿Por qué casi nadie paga con cripto?",
+   "desde": 18398,
+   "hasta": 22328,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "SOLO EFECTIVO",
+   "desde": 18298,
+   "hasta": 22428,
+   "estilo": "texto",
+   "en": [
+    12528,
+    704
+   ],
+   "tamano": 17,
+   "color": "#2a2a30",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "O TARJETA",
+   "desde": 18298,
+   "hasta": 22428,
+   "estilo": "texto",
+   "en": [
+    12550,
+    728
+   ],
+   "tamano": 17,
+   "color": "#2a2a30",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "Suscríbete",
+   "desde": 23628,
+   "hasta": 25028,
+   "estilo": "texto",
+   "en": [
+    16261,
+    609
+   ],
+   "tamano": 40,
+   "color": "#ffffff",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "texto": "¡Suscrito! ✓",
+   "desde": 25028,
+   "hasta": 28405,
+   "estilo": "texto",
+   "en": [
+    16250,
+    622
+   ],
+   "tamano": 40,
+   "color": "#ffffff",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

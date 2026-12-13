@@ -1,6 +1,7 @@
 import ConfiguracionLienzoEvento from "./ConfiguracionLienzoEvento";
 import {TRABAJO_CONFIG_LIENZO_ATRIBUTOS, TRABAJO_CONFIG_LIENZO_IMAGENES} from "../EditorAnimacion/ConstanteAnimacion";
 import {dibujarNotas} from "./Notas";
+import {escenaEs3d} from "../Tres/Proyeccion";
 import TimelineCanvas from "./TimelineCanvas";
 import {
     MODALIDAD_MOVIMIENTOS, MOV_CIRCULAR, MOV_GRAVEDAD, MOV_LERP, MOV_OSCILATORIO, MOV_PARABOLICO_ANGULO,
@@ -448,6 +449,21 @@ class GestionLienzoEvento{
         // 8A: fuera de lo que ve la camara, oscurecido (siempre un poco; en "Vista de
         // camara", casi negro: se ve como quedara el video)
         if(rect_camara) this.configuracion_lienzo.dibujarMascaraCamara(ctx);
+
+        // 3D proyectado (planeacion_3d.md, fase 4): aviso fijo; en el lienzo no se seleccionan ni
+        // arrastran objetos (ControlObjetosLienzo), se eligen en la lista
+        if(escenaEs3d(this.eventos_.escena)){
+            ctx.save();
+            ctx.setTransform(1, 0, 0, 1, 0, 0);
+            ctx.font = "12px sans-serif";
+            const texto = "Escena 3D: vista proyectada. Los objetos se eligen en la lista y se editan con el Inspector o desde la autoría.";
+            const w = ctx.measureText ? ctx.measureText(texto).width : 600;
+            ctx.fillStyle = "rgba(20, 24, 32, 0.75)";
+            ctx.fillRect(8, 8, w + 16, 22);
+            ctx.fillStyle = "#e8f1ff";
+            ctx.fillText(texto, 16, 23);
+            ctx.restore();
+        }
 
         if(this.tipo_modalidad !== MODALIDAD_MOVIMIENTOS){
             this.control_objetos.dibujar(ctx, this);

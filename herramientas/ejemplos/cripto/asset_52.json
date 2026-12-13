@@ -1,0 +1,369 @@
+{
+ "tipo": "asset",
+ "nombre": "Burbuja de recuerdo (plano)",
+ "partes": [
+  {
+   "nombre": "burbuja_de_recuerdo_todo",
+   "partes": [
+    {
+     "nombre": "bu_cola1",
+     "en": [
+      -10,
+      -10
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 10
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -6
+      ],
+      "a": [
+       0,
+       6
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bu_cola2",
+     "en": [
+      -2,
+      -28
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 12
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bu_nube0",
+     "en": [
+      -34,
+      -78
+     ],
+     "circulo": {
+      "r": 30,
+      "lados": 18
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -30
+      ],
+      "a": [
+       0,
+       30
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bu_nube1",
+     "en": [
+      0,
+      -92
+     ],
+     "circulo": {
+      "r": 36,
+      "lados": 18
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -36
+      ],
+      "a": [
+       0,
+       36
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bu_nube2",
+     "en": [
+      34,
+      -78
+     ],
+     "circulo": {
+      "r": 30,
+      "lados": 18
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -30
+      ],
+      "a": [
+       0,
+       30
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bu_nube3",
+     "en": [
+      0,
+      -64
+     ],
+     "circulo": {
+      "r": 34,
+      "lados": 18
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -34
+      ],
+      "a": [
+       0,
+       34
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bu_mano1",
+     "en": [
+      -26,
+      -80
+     ],
+     "circulo": {
+      "r": 9,
+      "lados": 12
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -9
+      ],
+      "a": [
+       0,
+       9
+      ],
+      "colores": [
+       [
+        0,
+        "#f7cda8"
+       ],
+       [
+        1,
+        "#ddb18b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bu_mano2",
+     "en": [
+      26,
+      -80
+     ],
+     "circulo": {
+      "r": 9,
+      "lados": 12
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -9
+      ],
+      "a": [
+       0,
+       9
+      ],
+      "colores": [
+       [
+        0,
+        "#e3a172"
+       ],
+       [
+        1,
+        "#c88352"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bu_sandalia",
+     "poligono": [
+      [
+       -14,
+       -84
+      ],
+      [
+       12,
+       -86
+      ],
+      [
+       16,
+       -80
+      ],
+      [
+       12,
+       -74
+      ],
+      [
+       -14,
+       -76
+      ],
+      [
+       -18,
+       -80
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -86
+      ],
+      "a": [
+       0,
+       -74
+      ],
+      "colores": [
+       [
+        0,
+        "#bb8752"
+       ],
+       [
+        1,
+        "#9e6731"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bu_tira",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -4.98,
+       -85.8
+      ],
+      [
+       -2.98,
+       -75.8
+      ],
+      [
+       -1.02,
+       -76.2
+      ],
+      [
+       -3.02,
+       -86.2
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -86.2
+      ],
+      "a": [
+       0,
+       -75.8
+      ],
+      "colores": [
+       [
+        0,
+        "#906d4a"
+       ],
+       [
+        1,
+        "#714c28"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

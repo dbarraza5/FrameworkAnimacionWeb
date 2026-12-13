@@ -1,0 +1,318 @@
+{
+ "tipo": "escena",
+ "nombre": "7. 21 millones",
+ "duracion": 10984,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     6353,
+     420,
+     "mantener"
+    ],
+    [
+     6354,
+     470,
+     "suave"
+    ],
+    [
+     10984,
+     470,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760,
+     "suave"
+    ],
+    [
+     6353,
+     760,
+     "mantener"
+    ],
+    [
+     6354,
+     770,
+     "suave"
+    ],
+    [
+     10984,
+     770,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.8,
+     "suave"
+    ],
+    [
+     6353,
+     0.9,
+     "mantener"
+    ],
+    [
+     6354,
+     1.05,
+     "suave"
+    ],
+    [
+     10984,
+     1.12,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Imprenta (plano)",
+   "nombre": "imprenta",
+   "en": [
+    140,
+    880
+   ],
+   "escala": 1.2,
+   "plano": 2
+  },
+  {
+   "instancia": "Cofre del límite (plano)",
+   "nombre": "cofre",
+   "en": [
+    490,
+    880
+   ],
+   "escala": 1.25,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     7254,
+     "Forcejear"
+    ],
+    [
+     8354,
+     "Quieto"
+    ],
+    [
+     9054,
+     "Forcejear"
+    ],
+    [
+     10054,
+     "Quieto"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Mano que apunta (plano)",
+   "nombre": "mano",
+   "en": [
+    470,
+    200
+   ],
+   "escala": 1.2,
+   "plano": 4,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6554,
+      0,
+      "suave"
+     ],
+     [
+      6754,
+      1
+     ],
+     [
+      8454,
+      1,
+      "suave"
+     ],
+     [
+      8654,
+      0
+     ]
+    ],
+    "y": [
+     [
+      0,
+      200,
+      "mantener"
+     ],
+     [
+      6554,
+      200,
+      "suave"
+     ],
+     [
+      7154,
+      550
+     ],
+     [
+      7454,
+      570
+     ],
+     [
+      7654,
+      550
+     ],
+     [
+      7854,
+      570
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Figura de Satoshi (plano)",
+   "nombre": "satoshi",
+   "en": [
+    680,
+    1040
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8554,
+     "Dar"
+    ],
+    [
+     10054,
+     "Espanto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8254,
+      0,
+      "suave"
+     ],
+     [
+      8554,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Y hay una regla en el código: nunca existirán más de 21 millones de bitcoins.",
+   "desde": 150,
+   "hasta": 6254,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Nadie puede imprimir más… ni siquiera su creador.",
+   "desde": 6354,
+   "hasta": 10384,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "21.000.000",
+   "desde": 0,
+   "hasta": 10984,
+   "estilo": "texto",
+   "en": [
+    418,
+    780
+   ],
+   "tamano": 28,
+   "color": "#2a3a5a",
+   "fuente": "mono",
+   "velocidad": 0
+  },
+  {
+   "texto": "Máximo: 21.000.000 de bitcoins",
+   "desde": 500,
+   "hasta": 6254,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Nadie puede imprimir más",
+   "desde": 6554,
+   "hasta": 10884,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

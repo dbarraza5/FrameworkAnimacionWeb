@@ -1,0 +1,426 @@
+{
+ "tipo": "asset",
+ "nombre": "Detonador (acuarela)",
+ "duracion": 2000,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Arriba",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Bajar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 1800,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "de_cable",
+   "partes": [
+    {
+     "nombre": "de_cable_l_mancha",
+     "color": "rgba(74,73,74,0.28)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -28.36,
+       -6.68
+      ],
+      [
+       -134.29,
+       -2.44
+      ],
+      [
+       -261.5,
+       -8.8
+      ],
+      [
+       -409.96,
+       -2.44
+      ],
+      [
+       -409.84,
+       0.74
+      ],
+      [
+       -261.5,
+       -5.62
+      ],
+      [
+       -134.31,
+       0.74
+      ],
+      [
+       -28.24,
+       -3.5
+      ]
+     ]
+    },
+    {
+     "nombre": "de_cable_l",
+     "color": "rgba(80,79,78,0.82)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -40.06,
+       -7.5
+      ],
+      [
+       -139.99,
+       -3.5
+      ],
+      [
+       -260,
+       -9.5
+      ],
+      [
+       -400.06,
+       -3.5
+      ],
+      [
+       -399.94,
+       -0.5
+      ],
+      [
+       -260,
+       -6.5
+      ],
+      [
+       -140.01,
+       -0.5
+      ],
+      [
+       -39.94,
+       -4.5
+      ]
+     ]
+    }
+   ],
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "nombre": "de_caja_mancha",
+   "color": "rgba(181,92,77,0.28)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -34.54,
+     -71.1
+    ],
+    [
+     37.54,
+     -71.1
+    ],
+    [
+     37.54,
+     3.1
+    ],
+    [
+     -34.54,
+     3.1
+    ]
+   ]
+  },
+  {
+   "nombre": "de_caja",
+   "color": "rgba(197,100,81,0.82)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -34,
+     -70
+    ],
+    [
+     34,
+     -70
+    ],
+    [
+     34,
+     0
+    ],
+    [
+     -34,
+     0
+    ]
+   ]
+  },
+  {
+   "nombre": "de_tapa_mancha",
+   "color": "rgba(134,73,65,0.28)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -38.78,
+     -75.3
+    ],
+    [
+     41.78,
+     -75.3
+    ],
+    [
+     41.78,
+     -64.7
+    ],
+    [
+     -38.78,
+     -64.7
+    ]
+   ]
+  },
+  {
+   "nombre": "de_tapa",
+   "color": "rgba(146,79,68,0.82)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -38,
+     -76
+    ],
+    [
+     38,
+     -76
+    ],
+    [
+     38,
+     -66
+    ],
+    [
+     -38,
+     -66
+    ]
+   ]
+  },
+  {
+   "nombre": "de_rotulo_mancha",
+   "color": "rgba(224,215,197,0.28)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -23.94,
+     -49.6
+    ],
+    [
+     26.94,
+     -49.6
+    ],
+    [
+     26.94,
+     -28.4
+    ],
+    [
+     -23.94,
+     -28.4
+    ]
+   ]
+  },
+  {
+   "nombre": "de_rotulo",
+   "color": "rgba(244,234,207,0.82)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -24,
+     -50
+    ],
+    [
+     24,
+     -50
+    ],
+    [
+     24,
+     -30
+    ],
+    [
+     -24,
+     -30
+    ]
+   ]
+  },
+  {
+   "nombre": "de_manija",
+   "partes": [
+    {
+     "nombre": "de_varilla_mancha",
+     "color": "rgba(146,145,148,0.28)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -2.74,
+       -151.34
+      ],
+      [
+       5.74,
+       -151.34
+      ],
+      [
+       5.74,
+       -68.66
+      ],
+      [
+       -2.74,
+       -68.66
+      ]
+     ]
+    },
+    {
+     "nombre": "de_varilla",
+     "color": "rgba(159,158,156,0.82)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -4,
+       -150
+      ],
+      [
+       4,
+       -150
+      ],
+      [
+       4,
+       -72
+      ],
+      [
+       -4,
+       -72
+      ]
+     ]
+    },
+    {
+     "nombre": "de_mango_mancha",
+     "color": "rgba(86,86,86,0.28)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -34.54,
+       -159.36
+      ],
+      [
+       37.54,
+       -159.36
+      ],
+      [
+       37.54,
+       -146.64
+      ],
+      [
+       -34.54,
+       -146.64
+      ]
+     ]
+    },
+    {
+     "nombre": "de_mango",
+     "color": "rgba(93,93,91,0.82)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -34,
+       -160
+      ],
+      [
+       34,
+       -160
+      ],
+      [
+       34,
+       -148
+      ],
+      [
+       -34,
+       -148
+      ]
+     ]
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "y": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      7.36,
+      "lineal"
+     ],
+     [
+      1300,
+      24.19,
+      "lineal"
+     ],
+     [
+      1350,
+      42.6,
+      "lineal"
+     ],
+     [
+      1400,
+      54.7,
+      "lineal"
+     ],
+     [
+      1450,
+      56,
+      "lineal"
+     ],
+     [
+      1800,
+      56,
+      "lineal"
+     ]
+    ]
+   }
+  }
+ ]
+}

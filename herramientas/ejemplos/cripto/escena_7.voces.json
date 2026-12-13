@@ -1,0 +1,353 @@
+{
+ "tipo": "escena",
+ "nombre": "7. 21 millones",
+ "duracion": 11398,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     6502,
+     420,
+     "mantener"
+    ],
+    [
+     6503,
+     470,
+     "suave"
+    ],
+    [
+     11398,
+     470,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760,
+     "suave"
+    ],
+    [
+     6502,
+     760,
+     "mantener"
+    ],
+    [
+     6503,
+     770,
+     "suave"
+    ],
+    [
+     11398,
+     770,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.8,
+     "suave"
+    ],
+    [
+     6502,
+     0.9,
+     "mantener"
+    ],
+    [
+     6503,
+     1.05,
+     "suave"
+    ],
+    [
+     11398,
+     1.12,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Imprenta (plano)",
+   "nombre": "imprenta",
+   "en": [
+    140,
+    880
+   ],
+   "escala": 1.2,
+   "plano": 2
+  },
+  {
+   "instancia": "Cofre del límite (plano)",
+   "nombre": "cofre",
+   "en": [
+    490,
+    880
+   ],
+   "escala": 1.25,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     7403,
+     "Forcejear"
+    ],
+    [
+     8503,
+     "Quieto"
+    ],
+    [
+     9203,
+     "Forcejear"
+    ],
+    [
+     10203,
+     "Quieto"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Mano que apunta (plano)",
+   "nombre": "mano",
+   "en": [
+    470,
+    200
+   ],
+   "escala": 1.2,
+   "plano": 4,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6703,
+      0,
+      "suave"
+     ],
+     [
+      6903,
+      1
+     ],
+     [
+      8603,
+      1,
+      "suave"
+     ],
+     [
+      8803,
+      0
+     ]
+    ],
+    "y": [
+     [
+      0,
+      200,
+      "mantener"
+     ],
+     [
+      6703,
+      200,
+      "suave"
+     ],
+     [
+      7303,
+      550
+     ],
+     [
+      7603,
+      570
+     ],
+     [
+      7803,
+      550
+     ],
+     [
+      8003,
+      570
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Figura de Satoshi (plano)",
+   "nombre": "satoshi",
+   "en": [
+    680,
+    1040
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8703,
+     "Dar"
+    ],
+    [
+     10203,
+     "Espanto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8403,
+      0,
+      "suave"
+     ],
+     [
+      8703,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Y hay una regla en el código: nunca existirán más de 21 millones de bitcoins.",
+   "desde": 150,
+   "hasta": 6403,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "Nadie puede imprimir más… ni siquiera su creador.",
+   "desde": 6503,
+   "hasta": 10798,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "21.000.000",
+   "desde": 0,
+   "hasta": 10984,
+   "estilo": "texto",
+   "en": [
+    418,
+    780
+   ],
+   "tamano": 28,
+   "color": "#2a3a5a",
+   "fuente": "mono",
+   "velocidad": 0
+  },
+  {
+   "texto": "Máximo: 21.000.000 de bitcoins",
+   "desde": 500,
+   "hasta": 6254,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Nadie puede imprimir más",
+   "desde": 6703,
+   "hasta": 11033,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 332688de",
+   "t": 150,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador b227bd1c",
+   "t": 6503,
+   "volumen": 1
+  },
+  {
+   "sonido": "Forcejear candado",
+   "t": 7403,
+   "volumen": 0.45
+  },
+  {
+   "sonido": "Forcejear candado",
+   "t": 9203,
+   "volumen": 0.45
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.18,
+   "recorte": [
+    111326,
+    122724
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

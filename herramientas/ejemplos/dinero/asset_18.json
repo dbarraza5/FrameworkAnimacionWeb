@@ -1,0 +1,180 @@
+{
+ "tipo": "asset",
+ "nombre": "Oveja (cartoon)",
+ "partes": [
+  {
+   "nombre": "oveja_todo",
+   "partes": [
+    {
+     "nombre": "oveja",
+     "partes": [
+      {
+       "nombre": "oveja_pata0",
+       "color": "#3c2f2f",
+       "borde": "#5a3a28",
+       "poligono": [
+        [
+         -23,
+         -20
+        ],
+        [
+         -17,
+         -20
+        ],
+        [
+         -17,
+         0
+        ],
+        [
+         -23,
+         0
+        ]
+       ]
+      },
+      {
+       "nombre": "oveja_pata1",
+       "color": "#3c2f2f",
+       "borde": "#5a3a28",
+       "poligono": [
+        [
+         17,
+         -20
+        ],
+        [
+         23,
+         -20
+        ],
+        [
+         23,
+         0
+        ],
+        [
+         17,
+         0
+        ]
+       ]
+      },
+      {
+       "nombre": "oveja_lana0",
+       "en": [
+        -22,
+        -32
+       ],
+       "circulo": {
+        "r": 14,
+        "lados": 14
+       },
+       "color": "#f4efe2",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "oveja_lana1",
+       "en": [
+        -6,
+        -38
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 14
+       },
+       "color": "#f4efe2",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "oveja_lana2",
+       "en": [
+        12,
+        -36
+       ],
+       "circulo": {
+        "r": 15,
+        "lados": 14
+       },
+       "color": "#f4efe2",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "oveja_lana3",
+       "en": [
+        24,
+        -28
+       ],
+       "circulo": {
+        "r": 12,
+        "lados": 14
+       },
+       "color": "#f4efe2",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "oveja_lana4",
+       "en": [
+        -14,
+        -22
+       ],
+       "circulo": {
+        "r": 13,
+        "lados": 14
+       },
+       "color": "#f4efe2",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "oveja_lana5",
+       "en": [
+        6,
+        -22
+       ],
+       "circulo": {
+        "r": 14,
+        "lados": 14
+       },
+       "color": "#f4efe2",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "oveja_cabeza",
+       "en": [
+        36,
+        -38
+       ],
+       "elipse": [
+        9,
+        12
+       ],
+       "color": "#3c2f2f",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "oveja_oreja",
+       "en": [
+        32,
+        -46
+       ],
+       "elipse": [
+        5,
+        3
+       ],
+       "color": "#3c2f2f",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "oveja_ojo",
+       "en": [
+        39,
+        -41
+       ],
+       "circulo": {
+        "r": 1.6,
+        "lados": 6
+       },
+       "color": "#ffffff",
+       "borde": "#5a3a28"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

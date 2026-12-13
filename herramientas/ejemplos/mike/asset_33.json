@@ -1,0 +1,37 @@
+{
+ "tipo": "asset",
+ "nombre": "Moneda (papel)",
+ "partes": [
+  {
+   "nombre": "moneda",
+   "partes": [
+    {
+     "nombre": "moneda_cara",
+     "en": [
+      0,
+      -8
+     ],
+     "circulo": {
+      "r": 8,
+      "lados": 16
+     },
+     "color": "#debc5c",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "moneda_aro",
+     "en": [
+      0,
+      -8
+     ],
+     "circulo": {
+      "r": 5.5,
+      "lados": 14
+     },
+     "color": "#ebcd6f",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

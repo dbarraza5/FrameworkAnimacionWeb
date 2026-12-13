@@ -1,0 +1,110 @@
+{
+ "tipo": "asset",
+ "nombre": "Jarra (papel)",
+ "partes": [
+  {
+   "nombre": "jarra_todo",
+   "partes": [
+    {
+     "nombre": "jarra",
+     "partes": [
+      {
+       "nombre": "jarra_cuerpo",
+       "color": "#cf895c",
+       "poligono": [
+        [
+         -10,
+         0
+        ],
+        [
+         -20,
+         -16
+        ],
+        [
+         -20,
+         -34
+        ],
+        [
+         -10,
+         -46
+        ],
+        [
+         -8,
+         -56
+        ],
+        [
+         8,
+         -56
+        ],
+        [
+         10,
+         -46
+        ],
+        [
+         20,
+         -34
+        ],
+        [
+         20,
+         -16
+        ],
+        [
+         10,
+         0
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "jarra_franja",
+       "color": "#985e40",
+       "poligono": [
+        [
+         -20,
+         -28
+        ],
+        [
+         20,
+         -28
+        ],
+        [
+         20,
+         -22
+        ],
+        [
+         -20,
+         -22
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "jarra_aceite",
+       "color": "#ebcd5c",
+       "poligono": [
+        [
+         -7,
+         -58
+        ],
+        [
+         7,
+         -58
+        ],
+        [
+         5,
+         -55
+        ],
+        [
+         -5,
+         -55
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

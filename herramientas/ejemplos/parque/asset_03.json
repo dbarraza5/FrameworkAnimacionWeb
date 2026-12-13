@@ -1,0 +1,284 @@
+{
+ "tipo": "asset",
+ "nombre": "Carrito",
+ "duracion": 1000,
+ "partes": [
+  {
+   "nombre": "carrito",
+   "partes": [
+    {
+     "nombre": "pasajero_0",
+     "en": [
+      -14,
+      -30
+     ],
+     "partes": [
+      {
+       "nombre": "brazos_0",
+       "claves": {
+        "rotacion": [
+         [
+          0,
+          -8,
+          "suave"
+         ],
+         [
+          500,
+          8,
+          "suave"
+         ],
+         [
+          1000,
+          -8
+         ]
+        ]
+       },
+       "pivote": [
+        0,
+        -8
+       ],
+       "partes": [
+        {
+         "nombre": "brazo_i_0",
+         "poligono": [
+          [
+           -6,
+           -8
+          ],
+          [
+           -3,
+           -8
+          ],
+          [
+           -10,
+           -34
+          ],
+          [
+           -13,
+           -33
+          ]
+         ],
+         "color": "#f1c27d",
+         "borde": "rgba(0,0,0,0)"
+        },
+        {
+         "nombre": "brazo_d_0",
+         "poligono": [
+          [
+           3,
+           -8
+          ],
+          [
+           6,
+           -8
+          ],
+          [
+           13,
+           -33
+          ],
+          [
+           10,
+           -34
+          ]
+         ],
+         "color": "#f1c27d",
+         "borde": "rgba(0,0,0,0)"
+        }
+       ]
+      },
+      {
+       "nombre": "torso_0",
+       "rect": [
+        -6,
+        -14,
+        6,
+        0
+       ],
+       "color": "#ffd166",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "cabeza_0",
+       "en": [
+        0,
+        -20
+       ],
+       "circulo": {
+        "r": 7,
+        "lados": 10
+       },
+       "color": "#f1c27d",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ]
+    },
+    {
+     "nombre": "pasajero_1",
+     "en": [
+      14,
+      -30
+     ],
+     "partes": [
+      {
+       "nombre": "brazos_1",
+       "claves": {
+        "rotacion": [
+         [
+          0,
+          -8,
+          "suave"
+         ],
+         [
+          500,
+          8,
+          "suave"
+         ],
+         [
+          1000,
+          -8
+         ]
+        ]
+       },
+       "pivote": [
+        0,
+        -8
+       ],
+       "partes": [
+        {
+         "nombre": "brazo_i_1",
+         "poligono": [
+          [
+           -6,
+           -8
+          ],
+          [
+           -3,
+           -8
+          ],
+          [
+           -10,
+           -34
+          ],
+          [
+           -13,
+           -33
+          ]
+         ],
+         "color": "#f1c27d",
+         "borde": "rgba(0,0,0,0)"
+        },
+        {
+         "nombre": "brazo_d_1",
+         "poligono": [
+          [
+           3,
+           -8
+          ],
+          [
+           6,
+           -8
+          ],
+          [
+           13,
+           -33
+          ],
+          [
+           10,
+           -34
+          ]
+         ],
+         "color": "#f1c27d",
+         "borde": "rgba(0,0,0,0)"
+        }
+       ]
+      },
+      {
+       "nombre": "torso_1",
+       "rect": [
+        -6,
+        -14,
+        6,
+        0
+       ],
+       "color": "#4cc9f0",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "cabeza_1",
+       "en": [
+        0,
+        -20
+       ],
+       "circulo": {
+        "r": 7,
+        "lados": 10
+       },
+       "color": "#f1c27d",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ]
+    },
+    {
+     "nombre": "caja",
+     "poligono": [
+      [
+       -32,
+       -32
+      ],
+      [
+       34,
+       -32
+      ],
+      [
+       38,
+       -6
+      ],
+      [
+       -34,
+       -6
+      ]
+     ],
+     "color": "#e63946",
+     "borde": "#9d0208"
+    },
+    {
+     "nombre": "franja",
+     "rect": [
+      -33,
+      -22,
+      36,
+      -17
+     ],
+     "color": "#ffffff",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "rueda_a",
+     "en": [
+      -20,
+      -5
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#333333",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "rueda_b",
+     "en": [
+      22,
+      -5
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#333333",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "tipo": "escena",
+ "nombre": "Prueba de estilo: Se lo devolvieron",
+ "duracion": 6000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     6000,
+     380
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760,
+     "suave"
+    ],
+    [
+     6000,
+     790
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     6000,
+     1.12
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo esquina",
+   "nombre": "fondo",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Patrulla",
+   "nombre": "patrulla",
+   "en": [
+    560,
+    1150
+   ],
+   "escala": 1.25,
+   "evento": "Quieto",
+   "plano": 2
+  },
+  {
+   "instancia": "Joven 1 (sombra)",
+   "nombre": "joven1_sombra",
+   "en": [
+    52,
+    1006
+   ],
+   "acciones": [
+    [
+     0,
+     "Insistir"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Joven 1",
+   "nombre": "joven1",
+   "en": [
+    40,
+    1000
+   ],
+   "acciones": [
+    [
+     0,
+     "Insistir"
+    ]
+   ]
+  },
+  {
+   "instancia": "Joven 2 (sombra)",
+   "nombre": "joven2_sombra",
+   "en": [
+    122,
+    1006
+   ],
+   "acciones": [
+    [
+     0,
+     "Señalar"
+    ],
+    [
+     1200,
+     "Insistir"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Joven 2",
+   "nombre": "joven2",
+   "en": [
+    110,
+    1000
+   ],
+   "acciones": [
+    [
+     0,
+     "Señalar"
+    ],
+    [
+     1200,
+     "Insistir"
+    ]
+   ]
+  },
+  {
+   "instancia": "Joven 3 (sombra)",
+   "nombre": "joven3_sombra",
+   "en": [
+    -8,
+    1006
+   ],
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Joven 3",
+   "nombre": "joven3",
+   "en": [
+    -20,
+    1000
+   ],
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Policía 1 (sombra)",
+   "nombre": "poli1_sombra",
+   "en": [
+    272,
+    1006
+   ],
+   "acciones": [
+    [
+     0,
+     "Callar"
+    ],
+    [
+     2200,
+     "Quieto"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Policía 1",
+   "nombre": "poli1",
+   "en": [
+    260,
+    1000
+   ],
+   "acciones": [
+    [
+     0,
+     "Callar"
+    ],
+    [
+     2200,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Konerak (sombra)",
+   "nombre": "konerak_sombra",
+   "en": [
+    342,
+    1006
+   ],
+   "acciones": [
+    [
+     0,
+     "Tambalearse"
+    ],
+    [
+     3000,
+     "Caminar"
+    ]
+   ],
+   "plano": -1,
+   "escala": 0.92,
+   "claves": {
+    "x": [
+     [
+      0,
+      342,
+      null
+     ],
+     [
+      3000,
+      342,
+      "suave"
+     ],
+     [
+      6000,
+      572,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Konerak",
+   "nombre": "konerak",
+   "en": [
+    330,
+    1000
+   ],
+   "acciones": [
+    [
+     0,
+     "Tambalearse"
+    ],
+    [
+     3000,
+     "Caminar"
+    ]
+   ],
+   "escala": 0.92,
+   "claves": {
+    "x": [
+     [
+      0,
+      330
+     ],
+     [
+      3000,
+      330,
+      "suave"
+     ],
+     [
+      6000,
+      560
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Dahmer (sombra)",
+   "nombre": "dahmer_sombra",
+   "en": [
+    432,
+    1006
+   ],
+   "acciones": [
+    [
+     0,
+     "Explicar"
+    ],
+    [
+     3000,
+     "Guiar"
+    ]
+   ],
+   "plano": -1,
+   "escala": 1.12,
+   "claves": {
+    "x": [
+     [
+      0,
+      432,
+      null
+     ],
+     [
+      3000,
+      432,
+      "suave"
+     ],
+     [
+      6000,
+      662,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Dahmer",
+   "nombre": "dahmer",
+   "en": [
+    420,
+    1000
+   ],
+   "acciones": [
+    [
+     0,
+     "Explicar"
+    ],
+    [
+     3000,
+     "Guiar"
+    ]
+   ],
+   "escala": 1.12,
+   "claves": {
+    "x": [
+     [
+      0,
+      420
+     ],
+     [
+      3000,
+      420,
+      "suave"
+     ],
+     [
+      6000,
+      650
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -700,
+    -900,
+    700,
+    900
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 820,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "SE LO DEVOLVIERON",
+   "desde": 0,
+   "hasta": 6000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 44,
+   "color": "#d8d2bc",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0
+  },
+  {
+   "texto": "MILWAUKEE · 1991",
+   "desde": 400,
+   "hasta": 6000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     62
+    ]
+   },
+   "tamano": 24,
+   "color": "#b0222a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ]
+}

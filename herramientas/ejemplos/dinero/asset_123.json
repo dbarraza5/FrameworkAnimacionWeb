@@ -1,0 +1,483 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo panadería (plano)",
+ "partes": [
+  {
+   "nombre": "fondo_panader_a_todo",
+   "partes": [
+    {
+     "nombre": "pa_pared",
+     "rect": [
+      -1100,
+      -1500,
+      1100,
+      0
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#e8d0b0"
+       ],
+       [
+        1,
+        "#d8b890"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pa_ventana",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       140,
+       -620
+      ],
+      [
+       360,
+       -620
+      ],
+      [
+       360,
+       -400
+      ],
+      [
+       140,
+       -400
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -620
+      ],
+      "a": [
+       0,
+       -400
+      ],
+      "colores": [
+       [
+        0,
+        "#445174"
+       ],
+       [
+        1,
+        "#222f54"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pa_luna",
+     "en": [
+      300,
+      -560
+     ],
+     "circulo": {
+      "r": 18,
+      "lados": 16
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -18
+      ],
+      "a": [
+       0,
+       18
+      ],
+      "colores": [
+       [
+        0,
+        "#f8edc4"
+       ],
+       [
+        1,
+        "#dfd3a8"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pa_horno",
+     "partes": [
+      {
+       "nombre": "pa_horno_cuerpo",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -440,
+         -420
+        ],
+        [
+         -180,
+         -420
+        ],
+        [
+         -180,
+         0
+        ],
+        [
+         -440,
+         0
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -420
+        ],
+        "a": [
+         0,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#c97262"
+         ],
+         [
+          1,
+          "#ad5242"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pa_horno_boca",
+       "poligono": [
+        [
+         -390,
+         -120
+        ],
+        [
+         -390,
+         -240
+        ],
+        [
+         -310,
+         -290
+        ],
+        [
+         -230,
+         -240
+        ],
+        [
+         -230,
+         -120
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -290
+        ],
+        "a": [
+         0,
+         -120
+        ],
+        "colores": [
+         [
+          0,
+          "#573f3b"
+         ],
+         [
+          1,
+          "#361d18"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pa_horno_luz",
+       "en": [
+        -310,
+        -180
+       ],
+       "elipse": [
+        60,
+        40
+       ],
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -40
+        ],
+        "a": [
+         0,
+         40
+        ],
+        "colores": [
+         [
+          0,
+          "#ffb355"
+         ],
+         [
+          1,
+          "#f19634"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pa_estante",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       100,
+       -330
+      ],
+      [
+       420,
+       -330
+      ],
+      [
+       420,
+       -318
+      ],
+      [
+       100,
+       -318
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -330
+      ],
+      "a": [
+       0,
+       -318
+      ],
+      "colores": [
+       [
+        0,
+        "#ab825a"
+       ],
+       [
+        1,
+        "#8e6239"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pa_pan0",
+     "en": [
+      140,
+      -345
+     ],
+     "elipse": [
+      30,
+      16
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -16
+      ],
+      "a": [
+       0,
+       16
+      ],
+      "colores": [
+       [
+        0,
+        "#f3ab58"
+       ],
+       [
+        1,
+        "#d98e37"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pa_pan1",
+     "en": [
+      215,
+      -345
+     ],
+     "elipse": [
+      30,
+      16
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -16
+      ],
+      "a": [
+       0,
+       16
+      ],
+      "colores": [
+       [
+        0,
+        "#f3ab58"
+       ],
+       [
+        1,
+        "#d98e37"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pa_pan2",
+     "en": [
+      290,
+      -345
+     ],
+     "elipse": [
+      30,
+      16
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -16
+      ],
+      "a": [
+       0,
+       16
+      ],
+      "colores": [
+       [
+        0,
+        "#f3ab58"
+       ],
+       [
+        1,
+        "#d98e37"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pa_pan3",
+     "en": [
+      365,
+      -345
+     ],
+     "elipse": [
+      30,
+      16
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -16
+      ],
+      "a": [
+       0,
+       16
+      ],
+      "colores": [
+       [
+        0,
+        "#f3ab58"
+       ],
+       [
+        1,
+        "#d98e37"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pa_luz",
+     "en": [
+      -310,
+      -200
+     ],
+     "circulo": {
+      "r": 320,
+      "lados": 28
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 320,
+      "colores": [
+       [
+        0,
+        "rgba(255,200,120,0.3)"
+       ],
+       [
+        1,
+        "rgba(255,200,120,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pa_piso",
+     "rect": [
+      -1100,
+      0,
+      1100,
+      1100
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       0
+      ],
+      "a": [
+       0,
+       600
+      ],
+      "colores": [
+       [
+        0,
+        "#a8805a"
+       ],
+       [
+        1,
+        "#8a6440"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

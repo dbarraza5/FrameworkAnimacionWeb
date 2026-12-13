@@ -1,0 +1,563 @@
+{
+ "tipo": "escena",
+ "nombre": "4. La espera",
+ "duracion": 15300,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     370,
+     "suave"
+    ],
+    [
+     5499,
+     370,
+     "mantener"
+    ],
+    [
+     5500,
+     4400,
+     "suave"
+    ],
+    [
+     15300,
+     4400,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     860,
+     "suave"
+    ],
+    [
+     5499,
+     870,
+     "mantener"
+    ],
+    [
+     5500,
+     780,
+     "suave"
+    ],
+    [
+     15300,
+     790,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.3,
+     "suave"
+    ],
+    [
+     5499,
+     1.4,
+     "mantener"
+    ],
+    [
+     5500,
+     1.05,
+     "suave"
+    ],
+    [
+     15300,
+     1.12,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo oficina adentro (papel)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Camita (papel)",
+   "nombre": "camita",
+   "en": [
+    310,
+    1000
+   ],
+   "escala": 1.4
+  },
+  {
+   "instancia": "Bella (papel) (sombra)",
+   "nombre": "bella_cama_sombra",
+   "en": [
+    316,
+    984
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Acostada"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Bella (papel)",
+   "nombre": "bella_cama",
+   "en": [
+    310,
+    980
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Acostada"
+    ]
+   ]
+  },
+  {
+   "instancia": "Cuidadora (papel) (sombra)",
+   "nombre": "cuidadora_sombra",
+   "en": [
+    478,
+    1005
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Acariciar"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Cuidadora (papel)",
+   "nombre": "cuidadora",
+   "en": [
+    470,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Acariciar"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Fondo oficina afuera (papel)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Tarra (papel) (sombra)",
+   "nombre": "tarra_espera_sombra",
+   "en": [
+    4222,
+    1006
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Tarra (papel)",
+   "nombre": "tarra_espera",
+   "en": [
+    4210,
+    1000
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "nombre": "cielo_gris",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#5a6a80",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      7800,
+      0,
+      "suave"
+     ],
+     [
+      8100,
+      0.32
+     ],
+     [
+      10200,
+      0.32,
+      "suave"
+     ],
+     [
+      10500,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Lluvia (papel)",
+   "nombre": "lluvia",
+   "en": [
+    4400,
+    1000
+   ],
+   "plano": 11,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      7800,
+      0,
+      "suave"
+     ],
+     [
+      8100,
+      1
+     ],
+     [
+      10200,
+      1,
+      "suave"
+     ],
+     [
+      10500,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "noche",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#1a2440",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      10200,
+      0,
+      "suave"
+     ],
+     [
+      10500,
+      0.55
+     ],
+     [
+      12600,
+      0.55,
+      "suave"
+     ],
+     [
+      12900,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "luna",
+   "en": [
+    4180,
+    330
+   ],
+   "plano": 10,
+   "circulo": {
+    "r": 34,
+    "lados": 24
+   },
+   "color": "#f6f0d0",
+   "borde": "rgba(0,0,0,0)",
+   "partes": [
+    {
+     "nombre": "luna_sombra",
+     "en": [
+      14,
+      -8
+     ],
+     "circulo": {
+      "r": 30,
+      "lados": 24
+     },
+     "color": "#3a4666",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      10300,
+      0,
+      "suave"
+     ],
+     [
+      10700,
+      1
+     ],
+     [
+      12600,
+      1,
+      "suave"
+     ],
+     [
+      12900,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "ventana_luz",
+   "en": [
+    4585,
+    540
+   ],
+   "plano": 10,
+   "rect": [
+    -93,
+    -68,
+    93,
+    68
+   ],
+   "color": "#ffe9a8",
+   "borde": "rgba(0,0,0,0)",
+   "partes": [
+    {
+     "nombre": "ventana_halo",
+     "en": [
+      0,
+      0
+     ],
+     "elipse": [
+      170,
+      130
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 170,
+      "colores": [
+       [
+        0,
+        "rgba(255,220,140,0.45)"
+       ],
+       [
+        1,
+        "rgba(255,220,140,0)"
+       ]
+      ]
+     }
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      10500,
+      0,
+      "suave"
+     ],
+     [
+      10900,
+      1
+     ],
+     [
+      12600,
+      1,
+      "suave"
+     ],
+     [
+      12900,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Un día, Bella se lastimó la columna y no podía moverse.",
+   "desde": 300,
+   "hasta": 5300,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "La cuidaron semanas en una oficina…",
+   "desde": 5700,
+   "hasta": 10300,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "y Tarra esperó junto a la reja. Todos los días.",
+   "desde": 10500,
+   "hasta": 15100,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador c30608c0",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador fc77e651",
+   "t": 5700,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 7437170a",
+   "t": 10500,
+   "volumen": 1
+  },
+  {
+   "sonido": "Pájaros del prado",
+   "t": 5500,
+   "volumen": 0.22,
+   "recorte": [
+    0,
+    2600
+   ],
+   "fundido": {
+    "entrada": 300,
+    "salida": 400
+   }
+  },
+  {
+   "sonido": "Lluvia suave",
+   "t": 7800,
+   "volumen": 0.4,
+   "recorte": [
+    0,
+    2700
+   ],
+   "fundido": {
+    "entrada": 400,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Pájaros del prado",
+   "t": 12600,
+   "volumen": 0.22,
+   "recorte": [
+    0,
+    2700
+   ],
+   "fundido": {
+    "entrada": 600,
+    "salida": 300
+   }
+  },
+  {
+   "sonido": "Música: Heartwarming",
+   "t": 0,
+   "volumen": 0.35,
+   "recorte": [
+    28589,
+    43889
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

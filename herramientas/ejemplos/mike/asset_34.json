@@ -1,0 +1,122 @@
+{
+ "tipo": "asset",
+ "nombre": "Jeringa (papel)",
+ "partes": [
+  {
+   "nombre": "jeringa",
+   "partes": [
+    {
+     "nombre": "jeringa_cilindro",
+     "color": "#dbebee",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -22,
+       -10
+      ],
+      [
+       14,
+       -10
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       -22,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "jeringa_liquido",
+     "color": "#fbf6e9",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -10,
+       -8
+      ],
+      [
+       12,
+       -8
+      ],
+      [
+       12,
+       -2
+      ],
+      [
+       -10,
+       -2
+      ]
+     ]
+    },
+    {
+     "nombre": "jeringa_embolo",
+     "color": "#a6aeb2",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -34,
+       -7
+      ],
+      [
+       -22,
+       -7
+      ],
+      [
+       -22,
+       -3
+      ],
+      [
+       -34,
+       -3
+      ]
+     ]
+    },
+    {
+     "nombre": "jeringa_tope",
+     "color": "#a6aeb2",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -37,
+       -11
+      ],
+      [
+       -33,
+       -11
+      ],
+      [
+       -33,
+       1
+      ],
+      [
+       -37,
+       1
+      ]
+     ]
+    },
+    {
+     "nombre": "jeringa_punta",
+     "color": "#a6aeb2",
+     "poligono": [
+      [
+       14,
+       -7
+      ],
+      [
+       26,
+       -5
+      ],
+      [
+       14,
+       -3
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

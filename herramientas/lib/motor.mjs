@@ -27,6 +27,9 @@ export * as Generadores from "./src/Clases/Autoria/Generadores.js";
 export * as Descompilador from "./src/Clases/Autoria/Descompilador.js";
 export * as Pista from "./src/Clases/Sonido/Pista.js";
 export * as Seguimiento from "./src/Clases/Sonido/Seguimiento.js";
+export * as Tres from "./src/Clases/Tres/Proyeccion.js";
+export * as Solidos from "./src/Clases/Tres/Solidos.js";
+export {default as ControlObjetosLienzo} from "./src/Clases/EditorEvento/ControlObjetosLienzo.js";
 `;
 
 function ultimaModificacion(dir) {

@@ -1,0 +1,340 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo taller de Lidia (plano)",
+ "partes": [
+  {
+   "nombre": "fondo_taller_de_lidia_todo",
+   "partes": [
+    {
+     "nombre": "tl_pared",
+     "rect": [
+      -1100,
+      -1500,
+      1100,
+      0
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#c8a880"
+       ],
+       [
+        1,
+        "#b08a60"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "tl_fragua",
+     "partes": [
+      {
+       "nombre": "tl_fragua_base",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         200,
+         -260
+        ],
+        [
+         420,
+         -260
+        ],
+        [
+         420,
+         0
+        ],
+        [
+         200,
+         0
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -260
+        ],
+        "a": [
+         0,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#9c795d"
+         ],
+         [
+          1,
+          "#7e593c"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "tl_brasas",
+       "en": [
+        310,
+        -270
+       ],
+       "elipse": [
+        90,
+        20
+       ],
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -20
+        ],
+        "a": [
+         0,
+         20
+        ],
+        "colores": [
+         [
+          0,
+          "#ff903d"
+         ],
+         [
+          1,
+          "#f8711a"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "tl_campana",
+       "poligono": [
+        [
+         180,
+         -560
+        ],
+        [
+         440,
+         -560
+        ],
+        [
+         400,
+         -330
+        ],
+        [
+         220,
+         -330
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -560
+        ],
+        "a": [
+         0,
+         -330
+        ],
+        "colores": [
+         [
+          0,
+          "#7e6d5b"
+         ],
+         [
+          1,
+          "#5f4c3a"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "tl_estante",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -420,
+       -520
+      ],
+      [
+       -160,
+       -520
+      ],
+      [
+       -160,
+       -504
+      ],
+      [
+       -420,
+       -504
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -520
+      ],
+      "a": [
+       0,
+       -504
+      ],
+      "colores": [
+       [
+        0,
+        "#9d7a57"
+       ],
+       [
+        1,
+        "#7e5a35"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "tl_vasija0",
+     "en": [
+      -380,
+      -540
+     ],
+     "elipse": [
+      20,
+      30
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -30
+      ],
+      "a": [
+       0,
+       30
+      ],
+      "colores": [
+       [
+        0,
+        "#d6905e"
+       ],
+       [
+        1,
+        "#bb723d"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "tl_vasija1",
+     "en": [
+      -300,
+      -540
+     ],
+     "elipse": [
+      20,
+      30
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -30
+      ],
+      "a": [
+       0,
+       30
+      ],
+      "colores": [
+       [
+        0,
+        "#e39d6b"
+       ],
+       [
+        1,
+        "#c87f4b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "tl_vasija2",
+     "en": [
+      -220,
+      -540
+     ],
+     "elipse": [
+      20,
+      30
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -30
+      ],
+      "a": [
+       0,
+       30
+      ],
+      "colores": [
+       [
+        0,
+        "#c98351"
+       ],
+       [
+        1,
+        "#ad642f"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "tl_piso",
+     "rect": [
+      -1100,
+      0,
+      1100,
+      1100
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       0
+      ],
+      "a": [
+       0,
+       600
+      ],
+      "colores": [
+       [
+        0,
+        "#8a6a4a"
+       ],
+       [
+        1,
+        "#6a4e34"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

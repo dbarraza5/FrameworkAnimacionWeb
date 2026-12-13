@@ -1,0 +1,902 @@
+{
+ "tipo": "escena",
+ "nombre": "7. 1971 (horizontal)",
+ "duracion": 33648,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   1280,
+   720
+  ],
+  "centro": [
+   640,
+   360
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     11516,
+     360,
+     "mantener"
+    ],
+    [
+     11517,
+     4360,
+     "suave"
+    ],
+    [
+     16864,
+     4360,
+     "mantener"
+    ],
+    [
+     16865,
+     480,
+     "suave"
+    ],
+    [
+     22661,
+     500,
+     "mantener"
+    ],
+    [
+     22662,
+     8360,
+     "suave"
+    ],
+    [
+     33648,
+     8360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     763,
+     "suave"
+    ],
+    [
+     11516,
+     763,
+     "mantener"
+    ],
+    [
+     11517,
+     860,
+     "suave"
+    ],
+    [
+     16864,
+     860,
+     "mantener"
+    ],
+    [
+     16865,
+     772,
+     "suave"
+    ],
+    [
+     22661,
+     782,
+     "mantener"
+    ],
+    [
+     22662,
+     700,
+     "suave"
+    ],
+    [
+     33648,
+     763,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.8,
+     "suave"
+    ],
+    [
+     11516,
+     0.8,
+     "mantener"
+    ],
+    [
+     11517,
+     1.152,
+     "suave"
+    ],
+    [
+     16864,
+     1.26,
+     "mantener"
+    ],
+    [
+     16865,
+     0.828,
+     "suave"
+    ],
+    [
+     22661,
+     0.864,
+     "mantener"
+    ],
+    [
+     22662,
+     0.936,
+     "suave"
+    ],
+    [
+     33648,
+     0.8,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo bóveda detallada (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "nombre": "velo7",
+   "en": [
+    360,
+    760
+   ],
+   "plano": -9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#14161e",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.55
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Billete detallado país A (plano)",
+   "nombre": "pais0",
+   "en": [
+    115,
+    740
+   ],
+   "escala": 0.38,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      300,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Billete detallado país B (plano)",
+   "nombre": "pais1",
+   "en": [
+    115,
+    810
+   ],
+   "escala": 0.38,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      700,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Billete detallado país C (plano)",
+   "nombre": "pais2",
+   "en": [
+    115,
+    880
+   ],
+   "escala": 0.38,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      1100,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Billete detallado (plano)",
+   "nombre": "dolar",
+   "en": [
+    370,
+    820
+   ],
+   "escala": 0.62,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2600,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pila de lingotes (plano)",
+   "nombre": "oro",
+   "en": [
+    630,
+    840
+   ],
+   "escala": 1.1,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5091,
+      1,
+      "mantener"
+     ],
+     [
+      18265,
+      1,
+      "suave"
+     ],
+     [
+      20065,
+      0.15
+     ]
+    ],
+    "y": [
+     [
+      0,
+      840,
+      "mantener"
+     ],
+     [
+      18265,
+      840,
+      "suave"
+     ],
+     [
+      20065,
+      1000
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo pizzería (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "nombre": "velo_tv",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": -9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#2a1e16",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.6
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Televisor antiguo (plano)",
+   "nombre": "tv",
+   "en": [
+    4360,
+    850
+   ],
+   "escala": 2.2,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Banco central (plano)",
+   "nombre": "banco7",
+   "en": [
+    8360,
+    720
+   ],
+   "escala": 1.8,
+   "plano": 0,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      25862,
+      0,
+      "suave"
+     ],
+     [
+      26862,
+      0.55
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Billete detallado (plano)",
+   "nombre": "billete_alto",
+   "en": [
+    8360,
+    520
+   ],
+   "escala": 0.75,
+   "plano": 3,
+   "claves": {
+    "y": [
+     [
+      0,
+      560,
+      "suave"
+     ],
+     [
+      22662,
+      560,
+      "suave"
+     ],
+     [
+      24062,
+      500,
+      "suave"
+     ],
+     [
+      33648,
+      495
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano alzada 1 (plano)",
+   "nombre": "mano_alzada0",
+   "en": [
+    8120,
+    1200
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      1200,
+      "mantener"
+     ],
+     [
+      22962,
+      1200,
+      "suave"
+     ],
+     [
+      23862,
+      824
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano alzada 2 (plano)",
+   "nombre": "mano_alzada1",
+   "en": [
+    8180,
+    1200
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "espejo": true,
+   "claves": {
+    "y": [
+     [
+      0,
+      1200,
+      "mantener"
+     ],
+     [
+      23212,
+      1200,
+      "suave"
+     ],
+     [
+      24112,
+      798
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano alzada 3 (plano)",
+   "nombre": "mano_alzada2",
+   "en": [
+    8240,
+    1200
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      1200,
+      "mantener"
+     ],
+     [
+      23462,
+      1200,
+      "suave"
+     ],
+     [
+      24362,
+      772
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano alzada 4 (plano)",
+   "nombre": "mano_alzada3",
+   "en": [
+    8300,
+    1200
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "espejo": true,
+   "claves": {
+    "y": [
+     [
+      0,
+      1200,
+      "mantener"
+     ],
+     [
+      23082,
+      1200,
+      "suave"
+     ],
+     [
+      23982,
+      746
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano alzada 1 (plano)",
+   "nombre": "mano_alzada4",
+   "en": [
+    8360,
+    1200
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      1200,
+      "mantener"
+     ],
+     [
+      23332,
+      1200,
+      "suave"
+     ],
+     [
+      24232,
+      720
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano alzada 2 (plano)",
+   "nombre": "mano_alzada5",
+   "en": [
+    8420,
+    1200
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "espejo": true,
+   "claves": {
+    "y": [
+     [
+      0,
+      1200,
+      "mantener"
+     ],
+     [
+      23582,
+      1200,
+      "suave"
+     ],
+     [
+      24482,
+      746
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano alzada 3 (plano)",
+   "nombre": "mano_alzada6",
+   "en": [
+    8480,
+    1200
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      1200,
+      "mantener"
+     ],
+     [
+      23202,
+      1200,
+      "suave"
+     ],
+     [
+      24102,
+      772
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano alzada 4 (plano)",
+   "nombre": "mano_alzada7",
+   "en": [
+    8540,
+    1200
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "espejo": true,
+   "claves": {
+    "y": [
+     [
+      0,
+      1200,
+      "mantener"
+     ],
+     [
+      23452,
+      1200,
+      "suave"
+     ],
+     [
+      24352,
+      798
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano alzada 1 (plano)",
+   "nombre": "mano_alzada8",
+   "en": [
+    8600,
+    1200
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      1200,
+      "mantener"
+     ],
+     [
+      23702,
+      1200,
+      "suave"
+     ],
+     [
+      24602,
+      824
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Durante mucho tiempo, los billetes estuvieron atados al oro.",
+   "desde": 300,
+   "hasta": 4891,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "=",
+   "desde": 2800,
+   "hasta": 14400,
+   "estilo": "texto",
+   "en": [
+    214,
+    710
+   ],
+   "tamano": 56,
+   "color": "#f4ead2",
+   "velocidad": 0,
+   "entrada": 250
+  },
+  {
+   "texto": "=",
+   "desde": 5291,
+   "hasta": 14491,
+   "estilo": "texto",
+   "en": [
+    496,
+    730
+   ],
+   "tamano": 56,
+   "color": "#f4ead2",
+   "velocidad": 0,
+   "entrada": 250
+  },
+  {
+   "texto": "$",
+   "desde": 2700,
+   "hasta": 18100,
+   "estilo": "texto",
+   "en": [
+    354,
+    620
+   ],
+   "tamano": 60,
+   "color": "#8ad88a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 250
+  },
+  {
+   "texto": "Al final, el último lazo era el dólar: otros países podían cambiarlo por oro.",
+   "desde": 5091,
+   "hasta": 11317,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "1971: el dólar deja de cambiarse por oro",
+   "desde": 11717,
+   "hasta": 15917,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 28,
+   "color": "#f4ead2",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "En 1971, Estados Unidos cortó ese lazo.",
+   "desde": 11717,
+   "hasta": 16665,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 10
+  },
+  {
+   "texto": "✕",
+   "desde": 17165,
+   "hasta": 17765,
+   "estilo": "texto",
+   "en": [
+    492,
+    718
+   ],
+   "tamano": 70,
+   "color": "#d83a32",
+   "velocidad": 0,
+   "entrada": 0
+  },
+  {
+   "texto": "Desde entonces, detrás del billete no hay oro… solo confianza.",
+   "desde": 17065,
+   "hasta": 22462,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "Antes: confiabas en tu vecino",
+   "desde": 23062,
+   "hasta": 26262,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 28,
+   "color": "#f4ead2",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Hoy: confías en el país y sus instituciones",
+   "desde": 26462,
+   "hasta": 31862,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 26,
+   "color": "#f4ead2",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Pero ya no en tu vecino: en el país que lo emite y en su banco central, que promete no imprimir de más.",
+   "desde": 22862,
+   "hasta": 30150,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "El dinero volvió a ser una promesa.",
+   "desde": 30350,
+   "hasta": 33448,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "nino": {
+   "motor": "elevenlabs",
+   "voz": "AMBVcbDUrtlxvHXHb36e"
+  },
+  "papa": {
+   "motor": "elevenlabs",
+   "voz": "1PMzENuZ9EgltcPvPcD7"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador f5bd8c9f",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 149336e1",
+   "t": 5091,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador b9dbaae9",
+   "t": 11717,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador eb382b72",
+   "t": 17065,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 02e66e10",
+   "t": 22862,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador a21e7b2d",
+   "t": 30350,
+   "volumen": 1
+  },
+  {
+   "sonido": "Zas",
+   "t": 17085,
+   "volumen": 0.35
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.2,
+   "recorte": [
+    155459,
+    189107
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

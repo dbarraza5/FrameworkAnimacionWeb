@@ -1,0 +1,935 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería (plano)",
+ "duracion": 26400,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "mantener"
+    ],
+    [
+     2399,
+     360,
+     "mantener"
+    ],
+    [
+     2400,
+     4360,
+     "mantener"
+    ],
+    [
+     4799,
+     4360,
+     "mantener"
+    ],
+    [
+     4800,
+     8360,
+     "mantener"
+    ],
+    [
+     7199,
+     8360,
+     "mantener"
+    ],
+    [
+     7200,
+     12360,
+     "mantener"
+    ],
+    [
+     9599,
+     12360,
+     "mantener"
+    ],
+    [
+     9600,
+     16360,
+     "mantener"
+    ],
+    [
+     11999,
+     16360,
+     "mantener"
+    ],
+    [
+     12000,
+     20360,
+     "mantener"
+    ],
+    [
+     14399,
+     20360,
+     "mantener"
+    ],
+    [
+     14400,
+     24360,
+     "mantener"
+    ],
+    [
+     16799,
+     24360,
+     "mantener"
+    ],
+    [
+     16800,
+     28360,
+     "mantener"
+    ],
+    [
+     19199,
+     28360,
+     "mantener"
+    ],
+    [
+     19200,
+     32360,
+     "mantener"
+    ],
+    [
+     21599,
+     32360,
+     "mantener"
+    ],
+    [
+     21600,
+     36360,
+     "mantener"
+    ],
+    [
+     23999,
+     36360,
+     "mantener"
+    ],
+    [
+     24000,
+     40360,
+     "mantener"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     800
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.1
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo pizzería (plano)",
+   "nombre": "fondo_0",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Pizzero (plano)",
+   "nombre": "p0_0",
+   "en": [
+    210,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Quieto",
+   "espejo": true
+  },
+  {
+   "instancia": "Cliente pizzería (plano)",
+   "nombre": "p0_1",
+   "en": [
+    100,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Pagar"
+  },
+  {
+   "instancia": "Pizza (plano)",
+   "nombre": "o0_0",
+   "en": [
+    420,
+    840
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Mano con billete (plano)",
+   "nombre": "o0_1",
+   "en": [
+    510,
+    500
+   ],
+   "escala": 1.4,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo feria antigua (plano)",
+   "nombre": "fondo_1",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Feriante 1 (plano)",
+   "nombre": "p1_0",
+   "en": [
+    4140,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Dar"
+  },
+  {
+   "instancia": "Feriante 2 (plano)",
+   "nombre": "p1_1",
+   "en": [
+    4520,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Dar",
+   "espejo": true
+  },
+  {
+   "instancia": "Papas (plano)",
+   "nombre": "o1_0",
+   "en": [
+    4080,
+    1040
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Ovillo (plano)",
+   "nombre": "o1_1",
+   "en": [
+    4180,
+    1040
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Gallina (plano)",
+   "nombre": "o1_2",
+   "en": [
+    4560,
+    1040
+   ],
+   "escala": 1.8,
+   "plano": 2
+  },
+  {
+   "instancia": "Vasija (plano)",
+   "nombre": "o1_3",
+   "en": [
+    4660,
+    1040
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo aldea (plano)",
+   "nombre": "fondo_2",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Vecino 1 (plano)",
+   "nombre": "p2_0",
+   "en": [
+    8130,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Cargar"
+  },
+  {
+   "instancia": "Vecino 2 (plano)",
+   "nombre": "p2_1",
+   "en": [
+    8460,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Dar",
+   "espejo": true
+  },
+  {
+   "instancia": "Vecina 1 (plano)",
+   "nombre": "p2_2",
+   "en": [
+    8610,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Quieto"
+  },
+  {
+   "instancia": "Viga (plano)",
+   "nombre": "o2_0",
+   "en": [
+    8210,
+    740
+   ],
+   "escala": 1.2,
+   "plano": 2
+  },
+  {
+   "instancia": "Canasta (plano)",
+   "nombre": "o2_1",
+   "en": [
+    8360,
+    1000
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo templo (plano)",
+   "nombre": "fondo_3",
+   "en": [
+    12360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Escriba (plano)",
+   "nombre": "p3_0",
+   "en": [
+    12130,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Explicar"
+  },
+  {
+   "instancia": "Sacerdote (plano)",
+   "nombre": "p3_1",
+   "en": [
+    12580,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Dar",
+   "espejo": true
+  },
+  {
+   "instancia": "Tablilla (plano)",
+   "nombre": "o3_0",
+   "en": [
+    12300,
+    890
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "evento": "Marcar"
+  },
+  {
+   "instancia": "Piedras con plata (plano)",
+   "nombre": "o3_1",
+   "en": [
+    12450,
+    890
+   ],
+   "escala": 1.4,
+   "plano": 2
+  },
+  {
+   "instancia": "Manzana y plata (plano)",
+   "nombre": "o3_2",
+   "en": [
+    12530,
+    890
+   ],
+   "escala": 1.5,
+   "plano": 2,
+   "evento": "Pudrirse"
+  },
+  {
+   "instancia": "Plata partida (plano)",
+   "nombre": "o3_3",
+   "en": [
+    12400,
+    890
+   ],
+   "escala": 2,
+   "plano": 2,
+   "evento": "Partir"
+  },
+  {
+   "instancia": "Cebada (plano)",
+   "nombre": "o3_4",
+   "en": [
+    12210,
+    890
+   ],
+   "escala": 1.4,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo zigurat (plano)",
+   "nombre": "fondo_4",
+   "en": [
+    16360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Comerciante (plano)",
+   "nombre": "p4_0",
+   "en": [
+    16160,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Explicar"
+  },
+  {
+   "instancia": "Cliente 1 (plano)",
+   "nombre": "p4_1",
+   "en": [
+    16400,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Impaciente"
+  },
+  {
+   "instancia": "Cliente 2 (plano)",
+   "nombre": "p4_2",
+   "en": [
+    16500,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Impaciente"
+  },
+  {
+   "instancia": "Fondo taller de Lidia (plano)",
+   "nombre": "fondo_5",
+   "en": [
+    20360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Herrero (plano)",
+   "nombre": "p5_0",
+   "en": [
+    20220,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Golpear"
+  },
+  {
+   "instancia": "Yunque (plano)",
+   "nombre": "o5_0",
+   "en": [
+    20340,
+    1000
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "o5_1",
+   "en": [
+    20480,
+    840
+   ],
+   "escala": 2.4,
+   "plano": 2,
+   "evento": "Girar"
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "o5_2",
+   "en": [
+    20590,
+    840
+   ],
+   "escala": 2.4,
+   "plano": 2,
+   "evento": "Fundirse"
+  },
+  {
+   "instancia": "Fondo casa de depósito china (plano)",
+   "nombre": "fondo_6",
+   "en": [
+    24360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Comerciante chino (plano)",
+   "nombre": "p6_0",
+   "en": [
+    24160,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Cargar"
+  },
+  {
+   "instancia": "Saco de monedas (plano)",
+   "nombre": "o6_0",
+   "en": [
+    24260,
+    1000
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Recibo con sellos (plano)",
+   "nombre": "o6_1",
+   "en": [
+    24460,
+    850
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo bóveda (plano)",
+   "nombre": "fondo_7",
+   "en": [
+    28360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Banquero (plano)",
+   "nombre": "p7_0",
+   "en": [
+    28160,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Dar"
+  },
+  {
+   "instancia": "Lingote (plano)",
+   "nombre": "o7_0",
+   "en": [
+    28460,
+    640
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Lingote (plano)",
+   "nombre": "o7_1",
+   "en": [
+    28520,
+    640
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Billete país A (plano)",
+   "nombre": "o7_2",
+   "en": [
+    28360,
+    960
+   ],
+   "escala": 1,
+   "plano": 2
+  },
+  {
+   "instancia": "Billete país B (plano)",
+   "nombre": "o7_3",
+   "en": [
+    28560,
+    960
+   ],
+   "escala": 1,
+   "plano": 2
+  },
+  {
+   "instancia": "Gran dólar (plano)",
+   "nombre": "o7_4",
+   "en": [
+    28460,
+    800
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo panadería (plano)",
+   "nombre": "fondo_8",
+   "en": [
+    32360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Panadera (plano)",
+   "nombre": "p8_0",
+   "en": [
+    32210,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Dar"
+  },
+  {
+   "instancia": "Niño (plano)",
+   "nombre": "p8_1",
+   "en": [
+    32400,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Quieto",
+   "espejo": true
+  },
+  {
+   "instancia": "Taxista (plano)",
+   "nombre": "p8_2",
+   "en": [
+    32510,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Quieto",
+   "espejo": true
+  },
+  {
+   "instancia": "Enfermera (plano)",
+   "nombre": "p8_3",
+   "en": [
+    32620,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Quieto",
+   "espejo": true
+  },
+  {
+   "instancia": "Pan (plano)",
+   "nombre": "o8_0",
+   "en": [
+    32300,
+    740
+   ],
+   "escala": 1.4,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo ciudad (plano)",
+   "nombre": "fondo_9",
+   "en": [
+    36360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Tarjeta (plano)",
+   "nombre": "o9_0",
+   "en": [
+    36160,
+    700
+   ],
+   "escala": 2,
+   "plano": 2
+  },
+  {
+   "instancia": "Lector de tarjetas (plano)",
+   "nombre": "o9_1",
+   "en": [
+    36300,
+    900
+   ],
+   "escala": 2,
+   "plano": 2
+  },
+  {
+   "instancia": "Moneda de bloques (plano)",
+   "nombre": "o9_2",
+   "en": [
+    36510,
+    700
+   ],
+   "escala": 2,
+   "plano": 2
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "o9_3",
+   "en": [
+    36620,
+    940
+   ],
+   "escala": 2,
+   "plano": 2
+  },
+  {
+   "instancia": "Televisor antiguo (plano)",
+   "nombre": "o9_4",
+   "en": [
+    36210,
+    1100
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_10",
+   "en": [
+    40360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Imprenta (plano)",
+   "nombre": "o10_0",
+   "en": [
+    40260,
+    1000
+   ],
+   "escala": 1.2,
+   "plano": 2
+  },
+  {
+   "instancia": "Mano que apunta (plano)",
+   "nombre": "o10_1",
+   "en": [
+    40260,
+    800
+   ],
+   "escala": 1.4,
+   "plano": 2
+  },
+  {
+   "instancia": "Etiqueta de precio (plano)",
+   "nombre": "o10_2",
+   "en": [
+    40560,
+    700
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Calendario (plano)",
+   "nombre": "o10_3",
+   "en": [
+    40560,
+    920
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Botón suscribirse (plano)",
+   "nombre": "o10_4",
+   "en": [
+    40420,
+    1260
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Banco central (plano)",
+   "nombre": "o10_5",
+   "en": [
+    40510,
+    1420
+   ],
+   "escala": 1,
+   "plano": 2
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Fondo pizzería (plano)",
+   "desde": 100,
+   "hasta": 2300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo feria antigua (plano)",
+   "desde": 2500,
+   "hasta": 4700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo aldea (plano)",
+   "desde": 4900,
+   "hasta": 7100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo templo (plano)",
+   "desde": 7300,
+   "hasta": 9500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo zigurat (plano)",
+   "desde": 9700,
+   "hasta": 11900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo taller de Lidia (plano)",
+   "desde": 12100,
+   "hasta": 14300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo casa de depósito china (plano)",
+   "desde": 14500,
+   "hasta": 16700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo bóveda (plano)",
+   "desde": 16900,
+   "hasta": 19100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo panadería (plano)",
+   "desde": 19300,
+   "hasta": 21500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo ciudad (plano)",
+   "desde": 21700,
+   "hasta": 23900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo oscuro (plano)",
+   "desde": 24100,
+   "hasta": 26300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  }
+ ]
+}

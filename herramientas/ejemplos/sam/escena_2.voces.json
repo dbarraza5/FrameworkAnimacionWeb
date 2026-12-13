@@ -1,0 +1,1219 @@
+{
+ "tipo": "escena",
+ "nombre": "2. El Bismarck",
+ "duracion": 17515,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "temblor": [
+   {
+    "desde": 11400,
+    "hasta": 12000,
+    "amplitud": 7
+   },
+   {
+    "desde": 12500,
+    "hasta": 13100,
+    "amplitud": 9
+   }
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     7400,
+     370,
+     "suave"
+    ],
+    [
+     9000,
+     680,
+     "mantener"
+    ],
+    [
+     10560,
+     680,
+     "mantener"
+    ],
+    [
+     10561,
+     4420,
+     "mantener"
+    ],
+    [
+     15261,
+     4420,
+     "suave"
+    ],
+    [
+     16261,
+     3910
+    ]
+   ],
+   "y": [
+    [
+     0,
+     800,
+     "suave"
+    ],
+    [
+     7400,
+     810,
+     "suave"
+    ],
+    [
+     9000,
+     821.2,
+     "mantener"
+    ],
+    [
+     10560,
+     821.2,
+     "mantener"
+    ],
+    [
+     10561,
+     760,
+     "mantener"
+    ],
+    [
+     15261,
+     760,
+     "suave"
+    ],
+    [
+     16261,
+     930
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.82,
+     "suave"
+    ],
+    [
+     7400,
+     0.9,
+     "suave"
+    ],
+    [
+     9000,
+     9,
+     "mantener"
+    ],
+    [
+     10560,
+     9,
+     "mantener"
+    ],
+    [
+     10561,
+     1,
+     "mantener"
+    ],
+    [
+     15261,
+     1,
+     "suave"
+    ],
+    [
+     16261,
+     2.3
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo mar gris",
+   "nombre": "fondo_mar_gris_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Bismarck",
+   "nombre": "bismarck",
+   "en": [
+    400,
+    900
+   ],
+   "escala": 0.7,
+   "plano": -3,
+   "evento": "Quieto"
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam_canon",
+   "padre": "bismarck",
+   "enganche": "canon",
+   "escala": 0.3,
+   "evento": "Dormir",
+   "en": [
+    0,
+    1
+   ]
+  },
+  {
+   "instancia": "Olas gris",
+   "nombre": "olas_a",
+   "en": [
+    360,
+    906
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Fondo mar gris",
+   "nombre": "fondo_mar_gris_4360",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo mar gris",
+   "nombre": "fondo_mar_gris_3440",
+   "en": [
+    3440,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Bismarck",
+   "nombre": "bismarck_b",
+   "en": [
+    4430,
+    820
+   ],
+   "escala": 0.45,
+   "plano": -3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     10861,
+     "Disparar",
+     false
+    ],
+    [
+     12061,
+     "Arder"
+    ]
+   ],
+   "claves": {
+    "rotacion": [
+     [
+      0,
+      0
+     ],
+     [
+      13161,
+      0,
+      "suave"
+     ],
+     [
+      15961,
+      17
+     ]
+    ],
+    "y": [
+     [
+      0,
+      820
+     ],
+     [
+      13161,
+      820,
+      "entrar"
+     ],
+     [
+      15961,
+      970
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "mar_b",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -2,
+   "rect": [
+    3660,
+    822,
+    5060,
+    1722
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     822
+    ],
+    "a": [
+     0,
+     1522
+    ],
+    "colores": [
+     [
+      0,
+      "#5b6a76"
+     ],
+     [
+      0.3,
+      "#46555f"
+     ],
+     [
+      1,
+      "#24303a"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "columna_1",
+   "en": [
+    4190,
+    824
+   ],
+   "plano": -1,
+   "pivote": [
+    0,
+    0
+   ],
+   "partes": [
+    {
+     "nombre": "columna_1_agua",
+     "color": "rgba(235,242,248,0.9)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -16,
+       0
+      ],
+      [
+       -12,
+       -90
+      ],
+      [
+       -6,
+       -135
+      ],
+      [
+       0,
+       -150
+      ],
+      [
+       7,
+       -127.5
+      ],
+      [
+       12,
+       -75
+      ],
+      [
+       17,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "columna_1_base",
+     "en": [
+      0,
+      0
+     ],
+     "elipse": [
+      34,
+      7
+     ],
+     "color": "rgba(255,255,255,0.8)",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "escala_y": [
+     [
+      0,
+      0.01
+     ],
+     [
+      11460,
+      0.01,
+      "mantener"
+     ],
+     [
+      11461,
+      0.2
+     ],
+     [
+      11741,
+      1,
+      "suave"
+     ],
+     [
+      12561,
+      1.15
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11460,
+      0,
+      "mantener"
+     ],
+     [
+      11461,
+      1
+     ],
+     [
+      12161,
+      0.9,
+      "suave"
+     ],
+     [
+      12761,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "columna_2",
+   "en": [
+    4650,
+    824
+   ],
+   "plano": -1,
+   "pivote": [
+    0,
+    0
+   ],
+   "partes": [
+    {
+     "nombre": "columna_2_agua",
+     "color": "rgba(235,242,248,0.9)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -16,
+       0
+      ],
+      [
+       -12,
+       -72
+      ],
+      [
+       -6,
+       -108
+      ],
+      [
+       0,
+       -120
+      ],
+      [
+       7,
+       -102
+      ],
+      [
+       12,
+       -60
+      ],
+      [
+       17,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "columna_2_base",
+     "en": [
+      0,
+      0
+     ],
+     "elipse": [
+      34,
+      7
+     ],
+     "color": "rgba(255,255,255,0.8)",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "escala_y": [
+     [
+      0,
+      0.01
+     ],
+     [
+      11810,
+      0.01,
+      "mantener"
+     ],
+     [
+      11811,
+      0.2
+     ],
+     [
+      12091,
+      1,
+      "suave"
+     ],
+     [
+      12911,
+      1.15
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11810,
+      0,
+      "mantener"
+     ],
+     [
+      11811,
+      1
+     ],
+     [
+      12511,
+      0.9,
+      "suave"
+     ],
+     [
+      13111,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "columna_3",
+   "en": [
+    4320,
+    824
+   ],
+   "plano": -1,
+   "pivote": [
+    0,
+    0
+   ],
+   "partes": [
+    {
+     "nombre": "columna_3_agua",
+     "color": "rgba(235,242,248,0.9)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -16,
+       0
+      ],
+      [
+       -12,
+       -102
+      ],
+      [
+       -6,
+       -153
+      ],
+      [
+       0,
+       -170
+      ],
+      [
+       7,
+       -144.5
+      ],
+      [
+       12,
+       -85
+      ],
+      [
+       17,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "columna_3_base",
+     "en": [
+      0,
+      0
+     ],
+     "elipse": [
+      34,
+      7
+     ],
+     "color": "rgba(255,255,255,0.8)",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "escala_y": [
+     [
+      0,
+      0.01
+     ],
+     [
+      12860,
+      0.01,
+      "mantener"
+     ],
+     [
+      12861,
+      0.2
+     ],
+     [
+      13141,
+      1,
+      "suave"
+     ],
+     [
+      13961,
+      1.15
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      12860,
+      0,
+      "mantener"
+     ],
+     [
+      12861,
+      1
+     ],
+     [
+      13561,
+      0.9,
+      "suave"
+     ],
+     [
+      14161,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "impacto_1",
+   "en": [
+    4390,
+    750
+   ],
+   "plano": 0,
+   "mezcla": "suma",
+   "circulo": {
+    "r": 70,
+    "lados": 24
+   },
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 70,
+    "colores": [
+     [
+      0,
+      "rgba(255,240,180,1)"
+     ],
+     [
+      0.4,
+      "rgba(255,170,60,0.85)"
+     ],
+     [
+      1,
+      "rgba(255,90,20,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      12060,
+      0,
+      "mantener"
+     ],
+     [
+      12061,
+      1
+     ],
+     [
+      12221,
+      0.9
+     ],
+     [
+      12761,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      12061,
+      0.5
+     ],
+     [
+      12361,
+      1.3
+     ]
+    ],
+    "escala_y": [
+     [
+      12061,
+      0.5
+     ],
+     [
+      12361,
+      1.3
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "impacto_2",
+   "en": [
+    4550,
+    770
+   ],
+   "plano": 0,
+   "mezcla": "suma",
+   "circulo": {
+    "r": 80,
+    "lados": 24
+   },
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 80,
+    "colores": [
+     [
+      0,
+      "rgba(255,240,180,1)"
+     ],
+     [
+      0.4,
+      "rgba(255,170,60,0.85)"
+     ],
+     [
+      1,
+      "rgba(255,90,20,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      13160,
+      0,
+      "mantener"
+     ],
+     [
+      13161,
+      1
+     ],
+     [
+      13321,
+      0.9
+     ],
+     [
+      13861,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      13161,
+      0.5
+     ],
+     [
+      13461,
+      1.3
+     ]
+    ],
+    "escala_y": [
+     [
+      13161,
+      0.5
+     ],
+     [
+      13461,
+      1.3
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "impacto_3",
+   "en": [
+    4290,
+    780
+   ],
+   "plano": 0,
+   "mezcla": "suma",
+   "circulo": {
+    "r": 60,
+    "lados": 24
+   },
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 60,
+    "colores": [
+     [
+      0,
+      "rgba(255,240,180,1)"
+     ],
+     [
+      0.4,
+      "rgba(255,170,60,0.85)"
+     ],
+     [
+      1,
+      "rgba(255,90,20,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      13860,
+      0,
+      "mantener"
+     ],
+     [
+      13861,
+      1
+     ],
+     [
+      14021,
+      0.9
+     ],
+     [
+      14561,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      13861,
+      0.5
+     ],
+     [
+      14161,
+      1.3
+     ]
+    ],
+    "escala_y": [
+     [
+      13861,
+      0.5
+     ],
+     [
+      14161,
+      1.3
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "restos_b",
+   "en": [
+    3680,
+    1004
+   ],
+   "plano": 3,
+   "partes": [
+    {
+     "nombre": "restos_b_0",
+     "color": "#8a5a32",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       0,
+       -3
+      ],
+      [
+       22,
+       -5
+      ],
+      [
+       24,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "nombre": "restos_b_1",
+     "color": "#6e4a2a",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       52,
+       1
+      ],
+      [
+       74,
+       -1
+      ],
+      [
+       76,
+       5
+      ],
+      [
+       54,
+       6
+      ]
+     ]
+    },
+    {
+     "nombre": "restos_b_2",
+     "color": "#8a5a32",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       104,
+       -3
+      ],
+      [
+       126,
+       -5
+      ],
+      [
+       128,
+       1
+      ],
+      [
+       108,
+       2
+      ]
+     ]
+    }
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      1004,
+      "suave"
+     ],
+     [
+      1200,
+      1007,
+      "suave"
+     ],
+     [
+      2400,
+      1004
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "instancia": "Tabla",
+   "nombre": "tabla_b",
+   "en": [
+    3910,
+    1000
+   ],
+   "escala": 1.3,
+   "evento": "Flotar",
+   "plano": 4
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam_b",
+   "padre": "tabla_b",
+   "enganche": "encima",
+   "acciones": [
+    [
+     0,
+     "Mojado"
+    ]
+   ]
+  },
+  {
+   "instancia": "Olas gris",
+   "nombre": "olas_b",
+   "en": [
+    4360,
+    996
+   ],
+   "plano": 5
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "humo_b1",
+   "en": [
+    4400,
+    710
+   ],
+   "inicio": 12161,
+   "fin": 17515,
+   "tasa": 9,
+   "vida": 3600,
+   "velocidad": 38,
+   "angulo": -100,
+   "dispersion": 18,
+   "gravedad": -8,
+   "tam_ini": 10,
+   "tam_fin": 46,
+   "color_ini": "#2e2e34",
+   "color_fin": "#7c8086",
+   "opacidad": 0.55
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "humo_b2",
+   "en": [
+    4530,
+    760
+   ],
+   "inicio": 13261,
+   "fin": 17515,
+   "tasa": 9,
+   "vida": 3600,
+   "velocidad": 30.400000000000002,
+   "angulo": -100,
+   "dispersion": 18,
+   "gravedad": -8,
+   "tam_ini": 8,
+   "tam_fin": 36.800000000000004,
+   "color_ini": "#2e2e34",
+   "color_fin": "#7c8086",
+   "opacidad": 0.55
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Mayo de 1941",
+   "desde": 200,
+   "hasta": 4200,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 22,
+   "resplandor": 7
+  },
+  {
+   "texto": "Atlántico Norte",
+   "desde": 700,
+   "hasta": 4200,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     54
+    ]
+   },
+   "tamano": 28,
+   "color": "#d9e4ee",
+   "fuente": "sans",
+   "velocidad": 22,
+   "resplandor": 7
+  },
+  {
+   "texto": "Mayo de 1941. El Bismarck, el acorazado más temido de Alemania. Dos mil doscientos tripulantes… y un gato.",
+   "desde": 300,
+   "hasta": 10461,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 12
+  },
+  {
+   "texto": "El Bismarck se hundió. Horas después, unos marineros ingleses vieron algo flotando.",
+   "desde": 10861,
+   "hasta": 17315,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "marinero": {
+   "motor": "elevenlabs",
+   "voz": "JIfdwGbJNfJKbPNRYqP2",
+   "boca": {
+    "parte": "boca",
+    "prop": "escala_y",
+    "cerrada": 0.6,
+    "abierta": 2.6
+   }
+  },
+  "viejo": {
+   "motor": "elevenlabs",
+   "voz": "ZqUOogETML4VGeWGLFLf",
+   "boca": {
+    "parte": "boca",
+    "prop": "escala_y",
+    "cerrada": 0.6,
+    "abierta": 2.6
+   }
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador a8c6fcd0",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 23f626f3",
+   "t": 10861,
+   "volumen": 1
+  },
+  {
+   "sonido": "Oleaje",
+   "t": 0,
+   "volumen": 0.3,
+   "bucle": true,
+   "recorte": [
+    0,
+    10561
+   ],
+   "fundido": {
+    "entrada": 300,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Tormenta en el mar",
+   "t": 10561,
+   "volumen": 0.35,
+   "bucle": true,
+   "recorte": [
+    0,
+    6954
+   ],
+   "fundido": {
+    "entrada": 300,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Cañonazo",
+   "t": 11361,
+   "volumen": 0.75
+  },
+  {
+   "sonido": "Chapuzón",
+   "t": 11461,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Chapuzón",
+   "t": 11811,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Chapuzón",
+   "t": 12861,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Cañonazo",
+   "t": 12061,
+   "volumen": 0.8
+  },
+  {
+   "sonido": "Explosión de torpedo",
+   "t": 13161,
+   "volumen": 0.8
+  },
+  {
+   "sonido": "Cañonazo",
+   "t": 13861,
+   "volumen": 0.8
+  },
+  {
+   "sonido": "Música: Sam",
+   "t": 0,
+   "volumen": 0.32,
+   "recorte": [
+    8137,
+    25652
+   ],
+   "fundido": {
+    "entrada": 80,
+    "salida": 80
+   }
+  }
+ ]
+}

@@ -1,0 +1,1161 @@
+{
+ "tipo": "escena",
+ "nombre": "4. La medida",
+ "duracion": 44700,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     220,
+     "suave"
+    ],
+    [
+     5827,
+     220,
+     "mantener"
+    ],
+    [
+     5828,
+     4370,
+     "suave"
+    ],
+    [
+     16904,
+     4370,
+     "mantener"
+    ],
+    [
+     16905,
+     8360,
+     "suave"
+    ],
+    [
+     28104,
+     8360,
+     "mantener"
+    ],
+    [
+     28105,
+     12330,
+     "suave"
+    ],
+    [
+     38899,
+     12330,
+     "mantener"
+    ],
+    [
+     38900,
+     16330,
+     "suave"
+    ],
+    [
+     44700,
+     16330,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     860,
+     "suave"
+    ],
+    [
+     5827,
+     860,
+     "mantener"
+    ],
+    [
+     5828,
+     860,
+     "suave"
+    ],
+    [
+     16904,
+     860,
+     "mantener"
+    ],
+    [
+     16905,
+     860,
+     "suave"
+    ],
+    [
+     28104,
+     860,
+     "mantener"
+    ],
+    [
+     28105,
+     840,
+     "suave"
+    ],
+    [
+     38899,
+     840,
+     "mantener"
+    ],
+    [
+     38900,
+     820,
+     "suave"
+    ],
+    [
+     44700,
+     820,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.5,
+     "suave"
+    ],
+    [
+     5827,
+     1.6,
+     "mantener"
+    ],
+    [
+     5828,
+     1.3,
+     "suave"
+    ],
+    [
+     16904,
+     1.35,
+     "mantener"
+    ],
+    [
+     16905,
+     1.25,
+     "suave"
+    ],
+    [
+     28104,
+     1.3,
+     "mantener"
+    ],
+    [
+     28105,
+     1.25,
+     "suave"
+    ],
+    [
+     38899,
+     1.25,
+     "mantener"
+    ],
+    [
+     38900,
+     1.25,
+     "suave"
+    ],
+    [
+     44700,
+     1.3,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo templo (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Escriba (plano)",
+   "nombre": "escriba",
+   "en": [
+    60,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Explicar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Tablilla (plano)",
+   "nombre": "tablilla",
+   "en": [
+    220,
+    890
+   ],
+   "escala": 1.9,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ],
+    [
+     300,
+     "Marcar",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Fondo templo (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Oveja (plano)",
+   "nombre": "oveja",
+   "en": [
+    4190,
+    890
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "espejo": true
+  },
+  {
+   "instancia": "Jarra (plano)",
+   "nombre": "jarra0",
+   "en": [
+    4430,
+    890
+   ],
+   "escala": 1.3,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7328,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Jarra (plano)",
+   "nombre": "jarra1",
+   "en": [
+    4485,
+    890
+   ],
+   "escala": 1.3,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8028,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Jarra (plano)",
+   "nombre": "jarra2",
+   "en": [
+    4540,
+    890
+   ],
+   "escala": 1.3,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8728,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Jarra (plano)",
+   "nombre": "jarra3",
+   "en": [
+    4595,
+    890
+   ],
+   "escala": 1.3,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9428,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo templo (plano)",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Piedras con plata (plano)",
+   "nombre": "piedras",
+   "en": [
+    8160,
+    890
+   ],
+   "escala": 1.4,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      20627,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Manzana y plata (plano)",
+   "nombre": "manzana",
+   "en": [
+    8300,
+    890
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ],
+    [
+     21827,
+     "Pudrirse",
+     false
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      21627,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Plata partida (plano)",
+   "nombre": "partida",
+   "en": [
+    8430,
+    890
+   ],
+   "escala": 2.2,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Entera"
+    ],
+    [
+     23427,
+     "Partir",
+     false
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      23127,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Sacerdote (plano)",
+   "nombre": "sacerdote",
+   "en": [
+    8610,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     24527,
+     "Dar",
+     false
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      24427,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Plata (plano)",
+   "nombre": "plata_grande",
+   "en": [
+    8360,
+    700
+   ],
+   "escala": 3,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      20427,
+      1,
+      "suave"
+     ],
+     [
+      20727,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo templo (plano)",
+   "nombre": "fondo_12360",
+   "en": [
+    12360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Balanza (plano)",
+   "nombre": "balanza",
+   "en": [
+    12330,
+    890
+   ],
+   "escala": 1.3,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ],
+    [
+     29005,
+     "Pesar",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Plata (plano)",
+   "nombre": "plata_siclo",
+   "en": [
+    12413,
+    790
+   ],
+   "escala": 1.3,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      580,
+      "mantener"
+     ],
+     [
+      28505,
+      580,
+      "suave"
+     ],
+     [
+      29005,
+      789
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      28505,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Oveja (plano)",
+   "nombre": "oveja_precio",
+   "en": [
+    12145,
+    890
+   ],
+   "escala": 1.5,
+   "plano": 2,
+   "espejo": true
+  },
+  {
+   "instancia": "Jarra (plano)",
+   "nombre": "jarra_precio",
+   "en": [
+    12520,
+    890
+   ],
+   "escala": 1.5,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo aldea (plano)",
+   "nombre": "fondo_16360",
+   "en": [
+    16360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Vecino 1 (plano)",
+   "nombre": "deudor",
+   "en": [
+    16160,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     40600,
+     "Dar",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecina 2 (plano)",
+   "nombre": "acreedora",
+   "en": [
+    16500,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Globo de deuda (plano)",
+   "nombre": "deuda_siclos_globo",
+   "en": [
+    16174,
+    662.5
+   ],
+   "escala": 1.25,
+   "plano": 4,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      39400,
+      0,
+      "suave"
+     ],
+     [
+      39700,
+      1
+     ],
+     [
+      42200,
+      1,
+      "suave"
+     ],
+     [
+      42500,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Cebada (plano)",
+   "nombre": "pago0",
+   "en": [
+    16200,
+    1030
+   ],
+   "escala": 1.3,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      40700,
+      1
+     ]
+    ],
+    "x": [
+     [
+      0,
+      16200,
+      "mantener"
+     ],
+     [
+      40900,
+      16200,
+      "suave"
+     ],
+     [
+      41600,
+      16380
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Ovillo (plano)",
+   "nombre": "pago1",
+   "en": [
+    16200,
+    1030
+   ],
+   "escala": 1.2,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      41000,
+      1
+     ]
+    ],
+    "x": [
+     [
+      0,
+      16200,
+      "mantener"
+     ],
+     [
+      41200,
+      16200,
+      "suave"
+     ],
+     [
+      41900,
+      16420
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Jarra (plano)",
+   "nombre": "pago2",
+   "en": [
+    16200,
+    1030
+   ],
+   "escala": 1.1,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      41300,
+      1
+     ]
+    ],
+    "x": [
+     [
+      0,
+      16200,
+      "mantener"
+     ],
+     [
+      41500,
+      16200,
+      "suave"
+     ],
+     [
+      42200,
+      16460
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Mesopotamia · hace ~5.000 años",
+   "desde": 300,
+   "hasta": 4200,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "En Mesopotamia ya anotaban préstamos y deudas en tablillas de arcilla.",
+   "desde": 300,
+   "hasta": 5628,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "1 oveja = ¿? jarras",
+   "desde": 6228,
+   "hasta": 13028,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 36,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Pero si alguien te prestaba una oveja y tú le devolvías aceite… ¿cuántas jarras valía la oveja?",
+   "desde": 6028,
+   "hasta": 13565,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "=",
+   "desde": 6728,
+   "hasta": 13078,
+   "estilo": "texto",
+   "en": [
+    4304,
+    800
+   ],
+   "tamano": 64,
+   "color": "#2a2a3a",
+   "velocidad": 0,
+   "entrada": 250
+  },
+  {
+   "texto": "?",
+   "desde": 10128,
+   "hasta": 13078,
+   "estilo": "texto",
+   "en": [
+    4500,
+    700
+   ],
+   "tamano": 64,
+   "color": "#c83a2a",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "Necesitaban una medida común.",
+   "desde": 13765,
+   "hasta": 16705,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "Plata",
+   "desde": 17105,
+   "hasta": 19105,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Eligieron un metal: la plata.",
+   "desde": 17105,
+   "hasta": 20427,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 12
+  },
+  {
+   "texto": "Era escasa, no se pudría, se podía partir en pedazos… y los templos la aceptaban.",
+   "desde": 20627,
+   "hasta": 27905,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "escasa",
+   "desde": 20627,
+   "hasta": 26927,
+   "estilo": "texto",
+   "en": [
+    8120,
+    750
+   ],
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "no se pudre",
+   "desde": 21627,
+   "hasta": 26927,
+   "estilo": "texto",
+   "en": [
+    8235,
+    690
+   ],
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "se divide",
+   "desde": 23127,
+   "hasta": 26927,
+   "estilo": "texto",
+   "en": [
+    8380,
+    750
+   ],
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "la aceptaban",
+   "desde": 24427,
+   "hasta": 26927,
+   "estilo": "texto",
+   "en": [
+    8460,
+    610
+   ],
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "A una porción fija de plata la llamaron siclo.",
+   "desde": 28305,
+   "hasta": 32178,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "1 siclo = una porción fija de plata (~8 g)",
+   "desde": 29405,
+   "hasta": 34105,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 24,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "1 siclo",
+   "desde": 29405,
+   "hasta": 34105,
+   "estilo": "texto",
+   "en": [
+    12360,
+    670
+   ],
+   "tamano": 30,
+   "color": "#2a1a10",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "2 siclos",
+   "desde": 32478,
+   "hasta": 35578,
+   "estilo": "texto",
+   "en": [
+    12090,
+    780
+   ],
+   "tamano": 30,
+   "color": "#2a1a10",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "½ siclo",
+   "desde": 35294,
+   "hasta": 36994,
+   "estilo": "texto",
+   "en": [
+    12460,
+    780
+   ],
+   "tamano": 30,
+   "color": "#2a1a10",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "*valores de ejemplo",
+   "desde": 32578,
+   "hasta": 35578,
+   "estilo": "texto",
+   "en": [
+    12090,
+    960
+   ],
+   "tamano": 18,
+   "color": "#4a3a2a",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Una oveja, dos siclos.",
+   "desde": 32378,
+   "hasta": 35194,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 12
+  },
+  {
+   "texto": "Una jarra de aceite, medio siclo.",
+   "desde": 35294,
+   "hasta": 38700,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "Me debes tres siclos… y me los pagas como puedas.",
+   "desde": 39000,
+   "hasta": 44500,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "3 siclos",
+   "desde": 39600,
+   "hasta": 42200,
+   "estilo": "texto",
+   "en": [
+    16162,
+    570.5
+   ],
+   "tamano": 22,
+   "color": "#b82a22",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 150
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "nino": {
+   "motor": "elevenlabs",
+   "voz": "AMBVcbDUrtlxvHXHb36e"
+  },
+  "papa": {
+   "motor": "elevenlabs",
+   "voz": "1PMzENuZ9EgltcPvPcD7"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 594f2130",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador bfa42c51",
+   "t": 6028,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 5f29cfe7",
+   "t": 13765,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador b1b14d25",
+   "t": 17105,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador ede638bd",
+   "t": 20627,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador b4317fa6",
+   "t": 28305,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 881dfdb0",
+   "t": 32378,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 665dc505",
+   "t": 35294,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 10548c26",
+   "t": 39000,
+   "volumen": 1
+  },
+  {
+   "sonido": "Monedas",
+   "t": 28955,
+   "volumen": 0.275
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.2,
+   "recorte": [
+    59904,
+    104604
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

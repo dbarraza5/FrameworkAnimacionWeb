@@ -1,0 +1,4847 @@
+{
+ "tipo": "escena",
+ "nombre": "9. Cierre",
+ "duracion": 53588,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     390,
+     "suave"
+    ],
+    [
+     9331,
+     390,
+     "mantener"
+    ],
+    [
+     9332,
+     230,
+     "suave"
+    ],
+    [
+     17662,
+     230,
+     "mantener"
+    ],
+    [
+     17663,
+     4360,
+     "suave"
+    ],
+    [
+     25364,
+     4360,
+     "mantener"
+    ],
+    [
+     25365,
+     8360,
+     "suave"
+    ],
+    [
+     30944,
+     8360,
+     "mantener"
+    ],
+    [
+     30945,
+     12360,
+     "suave"
+    ],
+    [
+     36960,
+     12360,
+     "mantener"
+    ],
+    [
+     36961,
+     16360,
+     "suave"
+    ],
+    [
+     44723,
+     16360,
+     "mantener"
+    ],
+    [
+     44724,
+     20360,
+     "suave"
+    ],
+    [
+     53588,
+     20360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     800,
+     "suave"
+    ],
+    [
+     9331,
+     800,
+     "mantener"
+    ],
+    [
+     9332,
+     760,
+     "suave"
+    ],
+    [
+     17662,
+     760,
+     "mantener"
+    ],
+    [
+     17663,
+     780,
+     "suave"
+    ],
+    [
+     25364,
+     780,
+     "mantener"
+    ],
+    [
+     25365,
+     760,
+     "suave"
+    ],
+    [
+     30944,
+     770,
+     "mantener"
+    ],
+    [
+     30945,
+     760,
+     "suave"
+    ],
+    [
+     36960,
+     760,
+     "mantener"
+    ],
+    [
+     36961,
+     700,
+     "suave"
+    ],
+    [
+     44723,
+     640,
+     "mantener"
+    ],
+    [
+     44724,
+     690,
+     "suave"
+    ],
+    [
+     53588,
+     690,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.45,
+     "suave"
+    ],
+    [
+     9331,
+     1.55,
+     "mantener"
+    ],
+    [
+     9332,
+     1.9,
+     "suave"
+    ],
+    [
+     17662,
+     2.05,
+     "mantener"
+    ],
+    [
+     17663,
+     1.3,
+     "suave"
+    ],
+    [
+     25364,
+     1.35,
+     "mantener"
+    ],
+    [
+     25365,
+     1.3,
+     "suave"
+    ],
+    [
+     30944,
+     1.35,
+     "mantener"
+    ],
+    [
+     30945,
+     1,
+     "suave"
+    ],
+    [
+     36960,
+     1.05,
+     "mantener"
+    ],
+    [
+     36961,
+     0.9,
+     "suave"
+    ],
+    [
+     44723,
+     1.6,
+     "mantener"
+    ],
+    [
+     44724,
+     1.2,
+     "suave"
+    ],
+    [
+     53588,
+     1.25,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo pizzería (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Silla (plano)",
+   "nombre": "silla9",
+   "en": [
+    184,
+    1000
+   ],
+   "escala": 1.35,
+   "plano": 0
+  },
+  {
+   "instancia": "Cliente pizzería (plano)",
+   "nombre": "papa9",
+   "en": [
+    190,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Mirar billete"
+    ],
+    [
+     1600,
+     "Sentado"
+    ],
+    [
+     9732,
+     "Explicar sentado"
+    ],
+    [
+     12471,
+     "Sentado"
+    ]
+   ],
+   "plano": 1
+  },
+  {
+   "instancia": "Mesa de pizzería (plano)",
+   "nombre": "mesa9",
+   "en": [
+    350,
+    1000
+   ],
+   "escala": 1.35,
+   "plano": 2
+  },
+  {
+   "instancia": "Pizza (plano)",
+   "nombre": "pizza9",
+   "en": [
+    350,
+    859.6
+   ],
+   "escala": 1.3,
+   "plano": 3
+  },
+  {
+   "instancia": "Pizzero (plano)",
+   "nombre": "pizzero9",
+   "en": [
+    520,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     1300,
+     "Dar",
+     false
+    ],
+    [
+     3000,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Billete detallado (plano)",
+   "nombre": "billete9",
+   "en": [
+    260,
+    750
+   ],
+   "escala": 0.25,
+   "plano": 6,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      2600,
+      1,
+      "suave"
+     ],
+     [
+      3000,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      260,
+      "mantener"
+     ],
+     [
+      1000,
+      260,
+      "suave"
+     ],
+     [
+      1800,
+      420
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Pizza (plano)",
+   "nombre": "pizza_precio",
+   "en": [
+    4260,
+    880
+   ],
+   "escala": 2.2,
+   "plano": 2
+  },
+  {
+   "instancia": "Etiqueta de precio (plano)",
+   "nombre": "etiqueta",
+   "en": [
+    4510,
+    880
+   ],
+   "escala": 2.4,
+   "plano": 2
+  },
+  {
+   "instancia": "Calendario (plano)",
+   "nombre": "calendario",
+   "en": [
+    4510,
+    700
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Banco central (plano)",
+   "nombre": "banco9",
+   "en": [
+    8580,
+    780
+   ],
+   "escala": 1,
+   "plano": 0
+  },
+  {
+   "instancia": "Imprenta (plano)",
+   "nombre": "imprenta",
+   "en": [
+    8320,
+    1040
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Mano que apunta (plano)",
+   "nombre": "dedo",
+   "en": [
+    8294.4,
+    580
+   ],
+   "escala": 1.6,
+   "plano": 3,
+   "claves": {
+    "y": [
+     [
+      0,
+      540,
+      "mantener"
+     ],
+     [
+      25965,
+      540,
+      "suave"
+     ],
+     [
+      27065,
+      795,
+      "suave"
+     ],
+     [
+      27565,
+      765,
+      "suave"
+     ],
+     [
+      28165,
+      790,
+      "suave"
+     ],
+     [
+      28765,
+      770
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo ciudad (plano)",
+   "nombre": "fondo_12360",
+   "en": [
+    12360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Lector de tarjetas (plano)",
+   "nombre": "lector",
+   "en": [
+    12320,
+    960
+   ],
+   "escala": 2.2,
+   "plano": 2
+  },
+  {
+   "instancia": "Tarjeta (plano)",
+   "nombre": "tarjeta",
+   "en": [
+    12320,
+    740
+   ],
+   "escala": 1.6,
+   "plano": 3,
+   "claves": {
+    "x": [
+     [
+      0,
+      12100,
+      "mantener"
+     ],
+     [
+      31245,
+      12100,
+      "suave"
+     ],
+     [
+      32145,
+      12320
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "punto0",
+   "en": [
+    12320,
+    800
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 7,
+    "lados": 12
+   },
+   "color": "#f8e08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      32245,
+      1,
+      "suave"
+     ],
+     [
+      33545,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      12320,
+      "mantener"
+     ],
+     [
+      32245,
+      12320,
+      "suave"
+     ],
+     [
+      33545,
+      11980
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      32245,
+      800,
+      "suave"
+     ],
+     [
+      33545,
+      500
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "punto1",
+   "en": [
+    12320,
+    800
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 7,
+    "lados": 12
+   },
+   "color": "#f8e08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      32395,
+      1,
+      "suave"
+     ],
+     [
+      33695,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      12320,
+      "mantener"
+     ],
+     [
+      32395,
+      12320,
+      "suave"
+     ],
+     [
+      33695,
+      12060
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      32395,
+      800,
+      "suave"
+     ],
+     [
+      33695,
+      410
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "punto2",
+   "en": [
+    12320,
+    800
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 7,
+    "lados": 12
+   },
+   "color": "#f8e08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      32545,
+      1,
+      "suave"
+     ],
+     [
+      33845,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      12320,
+      "mantener"
+     ],
+     [
+      32545,
+      12320,
+      "suave"
+     ],
+     [
+      33845,
+      12140
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      32545,
+      800,
+      "suave"
+     ],
+     [
+      33845,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "punto3",
+   "en": [
+    12320,
+    800
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 7,
+    "lados": 12
+   },
+   "color": "#f8e08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      32695,
+      1,
+      "suave"
+     ],
+     [
+      33995,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      12320,
+      "mantener"
+     ],
+     [
+      32695,
+      12320,
+      "suave"
+     ],
+     [
+      33995,
+      12220
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      32695,
+      800,
+      "suave"
+     ],
+     [
+      33995,
+      230
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "punto4",
+   "en": [
+    12320,
+    800
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 7,
+    "lados": 12
+   },
+   "color": "#f8e08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      32845,
+      1,
+      "suave"
+     ],
+     [
+      34145,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      12320,
+      "mantener"
+     ],
+     [
+      32845,
+      12320,
+      "suave"
+     ],
+     [
+      34145,
+      12300
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      32845,
+      800,
+      "suave"
+     ],
+     [
+      34145,
+      500
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "punto5",
+   "en": [
+    12320,
+    800
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 7,
+    "lados": 12
+   },
+   "color": "#f8e08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      32995,
+      1,
+      "suave"
+     ],
+     [
+      34295,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      12320,
+      "mantener"
+     ],
+     [
+      32995,
+      12320,
+      "suave"
+     ],
+     [
+      34295,
+      12380
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      32995,
+      800,
+      "suave"
+     ],
+     [
+      34295,
+      410
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "punto6",
+   "en": [
+    12320,
+    800
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 7,
+    "lados": 12
+   },
+   "color": "#f8e08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      33145,
+      1,
+      "suave"
+     ],
+     [
+      34445,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      12320,
+      "mantener"
+     ],
+     [
+      33145,
+      12320,
+      "suave"
+     ],
+     [
+      34445,
+      12460
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      33145,
+      800,
+      "suave"
+     ],
+     [
+      34445,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "punto7",
+   "en": [
+    12320,
+    800
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 7,
+    "lados": 12
+   },
+   "color": "#f8e08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      33295,
+      1,
+      "suave"
+     ],
+     [
+      34595,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      12320,
+      "mantener"
+     ],
+     [
+      33295,
+      12320,
+      "suave"
+     ],
+     [
+      34595,
+      12540
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      33295,
+      800,
+      "suave"
+     ],
+     [
+      34595,
+      230
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "punto8",
+   "en": [
+    12320,
+    800
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 7,
+    "lados": 12
+   },
+   "color": "#f8e08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      33445,
+      1,
+      "suave"
+     ],
+     [
+      34745,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      12320,
+      "mantener"
+     ],
+     [
+      33445,
+      12320,
+      "suave"
+     ],
+     [
+      34745,
+      12620
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      33445,
+      800,
+      "suave"
+     ],
+     [
+      34745,
+      500
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "punto9",
+   "en": [
+    12320,
+    800
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 7,
+    "lados": 12
+   },
+   "color": "#f8e08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      33595,
+      1,
+      "suave"
+     ],
+     [
+      34895,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      12320,
+      "mantener"
+     ],
+     [
+      33595,
+      12320,
+      "suave"
+     ],
+     [
+      34895,
+      12700
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      33595,
+      800,
+      "suave"
+     ],
+     [
+      34895,
+      410
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_16360",
+   "en": [
+    16360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita0",
+   "en": [
+    16660,
+    640
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      37161,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita1",
+   "en": [
+    16619.807621135333,
+    830
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      37261,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita2",
+   "en": [
+    16510,
+    969.0896534380867
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      37361,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita3",
+   "en": [
+    16360,
+    1020
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      37461,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita4",
+   "en": [
+    16210,
+    969.0896534380868
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      37561,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita5",
+   "en": [
+    16100.192378864669,
+    830
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      37661,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita6",
+   "en": [
+    16060,
+    640
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      37761,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita7",
+   "en": [
+    16100.192378864669,
+    450.0000000000001
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      37861,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita8",
+   "en": [
+    16210,
+    310.9103465619134
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      37961,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita9",
+   "en": [
+    16360,
+    260
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      38061,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita10",
+   "en": [
+    16510,
+    310.91034656191334
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      38161,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pantallita (plano)",
+   "nombre": "pantallita11",
+   "en": [
+    16619.807621135333,
+    449.99999999999983
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      38261,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de bloques (plano)",
+   "nombre": "moneda_bloques",
+   "en": [
+    16360,
+    700
+   ],
+   "escala": 2.4,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      39561,
+      1,
+      "suave"
+     ],
+     [
+      40161,
+      0.2
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_20360",
+   "en": [
+    20360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "nombre": "cierre_luz",
+   "en": [
+    20360,
+    570
+   ],
+   "plano": -5,
+   "circulo": {
+    "r": 420,
+    "lados": 40
+   },
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 420,
+    "colores": [
+     [
+      0,
+      "rgba(255,200,110,0.35)"
+     ],
+     [
+      1,
+      "rgba(255,200,110,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      44724,
+      0,
+      "suave"
+     ],
+     [
+      45524,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pizza (plano)",
+   "nombre": "orbita0",
+   "en": [
+    21260,
+    560
+   ],
+   "escala": 1,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      21260,
+      "mantener"
+     ],
+     [
+      44924,
+      21260,
+      "suave"
+     ],
+     [
+      45624,
+      20610,
+      "suave"
+     ],
+     [
+      46224,
+      20595,
+      "suave"
+     ],
+     [
+      46824,
+      20551,
+      "suave"
+     ],
+     [
+      47424,
+      20484,
+      "suave"
+     ],
+     [
+      48024,
+      20402,
+      "suave"
+     ],
+     [
+      49888,
+      20315,
+      "suave"
+     ],
+     [
+      50488,
+      20234,
+      "suave"
+     ],
+     [
+      51088,
+      20167,
+      "suave"
+     ],
+     [
+      51688,
+      20124,
+      "suave"
+     ],
+     [
+      52288,
+      20110,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      560,
+      "mantener"
+     ],
+     [
+      44924,
+      560,
+      "suave"
+     ],
+     [
+      45624,
+      560,
+      "suave"
+     ],
+     [
+      46224,
+      608,
+      "suave"
+     ],
+     [
+      46824,
+      650,
+      "suave"
+     ],
+     [
+      47424,
+      681,
+      "suave"
+     ],
+     [
+      48024,
+      698,
+      "suave"
+     ],
+     [
+      49888,
+      698,
+      "suave"
+     ],
+     [
+      50488,
+      681,
+      "suave"
+     ],
+     [
+      51088,
+      649,
+      "suave"
+     ],
+     [
+      51688,
+      607,
+      "suave"
+     ],
+     [
+      52288,
+      559,
+      "suave"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      44924,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Billete detallado (plano)",
+   "nombre": "orbita1",
+   "en": [
+    20921.14082167286,
+    1263.6483342212268
+   ],
+   "escala": 0.32,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      20921.14082167286,
+      "mantener"
+     ],
+     [
+      45044,
+      20921.14082167286,
+      "suave"
+     ],
+     [
+      45744,
+      20516,
+      "suave"
+     ],
+     [
+      46344,
+      20439,
+      "suave"
+     ],
+     [
+      46944,
+      20353,
+      "suave"
+     ],
+     [
+      47544,
+      20268,
+      "suave"
+     ],
+     [
+      49408,
+      20194,
+      "suave"
+     ],
+     [
+      50008,
+      20140,
+      "suave"
+     ],
+     [
+      50608,
+      20113,
+      "suave"
+     ],
+     [
+      51208,
+      20115,
+      "suave"
+     ],
+     [
+      51808,
+      20148,
+      "suave"
+     ],
+     [
+      52408,
+      20206,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      1263.6483342212268,
+      "mantener"
+     ],
+     [
+      45044,
+      1263.6483342212268,
+      "suave"
+     ],
+     [
+      45744,
+      689,
+      "suave"
+     ],
+     [
+      46344,
+      713,
+      "suave"
+     ],
+     [
+      46944,
+      720,
+      "suave"
+     ],
+     [
+      47544,
+      710,
+      "suave"
+     ],
+     [
+      49408,
+      685,
+      "suave"
+     ],
+     [
+      50008,
+      646,
+      "suave"
+     ],
+     [
+      50608,
+      600,
+      "suave"
+     ],
+     [
+      51208,
+      551,
+      "suave"
+     ],
+     [
+      51808,
+      506,
+      "suave"
+     ],
+     [
+      52408,
+      470,
+      "suave"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45044,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "orbita2",
+   "en": [
+    20159.731159439318,
+    1437.435120963641
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      20159.731159439318,
+      "mantener"
+     ],
+     [
+      45164,
+      20159.731159439318,
+      "suave"
+     ],
+     [
+      45864,
+      20304,
+      "suave"
+     ],
+     [
+      46464,
+      20224,
+      "suave"
+     ],
+     [
+      47064,
+      20160,
+      "suave"
+     ],
+     [
+      47664,
+      20121,
+      "suave"
+     ],
+     [
+      49528,
+      20110,
+      "suave"
+     ],
+     [
+      50128,
+      20130,
+      "suave"
+     ],
+     [
+      50728,
+      20178,
+      "suave"
+     ],
+     [
+      51328,
+      20247,
+      "suave"
+     ],
+     [
+      51928,
+      20331,
+      "suave"
+     ],
+     [
+      52528,
+      20418,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      1437.435120963641,
+      "mantener"
+     ],
+     [
+      45164,
+      1437.435120963641,
+      "suave"
+     ],
+     [
+      45864,
+      696,
+      "suave"
+     ],
+     [
+      46464,
+      678,
+      "suave"
+     ],
+     [
+      47064,
+      644,
+      "suave"
+     ],
+     [
+      47664,
+      601,
+      "suave"
+     ],
+     [
+      49528,
+      552,
+      "suave"
+     ],
+     [
+      50128,
+      505,
+      "suave"
+     ],
+     [
+      50728,
+      464,
+      "suave"
+     ],
+     [
+      51328,
+      435,
+      "suave"
+     ],
+     [
+      51928,
+      421,
+      "suave"
+     ],
+     [
+      52528,
+      424,
+      "suave"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45164,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla (plano)",
+   "nombre": "orbita3",
+   "en": [
+    19549.128018887823,
+    950.4953652058024
+   ],
+   "escala": 1.1,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      19549.128018887823,
+      "mantener"
+     ],
+     [
+      45284,
+      19549.128018887823,
+      "suave"
+     ],
+     [
+      45984,
+      20135,
+      "suave"
+     ],
+     [
+      46584,
+      20111,
+      "suave"
+     ],
+     [
+      47184,
+      20118,
+      "suave"
+     ],
+     [
+      47784,
+      20154,
+      "suave"
+     ],
+     [
+      49648,
+      20215,
+      "suave"
+     ],
+     [
+      50248,
+      20293,
+      "suave"
+     ],
+     [
+      50848,
+      20380,
+      "suave"
+     ],
+     [
+      51448,
+      20464,
+      "suave"
+     ],
+     [
+      52048,
+      20536,
+      "suave"
+     ],
+     [
+      52648,
+      20586,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      950.4953652058024,
+      "mantener"
+     ],
+     [
+      45284,
+      950.4953652058024,
+      "suave"
+     ],
+     [
+      45984,
+      631,
+      "suave"
+     ],
+     [
+      46584,
+      584,
+      "suave"
+     ],
+     [
+      47184,
+      535,
+      "suave"
+     ],
+     [
+      47784,
+      491,
+      "suave"
+     ],
+     [
+      49648,
+      456,
+      "suave"
+     ],
+     [
+      50248,
+      435,
+      "suave"
+     ],
+     [
+      50848,
+      430,
+      "suave"
+     ],
+     [
+      51448,
+      443,
+      "suave"
+     ],
+     [
+      52048,
+      471,
+      "suave"
+     ],
+     [
+      52648,
+      510,
+      "suave"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45284,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pila de lingotes (plano)",
+   "nombre": "orbita4",
+   "en": [
+    19549.128018887823,
+    169.50463479419778
+   ],
+   "escala": 0.7,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      19549.128018887823,
+      "mantener"
+     ],
+     [
+      45404,
+      19549.128018887823,
+      "suave"
+     ],
+     [
+      46104,
+      20135,
+      "suave"
+     ],
+     [
+      46704,
+      20186,
+      "suave"
+     ],
+     [
+      47304,
+      20258,
+      "suave"
+     ],
+     [
+      47904,
+      20342,
+      "suave"
+     ],
+     [
+      49768,
+      20429,
+      "suave"
+     ],
+     [
+      50368,
+      20507,
+      "suave"
+     ],
+     [
+      50968,
+      20567,
+      "suave"
+     ],
+     [
+      51568,
+      20603,
+      "suave"
+     ],
+     [
+      52168,
+      20609,
+      "suave"
+     ],
+     [
+      52768,
+      20584,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      169.50463479419778,
+      "mantener"
+     ],
+     [
+      45404,
+      169.50463479419778,
+      "suave"
+     ],
+     [
+      46104,
+      509,
+      "suave"
+     ],
+     [
+      46704,
+      470,
+      "suave"
+     ],
+     [
+      47304,
+      442,
+      "suave"
+     ],
+     [
+      47904,
+      430,
+      "suave"
+     ],
+     [
+      49768,
+      435,
+      "suave"
+     ],
+     [
+      50368,
+      457,
+      "suave"
+     ],
+     [
+      50968,
+      492,
+      "suave"
+     ],
+     [
+      51568,
+      536,
+      "suave"
+     ],
+     [
+      52168,
+      585,
+      "suave"
+     ],
+     [
+      52768,
+      632,
+      "suave"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45404,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Globo de deuda (plano)",
+   "nombre": "orbita5",
+   "en": [
+    20159.731159439318,
+    -317.4351209636412
+   ],
+   "escala": 0.9,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      20159.731159439318,
+      "mantener"
+     ],
+     [
+      45524,
+      20159.731159439318,
+      "suave"
+     ],
+     [
+      46224,
+      20304,
+      "suave"
+     ],
+     [
+      46824,
+      20391,
+      "suave"
+     ],
+     [
+      47424,
+      20474,
+      "suave"
+     ],
+     [
+      48024,
+      20544,
+      "suave"
+     ],
+     [
+      49888,
+      20591,
+      "suave"
+     ],
+     [
+      50488,
+      20610,
+      "suave"
+     ],
+     [
+      51088,
+      20598,
+      "suave"
+     ],
+     [
+      51688,
+      20558,
+      "suave"
+     ],
+     [
+      52288,
+      20494,
+      "suave"
+     ],
+     [
+      52888,
+      20414,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      -317.4351209636412,
+      "mantener"
+     ],
+     [
+      45524,
+      -317.4351209636412,
+      "suave"
+     ],
+     [
+      46224,
+      454,
+      "suave"
+     ],
+     [
+      46824,
+      451,
+      "suave"
+     ],
+     [
+      47424,
+      466,
+      "suave"
+     ],
+     [
+      48024,
+      495,
+      "suave"
+     ],
+     [
+      49888,
+      536,
+      "suave"
+     ],
+     [
+      50488,
+      584,
+      "suave"
+     ],
+     [
+      51088,
+      632,
+      "suave"
+     ],
+     [
+      51688,
+      675,
+      "suave"
+     ],
+     [
+      52288,
+      708,
+      "suave"
+     ],
+     [
+      52888,
+      727,
+      "suave"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45524,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Saco de monedas (plano)",
+   "nombre": "orbita6",
+   "en": [
+    20921.14082167286,
+    -143.64833422122695
+   ],
+   "escala": 1.1,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      20921.14082167286,
+      "mantener"
+     ],
+     [
+      45644,
+      20921.14082167286,
+      "suave"
+     ],
+     [
+      46344,
+      20516,
+      "suave"
+     ],
+     [
+      46944,
+      20573,
+      "suave"
+     ],
+     [
+      47544,
+      20605,
+      "suave"
+     ],
+     [
+      49408,
+      20607,
+      "suave"
+     ],
+     [
+      50008,
+      20579,
+      "suave"
+     ],
+     [
+      50608,
+      20525,
+      "suave"
+     ],
+     [
+      51208,
+      20450,
+      "suave"
+     ],
+     [
+      51808,
+      20365,
+      "suave"
+     ],
+     [
+      52408,
+      20279,
+      "suave"
+     ],
+     [
+      53008,
+      20202,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      -143.64833422122695,
+      "mantener"
+     ],
+     [
+      45644,
+      -143.64833422122695,
+      "suave"
+     ],
+     [
+      46344,
+      461,
+      "suave"
+     ],
+     [
+      46944,
+      497,
+      "suave"
+     ],
+     [
+      47544,
+      543,
+      "suave"
+     ],
+     [
+      49408,
+      591,
+      "suave"
+     ],
+     [
+      50008,
+      637,
+      "suave"
+     ],
+     [
+      50608,
+      675,
+      "suave"
+     ],
+     [
+      51208,
+      701,
+      "suave"
+     ],
+     [
+      51808,
+      710,
+      "suave"
+     ],
+     [
+      52408,
+      702,
+      "suave"
+     ],
+     [
+      53008,
+      679,
+      "suave"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45644,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Botón suscribirse (plano)",
+   "nombre": "boton",
+   "en": [
+    20360,
+    580
+   ],
+   "escala": 2,
+   "plano": 4,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45024,
+      0,
+      "suave"
+     ],
+     [
+      45224,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      660,
+      "mantener"
+     ],
+     [
+      45024,
+      660,
+      "suave"
+     ],
+     [
+      45374,
+      560,
+      "suave"
+     ],
+     [
+      45574,
+      590,
+      "suave"
+     ],
+     [
+      45724,
+      580,
+      "mantener"
+     ],
+     [
+      50188,
+      580,
+      "suave"
+     ],
+     [
+      50308,
+      592,
+      "suave"
+     ],
+     [
+      50508,
+      580
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mano que apunta (plano)",
+   "nombre": "mano_clic",
+   "en": [
+    20397.6,
+    200
+   ],
+   "escala": 1.4,
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      47624,
+      0,
+      "suave"
+     ],
+     [
+      47924,
+      1,
+      "mantener"
+     ],
+     [
+      51388,
+      1,
+      "suave"
+     ],
+     [
+      51788,
+      0
+     ]
+    ],
+    "y": [
+     [
+      0,
+      200,
+      "mantener"
+     ],
+     [
+      47624,
+      200,
+      "suave"
+     ],
+     [
+      50188,
+      548,
+      "suave"
+     ],
+     [
+      50388,
+      560,
+      "suave"
+     ],
+     [
+      51088,
+      420
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "destello0",
+   "en": [
+    20420,
+    550
+   ],
+   "plano": 6,
+   "circulo": {
+    "r": 7,
+    "lados": 10
+   },
+   "color": "#ffffff",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      50268,
+      1,
+      "suave"
+     ],
+     [
+      50888,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      20420,
+      "mantener"
+     ],
+     [
+      50268,
+      20420,
+      "suave"
+     ],
+     [
+      50888,
+      20570
+     ]
+    ],
+    "y": [
+     [
+      0,
+      550,
+      "mantener"
+     ],
+     [
+      50268,
+      550,
+      "suave"
+     ],
+     [
+      50888,
+      550
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "destello1",
+   "en": [
+    20420,
+    550
+   ],
+   "plano": 6,
+   "circulo": {
+    "r": 7,
+    "lados": 10
+   },
+   "color": "#ffe08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      50268,
+      1,
+      "suave"
+     ],
+     [
+      50888,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      20420,
+      "mantener"
+     ],
+     [
+      50268,
+      20420,
+      "suave"
+     ],
+     [
+      50888,
+      20541
+     ]
+    ],
+    "y": [
+     [
+      0,
+      550,
+      "mantener"
+     ],
+     [
+      50268,
+      550,
+      "suave"
+     ],
+     [
+      50888,
+      615
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "destello2",
+   "en": [
+    20420,
+    550
+   ],
+   "plano": 6,
+   "circulo": {
+    "r": 7,
+    "lados": 10
+   },
+   "color": "#ffffff",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      50268,
+      1,
+      "suave"
+     ],
+     [
+      50888,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      20420,
+      "mantener"
+     ],
+     [
+      50268,
+      20420,
+      "suave"
+     ],
+     [
+      50888,
+      20466
+     ]
+    ],
+    "y": [
+     [
+      0,
+      550,
+      "mantener"
+     ],
+     [
+      50268,
+      550,
+      "suave"
+     ],
+     [
+      50888,
+      655
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "destello3",
+   "en": [
+    20420,
+    550
+   ],
+   "plano": 6,
+   "circulo": {
+    "r": 7,
+    "lados": 10
+   },
+   "color": "#ffe08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      50268,
+      1,
+      "suave"
+     ],
+     [
+      50888,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      20420,
+      "mantener"
+     ],
+     [
+      50268,
+      20420,
+      "suave"
+     ],
+     [
+      50888,
+      20374
+     ]
+    ],
+    "y": [
+     [
+      0,
+      550,
+      "mantener"
+     ],
+     [
+      50268,
+      550,
+      "suave"
+     ],
+     [
+      50888,
+      655
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "destello4",
+   "en": [
+    20420,
+    550
+   ],
+   "plano": 6,
+   "circulo": {
+    "r": 7,
+    "lados": 10
+   },
+   "color": "#ffffff",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      50268,
+      1,
+      "suave"
+     ],
+     [
+      50888,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      20420,
+      "mantener"
+     ],
+     [
+      50268,
+      20420,
+      "suave"
+     ],
+     [
+      50888,
+      20299
+     ]
+    ],
+    "y": [
+     [
+      0,
+      550,
+      "mantener"
+     ],
+     [
+      50268,
+      550,
+      "suave"
+     ],
+     [
+      50888,
+      615
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "destello5",
+   "en": [
+    20420,
+    550
+   ],
+   "plano": 6,
+   "circulo": {
+    "r": 7,
+    "lados": 10
+   },
+   "color": "#ffe08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      50268,
+      1,
+      "suave"
+     ],
+     [
+      50888,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      20420,
+      "mantener"
+     ],
+     [
+      50268,
+      20420,
+      "suave"
+     ],
+     [
+      50888,
+      20270
+     ]
+    ],
+    "y": [
+     [
+      0,
+      550,
+      "mantener"
+     ],
+     [
+      50268,
+      550,
+      "suave"
+     ],
+     [
+      50888,
+      550
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "destello6",
+   "en": [
+    20420,
+    550
+   ],
+   "plano": 6,
+   "circulo": {
+    "r": 7,
+    "lados": 10
+   },
+   "color": "#ffffff",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      50268,
+      1,
+      "suave"
+     ],
+     [
+      50888,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      20420,
+      "mantener"
+     ],
+     [
+      50268,
+      20420,
+      "suave"
+     ],
+     [
+      50888,
+      20299
+     ]
+    ],
+    "y": [
+     [
+      0,
+      550,
+      "mantener"
+     ],
+     [
+      50268,
+      550,
+      "suave"
+     ],
+     [
+      50888,
+      485
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "destello7",
+   "en": [
+    20420,
+    550
+   ],
+   "plano": 6,
+   "circulo": {
+    "r": 7,
+    "lados": 10
+   },
+   "color": "#ffe08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      50268,
+      1,
+      "suave"
+     ],
+     [
+      50888,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      20420,
+      "mantener"
+     ],
+     [
+      50268,
+      20420,
+      "suave"
+     ],
+     [
+      50888,
+      20374
+     ]
+    ],
+    "y": [
+     [
+      0,
+      550,
+      "mantener"
+     ],
+     [
+      50268,
+      550,
+      "suave"
+     ],
+     [
+      50888,
+      445
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "destello8",
+   "en": [
+    20420,
+    550
+   ],
+   "plano": 6,
+   "circulo": {
+    "r": 7,
+    "lados": 10
+   },
+   "color": "#ffffff",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      50268,
+      1,
+      "suave"
+     ],
+     [
+      50888,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      20420,
+      "mantener"
+     ],
+     [
+      50268,
+      20420,
+      "suave"
+     ],
+     [
+      50888,
+      20466
+     ]
+    ],
+    "y": [
+     [
+      0,
+      550,
+      "mantener"
+     ],
+     [
+      50268,
+      550,
+      "suave"
+     ],
+     [
+      50888,
+      445
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "destello9",
+   "en": [
+    20420,
+    550
+   ],
+   "plano": 6,
+   "circulo": {
+    "r": 7,
+    "lados": 10
+   },
+   "color": "#ffe08a",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      50268,
+      1,
+      "suave"
+     ],
+     [
+      50888,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      20420,
+      "mantener"
+     ],
+     [
+      50268,
+      20420,
+      "suave"
+     ],
+     [
+      50888,
+      20541
+     ]
+    ],
+    "y": [
+     [
+      0,
+      550,
+      "mantener"
+     ],
+     [
+      50268,
+      550,
+      "suave"
+     ],
+     [
+      50888,
+      485
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti0",
+   "en": [
+    20030,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      45124,
+      -40
+     ],
+     [
+      47724,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45124,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti1",
+   "en": [
+    20167,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      45414,
+      -40
+     ],
+     [
+      48014,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45414,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti2",
+   "en": [
+    20304,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      45704,
+      -40
+     ],
+     [
+      49568,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45704,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti3",
+   "en": [
+    20441,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      45994,
+      -40
+     ],
+     [
+      49858,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45994,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti4",
+   "en": [
+    20578,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      46284,
+      -40
+     ],
+     [
+      50148,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      46284,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti5",
+   "en": [
+    20055,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      46574,
+      -40
+     ],
+     [
+      50438,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      46574,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti6",
+   "en": [
+    20192,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      46864,
+      -40
+     ],
+     [
+      50728,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      46864,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti7",
+   "en": [
+    20329,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      47154,
+      -40
+     ],
+     [
+      51018,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      47154,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti8",
+   "en": [
+    20466,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      47444,
+      -40
+     ],
+     [
+      51308,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      47444,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti9",
+   "en": [
+    20603,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      45134,
+      -40
+     ],
+     [
+      47734,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45134,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti10",
+   "en": [
+    20080,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      45424,
+      -40
+     ],
+     [
+      48024,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45424,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "confeti11",
+   "en": [
+    20217,
+    120
+   ],
+   "escala": 0.7,
+   "plano": 1,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      -40,
+      "mantener"
+     ],
+     [
+      45714,
+      -40
+     ],
+     [
+      49578,
+      1250
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45714,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Cliente pizzería (plano)",
+   "nombre": "papa_fin",
+   "en": [
+    20145,
+    870
+   ],
+   "escala": 1.1475,
+   "acciones": [
+    [
+     0,
+     "Saludar"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45324,
+      0,
+      "suave"
+     ],
+     [
+      45724,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Hijo (plano)",
+   "nombre": "nino_fin",
+   "en": [
+    20575,
+    870
+   ],
+   "escala": 0.8640000000000001,
+   "acciones": [
+    [
+     0,
+     "Saludar"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      45424,
+      0,
+      "suave"
+     ],
+     [
+      45824,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Así que no te dan la pizza por el papel.",
+   "desde": 300,
+   "hasta": 3738,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "Te la dan porque con ese papel estás cobrando lo que la sociedad te debe.",
+   "desde": 3938,
+   "hasta": 9132,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 18
+  },
+  {
+   "texto": "Ahora te toca a ti.",
+   "desde": 9532,
+   "hasta": 11671,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "La próxima vez que alguien te pregunte qué es el dinero, ya sabes qué responder.",
+   "desde": 11871,
+   "hasta": 17463,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 18
+  },
+  {
+   "texto": "¿Por qué la pizza cuesta más si es la misma?",
+   "desde": 17863,
+   "hasta": 22663,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 26,
+   "color": "#f4ead2",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.000",
+   "desde": 18263,
+   "hasta": 18412,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.050",
+   "desde": 18413,
+   "hasta": 18562,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.100",
+   "desde": 18563,
+   "hasta": 18712,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.160",
+   "desde": 18713,
+   "hasta": 18862,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.210",
+   "desde": 18863,
+   "hasta": 19012,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.260",
+   "desde": 19013,
+   "hasta": 19162,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.310",
+   "desde": 19163,
+   "hasta": 19312,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.360",
+   "desde": 19313,
+   "hasta": 19462,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.420",
+   "desde": 19463,
+   "hasta": 19612,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.470",
+   "desde": 19613,
+   "hasta": 19762,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.520",
+   "desde": 19763,
+   "hasta": 19912,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.570",
+   "desde": 19913,
+   "hasta": 20062,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.630",
+   "desde": 20063,
+   "hasta": 20212,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.680",
+   "desde": 20213,
+   "hasta": 20362,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.730",
+   "desde": 20363,
+   "hasta": 20512,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.780",
+   "desde": 20513,
+   "hasta": 20662,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.830",
+   "desde": 20663,
+   "hasta": 20812,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.890",
+   "desde": 20813,
+   "hasta": 20962,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.940",
+   "desde": 20963,
+   "hasta": 21112,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "$1.990",
+   "desde": 21113,
+   "hasta": 21263,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "texto": "$1.990",
+   "desde": 21263,
+   "hasta": 22713,
+   "estilo": "texto",
+   "en": [
+    4435,
+    764
+   ],
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "2015",
+   "desde": 18263,
+   "hasta": 18562,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "2016",
+   "desde": 18563,
+   "hasta": 18862,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "2017",
+   "desde": 18863,
+   "hasta": 19162,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "2018",
+   "desde": 19163,
+   "hasta": 19462,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "2019",
+   "desde": 19463,
+   "hasta": 19762,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "2021",
+   "desde": 19763,
+   "hasta": 20062,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "2022",
+   "desde": 20063,
+   "hasta": 20362,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "2023",
+   "desde": 20363,
+   "hasta": 20662,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "2024",
+   "desde": 20663,
+   "hasta": 20962,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "texto": "2025",
+   "desde": 20963,
+   "hasta": 21263,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "texto": "2025",
+   "desde": 21263,
+   "hasta": 22713,
+   "estilo": "texto",
+   "en": [
+    4465,
+    610
+   ],
+   "tamano": 34,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0
+  },
+  {
+   "texto": "Pero si te pregunta: ¿por qué hace diez años esa misma pizza costaba menos, si la pizza no cambió?",
+   "desde": 17863,
+   "hasta": 25165,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "¿Por qué no imprimen más?",
+   "desde": 25565,
+   "hasta": 29765,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#f4ead2",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "IMPRIMIR",
+   "desde": 25565,
+   "hasta": 29815,
+   "estilo": "texto",
+   "en": [
+    8390,
+    795
+   ],
+   "tamano": 22,
+   "color": "#f4ead2",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Si el banco central puede imprimir billetes, ¿por qué no imprime para todos?",
+   "desde": 25565,
+   "hasta": 30745,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 19
+  },
+  {
+   "texto": "¿Qué se mueve cuando pagas con tarjeta?",
+   "desde": 31145,
+   "hasta": 35545,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 28,
+   "color": "#f4ead2",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Y cuando pagas con tarjeta, sin tocar un billete… ¿qué es lo que se mueve?",
+   "desde": 31145,
+   "hasta": 36761,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "¿Y las criptomonedas? ¿Quién las respalda?",
+   "desde": 37161,
+   "hasta": 42761,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 26,
+   "color": "#f4ead2",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "?",
+   "desde": 40161,
+   "hasta": 42811,
+   "estilo": "texto",
+   "en": [
+    16330,
+    560
+   ],
+   "tamano": 110,
+   "color": "#f8d060",
+   "velocidad": 0,
+   "entrada": 300
+  },
+  {
+   "texto": "Y si detrás de las criptomonedas no hay ningún país ni ningún banco… ¿en quién está confiando la gente?",
+   "desde": 37161,
+   "hasta": 44524,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "Suscríbete",
+   "desde": 45224,
+   "hasta": 50288,
+   "estilo": "texto",
+   "en": [
+    20270,
+    534
+   ],
+   "tamano": 36,
+   "color": "#ffffff",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "texto": "¡Suscrito! ✓",
+   "desde": 50288,
+   "hasta": 53588,
+   "estilo": "texto",
+   "en": [
+    20260,
+    546
+   ],
+   "tamano": 36,
+   "color": "#ffffff",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0
+  },
+  {
+   "texto": "Cosas que crees que entiendes",
+   "desde": 45124,
+   "hasta": 53588,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#f8d060",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Próximo episodio:",
+   "desde": 45924,
+   "hasta": 53588,
+   "estilo": "texto",
+   "en": [
+    20265,
+    745
+   ],
+   "tamano": 22,
+   "color": "#f8d060",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 300
+  },
+  {
+   "texto": "¿Por qué todo sube de precio?",
+   "desde": 46124,
+   "hasta": 53588,
+   "estilo": "texto",
+   "en": [
+    20195,
+    777
+   ],
+   "tamano": 24,
+   "color": "#f4ead2",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 300
+  },
+  {
+   "texto": "…Mejor suscríbete, porque eso viene en los próximos episodios.",
+   "desde": 44924,
+   "hasta": 49388,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 18
+  },
+  {
+   "texto": "Esto recién empieza.",
+   "desde": 49588,
+   "hasta": 53388,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 11
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "nino": {
+   "motor": "elevenlabs",
+   "voz": "AMBVcbDUrtlxvHXHb36e"
+  },
+  "papa": {
+   "motor": "elevenlabs",
+   "voz": "1PMzENuZ9EgltcPvPcD7"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador f3ccd4f3",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador df4c78bc",
+   "t": 3938,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador ef524440",
+   "t": 9532,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 99e1a4e2",
+   "t": 11871,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 66c4de18",
+   "t": 17863,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 0d1e5b84",
+   "t": 25565,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador e823aa43",
+   "t": 31145,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 527b75cf",
+   "t": 37161,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 0064e4bc",
+   "t": 44924,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 40d1c4fe",
+   "t": 49588,
+   "volumen": 1
+  },
+  {
+   "sonido": "Ambiente de pizzería",
+   "t": 0,
+   "volumen": 0.1,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 400,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Ambiente de pizzería",
+   "t": 5200,
+   "volumen": 0.1,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Ambiente de pizzería",
+   "t": 10400,
+   "volumen": 0.1,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Ambiente de pizzería",
+   "t": 15600,
+   "volumen": 0.1,
+   "recorte": [
+    0,
+    2063
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Caja registradora",
+   "t": 1800,
+   "volumen": 0.225
+  },
+  {
+   "sonido": "Pitido de tarjeta",
+   "t": 32245,
+   "volumen": 0.3
+  },
+  {
+   "sonido": "Pop de botón",
+   "t": 45374,
+   "volumen": 0.3
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.2,
+   "recorte": [
+    215199,
+    220000
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 1500
+   }
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 3301,
+   "volumen": 0.2,
+   "recorte": [
+    0,
+    50287
+   ],
+   "fundido": {
+    "entrada": 1500,
+    "salida": 3000
+   }
+  }
+ ]
+}

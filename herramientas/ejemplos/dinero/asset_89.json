@@ -1,0 +1,77 @@
+{
+ "tipo": "asset",
+ "nombre": "Lingote (plano)",
+ "partes": [
+  {
+   "nombre": "lingote_todo",
+   "partes": [
+    {
+     "nombre": "li_cuerpo",
+     "poligono": [
+      [
+       -30,
+       0
+      ],
+      [
+       -22,
+       -20
+      ],
+      [
+       22,
+       -20
+      ],
+      [
+       30,
+       0
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -20
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#ffd353"
+       ],
+       [
+        1,
+        "#e6b831"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "li_brillo",
+     "color": "#ffe97c",
+     "poligono": [
+      [
+       -20,
+       -18
+      ],
+      [
+       8,
+       -18
+      ],
+      [
+       4,
+       -14
+      ],
+      [
+       -18,
+       -14
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

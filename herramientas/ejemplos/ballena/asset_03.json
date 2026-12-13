@@ -1,0 +1,272 @@
+{
+ "tipo": "asset",
+ "nombre": "Detonador (cartoon)",
+ "duracion": 2000,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Arriba",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Bajar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 1800,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "de_cable",
+   "partes": [
+    {
+     "nombre": "de_cable_l",
+     "color": "#2a2a2a",
+     "borde": "#5a3a28",
+     "poligono": [
+      [
+       -40.06,
+       -7.5
+      ],
+      [
+       -139.99,
+       -3.5
+      ],
+      [
+       -260,
+       -9.5
+      ],
+      [
+       -400.06,
+       -3.5
+      ],
+      [
+       -399.94,
+       -0.5
+      ],
+      [
+       -260,
+       -6.5
+      ],
+      [
+       -140.01,
+       -0.5
+      ],
+      [
+       -39.94,
+       -4.5
+      ]
+     ]
+    }
+   ],
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "nombre": "de_caja",
+   "color": "#cd3b21",
+   "borde": "#5a3a28",
+   "poligono": [
+    [
+     -34,
+     -70
+    ],
+    [
+     34,
+     -70
+    ],
+    [
+     34,
+     0
+    ],
+    [
+     -34,
+     0
+    ]
+   ]
+  },
+  {
+   "nombre": "de_tapa",
+   "color": "#882415",
+   "borde": "#5a3a28",
+   "poligono": [
+    [
+     -38,
+     -76
+    ],
+    [
+     38,
+     -76
+    ],
+    [
+     38,
+     -66
+    ],
+    [
+     -38,
+     -66
+    ]
+   ]
+  },
+  {
+   "nombre": "de_rotulo",
+   "color": "#f7e8c2",
+   "borde": "#5a3a28",
+   "poligono": [
+    [
+     -24,
+     -50
+    ],
+    [
+     24,
+     -50
+    ],
+    [
+     24,
+     -30
+    ],
+    [
+     -24,
+     -30
+    ]
+   ]
+  },
+  {
+   "nombre": "de_manija",
+   "partes": [
+    {
+     "nombre": "de_varilla",
+     "color": "#8a8a8a",
+     "borde": "#5a3a28",
+     "poligono": [
+      [
+       -4,
+       -150
+      ],
+      [
+       4,
+       -150
+      ],
+      [
+       4,
+       -72
+      ],
+      [
+       -4,
+       -72
+      ]
+     ]
+    },
+    {
+     "nombre": "de_mango",
+     "color": "#3a3a3a",
+     "borde": "#5a3a28",
+     "poligono": [
+      [
+       -34,
+       -160
+      ],
+      [
+       34,
+       -160
+      ],
+      [
+       34,
+       -148
+      ],
+      [
+       -34,
+       -148
+      ]
+     ]
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "y": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      7.36,
+      "lineal"
+     ],
+     [
+      1300,
+      24.19,
+      "lineal"
+     ],
+     [
+      1350,
+      42.6,
+      "lineal"
+     ],
+     [
+      1400,
+      54.7,
+      "lineal"
+     ],
+     [
+      1450,
+      56,
+      "lineal"
+     ],
+     [
+      1800,
+      56,
+      "lineal"
+     ]
+    ]
+   }
+  }
+ ]
+}

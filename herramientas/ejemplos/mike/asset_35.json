@@ -1,0 +1,57 @@
+{
+ "tipo": "asset",
+ "nombre": "Hacha en el suelo (papel)",
+ "partes": [
+  {
+   "nombre": "hacha_suelo",
+   "partes": [
+    {
+     "nombre": "hs_mango",
+     "color": "#a67b57",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -60,
+       -6
+      ],
+      [
+       30,
+       -6
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       -60,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "hs_hoja",
+     "color": "#9ca5ab",
+     "poligono": [
+      [
+       18,
+       -6
+      ],
+      [
+       26,
+       -24
+      ],
+      [
+       40,
+       -26
+      ],
+      [
+       36,
+       -6
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

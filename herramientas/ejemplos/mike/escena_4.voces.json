@@ -1,0 +1,1125 @@
+{
+ "tipo": "escena",
+ "nombre": "4. La fama",
+ "duracion": 15956,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     300,
+     "suave"
+    ],
+    [
+     4955,
+     300,
+     "mantener"
+    ],
+    [
+     4956,
+     4420,
+     "suave"
+    ],
+    [
+     8555,
+     4420,
+     "mantener"
+    ],
+    [
+     8556,
+     8360,
+     "suave"
+    ],
+    [
+     15956,
+     8390,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     770,
+     "suave"
+    ],
+    [
+     4955,
+     770,
+     "mantener"
+    ],
+    [
+     4956,
+     790,
+     "suave"
+    ],
+    [
+     8555,
+     790,
+     "mantener"
+    ],
+    [
+     8556,
+     820,
+     "suave"
+    ],
+    [
+     15956,
+     830,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.5,
+     "suave"
+    ],
+    [
+     4955,
+     1.62,
+     "mantener"
+    ],
+    [
+     4956,
+     2.1,
+     "suave"
+    ],
+    [
+     8555,
+     2.3,
+     "mantener"
+    ],
+    [
+     8556,
+     1.15,
+     "suave"
+    ],
+    [
+     15956,
+     1.22,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo cocina (papel)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Mike (papel) (sombra)",
+   "nombre": "mike_mesa_sombra",
+   "en": [
+    326,
+    854
+   ],
+   "escala": 1.2,
+   "acciones": [
+    [
+     0,
+     "Comer"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Mike (papel)",
+   "nombre": "mike_mesa",
+   "en": [
+    320,
+    850
+   ],
+   "escala": 1.2,
+   "acciones": [
+    [
+     0,
+     "Comer"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Olsen (papel) (sombra)",
+   "nombre": "olsen_sombra",
+   "en": [
+    216,
+    1004
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Gotero"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Olsen (papel)",
+   "nombre": "olsen",
+   "en": [
+    210,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Gotero"
+    ]
+   ]
+  },
+  {
+   "instancia": "Fondo cocina (papel)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Revista (papel)",
+   "nombre": "revista",
+   "en": [
+    4420,
+    850
+   ],
+   "escala": 0.6,
+   "plano": 1,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5056,
+      0,
+      "suave"
+     ],
+     [
+      5456,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      740,
+      "mantener"
+     ],
+     [
+      5056,
+      740,
+      "suave"
+     ],
+     [
+      5556,
+      850
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mike (papel)",
+   "nombre": "mike_foto",
+   "en": [
+    4415,
+    808
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5056,
+      0,
+      "suave"
+     ],
+     [
+      5456,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      698,
+      "mantener"
+     ],
+     [
+      5056,
+      698,
+      "suave"
+     ],
+     [
+      5556,
+      808
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "flash4",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 20,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#ffffff",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6055,
+      0
+     ],
+     [
+      6056,
+      0.85
+     ],
+     [
+      6316,
+      0
+     ],
+     [
+      6855,
+      0
+     ],
+     [
+      6856,
+      0.85
+     ],
+     [
+      7116,
+      0
+     ],
+     [
+      7455,
+      0
+     ],
+     [
+      7456,
+      0.85
+     ],
+     [
+      7716,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo feria (papel)",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "nombre": "caja_mike",
+   "en": [
+    8550,
+    1030
+   ],
+   "plano": -1,
+   "partes": [
+    {
+     "nombre": "cm_caja",
+     "color": "#a8784a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -60,
+       -40
+      ],
+      [
+       60,
+       -40
+      ],
+      [
+       60,
+       0
+      ],
+      [
+       -60,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "cm_tabla",
+     "color": "#8a5e36",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -60,
+       -24
+      ],
+      [
+       60,
+       -24
+      ],
+      [
+       60,
+       -19
+      ],
+      [
+       -60,
+       -19
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "instancia": "Mike (papel) (sombra)",
+   "nombre": "mike_feria_sombra",
+   "en": [
+    8556,
+    994
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     11056,
+     "Sacudirse"
+    ],
+    [
+     11756,
+     "Quieto"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Mike (papel)",
+   "nombre": "mike_feria",
+   "en": [
+    8550,
+    990
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     11056,
+     "Sacudirse"
+    ],
+    [
+     11756,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Hombre de feria (papel) (sombra)",
+   "nombre": "pub1_sombra",
+   "en": [
+    8306,
+    1044
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     9856,
+     "Pagar"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      8036,
+      "mantener"
+     ],
+     [
+      8556,
+      8036
+     ],
+     [
+      9856,
+      8406
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Hombre de feria (papel)",
+   "nombre": "pub1",
+   "en": [
+    8300,
+    1040
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     9856,
+     "Pagar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      8030,
+      "mantener"
+     ],
+     [
+      8556,
+      8030
+     ],
+     [
+      9856,
+      8400
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mujer de feria (papel) (sombra)",
+   "nombre": "pub2_sombra",
+   "en": [
+    8206,
+    1054
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     10156,
+     "Pagar"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      7936,
+      "mantener"
+     ],
+     [
+      8556,
+      7936
+     ],
+     [
+      10156,
+      8296
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mujer de feria (papel)",
+   "nombre": "pub2",
+   "en": [
+    8200,
+    1050
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     10156,
+     "Pagar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      7930,
+      "mantener"
+     ],
+     [
+      8556,
+      7930
+     ],
+     [
+      10156,
+      8290
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Niño de feria (papel) (sombra)",
+   "nombre": "pub3_sombra",
+   "en": [
+    8125,
+    1063
+   ],
+   "escala": 1.0125000000000002,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     10456,
+     "Pagar"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      7866,
+      "mantener"
+     ],
+     [
+      8556,
+      7866
+     ],
+     [
+      10456,
+      8206
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Niño de feria (papel)",
+   "nombre": "pub3",
+   "en": [
+    8120,
+    1060
+   ],
+   "escala": 1.0125000000000002,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     10456,
+     "Pagar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      7860,
+      "mantener"
+     ],
+     [
+      8556,
+      7860
+     ],
+     [
+      10456,
+      8200
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "mesa_monedas",
+   "en": [
+    8470,
+    1040
+   ],
+   "plano": 1,
+   "partes": [
+    {
+     "nombre": "mm_tapa",
+     "color": "#7a5434",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -40,
+       -100
+      ],
+      [
+       40,
+       -100
+      ],
+      [
+       40,
+       -90
+      ],
+      [
+       -40,
+       -90
+      ]
+     ]
+    },
+    {
+     "nombre": "mm_pata",
+     "color": "#5a3e26",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -6,
+       -90
+      ],
+      [
+       6,
+       -90
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       -6,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "instancia": "Moneda (papel)",
+   "nombre": "moneda1",
+   "en": [
+    8455,
+    902
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      10056,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      740,
+      "mantener"
+     ],
+     [
+      10056,
+      740
+     ],
+     [
+      10336,
+      902
+     ],
+     [
+      10436,
+      888
+     ],
+     [
+      10516,
+      902
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda (papel)",
+   "nombre": "moneda2",
+   "en": [
+    8475,
+    902
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      10356,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      740,
+      "mantener"
+     ],
+     [
+      10356,
+      740
+     ],
+     [
+      10636,
+      902
+     ],
+     [
+      10736,
+      888
+     ],
+     [
+      10816,
+      902
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda (papel)",
+   "nombre": "moneda3",
+   "en": [
+    8465,
+    902
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      10656,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      740,
+      "mantener"
+     ],
+     [
+      10656,
+      740
+     ],
+     [
+      10936,
+      902
+     ],
+     [
+      11036,
+      888
+     ],
+     [
+      11116,
+      902
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda (papel)",
+   "nombre": "moneda4",
+   "en": [
+    8485,
+    902
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      11956,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      740,
+      "mantener"
+     ],
+     [
+      11956,
+      740
+     ],
+     [
+      12236,
+      902
+     ],
+     [
+      12336,
+      888
+     ],
+     [
+      12416,
+      902
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda (papel)",
+   "nombre": "moneda5",
+   "en": [
+    8450,
+    902
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      12856,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      740,
+      "mantener"
+     ],
+     [
+      12856,
+      740
+     ],
+     [
+      13136,
+      902
+     ],
+     [
+      13236,
+      888
+     ],
+     [
+      13316,
+      902
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Olsen lo alimentaba con un gotero, directo por el esófago.",
+   "desde": 300,
+   "hasta": 4756,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "Salió en la revista Life, y la gente pagaba 25 centavos por ver a “Mike el Milagroso”.",
+   "desde": 5156,
+   "hasta": 15756,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "MIKE EL MILAGROSO",
+   "desde": 8556,
+   "hasta": 15956,
+   "estilo": "texto",
+   "en": [
+    8188,
+    600
+   ],
+   "tamano": 30,
+   "color": "#a83424",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "texto": "25¢",
+   "desde": 8556,
+   "hasta": 15956,
+   "estilo": "texto",
+   "en": [
+    8362,
+    638
+   ],
+   "tamano": 28,
+   "color": "#2a1a14",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador d0b7ef20",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador dd5ca8bb",
+   "t": 5156,
+   "volumen": 1
+  },
+  {
+   "sonido": "Flash de cámara",
+   "t": 6026,
+   "volumen": 0.7
+  },
+  {
+   "sonido": "Flash de cámara",
+   "t": 6826,
+   "volumen": 0.7
+  },
+  {
+   "sonido": "Flash de cámara",
+   "t": 7426,
+   "volumen": 0.7
+  },
+  {
+   "sonido": "Bullicio de feria",
+   "t": 8556,
+   "volumen": 0.32,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 400,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Bullicio de feria",
+   "t": 13756,
+   "volumen": 0.32,
+   "recorte": [
+    0,
+    2200
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Moneda",
+   "t": 10316,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Moneda",
+   "t": 10616,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Moneda",
+   "t": 10916,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Moneda",
+   "t": 12216,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Moneda",
+   "t": 13116,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Música: Sneaky Snitch",
+   "t": 0,
+   "volumen": 0.26,
+   "recorte": [
+    29369,
+    45325
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

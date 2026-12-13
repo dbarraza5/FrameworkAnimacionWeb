@@ -1,0 +1,58 @@
+[
+ {
+  "i": 0,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "En 2010, un programador de Florida pagó dos pizzas con diez mil bitcoins.",
+  "archivo": "elevenlabs_e67f3326.wav"
+ },
+ {
+  "i": 1,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Hoy valdrían unos 600 millones de dólares, y miles de testigos vieron esa compra.",
+  "archivo": "elevenlabs_d8f0f996.wav"
+ },
+ {
+  "i": 2,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Pero… ¿qué pasa si pierdes tu clave?",
+  "archivo": "elevenlabs_14644ff7.wav"
+ },
+ {
+  "i": 3,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "¿Quién es realmente Satoshi?",
+  "archivo": "elevenlabs_0b021a04.wav"
+ },
+ {
+  "i": 4,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "¿Y por qué casi nadie paga una pizza con bitcoin?",
+  "archivo": "elevenlabs_8aee3441.wav"
+ },
+ {
+  "i": 5,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Si quieres saberlo, suscríbete.",
+  "archivo": "elevenlabs_5b0f79b4.wav"
+ },
+ {
+  "i": 6,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Esto recién empieza.",
+  "archivo": "elevenlabs_f17bab97.wav"
+ }
+]

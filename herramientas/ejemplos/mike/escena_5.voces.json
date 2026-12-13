@@ -1,0 +1,640 @@
+{
+ "tipo": "escena",
+ "nombre": "5. El final",
+ "duracion": 22616,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     320,
+     "suave"
+    ],
+    [
+     3799,
+     400,
+     "mantener"
+    ],
+    [
+     3800,
+     4340,
+     "suave"
+    ],
+    [
+     8841,
+     4340,
+     "mantener"
+    ],
+    [
+     8842,
+     8170,
+     "suave"
+    ],
+    [
+     15815,
+     8170,
+     "mantener"
+    ],
+    [
+     15816,
+     12360,
+     "suave"
+    ],
+    [
+     22616,
+     12360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760,
+     "suave"
+    ],
+    [
+     3799,
+     820,
+     "mantener"
+    ],
+    [
+     3800,
+     840,
+     "suave"
+    ],
+    [
+     8841,
+     850,
+     "mantener"
+    ],
+    [
+     8842,
+     860,
+     "suave"
+    ],
+    [
+     15815,
+     870,
+     "mantener"
+    ],
+    [
+     15816,
+     820,
+     "suave"
+    ],
+    [
+     22616,
+     800,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.05,
+     "suave"
+    ],
+    [
+     3799,
+     1.25,
+     "mantener"
+    ],
+    [
+     3800,
+     1.35,
+     "suave"
+    ],
+    [
+     8841,
+     1.45,
+     "mantener"
+    ],
+    [
+     8842,
+     1.6,
+     "suave"
+    ],
+    [
+     15815,
+     2.2,
+     "mantener"
+    ],
+    [
+     15816,
+     1.1,
+     "suave"
+    ],
+    [
+     22616,
+     1.05,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo motel (papel)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo habitación del motel (papel)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Olsen (papel) (sombra)",
+   "nombre": "olsen_sombra",
+   "en": [
+    4166,
+    1004
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Buscar"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Olsen (papel)",
+   "nombre": "olsen",
+   "en": [
+    4160,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Buscar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Mike (papel) (sombra)",
+   "nombre": "mike_sombra",
+   "en": [
+    4506,
+    914
+   ],
+   "escala": 1.7,
+   "acciones": [
+    [
+     0,
+     "Atragantarse"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Mike (papel)",
+   "nombre": "mike",
+   "en": [
+    4500,
+    910
+   ],
+   "escala": 1.7,
+   "acciones": [
+    [
+     0,
+     "Atragantarse"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Fondo feria vacía (papel)",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Jeringa (papel)",
+   "nombre": "jeringa",
+   "en": [
+    8170,
+    890
+   ],
+   "escala": 1.6,
+   "plano": 1
+  },
+  {
+   "nombre": "negro5",
+   "en": [
+    8360,
+    760
+   ],
+   "plano": 20,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#000000",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      12916,
+      0,
+      "suave"
+     ],
+     [
+      14516,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo fiesta de Fruita (papel)",
+   "nombre": "fondo_12360",
+   "en": [
+    12360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Estatua de Mike (papel)",
+   "nombre": "estatua",
+   "en": [
+    12380,
+    960
+   ],
+   "escala": 3.2
+  },
+  {
+   "instancia": "Disfrazado de pollo (papel) (sombra)",
+   "nombre": "disfraz1_sombra",
+   "en": [
+    12146,
+    1044
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Bailar pollo"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Disfrazado de pollo (papel)",
+   "nombre": "disfraz1",
+   "en": [
+    12140,
+    1040
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Bailar pollo"
+    ]
+   ]
+  },
+  {
+   "instancia": "Disfrazado de pollo (papel) (sombra)",
+   "nombre": "disfraz2_sombra",
+   "en": [
+    12596,
+    1054
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Bailar pollo"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Disfrazado de pollo (papel)",
+   "nombre": "disfraz2",
+   "en": [
+    12590,
+    1050
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Bailar pollo"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Niño de feria (papel) (sombra)",
+   "nombre": "nino5_sombra",
+   "en": [
+    12255,
+    1073
+   ],
+   "escala": 1.0125000000000002,
+   "acciones": [
+    [
+     0,
+     "Saludar"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Niño de feria (papel)",
+   "nombre": "nino5",
+   "en": [
+    12250,
+    1070
+   ],
+   "escala": 1.0125000000000002,
+   "acciones": [
+    [
+     0,
+     "Saludar"
+    ]
+   ]
+  },
+  {
+   "nombre": "desde_negro5",
+   "en": [
+    12360,
+    760
+   ],
+   "plano": 20,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#000000",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      15816,
+      1,
+      "suave"
+     ],
+     [
+      16416,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "PHOENIX, ARIZONA · 1947",
+   "desde": 300,
+   "hasta": 3600,
+   "estilo": "texto",
+   "en": [
+    300,
+    580
+   ],
+   "tamano": 22,
+   "color": "#f0e6c0",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "En 1947, en un motel de Phoenix, Mike se atragantó.",
+   "desde": 300,
+   "hasta": 6042,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 11
+  },
+  {
+   "texto": "Olsen buscó la jeringa para destaparle la garganta… pero la había dejado en la feria.",
+   "desde": 6242,
+   "hasta": 12716,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "Esa noche, Mike murió.",
+   "desde": 12916,
+   "hasta": 15716,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 12
+  },
+  {
+   "texto": "FRUITA, HOY",
+   "desde": 16116,
+   "hasta": 18816,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#5a3020",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Hoy, Fruita le hace una fiesta cada año. Al pollo que se negó a morir.",
+   "desde": 16116,
+   "hasta": 22416,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "Mike, el pollo sin cabeza · Historia real",
+   "desde": 19416,
+   "hasta": 22616,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 26,
+   "color": "#5a3020",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 09d46db2",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 5bb1caf1",
+   "t": 6242,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 8207c89e",
+   "t": 12916,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 080d1202",
+   "t": 16116,
+   "volumen": 1
+  },
+  {
+   "sonido": "Noche en el desierto",
+   "t": 0,
+   "volumen": 0.35,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 400,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Noche en el desierto",
+   "t": 5200,
+   "volumen": 0.35,
+   "recorte": [
+    0,
+    3642
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 300
+   }
+  },
+  {
+   "sonido": "Atragantarse",
+   "t": 4050,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Atragantarse",
+   "t": 6400,
+   "volumen": 0.5
+  },
+  {
+   "sonido": "Fiesta del pueblo",
+   "t": 15816,
+   "volumen": 0.35,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 800,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Fiesta del pueblo",
+   "t": 21016,
+   "volumen": 0.35,
+   "recorte": [
+    0,
+    1600
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 1500
+   }
+  },
+  {
+   "sonido": "Música: Sneaky Snitch",
+   "t": 0,
+   "volumen": 0.26,
+   "recorte": [
+    45325,
+    54167
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 600
+   }
+  },
+  {
+   "sonido": "Música: Sneaky Snitch",
+   "t": 8842,
+   "volumen": 0.06,
+   "recorte": [
+    54167,
+    61141
+   ],
+   "fundido": {
+    "entrada": 600,
+    "salida": 300
+   }
+  },
+  {
+   "sonido": "Música: Sneaky Snitch",
+   "t": 15816,
+   "volumen": 0.26,
+   "recorte": [
+    61141,
+    67941
+   ],
+   "fundido": {
+    "entrada": 1200,
+    "salida": 2500
+   }
+  }
+ ]
+}

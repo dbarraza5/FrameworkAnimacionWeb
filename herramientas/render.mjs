@@ -15,12 +15,10 @@ import fs from "fs";
 // salida cortada (p. ej. con "| head"): terminar sin error
 process.stdout.on("error", (e) => { if (e.code === "EPIPE") process.exit(0); });
 import {createCanvas} from "canvas";
-import gifenc from "gifenc";
+import {escribirGif} from "./lib/gif.mjs";
 import {cargarMotor} from "./lib/motor.mjs";
 import {documentoEventos, cargadorAssets, cerrar} from "./lib/datos.mjs";
 import {cuadro, leerZona, proporcion, textoLista} from "./lib/vista.mjs";
-
-const {GIFEncoder, quantize, applyPalette} = gifenc;
 
 function argumentos(argv) {
     const a = {_: []};
@@ -93,16 +91,11 @@ async function principal() {
         const hasta = parseInt(a.hasta || String(m.duracionReproduccion() * 1000), 10);
         const fps = parseFloat(a.fps || "12");
         const canvas = createCanvas(w, h), ctx = canvas.getContext("2d");
-        const gif = GIFEncoder();
-        let n = 0;
-        for (let t = desde; t <= hasta; t += 1000 / fps, n++) {
-            await dibujarCuadro(m, ctx, w, h, t, opciones);
-            const {data} = ctx.getImageData(0, 0, w, h);
-            const paleta = quantize(data, 256);
-            gif.writeFrame(applyPalette(data, paleta), w, h, {palette: paleta, delay: Math.round(1000 / fps)});
-        }
-        gif.finish();
-        fs.writeFileSync(a.gif, gif.bytes());
+        const tiempos = [];
+        for (let t = desde; t <= hasta; t += 1000 / fps) tiempos.push(t);
+        const n = tiempos.length;
+        // una paleta para todo el GIF (lib/gif.mjs): sin franjas que cambian de un cuadro a otro
+        fs.writeFileSync(a.gif, await escribirGif({n, w, h, fps, ctx, dibujar: (i) => dibujarCuadro(m, ctx, w, h, tiempos[i], opciones)}));
         process.stdout.write(`GIF ${a.gif}: ${n} cuadros ${w}x${h} de "${doc.nombre}" en ${((Date.now() - inicio) / 1000).toFixed(1)} s\n`);
     } else {
         const tiempos = String(a.t ?? "0").split(",").map((x) => parseInt(x, 10));

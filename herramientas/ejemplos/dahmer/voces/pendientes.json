@@ -1,0 +1,26 @@
+[
+ {
+  "i": 0,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Dahmer recibió 16 cadenas perpetuas.",
+  "archivo": "elevenlabs_e01a66c8.wav"
+ },
+ {
+  "i": 2,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Los agentes fueron despedidos… un juez los reincorporó con salarios atrasados.",
+  "archivo": "elevenlabs_188bd9ab.wav"
+ },
+ {
+  "i": 3,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Y uno de ellos llegó a presidir el sindicato de policías.",
+  "archivo": "elevenlabs_39e2bc08.wav"
+ }
+]

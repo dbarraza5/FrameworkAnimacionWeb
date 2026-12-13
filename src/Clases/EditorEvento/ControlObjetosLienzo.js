@@ -1,6 +1,8 @@
 import {
     cadenaTransformaciones, destransformarPunto, mapaGrupos, normalizarTransformacion, transformarPunto
 } from "../EditorAnimacion/TransformacionInstancia";
+import {escenaEs3d} from "../Tres/Proyeccion";
+import {cajaMundo} from "../Autoria/Render";
 
 // Seleccion y manipulacion de objetos de la escena en el lienzo (Fase 2 de
 // planeacion_escena_objetos.md). Trabaja en la modalidad "Evento":
@@ -198,6 +200,14 @@ export default class ControlObjetosLienzo {
     procesar(lienzo) {
         const ev = lienzo.eventos_;
         const io = lienzo.eventoLienzoEvento;
+        // 3D proyectado (planeacion_3d.md, fase 4): el lienzo muestra la vista proyectada, pero
+        // seleccionar y arrastrar trabajan en 2D y no coincidirian. En una escena 3D el lienzo no
+        // toma los clics ni las flechas (el arrastre panea la vista); los objetos se eligen en la
+        // lista y se cambian con el Inspector o desde la autoria.
+        if (escenaEs3d(ev.escena)) {
+            this.arrastre = null;
+            return false;
+        }
         // si un objeto de la ruta ya no existe (se borro o renombro), volver a la escena
         if (this.ruta.some((n) => !ev.gestion_grupos.getGrupo(n))) {
             this.ruta = [];
@@ -459,6 +469,19 @@ export default class ControlObjetosLienzo {
         const ox = c.x_delta_original, oy = c.y_delta_original;
         const px = 1 / (c.escala || 1);
         const P = (p) => ({x: p.x + ox, y: p.y + oy});
+        // 3D: lo elegido (en la lista) se marca con su caja proyectada, sin manijas
+        if (escenaEs3d(ev.escena)) {
+            ctx.save();
+            ctx.strokeStyle = "#39a0ff";
+            ctx.lineWidth = 1.5 * px;
+            ctx.setLineDash([6 * px, 4 * px]);
+            for (const n of this.seleccion) {
+                const b = cajaMundo(ev, n);
+                if (b) ctx.strokeRect(b.x0 + ox, b.y0 + oy, b.x1 - b.x0, b.y1 - b.y0);
+            }
+            ctx.restore();
+            return;
+        }
 
         // contorno punteado del objeto en el que se entro (contexto de edicion)
         if (this.ruta.length) {

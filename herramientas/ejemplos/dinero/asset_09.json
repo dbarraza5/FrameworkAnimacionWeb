@@ -1,0 +1,279 @@
+{
+ "tipo": "asset",
+ "nombre": "Banco central (papel)",
+ "partes": [
+  {
+   "nombre": "banco_central_todo",
+   "partes": [
+    {
+     "nombre": "banco",
+     "partes": [
+      {
+       "nombre": "bc_escalon1",
+       "color": "#ddd4c4",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -110,
+         -12
+        ],
+        [
+         110,
+         -12
+        ],
+        [
+         110,
+         0
+        ],
+        [
+         -110,
+         0
+        ]
+       ]
+      },
+      {
+       "nombre": "bc_escalon2",
+       "color": "#e7dfce",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -100,
+         -22
+        ],
+        [
+         100,
+         -22
+        ],
+        [
+         100,
+         -12
+        ],
+        [
+         -100,
+         -12
+        ]
+       ]
+      },
+      {
+       "nombre": "bc_base",
+       "color": "#eee6d5",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -92,
+         -30
+        ],
+        [
+         92,
+         -30
+        ],
+        [
+         92,
+         -22
+        ],
+        [
+         -92,
+         -22
+        ]
+       ]
+      },
+      {
+       "nombre": "bc_columna0",
+       "color": "#f4ede0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -82,
+         -120
+        ],
+        [
+         -70,
+         -120
+        ],
+        [
+         -70,
+         -30
+        ],
+        [
+         -82,
+         -30
+        ]
+       ]
+      },
+      {
+       "nombre": "bc_columna1",
+       "color": "#f4ede0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -51,
+         -120
+        ],
+        [
+         -39,
+         -120
+        ],
+        [
+         -39,
+         -30
+        ],
+        [
+         -51,
+         -30
+        ]
+       ]
+      },
+      {
+       "nombre": "bc_columna2",
+       "color": "#f4ede0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -20,
+         -120
+        ],
+        [
+         -8,
+         -120
+        ],
+        [
+         -8,
+         -30
+        ],
+        [
+         -20,
+         -30
+        ]
+       ]
+      },
+      {
+       "nombre": "bc_columna3",
+       "color": "#f4ede0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         11,
+         -120
+        ],
+        [
+         23,
+         -120
+        ],
+        [
+         23,
+         -30
+        ],
+        [
+         11,
+         -30
+        ]
+       ]
+      },
+      {
+       "nombre": "bc_columna4",
+       "color": "#f4ede0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         42,
+         -120
+        ],
+        [
+         54,
+         -120
+        ],
+        [
+         54,
+         -30
+        ],
+        [
+         42,
+         -30
+        ]
+       ]
+      },
+      {
+       "nombre": "bc_columna5",
+       "color": "#f4ede0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         73,
+         -120
+        ],
+        [
+         85,
+         -120
+        ],
+        [
+         85,
+         -30
+        ],
+        [
+         73,
+         -30
+        ]
+       ]
+      },
+      {
+       "nombre": "bc_dintel",
+       "color": "#e7dfce",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -96,
+         -134
+        ],
+        [
+         96,
+         -134
+        ],
+        [
+         96,
+         -120
+        ],
+        [
+         -96,
+         -120
+        ]
+       ]
+      },
+      {
+       "nombre": "bc_frontis",
+       "color": "#eee6d5",
+       "poligono": [
+        [
+         -100,
+         -134
+        ],
+        [
+         0,
+         -176
+        ],
+        [
+         100,
+         -134
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "bc_escudo",
+       "en": [
+        0,
+        -148
+       ],
+       "circulo": {
+        "r": 9,
+        "lados": 14
+       },
+       "color": "#cfb15c",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

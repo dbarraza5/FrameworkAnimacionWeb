@@ -1,0 +1,941 @@
+{
+ "tipo": "escena",
+ "nombre": "1. Gancho",
+ "duracion": 15050,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     9049,
+     400,
+     "mantener"
+    ],
+    [
+     9050,
+     400,
+     "suave"
+    ],
+    [
+     11649,
+     400,
+     "mantener"
+    ],
+    [
+     11650,
+     4360,
+     "suave"
+    ],
+    [
+     15050,
+     4360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     680,
+     "suave"
+    ],
+    [
+     9049,
+     400,
+     "mantener"
+    ],
+    [
+     9050,
+     400,
+     "suave"
+    ],
+    [
+     11649,
+     400,
+     "mantener"
+    ],
+    [
+     11650,
+     760,
+     "suave"
+    ],
+    [
+     15050,
+     800,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.8,
+     "suave"
+    ],
+    [
+     9049,
+     1.9,
+     "mantener"
+    ],
+    [
+     9050,
+     2.2,
+     "suave"
+    ],
+    [
+     11649,
+     3.2,
+     "mantener"
+    ],
+    [
+     11650,
+     1.1,
+     "suave"
+    ],
+    [
+     15050,
+     0.78,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo futurista (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Moneda bitcoin (plano)",
+   "nombre": "moneda0",
+   "en": [
+    130,
+    558
+   ],
+   "escala": 2.2,
+   "acciones": [
+    [
+     0,
+     "Girar"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Moneda bitcoin (plano)",
+   "nombre": "moneda1",
+   "en": [
+    400,
+    434
+   ],
+   "escala": 2.6,
+   "acciones": [
+    [
+     0,
+     "Girar"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Moneda bitcoin (plano)",
+   "nombre": "moneda2",
+   "en": [
+    610,
+    640
+   ],
+   "escala": 2,
+   "acciones": [
+    [
+     0,
+     "Girar"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Moneda bitcoin (plano)",
+   "nombre": "moneda3",
+   "en": [
+    270,
+    764
+   ],
+   "escala": 1.6,
+   "acciones": [
+    [
+     0,
+     "Girar"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Moneda bitcoin (plano)",
+   "nombre": "moneda4",
+   "en": [
+    540,
+    876
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Girar"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "nombre": "vhs_velo_9050",
+   "en": [
+    400,
+    400
+   ],
+   "plano": 9,
+   "rect": [
+    -400,
+    -500,
+    400,
+    500
+   ],
+   "color": "rgba(70,90,150,0.3)",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9050,
+      1,
+      "mantener"
+     ],
+     [
+      11650,
+      0,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vhs_raya0_9050",
+   "en": [
+    400,
+    -100
+   ],
+   "plano": 9,
+   "rect": [
+    -400,
+    -5,
+    400,
+    5
+   ],
+   "color": "rgba(255,255,255,0.5)",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "y": [
+     [
+      0,
+      -200,
+      "mantener"
+     ],
+     [
+      9050,
+      -100
+     ],
+     [
+      9429,
+      900,
+      "mantener"
+     ],
+     [
+      9430,
+      -100
+     ],
+     [
+      9809,
+      900,
+      "mantener"
+     ],
+     [
+      9810,
+      -100
+     ],
+     [
+      10189,
+      900,
+      "mantener"
+     ],
+     [
+      10190,
+      -100
+     ],
+     [
+      10569,
+      900,
+      "mantener"
+     ],
+     [
+      10570,
+      -100
+     ],
+     [
+      10949,
+      900,
+      "mantener"
+     ],
+     [
+      10950,
+      -100
+     ],
+     [
+      11329,
+      900,
+      "mantener"
+     ],
+     [
+      11330,
+      -100
+     ],
+     [
+      11709,
+      900,
+      "mantener"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9050,
+      1,
+      "mantener"
+     ],
+     [
+      11650,
+      0,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vhs_raya1_9050",
+   "en": [
+    400,
+    -100
+   ],
+   "plano": 9,
+   "rect": [
+    -400,
+    -14,
+    400,
+    14
+   ],
+   "color": "rgba(255,255,255,0.5)",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "y": [
+     [
+      0,
+      -200,
+      "mantener"
+     ],
+     [
+      9145,
+      -100
+     ],
+     [
+      9524,
+      900,
+      "mantener"
+     ],
+     [
+      9525,
+      -100
+     ],
+     [
+      9904,
+      900,
+      "mantener"
+     ],
+     [
+      9905,
+      -100
+     ],
+     [
+      10284,
+      900,
+      "mantener"
+     ],
+     [
+      10285,
+      -100
+     ],
+     [
+      10664,
+      900,
+      "mantener"
+     ],
+     [
+      10665,
+      -100
+     ],
+     [
+      11044,
+      900,
+      "mantener"
+     ],
+     [
+      11045,
+      -100
+     ],
+     [
+      11424,
+      900,
+      "mantener"
+     ],
+     [
+      11425,
+      -100
+     ],
+     [
+      11804,
+      900,
+      "mantener"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9050,
+      1,
+      "mantener"
+     ],
+     [
+      11650,
+      0,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vhs_raya2_9050",
+   "en": [
+    400,
+    -100
+   ],
+   "plano": 9,
+   "rect": [
+    -400,
+    -23,
+    400,
+    23
+   ],
+   "color": "rgba(255,255,255,0.5)",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "y": [
+     [
+      0,
+      -200,
+      "mantener"
+     ],
+     [
+      9240,
+      -100
+     ],
+     [
+      9619,
+      900,
+      "mantener"
+     ],
+     [
+      9620,
+      -100
+     ],
+     [
+      9999,
+      900,
+      "mantener"
+     ],
+     [
+      10000,
+      -100
+     ],
+     [
+      10379,
+      900,
+      "mantener"
+     ],
+     [
+      10380,
+      -100
+     ],
+     [
+      10759,
+      900,
+      "mantener"
+     ],
+     [
+      10760,
+      -100
+     ],
+     [
+      11139,
+      900,
+      "mantener"
+     ],
+     [
+      11140,
+      -100
+     ],
+     [
+      11519,
+      900,
+      "mantener"
+     ],
+     [
+      11520,
+      -100
+     ],
+     [
+      11899,
+      900,
+      "mantener"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9050,
+      1,
+      "mantener"
+     ],
+     [
+      11650,
+      0,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vhs_raya3_9050",
+   "en": [
+    400,
+    -100
+   ],
+   "plano": 9,
+   "rect": [
+    -400,
+    -5,
+    400,
+    5
+   ],
+   "color": "rgba(255,255,255,0.5)",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "y": [
+     [
+      0,
+      -200,
+      "mantener"
+     ],
+     [
+      9335,
+      -100
+     ],
+     [
+      9714,
+      900,
+      "mantener"
+     ],
+     [
+      9715,
+      -100
+     ],
+     [
+      10094,
+      900,
+      "mantener"
+     ],
+     [
+      10095,
+      -100
+     ],
+     [
+      10474,
+      900,
+      "mantener"
+     ],
+     [
+      10475,
+      -100
+     ],
+     [
+      10854,
+      900,
+      "mantener"
+     ],
+     [
+      10855,
+      -100
+     ],
+     [
+      11234,
+      900,
+      "mantener"
+     ],
+     [
+      11235,
+      -100
+     ],
+     [
+      11614,
+      900,
+      "mantener"
+     ],
+     [
+      11615,
+      -100
+     ],
+     [
+      11994,
+      900,
+      "mantener"
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9050,
+      1,
+      "mantener"
+     ],
+     [
+      11650,
+      0,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vhs_rebobinar_9050",
+   "en": [
+    270,
+    170
+   ],
+   "plano": 9,
+   "partes": [
+    {
+     "nombre": "vhs_tri0",
+     "color": "#f4f4f0",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       17,
+       -17
+      ],
+      [
+       17,
+       17
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "vhs_tri1",
+     "color": "#f4f4f0",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       0,
+       -17
+      ],
+      [
+       0,
+       17
+      ],
+      [
+       -17,
+       0
+      ]
+     ]
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9050,
+      1,
+      "mantener"
+     ],
+     [
+      11650,
+      0,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo pueblo (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Niño del pueblo (plano)",
+   "nombre": "nino",
+   "en": [
+    4300,
+    1040
+   ],
+   "escala": 0.945,
+   "acciones": [
+    [
+     0,
+     "Saludar"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Vecino 1 (plano)",
+   "nombre": "vecino",
+   "en": [
+    4620,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true
+  },
+  {
+   "nombre": "sepia",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#c8a070",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      11650,
+      0.7,
+      "suave"
+     ],
+     [
+      12850,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Las criptomonedas parecen lo más moderno que existe.",
+   "desde": 150,
+   "hasta": 4402,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Pero la idea que las hace funcionar tiene miles de años.",
+   "desde": 4502,
+   "hasta": 9050,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Para entenderla, hay que viajar al pasado.",
+   "desde": 9150,
+   "hasta": 12661,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "¿Dinero del futuro?",
+   "desde": 500,
+   "hasta": 8850,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "2026",
+   "desde": 9050,
+   "hasta": 9530,
+   "estilo": "texto",
+   "en": [
+    364,
+    262
+   ],
+   "tamano": 26,
+   "color": "#f4f0e4",
+   "fuente": "mono",
+   "velocidad": 0
+  },
+  {
+   "texto": "1900",
+   "desde": 9530,
+   "hasta": 10010,
+   "estilo": "texto",
+   "en": [
+    364,
+    262
+   ],
+   "tamano": 26,
+   "color": "#f4f0e4",
+   "fuente": "mono",
+   "velocidad": 0
+  },
+  {
+   "texto": "500",
+   "desde": 10010,
+   "hasta": 10490,
+   "estilo": "texto",
+   "en": [
+    373,
+    262
+   ],
+   "tamano": 26,
+   "color": "#f4f0e4",
+   "fuente": "mono",
+   "velocidad": 0
+  },
+  {
+   "texto": "0",
+   "desde": 10490,
+   "hasta": 10970,
+   "estilo": "texto",
+   "en": [
+    391,
+    262
+   ],
+   "tamano": 26,
+   "color": "#f4f0e4",
+   "fuente": "mono",
+   "velocidad": 0
+  },
+  {
+   "texto": "1000 a. C.",
+   "desde": 10970,
+   "hasta": 11650,
+   "estilo": "texto",
+   "en": [
+    310,
+    262
+   ],
+   "tamano": 26,
+   "color": "#f4f0e4",
+   "fuente": "mono",
+   "velocidad": 0
+  },
+  {
+   "texto": "Una idea de hace miles de años",
+   "desde": 12150,
+   "hasta": 14950,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

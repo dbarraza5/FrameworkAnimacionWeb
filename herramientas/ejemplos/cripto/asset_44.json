@@ -1,0 +1,524 @@
+{
+ "tipo": "asset",
+ "nombre": "Tablilla de testigo (plano)",
+ "duracion": 2800,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2800,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Quieta",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Anotar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 1800,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Rechazar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 2000,
+   "tiempo_final": 2600,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "tt_marco",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -26,
+     -64
+    ],
+    [
+     26,
+     -64
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     -26,
+     0
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -64
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#5f5f66"
+     ],
+     [
+      1,
+      "#3e3e45"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "tt_hoja",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -21,
+     -58
+    ],
+    [
+     21,
+     -58
+    ],
+    [
+     21,
+     -6
+    ],
+    [
+     -21,
+     -6
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -58
+    ],
+    "a": [
+     0,
+     -6
+    ],
+    "colores": [
+     [
+      0,
+      "#ebf3f8"
+     ],
+     [
+      1,
+      "#d0d9de"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "tt_renglon0",
+   "color": "#8ca0b2",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -16,
+     -50
+    ],
+    [
+     16,
+     -50
+    ],
+    [
+     16,
+     -47
+    ],
+    [
+     -16,
+     -47
+    ]
+   ]
+  },
+  {
+   "nombre": "tt_renglon1",
+   "color": "#8ca0b2",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -16,
+     -39
+    ],
+    [
+     8,
+     -39
+    ],
+    [
+     8,
+     -36
+    ],
+    [
+     -16,
+     -36
+    ]
+   ]
+  },
+  {
+   "nombre": "tt_renglon2",
+   "color": "#8ca0b2",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -16,
+     -28
+    ],
+    [
+     16,
+     -28
+    ],
+    [
+     16,
+     -25
+    ],
+    [
+     -16,
+     -25
+    ]
+   ]
+  },
+  {
+   "nombre": "tt_nuevo",
+   "partes": [
+    {
+     "nombre": "tt_nuevo_l",
+     "color": "#25b362",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -16,
+       -17
+      ],
+      [
+       12,
+       -17
+      ],
+      [
+       12,
+       -14
+      ],
+      [
+       -16,
+       -14
+      ]
+     ]
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      0.25,
+      "lineal"
+     ],
+     [
+      1300,
+      0.5,
+      "lineal"
+     ],
+     [
+      1350,
+      0.75,
+      "lineal"
+     ],
+     [
+      1400,
+      1,
+      "lineal"
+     ],
+     [
+      1800,
+      1,
+      "lineal"
+     ],
+     [
+      2000,
+      1,
+      "lineal"
+     ],
+     [
+      2600,
+      1,
+      "lineal"
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      1,
+      "lineal"
+     ],
+     [
+      1000,
+      1,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      0.13,
+      "lineal"
+     ],
+     [
+      1300,
+      0.25,
+      "lineal"
+     ],
+     [
+      1350,
+      0.38,
+      "lineal"
+     ],
+     [
+      1400,
+      0.5,
+      "lineal"
+     ],
+     [
+      1450,
+      0.63,
+      "lineal"
+     ],
+     [
+      1500,
+      0.75,
+      "lineal"
+     ],
+     [
+      1550,
+      0.88,
+      "lineal"
+     ],
+     [
+      1600,
+      1,
+      "lineal"
+     ],
+     [
+      1800,
+      1,
+      "lineal"
+     ],
+     [
+      2000,
+      1,
+      "lineal"
+     ],
+     [
+      2600,
+      1,
+      "lineal"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "tt_rojo",
+   "partes": [
+    {
+     "nombre": "tt_x1",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -17.62,
+       -52.82
+      ],
+      [
+       14.38,
+       -8.82
+      ],
+      [
+       17.62,
+       -11.18
+      ],
+      [
+       -14.38,
+       -55.18
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -55.18
+      ],
+      "a": [
+       0,
+       -8.82
+      ],
+      "colores": [
+       [
+        0,
+        "#fe5249"
+       ],
+       [
+        1,
+        "#e43027"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "tt_x2",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       14.38,
+       -55.18
+      ],
+      [
+       -17.62,
+       -11.18
+      ],
+      [
+       -14.38,
+       -8.82
+      ],
+      [
+       17.62,
+       -52.82
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -55.18
+      ],
+      "a": [
+       0,
+       -8.82
+      ],
+      "colores": [
+       [
+        0,
+        "#fe5249"
+       ],
+       [
+        1,
+        "#e43027"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1800,
+      0,
+      "lineal"
+     ],
+     [
+      2000,
+      0,
+      "lineal"
+     ],
+     [
+      2050,
+      0.33,
+      "lineal"
+     ],
+     [
+      2100,
+      0.67,
+      "lineal"
+     ],
+     [
+      2150,
+      1,
+      "lineal"
+     ],
+     [
+      2600,
+      1,
+      "lineal"
+     ]
+    ]
+   }
+  }
+ ]
+}

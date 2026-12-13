@@ -1,0 +1,853 @@
+{
+ "tipo": "asset",
+ "nombre": "Camioneta de Carreteras (plano)",
+ "duracion": 2000,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Quieta",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Andar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 1800,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "cm_cuerpo",
+   "poligono": [
+    [
+     -300,
+     -36
+    ],
+    [
+     -300,
+     -110
+    ],
+    [
+     40,
+     -110
+    ],
+    [
+     60,
+     -190
+    ],
+    [
+     190,
+     -190
+    ],
+    [
+     230,
+     -118
+    ],
+    [
+     300,
+     -106
+    ],
+    [
+     304,
+     -36
+    ]
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -190
+    ],
+    "a": [
+     0,
+     -36
+    ],
+    "colores": [
+     [
+      0,
+      "#ffb746"
+     ],
+     [
+      1,
+      "#ea9a23"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_vidrio",
+   "poligono": [
+    [
+     74,
+     -180
+    ],
+    [
+     178,
+     -180
+    ],
+    [
+     212,
+     -122
+    ],
+    [
+     70,
+     -122
+    ]
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -180
+    ],
+    "a": [
+     0,
+     -122
+    ],
+    "colores": [
+     [
+      0,
+      "#c4e8f3"
+     ],
+     [
+      1,
+      "#a8ced9"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_caja_borde",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -300,
+     -118
+    ],
+    [
+     40,
+     -118
+    ],
+    [
+     40,
+     -108
+    ],
+    [
+     -300,
+     -108
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -118
+    ],
+    "a": [
+     0,
+     -108
+    ],
+    "colores": [
+     [
+      0,
+      "#e7a141"
+     ],
+     [
+      1,
+      "#cc831f"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_franja",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -300,
+     -80
+    ],
+    [
+     304,
+     -80
+    ],
+    [
+     304,
+     -72
+    ],
+    [
+     -300,
+     -72
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -80
+    ],
+    "a": [
+     0,
+     -72
+    ],
+    "colores": [
+     [
+      0,
+      "#faefd5"
+     ],
+     [
+      1,
+      "#e1d5ba"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_escudo",
+   "en": [
+    130,
+    -88
+   ],
+   "circulo": {
+    "r": 14,
+    "lados": 6
+   },
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -14
+    ],
+    "a": [
+     0,
+     14
+    ],
+    "colores": [
+     [
+      0,
+      "#4e8f6c"
+     ],
+     [
+      1,
+      "#2c714c"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_escudo_in",
+   "en": [
+    130,
+    -88
+   ],
+   "circulo": {
+    "r": 7,
+    "lados": 6
+   },
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -7
+    ],
+    "a": [
+     0,
+     7
+    ],
+    "colores": [
+     [
+      0,
+      "#faefd5"
+     ],
+     [
+      1,
+      "#e1d5ba"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_paragolpe",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     296,
+     -54
+    ],
+    [
+     312,
+     -54
+    ],
+    [
+     312,
+     -38
+    ],
+    [
+     296,
+     -38
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -54
+    ],
+    "a": [
+     0,
+     -38
+    ],
+    "colores": [
+     [
+      0,
+      "#d2d5dc"
+     ],
+     [
+      1,
+      "#b7bac1"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_faro",
+   "en": [
+    296,
+    -92
+   ],
+   "elipse": [
+    7,
+    9
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -9
+    ],
+    "a": [
+     0,
+     9
+    ],
+    "colores": [
+     [
+      0,
+      "#fffac1"
+     ],
+     [
+      1,
+      "#ede0a5"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_pala1",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -259.02,
+     -107.7
+    ],
+    [
+     -119.02,
+     -167.7
+    ],
+    [
+     -120.98,
+     -172.3
+    ],
+    [
+     -260.98,
+     -112.3
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -172.3
+    ],
+    "a": [
+     0,
+     -107.7
+    ],
+    "colores": [
+     [
+      0,
+      "#ba865c"
+     ],
+     [
+      1,
+      "#9d663b"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_pala2",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -219.25,
+     -107.61
+    ],
+    [
+     -59.25,
+     -157.61
+    ],
+    [
+     -60.75,
+     -162.39
+    ],
+    [
+     -220.75,
+     -112.39
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -162.39
+    ],
+    "a": [
+     0,
+     -107.61
+    ],
+    "colores": [
+     [
+      0,
+      "#ba865c"
+     ],
+     [
+      1,
+      "#9d663b"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_rueda1",
+   "en": [
+    -190,
+    -34
+   ],
+   "partes": [
+    {
+     "nombre": "cm_rueda1_goma",
+     "circulo": {
+      "r": 34,
+      "lados": 20
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -34
+      ],
+      "a": [
+       0,
+       34
+      ],
+      "colores": [
+       [
+        0,
+        "#49494d"
+       ],
+       [
+        1,
+        "#27272b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cm_rueda1_llanta",
+     "circulo": {
+      "r": 17,
+      "lados": 14
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -17
+      ],
+      "a": [
+       0,
+       17
+      ],
+      "colores": [
+       [
+        0,
+        "#d2d5dc"
+       ],
+       [
+        1,
+        "#b7bac1"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cm_rueda1_rayo",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -2,
+       -15
+      ],
+      [
+       2,
+       -15
+      ],
+      [
+       2,
+       15
+      ],
+      [
+       -2,
+       15
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -15
+      ],
+      "a": [
+       0,
+       15
+      ],
+      "colores": [
+       [
+        0,
+        "#9fa3a9"
+       ],
+       [
+        1,
+        "#81858c"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "rotacion": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      30,
+      "lineal"
+     ],
+     [
+      1300,
+      60,
+      "lineal"
+     ],
+     [
+      1350,
+      90,
+      "lineal"
+     ],
+     [
+      1400,
+      120,
+      "lineal"
+     ],
+     [
+      1450,
+      150,
+      "lineal"
+     ],
+     [
+      1500,
+      180,
+      "lineal"
+     ],
+     [
+      1550,
+      210,
+      "lineal"
+     ],
+     [
+      1600,
+      240,
+      "lineal"
+     ],
+     [
+      1650,
+      270,
+      "lineal"
+     ],
+     [
+      1700,
+      300,
+      "lineal"
+     ],
+     [
+      1750,
+      330,
+      "lineal"
+     ],
+     [
+      1800,
+      360,
+      "lineal"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cm_rueda2",
+   "en": [
+    190,
+    -34
+   ],
+   "partes": [
+    {
+     "nombre": "cm_rueda2_goma",
+     "circulo": {
+      "r": 34,
+      "lados": 20
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -34
+      ],
+      "a": [
+       0,
+       34
+      ],
+      "colores": [
+       [
+        0,
+        "#49494d"
+       ],
+       [
+        1,
+        "#27272b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cm_rueda2_llanta",
+     "circulo": {
+      "r": 17,
+      "lados": 14
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -17
+      ],
+      "a": [
+       0,
+       17
+      ],
+      "colores": [
+       [
+        0,
+        "#d2d5dc"
+       ],
+       [
+        1,
+        "#b7bac1"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cm_rueda2_rayo",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -2,
+       -15
+      ],
+      [
+       2,
+       -15
+      ],
+      [
+       2,
+       15
+      ],
+      [
+       -2,
+       15
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -15
+      ],
+      "a": [
+       0,
+       15
+      ],
+      "colores": [
+       [
+        0,
+        "#9fa3a9"
+       ],
+       [
+        1,
+        "#81858c"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "rotacion": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      30,
+      "lineal"
+     ],
+     [
+      1300,
+      60,
+      "lineal"
+     ],
+     [
+      1350,
+      90,
+      "lineal"
+     ],
+     [
+      1400,
+      120,
+      "lineal"
+     ],
+     [
+      1450,
+      150,
+      "lineal"
+     ],
+     [
+      1500,
+      180,
+      "lineal"
+     ],
+     [
+      1550,
+      210,
+      "lineal"
+     ],
+     [
+      1600,
+      240,
+      "lineal"
+     ],
+     [
+      1650,
+      270,
+      "lineal"
+     ],
+     [
+      1700,
+      300,
+      "lineal"
+     ],
+     [
+      1750,
+      330,
+      "lineal"
+     ],
+     [
+      1800,
+      360,
+      "lineal"
+     ]
+    ]
+   }
+  }
+ ]
+}

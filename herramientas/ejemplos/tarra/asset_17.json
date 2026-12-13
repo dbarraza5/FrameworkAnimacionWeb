@@ -1,0 +1,293 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo oficina adentro (papel)",
+ "partes": [
+  {
+   "nombre": "oficina_adentro",
+   "partes": [
+    {
+     "nombre": "oa_pared",
+     "rect": [
+      -460,
+      -1500,
+      460,
+      0
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#f5e9d2"
+       ],
+       [
+        1,
+        "#eddbbb"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "oa_ventana_marco",
+     "color": "#fff6e4",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -380,
+       -620
+      ],
+      [
+       -140,
+       -620
+      ],
+      [
+       -140,
+       -380
+      ],
+      [
+       -380,
+       -380
+      ]
+     ]
+    },
+    {
+     "nombre": "oa_ventana",
+     "color": "#abdaee",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -368,
+       -608
+      ],
+      [
+       -152,
+       -608
+      ],
+      [
+       -152,
+       -392
+      ],
+      [
+       -368,
+       -392
+      ]
+     ]
+    },
+    {
+     "nombre": "oa_estante",
+     "color": "#b98963",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       120,
+       -560
+      ],
+      [
+       400,
+       -560
+      ],
+      [
+       400,
+       -540
+      ],
+      [
+       120,
+       -540
+      ]
+     ]
+    },
+    {
+     "nombre": "oa_libro0",
+     "color": "#cb775c",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       140,
+       -620
+      ],
+      [
+       176,
+       -620
+      ],
+      [
+       176,
+       -560
+      ],
+      [
+       140,
+       -560
+      ]
+     ]
+    },
+    {
+     "nombre": "oa_libro1",
+     "color": "#72a578",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       186,
+       -620
+      ],
+      [
+       222,
+       -620
+      ],
+      [
+       222,
+       -560
+      ],
+      [
+       186,
+       -560
+      ]
+     ]
+    },
+    {
+     "nombre": "oa_libro2",
+     "color": "#ebcd7d",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       232,
+       -620
+      ],
+      [
+       268,
+       -620
+      ],
+      [
+       268,
+       -560
+      ],
+      [
+       232,
+       -560
+      ]
+     ]
+    },
+    {
+     "nombre": "oa_libro3",
+     "color": "#9cbcd9",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       278,
+       -620
+      ],
+      [
+       314,
+       -620
+      ],
+      [
+       314,
+       -560
+      ],
+      [
+       278,
+       -560
+      ]
+     ]
+    },
+    {
+     "nombre": "oa_cuadro",
+     "color": "#fff6e4",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       160,
+       -420
+      ],
+      [
+       320,
+       -420
+      ],
+      [
+       320,
+       -300
+      ],
+      [
+       160,
+       -300
+      ]
+     ]
+    },
+    {
+     "nombre": "oa_cuadro_elefante",
+     "en": [
+      240,
+      -360
+     ],
+     "elipse": [
+      44,
+      28
+     ],
+     "color": "#b2b6bd",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "oa_zocalo",
+     "color": "#d9bf94",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -460,
+       -30
+      ],
+      [
+       460,
+       -30
+      ],
+      [
+       460,
+       0
+      ],
+      [
+       -460,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "oa_piso",
+     "rect": [
+      -460,
+      0,
+      460,
+      1100
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       0
+      ],
+      "a": [
+       0,
+       600
+      ],
+      "colores": [
+       [
+        0,
+        "#cfae83"
+       ],
+       [
+        1,
+        "#b2916a"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

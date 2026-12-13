@@ -1,0 +1,472 @@
+{
+ "tipo": "escena",
+ "nombre": "2. Antes del dinero",
+ "duracion": 13837,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     6895,
+     360,
+     "mantener"
+    ],
+    [
+     6896,
+     4400,
+     "suave"
+    ],
+    [
+     13837,
+     4400,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     860,
+     "suave"
+    ],
+    [
+     6895,
+     860,
+     "mantener"
+    ],
+    [
+     6896,
+     820,
+     "suave"
+    ],
+    [
+     13837,
+     830,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.3,
+     "suave"
+    ],
+    [
+     6895,
+     1.38,
+     "mantener"
+    ],
+    [
+     6896,
+     1.15,
+     "suave"
+    ],
+    [
+     13837,
+     1.25,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo feria antigua (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Feriante 1 (plano)",
+   "nombre": "feriante1",
+   "en": [
+    190,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     600,
+     "Dar",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Feriante 2 (plano)",
+   "nombre": "feriante2",
+   "en": [
+    530,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     700,
+     "Dar",
+     false
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Papas (plano)",
+   "nombre": "papas",
+   "en": [
+    250,
+    800
+   ],
+   "escala": 1.4,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      250,
+      "mantener"
+     ],
+     [
+      1000,
+      250,
+      "suave"
+     ],
+     [
+      2200,
+      440
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Ovillo (plano)",
+   "nombre": "ovillo",
+   "en": [
+    470,
+    800
+   ],
+   "escala": 1.4,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      470,
+      "mantener"
+     ],
+     [
+      1000,
+      470,
+      "suave"
+     ],
+     [
+      2200,
+      280
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Gallina (plano)",
+   "nombre": "gallina",
+   "en": [
+    210,
+    1040
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      210,
+      "mantener"
+     ],
+     [
+      3400,
+      210,
+      "suave"
+     ],
+     [
+      4600,
+      490
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vasija (plano)",
+   "nombre": "vasija",
+   "en": [
+    510,
+    1040
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      510,
+      "mantener"
+     ],
+     [
+      3400,
+      510,
+      "suave"
+     ],
+     [
+      4600,
+      230
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo aldea (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Vecina 1 (plano)",
+   "nombre": "vecina1",
+   "en": [
+    4220,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     7496,
+     "Dar",
+     false
+    ],
+    [
+     9496,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecina 2 (plano)",
+   "nombre": "vecina2",
+   "en": [
+    4520,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8896,
+     "Saludar"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Canasta (plano)",
+   "nombre": "canasta",
+   "en": [
+    4310,
+    800
+   ],
+   "escala": 1.4,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      4310,
+      "mantener"
+     ],
+     [
+      7796,
+      4310,
+      "suave"
+     ],
+     [
+      8896,
+      4450
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Antes del dinero",
+   "desde": 400,
+   "hasta": 6600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "La gente intercambiaba cosas: en las ferias, papas por lana, gallinas por cerámica.",
+   "desde": 300,
+   "hasta": 6696,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "⇄",
+   "desde": 1200,
+   "hasta": 6500,
+   "estilo": "texto",
+   "en": [
+    336,
+    700
+   ],
+   "tamano": 60,
+   "color": "#2a2a3a",
+   "velocidad": 0,
+   "entrada": 300
+  },
+  {
+   "texto": "Pero entre vecinos que se veían a diario había algo más simple: la confianza.",
+   "desde": 7096,
+   "hasta": 13637,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "nino": {
+   "motor": "elevenlabs",
+   "voz": "AMBVcbDUrtlxvHXHb36e"
+  },
+  "papa": {
+   "motor": "elevenlabs",
+   "voz": "1PMzENuZ9EgltcPvPcD7"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador a5ece368",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 0f49fd12",
+   "t": 7096,
+   "volumen": 1
+  },
+  {
+   "sonido": "Mercado antiguo",
+   "t": 0,
+   "volumen": 0.15,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 500,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Mercado antiguo",
+   "t": 5200,
+   "volumen": 0.15,
+   "recorte": [
+    0,
+    1696
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Mercado antiguo",
+   "t": 6896,
+   "volumen": 0.06,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 400,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Mercado antiguo",
+   "t": 12096,
+   "volumen": 0.06,
+   "recorte": [
+    0,
+    1741
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.2,
+   "recorte": [
+    34278,
+    48115
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

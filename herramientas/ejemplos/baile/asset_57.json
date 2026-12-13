@@ -1,0 +1,112 @@
+{
+ "tipo": "asset",
+ "nombre": "Figura de San Vito (siniestro)",
+ "partes": [
+  {
+   "nombre": "santo",
+   "partes": [
+    {
+     "nombre": "peana",
+     "color": "#343029",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -22,
+       0
+      ],
+      [
+       22,
+       0
+      ],
+      [
+       18,
+       -14
+      ],
+      [
+       -18,
+       -14
+      ]
+     ]
+    },
+    {
+     "nombre": "santo_manto",
+     "color": "#433e34",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -16,
+       -14
+      ],
+      [
+       16,
+       -14
+      ],
+      [
+       12,
+       -80
+      ],
+      [
+       0,
+       -88
+      ],
+      [
+       -12,
+       -80
+      ]
+     ],
+     "partes": []
+    },
+    {
+     "nombre": "santo_cara",
+     "en": [
+      0,
+      -98
+     ],
+     "elipse": [
+      9,
+      11
+     ],
+     "color": "#737062",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "santo_aureola",
+     "en": [
+      0,
+      -100
+     ],
+     "circulo": {
+      "r": 16,
+      "lados": 20
+     },
+     "color": "rgba(0,0,0,0)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "santo_palma",
+     "color": "#343931",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       10,
+       -40
+      ],
+      [
+       14,
+       -40
+      ],
+      [
+       24,
+       -92
+      ],
+      [
+       20,
+       -92
+      ]
+     ]
+    }
+   ],
+   "borde": "rgba(0,0,0,0)"
+  }
+ ]
+}

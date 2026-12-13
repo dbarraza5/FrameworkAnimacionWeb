@@ -1,0 +1,818 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería de lugares",
+ "duracion": 26400,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "sonido": "no_lleva",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     2399,
+     360,
+     "mantener"
+    ],
+    [
+     2400,
+     4360,
+     "suave"
+    ],
+    [
+     4799,
+     4360,
+     "mantener"
+    ],
+    [
+     4800,
+     8360,
+     "suave"
+    ],
+    [
+     7199,
+     8360,
+     "mantener"
+    ],
+    [
+     7200,
+     12360,
+     "suave"
+    ],
+    [
+     9599,
+     12360,
+     "mantener"
+    ],
+    [
+     9600,
+     16360,
+     "suave"
+    ],
+    [
+     11999,
+     16360,
+     "mantener"
+    ],
+    [
+     12000,
+     20360,
+     "suave"
+    ],
+    [
+     14399,
+     20360,
+     "mantener"
+    ],
+    [
+     14400,
+     24360,
+     "suave"
+    ],
+    [
+     16799,
+     24360,
+     "mantener"
+    ],
+    [
+     16800,
+     28360,
+     "suave"
+    ],
+    [
+     19199,
+     28360,
+     "mantener"
+    ],
+    [
+     19200,
+     32360,
+     "suave"
+    ],
+    [
+     21599,
+     32360,
+     "mantener"
+    ],
+    [
+     21600,
+     36360,
+     "suave"
+    ],
+    [
+     23999,
+     36360,
+     "mantener"
+    ],
+    [
+     24000,
+     40360,
+     "suave"
+    ],
+    [
+     26400,
+     40360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     640,
+     "suave"
+    ],
+    [
+     2399,
+     640,
+     "mantener"
+    ],
+    [
+     2400,
+     640,
+     "suave"
+    ],
+    [
+     4799,
+     640,
+     "mantener"
+    ],
+    [
+     4800,
+     640,
+     "suave"
+    ],
+    [
+     7199,
+     640,
+     "mantener"
+    ],
+    [
+     7200,
+     640,
+     "suave"
+    ],
+    [
+     9599,
+     640,
+     "mantener"
+    ],
+    [
+     9600,
+     640,
+     "suave"
+    ],
+    [
+     11999,
+     640,
+     "mantener"
+    ],
+    [
+     12000,
+     640,
+     "suave"
+    ],
+    [
+     14399,
+     640,
+     "mantener"
+    ],
+    [
+     14400,
+     640,
+     "suave"
+    ],
+    [
+     16799,
+     640,
+     "mantener"
+    ],
+    [
+     16800,
+     640,
+     "suave"
+    ],
+    [
+     19199,
+     640,
+     "mantener"
+    ],
+    [
+     19200,
+     640,
+     "suave"
+    ],
+    [
+     21599,
+     640,
+     "mantener"
+    ],
+    [
+     21600,
+     640,
+     "suave"
+    ],
+    [
+     23999,
+     640,
+     "mantener"
+    ],
+    [
+     24000,
+     640,
+     "suave"
+    ],
+    [
+     26400,
+     640,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     2399,
+     1.04,
+     "mantener"
+    ],
+    [
+     2400,
+     1,
+     "suave"
+    ],
+    [
+     4799,
+     1.04,
+     "mantener"
+    ],
+    [
+     4800,
+     1,
+     "suave"
+    ],
+    [
+     7199,
+     1.04,
+     "mantener"
+    ],
+    [
+     7200,
+     1,
+     "suave"
+    ],
+    [
+     9599,
+     1.04,
+     "mantener"
+    ],
+    [
+     9600,
+     1,
+     "suave"
+    ],
+    [
+     11999,
+     1.04,
+     "mantener"
+    ],
+    [
+     12000,
+     1,
+     "suave"
+    ],
+    [
+     14399,
+     1.04,
+     "mantener"
+    ],
+    [
+     14400,
+     1,
+     "suave"
+    ],
+    [
+     16799,
+     1.04,
+     "mantener"
+    ],
+    [
+     16800,
+     1,
+     "suave"
+    ],
+    [
+     19199,
+     1.04,
+     "mantener"
+    ],
+    [
+     19200,
+     1,
+     "suave"
+    ],
+    [
+     21599,
+     1.04,
+     "mantener"
+    ],
+    [
+     21600,
+     1,
+     "suave"
+    ],
+    [
+     23999,
+     1.04,
+     "mantener"
+    ],
+    [
+     24000,
+     1,
+     "suave"
+    ],
+    [
+     26400,
+     1.04,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo campamento base (lejos)",
+   "nombre": "fondo_0_lejos",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo campamento base",
+   "nombre": "fondo_0",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo ladera de noche (lejos)",
+   "nombre": "fondo_1_lejos",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     4360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo ladera de noche",
+   "nombre": "fondo_1",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo escalón (lejos)",
+   "nombre": "fondo_2_lejos",
+   "en": [
+    8000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     8360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo escalón",
+   "nombre": "fondo_2",
+   "en": [
+    8000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cresta (lejos)",
+   "nombre": "fondo_3_lejos",
+   "en": [
+    12000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     12360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo cresta",
+   "nombre": "fondo_3",
+   "en": [
+    12000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo collado de noche (lejos)",
+   "nombre": "fondo_4_lejos",
+   "en": [
+    16000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     16360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo collado de noche",
+   "nombre": "fondo_4",
+   "en": [
+    16000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo collado de día (lejos)",
+   "nombre": "fondo_5_lejos",
+   "en": [
+    20000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     20360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo collado de día",
+   "nombre": "fondo_5",
+   "en": [
+    20000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cumbre sur de noche (lejos)",
+   "nombre": "fondo_6_lejos",
+   "en": [
+    24000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     24360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo cumbre sur de noche",
+   "nombre": "fondo_6",
+   "en": [
+    24000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cumbre sur al alba (lejos)",
+   "nombre": "fondo_7_lejos",
+   "en": [
+    28000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     28360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo cumbre sur al alba",
+   "nombre": "fondo_7",
+   "en": [
+    28000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo valle (lejos)",
+   "nombre": "fondo_8_lejos",
+   "en": [
+    32000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     32360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo valle",
+   "nombre": "fondo_8",
+   "en": [
+    32000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo montaña al amanecer",
+   "nombre": "fondo_9",
+   "en": [
+    36000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo perfil de la ruta",
+   "nombre": "fondo_10",
+   "en": [
+    40000,
+    0
+   ],
+   "plano": -10
+  }
+ ],
+ "efectos": [],
+ "dialogos": [
+  {
+   "estilo": "texto",
+   "texto": "Campamento base · 5.364 m",
+   "desde": 0,
+   "hasta": 2400,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "La arista, de noche",
+   "desde": 2400,
+   "hasta": 4800,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "El escalón de roca",
+   "desde": 4800,
+   "hasta": 7200,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "La cresta y la cima",
+   "desde": 7200,
+   "hasta": 9600,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Collado Sur · noche",
+   "desde": 9600,
+   "hasta": 12000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Collado Sur · día",
+   "desde": 12000,
+   "hasta": 14400,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Cumbre Sur · noche",
+   "desde": 14400,
+   "hasta": 16800,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Cumbre Sur · alba",
+   "desde": 16800,
+   "hasta": 19200,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "El valle del helicóptero",
+   "desde": 19200,
+   "hasta": 21600,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "El Everest al amanecer",
+   "desde": 21600,
+   "hasta": 24000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Perfil de la ruta (infografía)",
+   "desde": 24000,
+   "hasta": 26400,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  }
+ ]
+}

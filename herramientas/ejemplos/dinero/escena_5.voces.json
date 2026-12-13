@@ -1,0 +1,519 @@
+{
+ "tipo": "escena",
+ "nombre": "5. La moneda",
+ "duracion": 25262,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     5199,
+     400,
+     "mantener"
+    ],
+    [
+     5200,
+     4300,
+     "suave"
+    ],
+    [
+     9399,
+     4340,
+     "mantener"
+    ],
+    [
+     9400,
+     4480,
+     "suave"
+    ],
+    [
+     18219,
+     4480,
+     "mantener"
+    ],
+    [
+     18220,
+     4650,
+     "suave"
+    ],
+    [
+     25262,
+     4650,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     820,
+     "suave"
+    ],
+    [
+     5199,
+     820,
+     "mantener"
+    ],
+    [
+     5200,
+     850,
+     "suave"
+    ],
+    [
+     9399,
+     850,
+     "mantener"
+    ],
+    [
+     9400,
+     840,
+     "suave"
+    ],
+    [
+     18219,
+     840,
+     "mantener"
+    ],
+    [
+     18220,
+     760,
+     "suave"
+    ],
+    [
+     25262,
+     760,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.2,
+     "suave"
+    ],
+    [
+     5199,
+     1.25,
+     "mantener"
+    ],
+    [
+     5200,
+     1.45,
+     "suave"
+    ],
+    [
+     9399,
+     1.5,
+     "mantener"
+    ],
+    [
+     9400,
+     2.4,
+     "suave"
+    ],
+    [
+     18219,
+     2.6,
+     "mantener"
+    ],
+    [
+     18220,
+     2.2,
+     "suave"
+    ],
+    [
+     25262,
+     2.4,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo zigurat (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Comerciante (plano)",
+   "nombre": "comerciante",
+   "en": [
+    100,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Explicar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Balanza (plano)",
+   "nombre": "balanza5",
+   "en": [
+    250,
+    1000
+   ],
+   "escala": 1.3,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ],
+    [
+     600,
+     "Pesar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Cliente 1 (plano)",
+   "nombre": "fila0",
+   "en": [
+    390,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Impaciente"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Cliente 2 (plano)",
+   "nombre": "fila1",
+   "en": [
+    495,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Impaciente"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Vecino 2 (plano)",
+   "nombre": "fila2",
+   "en": [
+    600,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Impaciente"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Feriante 2 (plano)",
+   "nombre": "fila3",
+   "en": [
+    705,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Impaciente"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Fondo taller de Lidia (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Herrero (plano)",
+   "nombre": "herrero",
+   "en": [
+    4200,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Golpear"
+    ],
+    [
+     9200,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Yunque (plano)",
+   "nombre": "yunque",
+   "en": [
+    4330,
+    1000
+   ],
+   "escala": 1.6,
+   "plano": 2
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "moneda_yunque",
+   "en": [
+    4340,
+    936
+   ],
+   "escala": 1,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6600,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "moneda_gira",
+   "en": [
+    4480,
+    850
+   ],
+   "escala": 3,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ],
+    [
+     9500,
+     "Girar"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9300,
+      1,
+      "mantener"
+     ],
+     [
+      18220,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Moneda de electro (plano)",
+   "nombre": "moneda_funde",
+   "en": [
+    4660,
+    738
+   ],
+   "escala": 2.4,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ],
+    [
+     19420,
+     "Fundirse",
+     false
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      18220,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Pesar metal en cada compra era un lío.",
+   "desde": 300,
+   "hasta": 5000,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "Lidia · hace ~2.600 años",
+   "desde": 5400,
+   "hasta": 9200,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Hace más de 2.600 años, en Lidia, empezaron a marcar trocitos de electro, una mezcla de oro y plata, con un sello que garantizaba su peso: nacieron las monedas.",
+   "desde": 5400,
+   "hasta": 18020,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "Moneda = metal + sello",
+   "desde": 9500,
+   "hasta": 12000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Y esas monedas valían por el metal que tenían: si la fundías, seguías teniendo algo valioso.",
+   "desde": 18420,
+   "hasta": 25062,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "nino": {
+   "motor": "elevenlabs",
+   "voz": "AMBVcbDUrtlxvHXHb36e"
+  },
+  "papa": {
+   "motor": "elevenlabs",
+   "voz": "1PMzENuZ9EgltcPvPcD7"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador a999bfdf",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 06fdcee6",
+   "t": 5400,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 2f3648bd",
+   "t": 18420,
+   "volumen": 1
+  },
+  {
+   "sonido": "Mercado antiguo",
+   "t": 0,
+   "volumen": 0.09,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 400,
+    "salida": 400
+   }
+  },
+  {
+   "sonido": "Martillo acuñando",
+   "t": 5500,
+   "volumen": 0.3
+  },
+  {
+   "sonido": "Martillo acuñando",
+   "t": 7000,
+   "volumen": 0.3
+  },
+  {
+   "sonido": "Martillo acuñando",
+   "t": 8500,
+   "volumen": 0.3
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.2,
+   "recorte": [
+    104604,
+    129866
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

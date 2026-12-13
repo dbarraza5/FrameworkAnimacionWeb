@@ -1,0 +1,1381 @@
+{
+ "tipo": "escena",
+ "nombre": "Prueba de estilo: Duotono con tramado",
+ "duracion": 9600,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "sonido": "no_lleva",
+ "estilo": {
+  "paleta": [
+   "#0a1430",
+   "#5a7fb0",
+   "#eef4fb"
+  ],
+  "tramado": "bayer4",
+  "pixel": 3,
+  "contraste": 1.1
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     3399,
+     380,
+     "mantener"
+    ],
+    [
+     3400,
+     4360,
+     "suave"
+    ],
+    [
+     6599,
+     4340,
+     "mantener"
+    ],
+    [
+     6600,
+     8360,
+     "suave"
+    ],
+    [
+     9600,
+     8360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     650,
+     "suave"
+    ],
+    [
+     3399,
+     640,
+     "mantener"
+    ],
+    [
+     3400,
+     660,
+     "suave"
+    ],
+    [
+     6599,
+     660,
+     "mantener"
+    ],
+    [
+     6600,
+     690,
+     "suave"
+    ],
+    [
+     9600,
+     720,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     3399,
+     1.05,
+     "mantener"
+    ],
+    [
+     3400,
+     1.02,
+     "suave"
+    ],
+    [
+     6599,
+     1.06,
+     "mantener"
+    ],
+    [
+     6600,
+     1,
+     "suave"
+    ],
+    [
+     9600,
+     1.08,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo cresta (duotono)",
+   "nombre": "fondo_cresta",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Alpinista Hansen (duotono)",
+   "nombre": "hansen",
+   "en": [
+    150,
+    822
+   ],
+   "acciones": [
+    [
+     0,
+     "Subir"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      150
+     ],
+     [
+      200,
+      152
+     ],
+     [
+      400,
+      154
+     ],
+     [
+      600,
+      156
+     ],
+     [
+      800,
+      158
+     ],
+     [
+      1000,
+      160
+     ],
+     [
+      1200,
+      162
+     ],
+     [
+      1400,
+      164
+     ],
+     [
+      1600,
+      166
+     ],
+     [
+      1800,
+      169
+     ],
+     [
+      2000,
+      171
+     ],
+     [
+      2200,
+      173
+     ],
+     [
+      2400,
+      175
+     ],
+     [
+      2600,
+      177
+     ],
+     [
+      2800,
+      179
+     ],
+     [
+      3000,
+      181
+     ],
+     [
+      3200,
+      183
+     ],
+     [
+      3400,
+      185
+     ]
+    ],
+    "y": [
+     [
+      0,
+      822
+     ],
+     [
+      200,
+      821
+     ],
+     [
+      400,
+      820
+     ],
+     [
+      600,
+      819
+     ],
+     [
+      800,
+      818
+     ],
+     [
+      1000,
+      817
+     ],
+     [
+      1200,
+      817
+     ],
+     [
+      1400,
+      816
+     ],
+     [
+      1600,
+      815
+     ],
+     [
+      1800,
+      814
+     ],
+     [
+      2000,
+      813
+     ],
+     [
+      2200,
+      812
+     ],
+     [
+      2400,
+      811
+     ],
+     [
+      2600,
+      810
+     ],
+     [
+      2800,
+      809
+     ],
+     [
+      3000,
+      808
+     ],
+     [
+      3200,
+      807
+     ],
+     [
+      3400,
+      806
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Alpinista Hall (duotono)",
+   "nombre": "hall",
+   "en": [
+    330,
+    742
+   ],
+   "acciones": [
+    [
+     0,
+     "Subir"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      330
+     ],
+     [
+      200,
+      333
+     ],
+     [
+      400,
+      336
+     ],
+     [
+      600,
+      339
+     ],
+     [
+      800,
+      342
+     ],
+     [
+      1000,
+      345
+     ],
+     [
+      1200,
+      348
+     ],
+     [
+      1400,
+      351
+     ],
+     [
+      1600,
+      354
+     ],
+     [
+      1800,
+      356
+     ],
+     [
+      2000,
+      359
+     ],
+     [
+      2200,
+      362
+     ],
+     [
+      2400,
+      365
+     ],
+     [
+      2600,
+      368
+     ],
+     [
+      2800,
+      371
+     ],
+     [
+      3000,
+      374
+     ],
+     [
+      3200,
+      377
+     ],
+     [
+      3400,
+      380
+     ]
+    ],
+    "y": [
+     [
+      0,
+      742
+     ],
+     [
+      200,
+      740
+     ],
+     [
+      400,
+      739
+     ],
+     [
+      600,
+      737
+     ],
+     [
+      800,
+      735
+     ],
+     [
+      1000,
+      734
+     ],
+     [
+      1200,
+      732
+     ],
+     [
+      1400,
+      731
+     ],
+     [
+      1600,
+      729
+     ],
+     [
+      1800,
+      727
+     ],
+     [
+      2000,
+      726
+     ],
+     [
+      2200,
+      724
+     ],
+     [
+      2400,
+      722
+     ],
+     [
+      2600,
+      721
+     ],
+     [
+      2800,
+      719
+     ],
+     [
+      3000,
+      717
+     ],
+     [
+      3200,
+      716
+     ],
+     [
+      3400,
+      714
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo collado (duotono)",
+   "nombre": "fondo_collado",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Alpinista Amarillo (duotono)",
+   "nombre": "perdido_amarillo",
+   "en": [
+    4330,
+    896
+   ],
+   "espejo": true,
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Subir"
+    ],
+    [
+     3400,
+     "Subir"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      3400,
+      4330
+     ],
+     [
+      3600,
+      4326
+     ],
+     [
+      3800,
+      4321
+     ],
+     [
+      4000,
+      4317
+     ],
+     [
+      4200,
+      4313
+     ],
+     [
+      4400,
+      4308
+     ],
+     [
+      4600,
+      4304
+     ],
+     [
+      4800,
+      4299
+     ],
+     [
+      5000,
+      4295
+     ],
+     [
+      5200,
+      4291
+     ],
+     [
+      5400,
+      4286
+     ],
+     [
+      5600,
+      4282
+     ],
+     [
+      5800,
+      4278
+     ],
+     [
+      6000,
+      4273
+     ],
+     [
+      6200,
+      4269
+     ],
+     [
+      6400,
+      4264
+     ],
+     [
+      6600,
+      4260
+     ]
+    ],
+    "y": [
+     [
+      3400,
+      896
+     ],
+     [
+      3600,
+      896
+     ],
+     [
+      3800,
+      897
+     ],
+     [
+      4000,
+      897
+     ],
+     [
+      4200,
+      897
+     ],
+     [
+      4400,
+      898
+     ],
+     [
+      4600,
+      898
+     ],
+     [
+      4800,
+      898
+     ],
+     [
+      5000,
+      899
+     ],
+     [
+      5200,
+      899
+     ],
+     [
+      5400,
+      899
+     ],
+     [
+      5600,
+      899
+     ],
+     [
+      5800,
+      900
+     ],
+     [
+      6000,
+      900
+     ],
+     [
+      6200,
+      900
+     ],
+     [
+      6400,
+      901
+     ],
+     [
+      6600,
+      901
+     ]
+    ]
+   },
+   "claves_partes": {
+    "haz": {
+     "opacidad": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "instancia": "Alpinista Naranja (duotono)",
+   "nombre": "perdido_naranja",
+   "en": [
+    4410,
+    891
+   ],
+   "espejo": true,
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Subir"
+    ],
+    [
+     3520,
+     "Subir"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      3400,
+      4410
+     ],
+     [
+      3600,
+      4406
+     ],
+     [
+      3800,
+      4401
+     ],
+     [
+      4000,
+      4397
+     ],
+     [
+      4200,
+      4393
+     ],
+     [
+      4400,
+      4388
+     ],
+     [
+      4600,
+      4384
+     ],
+     [
+      4800,
+      4379
+     ],
+     [
+      5000,
+      4375
+     ],
+     [
+      5200,
+      4371
+     ],
+     [
+      5400,
+      4366
+     ],
+     [
+      5600,
+      4362
+     ],
+     [
+      5800,
+      4358
+     ],
+     [
+      6000,
+      4353
+     ],
+     [
+      6200,
+      4349
+     ],
+     [
+      6400,
+      4344
+     ],
+     [
+      6600,
+      4340
+     ]
+    ],
+    "y": [
+     [
+      3400,
+      891
+     ],
+     [
+      3600,
+      891
+     ],
+     [
+      3800,
+      891
+     ],
+     [
+      4000,
+      892
+     ],
+     [
+      4200,
+      892
+     ],
+     [
+      4400,
+      892
+     ],
+     [
+      4600,
+      892
+     ],
+     [
+      4800,
+      893
+     ],
+     [
+      5000,
+      893
+     ],
+     [
+      5200,
+      893
+     ],
+     [
+      5400,
+      894
+     ],
+     [
+      5600,
+      894
+     ],
+     [
+      5800,
+      894
+     ],
+     [
+      6000,
+      895
+     ],
+     [
+      6200,
+      895
+     ],
+     [
+      6400,
+      895
+     ],
+     [
+      6600,
+      895
+     ]
+    ]
+   },
+   "claves_partes": {
+    "haz": {
+     "opacidad": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "instancia": "Alpinista Morado (duotono)",
+   "nombre": "perdido_morado",
+   "en": [
+    4250,
+    902
+   ],
+   "espejo": true,
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Subir"
+    ],
+    [
+     3640,
+     "Subir"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      3400,
+      4250
+     ],
+     [
+      3600,
+      4246
+     ],
+     [
+      3800,
+      4241
+     ],
+     [
+      4000,
+      4237
+     ],
+     [
+      4200,
+      4233
+     ],
+     [
+      4400,
+      4228
+     ],
+     [
+      4600,
+      4224
+     ],
+     [
+      4800,
+      4219
+     ],
+     [
+      5000,
+      4215
+     ],
+     [
+      5200,
+      4211
+     ],
+     [
+      5400,
+      4206
+     ],
+     [
+      5600,
+      4202
+     ],
+     [
+      5800,
+      4198
+     ],
+     [
+      6000,
+      4193
+     ],
+     [
+      6200,
+      4189
+     ],
+     [
+      6400,
+      4184
+     ],
+     [
+      6600,
+      4180
+     ]
+    ],
+    "y": [
+     [
+      3400,
+      902
+     ],
+     [
+      3600,
+      902
+     ],
+     [
+      3800,
+      902
+     ],
+     [
+      4000,
+      902
+     ],
+     [
+      4200,
+      903
+     ],
+     [
+      4400,
+      903
+     ],
+     [
+      4600,
+      903
+     ],
+     [
+      4800,
+      904
+     ],
+     [
+      5000,
+      904
+     ],
+     [
+      5200,
+      904
+     ],
+     [
+      5400,
+      905
+     ],
+     [
+      5600,
+      905
+     ],
+     [
+      5800,
+      905
+     ],
+     [
+      6000,
+      906
+     ],
+     [
+      6200,
+      906
+     ],
+     [
+      6400,
+      906
+     ],
+     [
+      6600,
+      907
+     ]
+    ]
+   },
+   "claves_partes": {
+    "haz": {
+     "opacidad": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "nombre": "velo_ventisca",
+   "en": [
+    4360,
+    640
+   ],
+   "rect": [
+    -500,
+    -760,
+    500,
+    760
+   ],
+   "color": "rgba(190, 205, 228, 0.16)",
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "instancia": "Fondo cumbre sur (duotono)",
+   "nombre": "fondo_csur",
+   "en": [
+    8000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Alpinista Hall (duotono)",
+   "nombre": "hall_csur",
+   "en": [
+    8300,
+    911
+   ],
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ]
+   ]
+  },
+  {
+   "nombre": "nieve_encima",
+   "en": [
+    8300,
+    850
+   ],
+   "poligono": [
+    [
+     -36,
+     2
+    ],
+    [
+     -20,
+     -26
+    ],
+    [
+     16,
+     -40
+    ],
+    [
+     54,
+     -30
+    ],
+    [
+     78,
+     2
+    ]
+   ],
+   "color": "#b8c6dc",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6600,
+      0,
+      "suave"
+     ],
+     [
+      9600,
+      0.9
+     ]
+    ]
+   }
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "Penacho",
+   "en": [
+    590,
+    570
+   ],
+   "inicio": -2500,
+   "fin": 3400,
+   "tasa": 8,
+   "vida": 3200,
+   "velocidad": 160,
+   "angulo": -4,
+   "dispersion": 16,
+   "gravedad": -6,
+   "tam_ini": 16,
+   "tam_fin": 120,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "suave": "si",
+   "opacidad": 0.45,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ráfaga cresta",
+   "en": [
+    0,
+    900
+   ],
+   "inicio": -2000,
+   "fin": 3400,
+   "tasa": 30,
+   "vida": 2400,
+   "velocidad": 330,
+   "angulo": -12,
+   "dispersion": 14,
+   "gravedad": 10,
+   "tam_ini": 3,
+   "tam_fin": 2,
+   "color_ini": "#ffffff",
+   "color_fin": "#e2ecf6",
+   "opacidad": 0.85,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 1",
+   "en": [
+    3860,
+    220
+   ],
+   "inicio": 1600,
+   "fin": 6600,
+   "tasa": 70,
+   "vida": 1500,
+   "velocidad": 640,
+   "angulo": 6,
+   "dispersion": 22,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#cfdcee",
+   "opacidad": 0.8,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 2",
+   "en": [
+    3860,
+    560
+   ],
+   "inicio": 1600,
+   "fin": 6600,
+   "tasa": 70,
+   "vida": 1500,
+   "velocidad": 700,
+   "angulo": 6,
+   "dispersion": 22,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#cfdcee",
+   "opacidad": 0.8,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 3",
+   "en": [
+    3860,
+    900
+   ],
+   "inicio": 1600,
+   "fin": 6600,
+   "tasa": 70,
+   "vida": 1500,
+   "velocidad": 760,
+   "angulo": 6,
+   "dispersion": 22,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#cfdcee",
+   "opacidad": 0.8,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 4",
+   "en": [
+    3860,
+    1180
+   ],
+   "inicio": 1600,
+   "fin": 6600,
+   "tasa": 70,
+   "vida": 1500,
+   "velocidad": 820,
+   "angulo": 6,
+   "dispersion": 22,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#cfdcee",
+   "opacidad": 0.8,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Nieve 1",
+   "en": [
+    8080,
+    40
+   ],
+   "inicio": 600,
+   "fin": 9600,
+   "tasa": 14,
+   "vida": 9000,
+   "velocidad": 90,
+   "angulo": 98,
+   "dispersion": 40,
+   "gravedad": 0,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#e8eef6",
+   "opacidad": 0.85,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Nieve 2",
+   "en": [
+    8360,
+    40
+   ],
+   "inicio": 600,
+   "fin": 9600,
+   "tasa": 14,
+   "vida": 9000,
+   "velocidad": 90,
+   "angulo": 98,
+   "dispersion": 40,
+   "gravedad": 0,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#e8eef6",
+   "opacidad": 0.85,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Nieve 3",
+   "en": [
+    8640,
+    40
+   ],
+   "inicio": 600,
+   "fin": 9600,
+   "tasa": 14,
+   "vida": 9000,
+   "velocidad": 90,
+   "angulo": 98,
+   "dispersion": 40,
+   "gravedad": 0,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#e8eef6",
+   "opacidad": 0.85,
+   "sonido": "no_lleva"
+  }
+ ],
+ "dialogos": [
+  {
+   "estilo": "texto",
+   "texto": "EVEREST · 10 DE MAYO DE 1996",
+   "desde": 0,
+   "hasta": 3300,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.115
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "8.849 m · 14:00",
+   "desde": 0,
+   "hasta": 3300,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.16
+    ]
+   },
+   "tamano": 40,
+   "color": "#ffd166",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "fuente": "sans"
+  },
+  {
+   "texto": "Había que dar la vuelta a la una o a las dos. Rob Hall esperó.",
+   "desde": 150,
+   "hasta": 3250,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 45
+  },
+  {
+   "estilo": "texto",
+   "texto": "COLLADO SUR · 7.900 m",
+   "desde": 3500,
+   "hasta": 6500,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans"
+  },
+  {
+   "texto": "Al bajar, una tormenta subió desde el valle.",
+   "desde": 3550,
+   "hasta": 6450,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "estilo": "texto",
+   "texto": "CUMBRE SUR · 8.750 m",
+   "desde": 6700,
+   "hasta": 9600,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans"
+  },
+  {
+   "texto": "Rob Hall no dejó solo a Doug Hansen.",
+   "desde": 6750,
+   "hasta": 9500,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  }
+ ]
+}

@@ -1,0 +1,1323 @@
+{
+ "tipo": "escena",
+ "nombre": "5. La captura",
+ "duracion": 26762,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     380,
+     "suave"
+    ],
+    [
+     6414,
+     360,
+     "mantener"
+    ],
+    [
+     6415,
+     4460,
+     "suave"
+    ],
+    [
+     10378,
+     4500,
+     "mantener"
+    ],
+    [
+     10379,
+     8360,
+     "suave"
+    ],
+    [
+     14188,
+     8360,
+     "mantener"
+    ],
+    [
+     14189,
+     12360,
+     "suave"
+    ],
+    [
+     18097,
+     12360,
+     "mantener"
+    ],
+    [
+     18098,
+     16360,
+     "suave"
+    ],
+    [
+     20839,
+     16360,
+     "mantener"
+    ],
+    [
+     20840,
+     20360,
+     "suave"
+    ],
+    [
+     24161,
+     20360,
+     "mantener"
+    ],
+    [
+     24162,
+     24400,
+     "suave"
+    ],
+    [
+     26762,
+     24400,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     955,
+     "suave"
+    ],
+    [
+     6414,
+     950,
+     "mantener"
+    ],
+    [
+     6415,
+     900,
+     "suave"
+    ],
+    [
+     10378,
+     880,
+     "mantener"
+    ],
+    [
+     10379,
+     860,
+     "suave"
+    ],
+    [
+     14188,
+     850,
+     "mantener"
+    ],
+    [
+     14189,
+     830,
+     "suave"
+    ],
+    [
+     18097,
+     810,
+     "mantener"
+    ],
+    [
+     18098,
+     900,
+     "suave"
+    ],
+    [
+     20839,
+     880,
+     "mantener"
+    ],
+    [
+     20840,
+     880,
+     "suave"
+    ],
+    [
+     24161,
+     880,
+     "mantener"
+    ],
+    [
+     24162,
+     740,
+     "suave"
+    ],
+    [
+     26762,
+     740,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     6414,
+     1.1,
+     "mantener"
+    ],
+    [
+     6415,
+     1.05,
+     "suave"
+    ],
+    [
+     10378,
+     1.2,
+     "mantener"
+    ],
+    [
+     10379,
+     1.5,
+     "suave"
+    ],
+    [
+     14188,
+     1.75,
+     "mantener"
+    ],
+    [
+     14189,
+     1.6,
+     "suave"
+    ],
+    [
+     18097,
+     2,
+     "mantener"
+    ],
+    [
+     18098,
+     1.7,
+     "suave"
+    ],
+    [
+     20839,
+     1.95,
+     "mantener"
+    ],
+    [
+     20840,
+     1.6,
+     "suave"
+    ],
+    [
+     24161,
+     1.85,
+     "mantener"
+    ],
+    [
+     24162,
+     3,
+     "suave"
+    ],
+    [
+     26762,
+     3.4,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo esquina",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Patrulla",
+   "nombre": "patrulla",
+   "en": [
+    -700,
+    1195
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Andar"
+    ],
+    [
+     2600,
+     "Quieto"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      -800
+     ],
+     [
+      2600,
+      100,
+      "suave"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "barrido_360_0",
+   "en": [
+    120,
+    700
+   ],
+   "plano": 7,
+   "circulo": {
+    "r": 700,
+    "lados": 28
+   },
+   "mezcla": "suma",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 700,
+    "colores": [
+     [
+      0,
+      "rgba(255,42,50,0.10)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2600,
+      1,
+      "mantener"
+     ],
+     [
+      2900,
+      0,
+      "mantener"
+     ],
+     [
+      3200,
+      1
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "nombre": "barrido_360_1",
+   "en": [
+    600,
+    700
+   ],
+   "plano": 7,
+   "circulo": {
+    "r": 700,
+    "lados": 28
+   },
+   "mezcla": "suma",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 700,
+    "colores": [
+     [
+      0,
+      "rgba(58,108,255,0.10)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2600,
+      0,
+      "mantener"
+     ],
+     [
+      2900,
+      1,
+      "mantener"
+     ],
+     [
+      3200,
+      0
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "instancia": "Tracy Edwards (sombra)",
+   "nombre": "tracy_sombra",
+   "en": [
+    812,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Correr"
+    ],
+    [
+     2600,
+     "Hacer señas"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      832,
+      null
+     ],
+     [
+      2600,
+      392,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tracy Edwards",
+   "nombre": "tracy",
+   "en": [
+    800,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Correr"
+    ],
+    [
+     2600,
+     "Hacer señas"
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      820
+     ],
+     [
+      2600,
+      380
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo escalera",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Puerta 213",
+   "nombre": "puerta",
+   "en": [
+    4432,
+    1000
+   ],
+   "plano": -5,
+   "acciones": [
+    [
+     0,
+     "Cerrada"
+    ],
+    [
+     8315,
+     "Abrir",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Policía 1 (sombra)",
+   "nombre": "poli1_sombra",
+   "en": [
+    4172,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     8115,
+     "Quieto"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      3992,
+      null
+     ],
+     [
+      6415,
+      3992,
+      null
+     ],
+     [
+      8115,
+      4382,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Policía 1",
+   "nombre": "poli1",
+   "en": [
+    4160,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     8115,
+     "Quieto"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      3980
+     ],
+     [
+      6415,
+      3980
+     ],
+     [
+      8115,
+      4370
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Policía 2 (sombra)",
+   "nombre": "poli2_sombra",
+   "en": [
+    4072,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     8315,
+     "Quieto"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      3892,
+      null
+     ],
+     [
+      6415,
+      3892,
+      null
+     ],
+     [
+      8315,
+      4262,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Policía 2",
+   "nombre": "poli2",
+   "en": [
+    4060,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     8315,
+     "Quieto"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      3880
+     ],
+     [
+      6415,
+      3880
+     ],
+     [
+      8315,
+      4250
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_4360",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo cocina",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cocina",
+   "nombre": "fondo_12360",
+   "en": [
+    12360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cocina",
+   "nombre": "fondo_16360",
+   "en": [
+    16360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cocina",
+   "nombre": "fondo_20360",
+   "en": [
+    20360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cocina",
+   "nombre": "fondo_24360",
+   "en": [
+    24360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Refrigerador",
+   "nombre": "refri",
+   "en": [
+    8360,
+    1000
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Cerrado"
+    ],
+    [
+     11279,
+     "Abrir",
+     false
+    ]
+   ]
+  },
+  {
+   "nombre": "negro_8360",
+   "en": [
+    8360,
+    760
+   ],
+   "plano": 9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#000000",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      14089,
+      0,
+      "mantener"
+     ],
+     [
+      14090,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Armario",
+   "nombre": "armario",
+   "en": [
+    12360,
+    1000
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Barril",
+   "nombre": "barril",
+   "en": [
+    16360,
+    1000
+   ],
+   "escala": 1.4
+  },
+  {
+   "instancia": "Cajón con Polaroid",
+   "nombre": "cajon",
+   "en": [
+    20360,
+    1000
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Policía 1 (sombra)",
+   "nombre": "poli_cara_sombra",
+   "en": [
+    24372,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     24662,
+     "Espanto"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Policía 1",
+   "nombre": "poli_cara",
+   "en": [
+    24360,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     24662,
+     "Espanto"
+    ]
+   ]
+  },
+  {
+   "nombre": "reflejo",
+   "en": [
+    24480,
+    720
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 260,
+    "lados": 24
+   },
+   "mezcla": "suma",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 260,
+    "colores": [
+     [
+      0,
+      "rgba(200,220,255,0.30)"
+     ],
+     [
+      1,
+      "rgba(200,220,255,0)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_8360",
+   "en": [
+    8360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_12360",
+   "en": [
+    12360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_16360",
+   "en": [
+    16360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_20360",
+   "en": [
+    20360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_24360",
+   "en": [
+    24360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "negro_24360",
+   "en": [
+    24360,
+    760
+   ],
+   "plano": 9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#000000",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      26062,
+      0,
+      "suave"
+     ],
+     [
+      26762,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "22 DE JULIO DE 1991",
+   "desde": 300,
+   "hasta": 5300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 26,
+   "color": "#9aa0ac",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Dos meses después, Tracy Edwards escapó esposado y detuvo a una patrulla.",
+   "desde": 300,
+   "hasta": 6315,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "Esta vez, los policías sí miraron.",
+   "desde": 6715,
+   "hasta": 10179,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "En el refrigerador había una cabeza.",
+   "desde": 10579,
+   "hasta": 13989,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "Siete cráneos, algunos pintados.",
+   "desde": 14389,
+   "hasta": 17898,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 13
+  },
+  {
+   "texto": "Un barril con ácido.",
+   "desde": 18298,
+   "hasta": 20640,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "Y setenta y cuatro fotos Polaroid.",
+   "desde": 21040,
+   "hasta": 24062,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 98746fba",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador adbbf104",
+   "t": 6715,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador eff4ed62",
+   "t": 10579,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador bf01e381",
+   "t": 14389,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador c82466e0",
+   "t": 18298,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 9b82ea1f",
+   "t": 21040,
+   "volumen": 1
+  },
+  {
+   "sonido": "Noche ciudad",
+   "t": 0,
+   "volumen": 0.3,
+   "recorte": [
+    0,
+    6415
+   ],
+   "fundido": {
+    "entrada": 400,
+    "salida": 600
+   }
+  },
+  {
+   "sonido": "Sirena lejana",
+   "t": 0,
+   "volumen": 0.35,
+   "recorte": [
+    0,
+    6415
+   ],
+   "fundido": {
+    "entrada": 600,
+    "salida": 600
+   }
+  },
+  {
+   "sonido": "Pasos escalera",
+   "t": 6415,
+   "volumen": 0.6
+  },
+  {
+   "sonido": "Puerta abre",
+   "t": 8165,
+   "volumen": 0.7
+  },
+  {
+   "sonido": "Refrigerador",
+   "t": 11179,
+   "volumen": 0.75
+  },
+  {
+   "sonido": "Latido",
+   "t": 10379,
+   "volumen": 0.45,
+   "recorte": [
+    0,
+    7200
+   ],
+   "fundido": {
+    "entrada": 800,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Latido",
+   "t": 17579,
+   "volumen": 0.45,
+   "recorte": [
+    0,
+    7200
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Latido",
+   "t": 24779,
+   "volumen": 0.45,
+   "recorte": [
+    0,
+    1983
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 900
+   }
+  },
+  {
+   "sonido": "Música: Darkest Child",
+   "t": 0,
+   "volumen": 0.42,
+   "recorte": [
+    69189,
+    95951
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

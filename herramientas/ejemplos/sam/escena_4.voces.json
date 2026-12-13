@@ -1,0 +1,1408 @@
+{
+ "tipo": "escena",
+ "nombre": "4. El Ark Royal",
+ "duracion": 16453,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "temblor": {
+   "desde": 9500,
+   "hasta": 10300,
+   "amplitud": 9
+  },
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     4599,
+     380,
+     "mantener"
+    ],
+    [
+     4600,
+     4360,
+     "mantener"
+    ],
+    [
+     8142,
+     4360,
+     "mantener"
+    ],
+    [
+     8143,
+     8360,
+     "mantener"
+    ],
+    [
+     11084,
+     8360,
+     "mantener"
+    ],
+    [
+     11085,
+     12220,
+     "suave"
+    ],
+    [
+     12685,
+     12275,
+     "suave"
+    ],
+    [
+     16453,
+     12280
+    ]
+   ],
+   "y": [
+    [
+     0,
+     800,
+     "suave"
+    ],
+    [
+     4599,
+     790,
+     "mantener"
+    ],
+    [
+     4600,
+     860,
+     "mantener"
+    ],
+    [
+     8142,
+     860,
+     "mantener"
+    ],
+    [
+     8143,
+     780,
+     "mantener"
+    ],
+    [
+     11084,
+     780,
+     "mantener"
+    ],
+    [
+     11085,
+     830,
+     "suave"
+    ],
+    [
+     16453,
+     820
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.86,
+     "suave"
+    ],
+    [
+     4599,
+     0.95,
+     "mantener"
+    ],
+    [
+     4600,
+     1.25,
+     "suave"
+    ],
+    [
+     8142,
+     1.35,
+     "mantener"
+    ],
+    [
+     8143,
+     1,
+     "mantener"
+    ],
+    [
+     11084,
+     1,
+     "mantener"
+    ],
+    [
+     11085,
+     1.5,
+     "suave"
+    ],
+    [
+     12685,
+     1.7,
+     "suave"
+    ],
+    [
+     16453,
+     1.85
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo mar día",
+   "nombre": "fondo_mar_día_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Ark Royal",
+   "nombre": "ark_a",
+   "en": [
+    390,
+    900
+   ],
+   "escala": 0.62,
+   "plano": -3
+  },
+  {
+   "instancia": "Olas día",
+   "nombre": "olas_a",
+   "en": [
+    360,
+    906
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Fondo cubierta",
+   "nombre": "fondo_cubierta_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Marinero",
+   "nombre": "marinero",
+   "en": [
+    4160,
+    1000
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     6100,
+     "Señalar",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Cartel",
+   "nombre": "cartel",
+   "en": [
+    4400,
+    600
+   ],
+   "escala": 0.95,
+   "plano": -1,
+   "claves": {
+    "y": [
+     [
+      0,
+      560
+     ],
+     [
+      4900,
+      560,
+      "salir"
+     ],
+     [
+      5500,
+      790
+     ]
+    ],
+    "rotacion": [
+     [
+      5500,
+      -9,
+      "suave"
+     ],
+     [
+      5900,
+      6,
+      "suave"
+     ],
+     [
+      6300,
+      -3,
+      "suave"
+     ],
+     [
+      6700,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam_a",
+   "en": [
+    4420,
+    1000
+   ],
+   "escala": 1.6,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     5700,
+     "Mirar",
+     false
+    ],
+    [
+     7200,
+     "Parpadear"
+    ]
+   ]
+  },
+  {
+   "instancia": "Gorra de Sam",
+   "nombre": "gorra",
+   "padre": "sam_a",
+   "enganche": "cabeza"
+  },
+  {
+   "instancia": "Fondo mar día",
+   "nombre": "fondo_mar_día_8360",
+   "en": [
+    8360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Ark Royal",
+   "nombre": "ark_b",
+   "en": [
+    8400,
+    840
+   ],
+   "escala": 0.5,
+   "plano": -3,
+   "claves": {
+    "rotacion": [
+     [
+      0,
+      0
+     ],
+     [
+      10243,
+      0,
+      "suave"
+     ],
+     [
+      11085,
+      7
+     ]
+    ],
+    "y": [
+     [
+      0,
+      840
+     ],
+     [
+      10243,
+      840,
+      "entrar"
+     ],
+     [
+      11085,
+      880
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "mar_b",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -2,
+   "rect": [
+    7660,
+    842,
+    9060,
+    1742
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     842
+    ],
+    "a": [
+     0,
+     1542
+    ],
+    "colores": [
+     [
+      0,
+      "#3c88c0"
+     ],
+     [
+      0.3,
+      "#2c72a8"
+     ],
+     [
+      1,
+      "#123c66"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Torpedo",
+   "nombre": "torpedo",
+   "en": [
+    7890,
+    886
+   ],
+   "escala": 0.8,
+   "plano": -1,
+   "evento": "Andar",
+   "claves": {
+    "x": [
+     [
+      0,
+      7890
+     ],
+     [
+      8343,
+      7890
+     ],
+     [
+      10043,
+      8240
+     ]
+    ],
+    "y": [
+     [
+      8343,
+      886
+     ],
+     [
+      10043,
+      854
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      8342,
+      0,
+      "mantener"
+     ],
+     [
+      8343,
+      0.85
+     ],
+     [
+      10042,
+      0.85,
+      "mantener"
+     ],
+     [
+      10043,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "columna_b",
+   "en": [
+    8250,
+    842
+   ],
+   "plano": 0,
+   "pivote": [
+    0,
+    0
+   ],
+   "partes": [
+    {
+     "nombre": "columna_b_agua",
+     "color": "rgba(235,242,248,0.9)",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -16,
+       0
+      ],
+      [
+       -12,
+       -120
+      ],
+      [
+       -6,
+       -180
+      ],
+      [
+       0,
+       -200
+      ],
+      [
+       7,
+       -170
+      ],
+      [
+       12,
+       -100
+      ],
+      [
+       17,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "columna_b_base",
+     "en": [
+      0,
+      0
+     ],
+     "elipse": [
+      34,
+      7
+     ],
+     "color": "rgba(255,255,255,0.8)",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "escala_y": [
+     [
+      0,
+      0.01
+     ],
+     [
+      10042,
+      0.01,
+      "mantener"
+     ],
+     [
+      10043,
+      0.2
+     ],
+     [
+      10323,
+      1,
+      "suave"
+     ],
+     [
+      11385,
+      1.15
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      10042,
+      0,
+      "mantener"
+     ],
+     [
+      10043,
+      1
+     ],
+     [
+      10985,
+      0.9,
+      "suave"
+     ],
+     [
+      11585,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "impacto_b",
+   "en": [
+    8250,
+    820
+   ],
+   "plano": 1,
+   "mezcla": "suma",
+   "circulo": {
+    "r": 100,
+    "lados": 24
+   },
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 100,
+    "colores": [
+     [
+      0,
+      "rgba(255,240,180,1)"
+     ],
+     [
+      0.4,
+      "rgba(255,170,60,0.85)"
+     ],
+     [
+      1,
+      "rgba(255,90,20,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      10042,
+      0,
+      "mantener"
+     ],
+     [
+      10043,
+      1
+     ],
+     [
+      10203,
+      0.9
+     ],
+     [
+      10985,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      10043,
+      0.5
+     ],
+     [
+      10343,
+      1.3
+     ]
+    ],
+    "escala_y": [
+     [
+      10043,
+      0.5
+     ],
+     [
+      10343,
+      1.3
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo mar día",
+   "nombre": "fondo_mar_día_12360",
+   "en": [
+    12360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Ark Royal",
+   "nombre": "ark_c",
+   "en": [
+    12320,
+    772
+   ],
+   "escala": 0.17,
+   "plano": -6,
+   "claves": {
+    "rotacion": [
+     [
+      0,
+      9
+     ],
+     [
+      16453,
+      12
+     ]
+    ],
+    "y": [
+     [
+      0,
+      772
+     ],
+     [
+      16453,
+      778
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "mar_c",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -5,
+   "rect": [
+    11660,
+    773,
+    13060,
+    1673
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     773
+    ],
+    "a": [
+     0,
+     1473
+    ],
+    "colores": [
+     [
+      0,
+      "#3c88c0"
+     ],
+     [
+      0.3,
+      "#2c72a8"
+     ],
+     [
+      1,
+      "#123c66"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "restos_c",
+   "en": [
+    12350,
+    962
+   ],
+   "plano": 6,
+   "partes": [
+    {
+     "nombre": "restos_c_0",
+     "color": "#8a5a32",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       0,
+       -3
+      ],
+      [
+       22,
+       -5
+      ],
+      [
+       24,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "nombre": "restos_c_1",
+     "color": "#6e4a2a",
+     "borde": "#4e321a",
+     "poligono": [
+      [
+       52,
+       1
+      ],
+      [
+       74,
+       -1
+      ],
+      [
+       76,
+       5
+      ],
+      [
+       54,
+       6
+      ]
+     ]
+    }
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      962,
+      "suave"
+     ],
+     [
+      1200,
+      965,
+      "suave"
+     ],
+     [
+      2400,
+      962
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "instancia": "Tabla",
+   "nombre": "tabla_c",
+   "en": [
+    12405,
+    940
+   ],
+   "escala": 1.45,
+   "evento": "Flotar",
+   "plano": 4
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam_c",
+   "padre": "tabla_c",
+   "enganche": "encima",
+   "acciones": [
+    [
+     0,
+     "Mojado"
+    ]
+   ]
+  },
+  {
+   "instancia": "Bote",
+   "nombre": "bote",
+   "en": [
+    11840,
+    948
+   ],
+   "escala": 1.25,
+   "plano": 3,
+   "acciones": [
+    [
+     0,
+     "Remar"
+    ],
+    [
+     12685,
+     "Quieto"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      11840
+     ],
+     [
+      11085,
+      11840
+     ],
+     [
+      12685,
+      12185,
+      "entrar"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Marinero viejo",
+   "nombre": "viejo",
+   "padre": "bote",
+   "enganche": "asiento",
+   "escala": 0.85,
+   "en": [
+    0,
+    40
+   ],
+   "capa": -1,
+   "acciones": [
+    [
+     0,
+     "Remar"
+    ],
+    [
+     12685,
+     "Suspirar",
+     false
+    ]
+   ],
+   "claves_partes": {
+    "boca": {
+     "escala_y": [
+      [
+       13134,
+       0.6,
+       "lineal"
+      ],
+      [
+       13135,
+       0.6,
+       "lineal"
+      ],
+      [
+       13215,
+       0.88,
+       "lineal"
+      ],
+      [
+       13255,
+       1.14,
+       "lineal"
+      ],
+      [
+       13295,
+       1.22,
+       "lineal"
+      ],
+      [
+       13335,
+       1.3,
+       "lineal"
+      ],
+      [
+       13375,
+       1.24,
+       "lineal"
+      ],
+      [
+       13415,
+       1.18,
+       "lineal"
+      ],
+      [
+       13455,
+       1.12,
+       "lineal"
+      ],
+      [
+       13495,
+       1,
+       "lineal"
+      ],
+      [
+       13535,
+       0.96,
+       "lineal"
+      ],
+      [
+       13575,
+       0.88,
+       "lineal"
+      ],
+      [
+       13615,
+       0.78,
+       "lineal"
+      ],
+      [
+       13655,
+       0.7,
+       "lineal"
+      ],
+      [
+       13695,
+       0.66,
+       "lineal"
+      ],
+      [
+       13735,
+       0.64,
+       "lineal"
+      ],
+      [
+       13775,
+       0.62,
+       "lineal"
+      ],
+      [
+       13815,
+       0.6,
+       "lineal"
+      ],
+      [
+       14175,
+       0.96,
+       "lineal"
+      ],
+      [
+       14215,
+       1.22,
+       "lineal"
+      ],
+      [
+       14255,
+       1.62,
+       "lineal"
+      ],
+      [
+       14295,
+       2.06,
+       "lineal"
+      ],
+      [
+       14335,
+       2.12,
+       "lineal"
+      ],
+      [
+       14375,
+       1.44,
+       "lineal"
+      ],
+      [
+       14415,
+       1.06,
+       "lineal"
+      ],
+      [
+       14455,
+       1.84,
+       "lineal"
+      ],
+      [
+       14495,
+       2.4,
+       "lineal"
+      ],
+      [
+       14535,
+       2.3,
+       "lineal"
+      ],
+      [
+       14575,
+       2.52,
+       "lineal"
+      ],
+      [
+       14615,
+       2.58,
+       "lineal"
+      ],
+      [
+       14655,
+       2.38,
+       "lineal"
+      ],
+      [
+       14695,
+       2.54,
+       "lineal"
+      ],
+      [
+       14735,
+       2.58,
+       "lineal"
+      ],
+      [
+       14815,
+       2.36,
+       "lineal"
+      ],
+      [
+       14855,
+       2.12,
+       "lineal"
+      ],
+      [
+       14895,
+       1.86,
+       "lineal"
+      ],
+      [
+       14935,
+       1.28,
+       "lineal"
+      ],
+      [
+       14975,
+       0.98,
+       "lineal"
+      ],
+      [
+       15015,
+       1.12,
+       "lineal"
+      ],
+      [
+       15055,
+       1.8,
+       "lineal"
+      ],
+      [
+       15095,
+       2.16,
+       "lineal"
+      ],
+      [
+       15135,
+       2.3,
+       "lineal"
+      ],
+      [
+       15175,
+       2.28,
+       "lineal"
+      ],
+      [
+       15215,
+       2.46,
+       "lineal"
+      ],
+      [
+       15255,
+       2.22,
+       "lineal"
+      ],
+      [
+       15295,
+       1.5,
+       "lineal"
+      ],
+      [
+       15335,
+       1.1,
+       "lineal"
+      ],
+      [
+       15375,
+       0.88,
+       "lineal"
+      ],
+      [
+       15415,
+       0.76,
+       "lineal"
+      ],
+      [
+       15455,
+       0.6,
+       "lineal"
+      ]
+     ],
+     "peso": [
+      [
+       13074,
+       0,
+       "lineal"
+      ],
+      [
+       13134,
+       1,
+       "lineal"
+      ],
+      [
+       15455,
+       1,
+       "lineal"
+      ],
+      [
+       15515,
+       0,
+       "lineal"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "instancia": "Olas día",
+   "nombre": "olas_c",
+   "en": [
+    12360,
+    950
+   ],
+   "plano": 5
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "humo_b",
+   "en": [
+    8250,
+    780
+   ],
+   "inicio": 10143,
+   "fin": 11085,
+   "tasa": 9,
+   "vida": 3600,
+   "velocidad": 38,
+   "angulo": -100,
+   "dispersion": 18,
+   "gravedad": -8,
+   "tam_ini": 10,
+   "tam_fin": 46,
+   "color_ini": "#2e2e34",
+   "color_fin": "#7c8086",
+   "opacidad": 0.55
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "humo_c",
+   "en": [
+    12320,
+    740
+   ],
+   "inicio": 0,
+   "fin": 16453,
+   "tasa": 9,
+   "vida": 3600,
+   "velocidad": 17.1,
+   "angulo": -100,
+   "dispersion": 18,
+   "gravedad": -8,
+   "tam_ini": 4.5,
+   "tam_fin": 20.7,
+   "color_ini": "#2e2e34",
+   "color_fin": "#7c8086",
+   "opacidad": 0.55
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Noviembre de 1941",
+   "desde": 200,
+   "hasta": 6100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 22,
+   "resplandor": 7
+  },
+  {
+   "texto": "Mediterráneo",
+   "desde": 700,
+   "hasta": 6100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     54
+    ]
+   },
+   "tamano": 28,
+   "color": "#eaf4fb",
+   "fuente": "sans",
+   "velocidad": 22,
+   "resplandor": 7
+  },
+  {
+   "texto": "Lo pasaron al Ark Royal, un portaaviones. Le pusieron un nombre nuevo: Sam, el insumergible.",
+   "desde": 300,
+   "hasta": 8043,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "quien": "cartel",
+   "texto": "SAM, EL INSUMERGIBLE",
+   "desde": 5500,
+   "hasta": 7599,
+   "estilo": "texto",
+   "en": [
+    0,
+    22
+   ],
+   "tamano": 19,
+   "color": "#3a2410",
+   "fuente": "sans",
+   "velocidad": 0,
+   "alinear": "centro"
+  },
+  {
+   "texto": "Tres semanas después…",
+   "desde": 8243,
+   "hasta": 10743,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 22,
+   "resplandor": 7
+  },
+  {
+   "texto": "Tres semanas después…",
+   "desde": 8443,
+   "hasta": 10885,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 13
+  },
+  {
+   "quien": "viejo",
+   "texto": "¿Otra vez tú?",
+   "desde": 12985,
+   "hasta": 16153,
+   "velocidad": 10
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "marinero": {
+   "motor": "elevenlabs",
+   "voz": "JIfdwGbJNfJKbPNRYqP2",
+   "boca": {
+    "parte": "boca",
+    "prop": "escala_y",
+    "cerrada": 0.6,
+    "abierta": 2.6
+   }
+  },
+  "viejo": {
+   "motor": "elevenlabs",
+   "voz": "ZqUOogETML4VGeWGLFLf",
+   "boca": {
+    "parte": "boca",
+    "prop": "escala_y",
+    "cerrada": 0.6,
+    "abierta": 2.6
+   }
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 19e7b026",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador e8f0cf5f",
+   "t": 8443,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz viejo 5c9d6a17",
+   "t": 13135,
+   "volumen": 1
+  },
+  {
+   "sonido": "Oleaje",
+   "t": 0,
+   "volumen": 0.3,
+   "bucle": true,
+   "recorte": [
+    0,
+    4600
+   ],
+   "fundido": {
+    "entrada": 300,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Oleaje",
+   "t": 8143,
+   "volumen": 0.3,
+   "bucle": true,
+   "recorte": [
+    0,
+    8310
+   ],
+   "fundido": {
+    "entrada": 300,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Explosión de torpedo",
+   "t": 10043,
+   "volumen": 0.9
+  },
+  {
+   "sonido": "Remos",
+   "t": 11085,
+   "volumen": 0.55,
+   "recorte": [
+    0,
+    2000
+   ],
+   "fundido": {
+    "entrada": 200,
+    "salida": 400
+   }
+  },
+  {
+   "sonido": "Maullido",
+   "t": 15635,
+   "volumen": 0.7
+  },
+  {
+   "sonido": "Música: Sam",
+   "t": 0,
+   "volumen": 0.36,
+   "recorte": [
+    42808,
+    59261
+   ],
+   "fundido": {
+    "entrada": 80,
+    "salida": 80
+   }
+  }
+ ]
+}

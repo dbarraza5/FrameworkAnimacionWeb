@@ -1,0 +1,384 @@
+{
+ "tipo": "asset",
+ "nombre": "Mano que apunta (plano)",
+ "partes": [
+  {
+   "nombre": "mano_que_apunta_todo",
+   "partes": [
+    {
+     "nombre": "ma_manga",
+     "poligono": [
+      [
+       -24,
+       -260
+      ],
+      [
+       24,
+       -260
+      ],
+      [
+       22,
+       -120
+      ],
+      [
+       -22,
+       -120
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -260
+      ],
+      "a": [
+       0,
+       -120
+      ],
+      "colores": [
+       [
+        0,
+        "#5a6b8e"
+       ],
+       [
+        1,
+        "#394b6f"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ma_punio_camisa",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -24,
+       -128
+      ],
+      [
+       24,
+       -128
+      ],
+      [
+       24,
+       -112
+      ],
+      [
+       -24,
+       -112
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -128
+      ],
+      "a": [
+       0,
+       -112
+      ],
+      "colores": [
+       [
+        0,
+        "#f7f0e3"
+       ],
+       [
+        1,
+        "#ddd6c8"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ma_dorso",
+     "poligono": [
+      [
+       -22,
+       -114
+      ],
+      [
+       22,
+       -114
+      ],
+      [
+       26,
+       -80
+      ],
+      [
+       20,
+       -56
+      ],
+      [
+       -20,
+       -56
+      ],
+      [
+       -24,
+       -80
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -114
+      ],
+      "a": [
+       0,
+       -56
+      ],
+      "colores": [
+       [
+        0,
+        "#f7cda8"
+       ],
+       [
+        1,
+        "#ddb18b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ma_doblado0",
+     "en": [
+      -16,
+      -56
+     ],
+     "elipse": [
+      6.5,
+      8
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -8
+      ],
+      "a": [
+       0,
+       8
+      ],
+      "colores": [
+       [
+        0,
+        "#eec29b"
+       ],
+       [
+        1,
+        "#d3a67d"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ma_doblado1",
+     "en": [
+      -5,
+      -56
+     ],
+     "elipse": [
+      6.5,
+      8
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -8
+      ],
+      "a": [
+       0,
+       8
+      ],
+      "colores": [
+       [
+        0,
+        "#eec29b"
+       ],
+       [
+        1,
+        "#d3a67d"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ma_doblado2",
+     "en": [
+      6,
+      -56
+     ],
+     "elipse": [
+      6.5,
+      8
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -8
+      ],
+      "a": [
+       0,
+       8
+      ],
+      "colores": [
+       [
+        0,
+        "#eec29b"
+       ],
+       [
+        1,
+        "#d3a67d"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ma_pulgar",
+     "poligono": [
+      [
+       22,
+       -104
+      ],
+      [
+       32,
+       -88
+      ],
+      [
+       30,
+       -70
+      ],
+      [
+       22,
+       -74
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -104
+      ],
+      "a": [
+       0,
+       -70
+      ],
+      "colores": [
+       [
+        0,
+        "#eec29b"
+       ],
+       [
+        1,
+        "#d3a67d"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ma_indice",
+     "poligono": [
+      [
+       10,
+       -62
+      ],
+      [
+       22,
+       -62
+      ],
+      [
+       22,
+       -6
+      ],
+      [
+       16,
+       0
+      ],
+      [
+       10,
+       -6
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -62
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#f7cda8"
+       ],
+       [
+        1,
+        "#ddb18b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ma_una",
+     "poligono": [
+      [
+       12,
+       -12
+      ],
+      [
+       20,
+       -12
+      ],
+      [
+       20,
+       -4
+      ],
+      [
+       16,
+       -1
+      ],
+      [
+       12,
+       -4
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -12
+      ],
+      "a": [
+       0,
+       -1
+      ],
+      "colores": [
+       [
+        0,
+        "#fee2cf"
+       ],
+       [
+        1,
+        "#e5c7b4"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

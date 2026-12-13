@@ -1,0 +1,2074 @@
+{
+ "tipo": "asset",
+ "nombre": "Vitrina de monedas (plano)",
+ "partes": [
+  {
+   "nombre": "vitrina_de_monedas_todo",
+   "partes": [
+    {
+     "nombre": "vi_marco",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -240,
+       -300
+      ],
+      [
+       240,
+       -300
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       -240,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -300
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#8b7a68"
+       ],
+       [
+        1,
+        "#6c5a48"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "vi_vidrio",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -224,
+       -286
+      ],
+      [
+       224,
+       -286
+      ],
+      [
+       224,
+       -14
+      ],
+      [
+       -224,
+       -14
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -286
+      ],
+      "a": [
+       0,
+       -14
+      ],
+      "colores": [
+       [
+        0,
+        "#dbf1fa"
+       ],
+       [
+        1,
+        "#c0d7e0"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "vi_estante0",
+     "color": "#96826e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -224,
+       -200
+      ],
+      [
+       224,
+       -200
+      ],
+      [
+       224,
+       -194
+      ],
+      [
+       -224,
+       -194
+      ]
+     ]
+    },
+    {
+     "nombre": "vi_estante1",
+     "color": "#96826e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -224,
+       -110
+      ],
+      [
+       224,
+       -110
+      ],
+      [
+       224,
+       -104
+      ],
+      [
+       -224,
+       -104
+      ]
+     ]
+    },
+    {
+     "nombre": "vi_estante2",
+     "color": "#96826e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -224,
+       -20
+      ],
+      [
+       224,
+       -20
+      ],
+      [
+       224,
+       -14
+      ],
+      [
+       -224,
+       -14
+      ]
+     ]
+    },
+    {
+     "nombre": "vi_m0",
+     "partes": [
+      {
+       "nombre": "vi_m0_c",
+       "en": [
+        -196,
+        -222
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#ffbd45"
+         ],
+         [
+          1,
+          "#f4a023"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m0_s",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -202,
+         -228
+        ],
+        [
+         -190,
+         -228
+        ],
+        [
+         -190,
+         -216
+        ],
+        [
+         -202,
+         -216
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -228
+        ],
+        "a": [
+         0,
+         -216
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m1",
+     "partes": [
+      {
+       "nombre": "vi_m1_c",
+       "en": [
+        -147,
+        -222
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#b7b7c9"
+         ],
+         [
+          1,
+          "#9a9aad"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m1_s",
+       "color": "#ffffff",
+       "poligono": [
+        [
+         -147,
+         -230
+        ],
+        [
+         -139,
+         -216
+        ],
+        [
+         -155,
+         -216
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m2",
+     "partes": [
+      {
+       "nombre": "vi_m2_c",
+       "en": [
+        -98,
+        -222
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#7fe66e"
+         ],
+         [
+          1,
+          "#60cb4d"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m2_s",
+       "en": [
+        -98,
+        -222
+       ],
+       "circulo": {
+        "r": 6,
+        "lados": 8
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -6
+        ],
+        "a": [
+         0,
+         6
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m3",
+     "partes": [
+      {
+       "nombre": "vi_m3_c",
+       "en": [
+        -49,
+        -222
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#fb689d"
+         ],
+         [
+          1,
+          "#e1487f"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m3_s",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -55,
+         -228
+        ],
+        [
+         -43,
+         -228
+        ],
+        [
+         -43,
+         -216
+        ],
+        [
+         -55,
+         -216
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -228
+        ],
+        "a": [
+         0,
+         -216
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m4",
+     "partes": [
+      {
+       "nombre": "vi_m4_c",
+       "en": [
+        0,
+        -222
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#d973f3"
+         ],
+         [
+          1,
+          "#be53d9"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m4_s",
+       "color": "#ffffff",
+       "poligono": [
+        [
+         0,
+         -230
+        ],
+        [
+         8,
+         -216
+        ],
+        [
+         -8,
+         -216
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m5",
+     "partes": [
+      {
+       "nombre": "vi_m5_c",
+       "en": [
+        49,
+        -222
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#68e0bd"
+         ],
+         [
+          1,
+          "#47c5a0"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m5_s",
+       "en": [
+        49,
+        -222
+       ],
+       "circulo": {
+        "r": 6,
+        "lados": 8
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -6
+        ],
+        "a": [
+         0,
+         6
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m6",
+     "partes": [
+      {
+       "nombre": "vi_m6_c",
+       "en": [
+        98,
+        -222
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#68aef1"
+         ],
+         [
+          1,
+          "#4790d7"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m6_s",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         92,
+         -228
+        ],
+        [
+         104,
+         -228
+        ],
+        [
+         104,
+         -216
+        ],
+        [
+         92,
+         -216
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -228
+        ],
+        "a": [
+         0,
+         -216
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m7",
+     "partes": [
+      {
+       "nombre": "vi_m7_c",
+       "en": [
+        147,
+        -222
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#889af8"
+         ],
+         [
+          1,
+          "#697cde"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m7_s",
+       "color": "#ffffff",
+       "poligono": [
+        [
+         147,
+         -230
+        ],
+        [
+         155,
+         -216
+        ],
+        [
+         139,
+         -216
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m8",
+     "partes": [
+      {
+       "nombre": "vi_m8_c",
+       "en": [
+        196,
+        -222
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#ffd449"
+         ],
+         [
+          1,
+          "#e7b927"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m8_s",
+       "en": [
+        196,
+        -222
+       ],
+       "circulo": {
+        "r": 6,
+        "lados": 8
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -6
+        ],
+        "a": [
+         0,
+         6
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m9",
+     "partes": [
+      {
+       "nombre": "vi_m9_c",
+       "en": [
+        -196,
+        -132
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#ffbd45"
+         ],
+         [
+          1,
+          "#f4a023"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m9_s",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -202,
+         -138
+        ],
+        [
+         -190,
+         -138
+        ],
+        [
+         -190,
+         -126
+        ],
+        [
+         -202,
+         -126
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -138
+        ],
+        "a": [
+         0,
+         -126
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m10",
+     "partes": [
+      {
+       "nombre": "vi_m10_c",
+       "en": [
+        -147,
+        -132
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#b7b7c9"
+         ],
+         [
+          1,
+          "#9a9aad"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m10_s",
+       "color": "#ffffff",
+       "poligono": [
+        [
+         -147,
+         -140
+        ],
+        [
+         -139,
+         -126
+        ],
+        [
+         -155,
+         -126
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m11",
+     "partes": [
+      {
+       "nombre": "vi_m11_c",
+       "en": [
+        -98,
+        -132
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#7fe66e"
+         ],
+         [
+          1,
+          "#60cb4d"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m11_s",
+       "en": [
+        -98,
+        -132
+       ],
+       "circulo": {
+        "r": 6,
+        "lados": 8
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -6
+        ],
+        "a": [
+         0,
+         6
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m12",
+     "partes": [
+      {
+       "nombre": "vi_m12_c",
+       "en": [
+        -49,
+        -132
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#fb689d"
+         ],
+         [
+          1,
+          "#e1487f"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m12_s",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -55,
+         -138
+        ],
+        [
+         -43,
+         -138
+        ],
+        [
+         -43,
+         -126
+        ],
+        [
+         -55,
+         -126
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -138
+        ],
+        "a": [
+         0,
+         -126
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m13",
+     "partes": [
+      {
+       "nombre": "vi_m13_c",
+       "en": [
+        0,
+        -132
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#d973f3"
+         ],
+         [
+          1,
+          "#be53d9"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m13_s",
+       "color": "#ffffff",
+       "poligono": [
+        [
+         0,
+         -140
+        ],
+        [
+         8,
+         -126
+        ],
+        [
+         -8,
+         -126
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m14",
+     "partes": [
+      {
+       "nombre": "vi_m14_c",
+       "en": [
+        49,
+        -132
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#68e0bd"
+         ],
+         [
+          1,
+          "#47c5a0"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m14_s",
+       "en": [
+        49,
+        -132
+       ],
+       "circulo": {
+        "r": 6,
+        "lados": 8
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -6
+        ],
+        "a": [
+         0,
+         6
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m15",
+     "partes": [
+      {
+       "nombre": "vi_m15_c",
+       "en": [
+        98,
+        -132
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#68aef1"
+         ],
+         [
+          1,
+          "#4790d7"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m15_s",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         92,
+         -138
+        ],
+        [
+         104,
+         -138
+        ],
+        [
+         104,
+         -126
+        ],
+        [
+         92,
+         -126
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -138
+        ],
+        "a": [
+         0,
+         -126
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m16",
+     "partes": [
+      {
+       "nombre": "vi_m16_c",
+       "en": [
+        147,
+        -132
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#889af8"
+         ],
+         [
+          1,
+          "#697cde"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m16_s",
+       "color": "#ffffff",
+       "poligono": [
+        [
+         147,
+         -140
+        ],
+        [
+         155,
+         -126
+        ],
+        [
+         139,
+         -126
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m17",
+     "partes": [
+      {
+       "nombre": "vi_m17_c",
+       "en": [
+        196,
+        -132
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#ffd449"
+         ],
+         [
+          1,
+          "#e7b927"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m17_s",
+       "en": [
+        196,
+        -132
+       ],
+       "circulo": {
+        "r": 6,
+        "lados": 8
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -6
+        ],
+        "a": [
+         0,
+         6
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m18",
+     "partes": [
+      {
+       "nombre": "vi_m18_c",
+       "en": [
+        -196,
+        -42
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#ffbd45"
+         ],
+         [
+          1,
+          "#f4a023"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m18_s",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -202,
+         -48
+        ],
+        [
+         -190,
+         -48
+        ],
+        [
+         -190,
+         -36
+        ],
+        [
+         -202,
+         -36
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -48
+        ],
+        "a": [
+         0,
+         -36
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m19",
+     "partes": [
+      {
+       "nombre": "vi_m19_c",
+       "en": [
+        -147,
+        -42
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#b7b7c9"
+         ],
+         [
+          1,
+          "#9a9aad"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m19_s",
+       "color": "#ffffff",
+       "poligono": [
+        [
+         -147,
+         -50
+        ],
+        [
+         -139,
+         -36
+        ],
+        [
+         -155,
+         -36
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m20",
+     "partes": [
+      {
+       "nombre": "vi_m20_c",
+       "en": [
+        -98,
+        -42
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#7fe66e"
+         ],
+         [
+          1,
+          "#60cb4d"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m20_s",
+       "en": [
+        -98,
+        -42
+       ],
+       "circulo": {
+        "r": 6,
+        "lados": 8
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -6
+        ],
+        "a": [
+         0,
+         6
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m21",
+     "partes": [
+      {
+       "nombre": "vi_m21_c",
+       "en": [
+        -49,
+        -42
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#fb689d"
+         ],
+         [
+          1,
+          "#e1487f"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m21_s",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -55,
+         -48
+        ],
+        [
+         -43,
+         -48
+        ],
+        [
+         -43,
+         -36
+        ],
+        [
+         -55,
+         -36
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -48
+        ],
+        "a": [
+         0,
+         -36
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m22",
+     "partes": [
+      {
+       "nombre": "vi_m22_c",
+       "en": [
+        0,
+        -42
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#d973f3"
+         ],
+         [
+          1,
+          "#be53d9"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m22_s",
+       "color": "#ffffff",
+       "poligono": [
+        [
+         0,
+         -50
+        ],
+        [
+         8,
+         -36
+        ],
+        [
+         -8,
+         -36
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m23",
+     "partes": [
+      {
+       "nombre": "vi_m23_c",
+       "en": [
+        49,
+        -42
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#68e0bd"
+         ],
+         [
+          1,
+          "#47c5a0"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m23_s",
+       "en": [
+        49,
+        -42
+       ],
+       "circulo": {
+        "r": 6,
+        "lados": 8
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -6
+        ],
+        "a": [
+         0,
+         6
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m24",
+     "partes": [
+      {
+       "nombre": "vi_m24_c",
+       "en": [
+        98,
+        -42
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#68aef1"
+         ],
+         [
+          1,
+          "#4790d7"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m24_s",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         92,
+         -48
+        ],
+        [
+         104,
+         -48
+        ],
+        [
+         104,
+         -36
+        ],
+        [
+         92,
+         -36
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -48
+        ],
+        "a": [
+         0,
+         -36
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m25",
+     "partes": [
+      {
+       "nombre": "vi_m25_c",
+       "en": [
+        147,
+        -42
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#889af8"
+         ],
+         [
+          1,
+          "#697cde"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m25_s",
+       "color": "#ffffff",
+       "poligono": [
+        [
+         147,
+         -50
+        ],
+        [
+         155,
+         -36
+        ],
+        [
+         139,
+         -36
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "vi_m26",
+     "partes": [
+      {
+       "nombre": "vi_m26_c",
+       "en": [
+        196,
+        -42
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#ffd449"
+         ],
+         [
+          1,
+          "#e7b927"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "vi_m26_s",
+       "en": [
+        196,
+        -42
+       ],
+       "circulo": {
+        "r": 6,
+        "lados": 8
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -6
+        ],
+        "a": [
+         0,
+         6
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

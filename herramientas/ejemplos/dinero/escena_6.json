@@ -1,0 +1,449 @@
+{
+ "tipo": "escena",
+ "nombre": "6. El billete",
+ "duracion": 21000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     9599,
+     380,
+     "mantener"
+    ],
+    [
+     9600,
+     4360,
+     "suave"
+    ],
+    [
+     15799,
+     4360,
+     "mantener"
+    ],
+    [
+     15800,
+     4400,
+     "suave"
+    ],
+    [
+     21000,
+     4400,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     820,
+     "suave"
+    ],
+    [
+     9599,
+     820,
+     "mantener"
+    ],
+    [
+     9600,
+     800,
+     "suave"
+    ],
+    [
+     15799,
+     800,
+     "mantener"
+    ],
+    [
+     15800,
+     830,
+     "suave"
+    ],
+    [
+     21000,
+     830,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.15,
+     "suave"
+    ],
+    [
+     9599,
+     1.2,
+     "mantener"
+    ],
+    [
+     9600,
+     1.15,
+     "suave"
+    ],
+    [
+     15799,
+     1.2,
+     "mantener"
+    ],
+    [
+     15800,
+     1.7,
+     "suave"
+    ],
+    [
+     21000,
+     1.82,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo casa de depósito china (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Comerciante chino (plano)",
+   "nombre": "chino",
+   "en": [
+    300,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Cargar"
+    ],
+    [
+     3200,
+     "Quieto"
+    ],
+    [
+     4600,
+     "Dar",
+     false
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      -20
+     ],
+     [
+      3200,
+      300
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Saco de monedas (plano)",
+   "nombre": "saco_hierro",
+   "en": [
+    335,
+    700
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      15
+     ],
+     [
+      3200,
+      335
+     ],
+     [
+      3600,
+      335,
+      "suave"
+     ],
+     [
+      4200,
+      560
+     ]
+    ],
+    "y": [
+     [
+      0,
+      700,
+      "mantener"
+     ],
+     [
+      3600,
+      700,
+      "suave"
+     ],
+     [
+      4200,
+      850
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Recibo con sellos (plano)",
+   "nombre": "recibo",
+   "en": [
+    395.85,
+    792.4
+   ],
+   "escala": 1,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      4900,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo bóveda detallada (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Banquero (plano)",
+   "nombre": "banquero",
+   "en": [
+    4130,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     10200,
+     "Dar",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Pila de lingotes (plano)",
+   "nombre": "lingotes",
+   "en": [
+    4580,
+    940
+   ],
+   "escala": 1.3,
+   "plano": 2
+  },
+  {
+   "instancia": "Billete detallado país A (plano)",
+   "nombre": "bil_eu0",
+   "en": [
+    4320,
+    880
+   ],
+   "escala": 0.48,
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      10600,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Billete detallado país B (plano)",
+   "nombre": "bil_eu1",
+   "en": [
+    4342,
+    818
+   ],
+   "escala": 0.48,
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      11200,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Billete detallado país C (plano)",
+   "nombre": "bil_eu2",
+   "en": [
+    4364,
+    756
+   ],
+   "escala": 0.48,
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      11800,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "=",
+   "desde": 5500,
+   "hasta": 9450,
+   "estilo": "texto",
+   "en": [
+    466.925,
+    750
+   ],
+   "tamano": 64,
+   "color": "#2a2a3a",
+   "velocidad": 0,
+   "entrada": 250
+  },
+  {
+   "texto": "Pero el metal pesa.",
+   "desde": 300,
+   "hasta": 2400,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "China · hace ~1.000 años",
+   "desde": 2600,
+   "hasta": 9400,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "En China, hace unos mil años, los comerciantes dejaban sus monedas guardadas y recibían un papel que decía: \"esto vale tantas monedas\".",
+   "desde": 2600,
+   "hasta": 9400,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "=",
+   "desde": 11200,
+   "hasta": 21000,
+   "estilo": "texto",
+   "en": [
+    4465,
+    810
+   ],
+   "tamano": 60,
+   "color": "#f4ead2",
+   "velocidad": 0,
+   "entrada": 250
+  },
+  {
+   "texto": "Siglos después, en Europa, los bancos hicieron lo mismo con el oro.",
+   "desde": 9800,
+   "hasta": 15600,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Billete = \"tu metal está guardado\"",
+   "desde": 16000,
+   "hasta": 21000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 28,
+   "color": "#f4ead2",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "El billete era un recibo: una promesa de que el metal estaba guardado.",
+   "desde": 16000,
+   "hasta": 20800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "nino": {
+   "motor": "elevenlabs",
+   "voz": "AMBVcbDUrtlxvHXHb36e"
+  },
+  "papa": {
+   "motor": "elevenlabs",
+   "voz": "1PMzENuZ9EgltcPvPcD7"
+  }
+ }
+}

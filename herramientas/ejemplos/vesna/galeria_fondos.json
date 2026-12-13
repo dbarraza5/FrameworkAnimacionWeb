@@ -1,0 +1,343 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería de fondos y objetos",
+ "duracion": 18200,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "mantener"
+    ],
+    [
+     2599,
+     360,
+     "mantener"
+    ],
+    [
+     2600,
+     4360,
+     "mantener"
+    ],
+    [
+     5199,
+     4360,
+     "mantener"
+    ],
+    [
+     5200,
+     8360,
+     "mantener"
+    ],
+    [
+     7799,
+     8360,
+     "mantener"
+    ],
+    [
+     7800,
+     12360,
+     "mantener"
+    ],
+    [
+     10399,
+     12360,
+     "mantener"
+    ],
+    [
+     10400,
+     16360,
+     "mantener"
+    ],
+    [
+     12999,
+     16360,
+     "mantener"
+    ],
+    [
+     13000,
+     20360,
+     "mantener"
+    ],
+    [
+     15599,
+     20360,
+     "mantener"
+    ],
+    [
+     15600,
+     24360,
+     "mantener"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo cielo alto",
+   "nombre": "fondo_0",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cielo caída",
+   "nombre": "fondo_1",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo ladera nevada",
+   "nombre": "fondo_2",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo pista",
+   "nombre": "fondo_3",
+   "en": [
+    12360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cabina",
+   "nombre": "fondo_4",
+   "en": [
+    16360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo hospital",
+   "nombre": "fondo_5",
+   "en": [
+    20360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo papel",
+   "nombre": "fondo_6",
+   "en": [
+    24360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Avión DC-9",
+   "nombre": "avion",
+   "en": [
+    360,
+    600
+   ],
+   "escala": 1,
+   "evento": "Volar"
+  },
+  {
+   "instancia": "Trozo de fuselaje",
+   "nombre": "trozo",
+   "en": [
+    4360,
+    600
+   ],
+   "escala": 1.3,
+   "evento": "Caer"
+  },
+  {
+   "instancia": "Trozo de fuselaje",
+   "nombre": "trozo_nieve",
+   "en": [
+    8360,
+    980
+   ],
+   "escala": 1.3,
+   "rotacion": -24,
+   "evento": "Quieto"
+  },
+  {
+   "instancia": "Escalerilla",
+   "nombre": "escalerilla",
+   "en": [
+    12300,
+    1000
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Carrito",
+   "nombre": "carrito",
+   "en": [
+    16360,
+    1000
+   ],
+   "escala": 1.4
+  },
+  {
+   "instancia": "Cama de hospital",
+   "nombre": "cama",
+   "en": [
+    20380,
+    1000
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Libro de récords",
+   "nombre": "libro",
+   "en": [
+    24360,
+    900
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Medalla",
+   "nombre": "medalla",
+   "en": [
+    24560,
+    620
+   ],
+   "escala": 1.5
+  },
+  {
+   "instancia": "Maleta",
+   "nombre": "maleta",
+   "en": [
+    24200,
+    620
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Avión de combate",
+   "nombre": "caza",
+   "en": [
+    24360,
+    420
+   ],
+   "escala": 1.4
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Fondo cielo alto",
+   "desde": 100,
+   "hasta": 2500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#f4f2ec",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo cielo caída",
+   "desde": 2700,
+   "hasta": 5100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#f4f2ec",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo ladera nevada",
+   "desde": 5300,
+   "hasta": 7700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo pista",
+   "desde": 7900,
+   "hasta": 10300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo cabina",
+   "desde": 10500,
+   "hasta": 12900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo hospital",
+   "desde": 13100,
+   "hasta": 15500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo papel",
+   "desde": 15700,
+   "hasta": 18100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  }
+ ]
+}

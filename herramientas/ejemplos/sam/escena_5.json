@@ -1,0 +1,230 @@
+{
+ "tipo": "escena",
+ "nombre": "5. Tierra firme",
+ "duracion": 16200,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     9300,
+     350,
+     "suave"
+    ],
+    [
+     16200,
+     345
+    ]
+   ],
+   "y": [
+    [
+     0,
+     700,
+     "suave"
+    ],
+    [
+     9300,
+     900,
+     "suave"
+    ],
+    [
+     16200,
+     920
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.95,
+     "suave"
+    ],
+    [
+     9300,
+     2,
+     "suave"
+    ],
+    [
+     16200,
+     2.4
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo Belfast",
+   "nombre": "fondo_belfast_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam",
+   "en": [
+    330,
+    1000
+   ],
+   "escala": 2,
+   "acciones": [
+    [
+     0,
+     "Dormir"
+    ],
+    [
+     9300,
+     "Abrir ojo",
+     false
+    ],
+    [
+     14500,
+     "Cerrar ojo",
+     false
+    ],
+    [
+     15900,
+     "Dormir"
+    ]
+   ]
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "polvo",
+   "en": [
+    300,
+    600
+   ],
+   "inicio": 0,
+   "fin": 16200,
+   "tasa": 3,
+   "vida": 6000,
+   "velocidad": 12,
+   "angulo": 60,
+   "dispersion": 120,
+   "gravedad": 2,
+   "tam_ini": 2,
+   "tam_fin": 2,
+   "color_ini": "#fff3c8",
+   "color_fin": "#fff3c8",
+   "opacidad": 0.6
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Belfast · hasta 1955",
+   "desde": 300,
+   "hasta": 5200,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 22,
+   "resplandor": 7
+  },
+  {
+   "texto": "La Marina decidió que lo más seguro para todos… era la tierra firme. Vivió en un hogar para marineros hasta 1955.",
+   "desde": 300,
+   "hasta": 9100,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "¿Pasó de verdad? Los historiadores todavía lo dudan. A Sam… nunca le importó.",
+   "desde": 9400,
+   "hasta": 16000,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "¿Historia o leyenda?",
+   "desde": 13000,
+   "hasta": 16200,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "centro",
+    "desplazar": [
+     0,
+     -300
+    ]
+   },
+   "tamano": 50,
+   "color": "#2e2218",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 0,
+   "entrada": 600
+  },
+  {
+   "texto": "Leyenda de 1941",
+   "desde": 13600,
+   "hasta": 16200,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "centro",
+    "desplazar": [
+     0,
+     -240
+    ]
+   },
+   "tamano": 30,
+   "color": "#7a3a1a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 0
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "marinero": {
+   "motor": "elevenlabs",
+   "voz": "JIfdwGbJNfJKbPNRYqP2",
+   "boca": {
+    "parte": "boca",
+    "prop": "escala_y",
+    "cerrada": 0.6,
+    "abierta": 2.6
+   }
+  },
+  "viejo": {
+   "motor": "elevenlabs",
+   "voz": "ZqUOogETML4VGeWGLFLf",
+   "boca": {
+    "parte": "boca",
+    "prop": "escala_y",
+    "cerrada": 0.6,
+    "abierta": 2.6
+   }
+  }
+ }
+}

@@ -1,0 +1,569 @@
+{
+ "tipo": "asset",
+ "nombre": "Cofre del límite (plano)",
+ "duracion": 1900,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1900,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Quieto",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Forcejear",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 1700,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "co_cuerpo",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -110,
+     -120
+    ],
+    [
+     110,
+     -120
+    ],
+    [
+     110,
+     0
+    ],
+    [
+     -110,
+     0
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -120
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#5a6b8e"
+     ],
+     [
+      1,
+      "#394b6f"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "co_tapa",
+   "poligono": [
+    [
+     -114,
+     -120
+    ],
+    [
+     -104,
+     -170
+    ],
+    [
+     104,
+     -170
+    ],
+    [
+     114,
+     -120
+    ]
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -170
+    ],
+    "a": [
+     0,
+     -120
+    ],
+    "colores": [
+     [
+      0,
+      "#6678a1"
+     ],
+     [
+      1,
+      "#455883"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "co_banda1",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -80,
+     -170
+    ],
+    [
+     -64,
+     -170
+    ],
+    [
+     -64,
+     0
+    ],
+    [
+     -80,
+     0
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -170
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#e3b74f"
+     ],
+     [
+      1,
+      "#c89b2d"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "co_banda2",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     64,
+     -170
+    ],
+    [
+     80,
+     -170
+    ],
+    [
+     80,
+     0
+    ],
+    [
+     64,
+     0
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -170
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#e3b74f"
+     ],
+     [
+      1,
+      "#c89b2d"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "co_placa",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -60,
+     -100
+    ],
+    [
+     60,
+     -100
+    ],
+    [
+     60,
+     -60
+    ],
+    [
+     -60,
+     -60
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -100
+    ],
+    "a": [
+     0,
+     -60
+    ],
+    "colores": [
+     [
+      0,
+      "#ebf1f8"
+     ],
+     [
+      1,
+      "#d0d7de"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "co_candado",
+   "pivote": [
+    0,
+    -130
+   ],
+   "partes": [
+    {
+     "nombre": "co_arco",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -11.5,
+       -130
+      ],
+      [
+       -11.58,
+       -149.36
+      ],
+      [
+       -4.88,
+       -157.76
+      ],
+      [
+       4.88,
+       -157.76
+      ],
+      [
+       11.58,
+       -149.36
+      ],
+      [
+       11.5,
+       -130
+      ],
+      [
+       16.5,
+       -130
+      ],
+      [
+       16.42,
+       -150.64
+      ],
+      [
+       7.12,
+       -162.24
+      ],
+      [
+       -7.12,
+       -162.24
+      ],
+      [
+       -16.42,
+       -150.64
+      ],
+      [
+       -16.5,
+       -130
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -162.24
+      ],
+      "a": [
+       0,
+       -130
+      ],
+      "colores": [
+       [
+        0,
+        "#9fa4af"
+       ],
+       [
+        1,
+        "#818692"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "co_cand",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -20,
+       -134
+      ],
+      [
+       20,
+       -134
+      ],
+      [
+       20,
+       -100
+      ],
+      [
+       -20,
+       -100
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -134
+      ],
+      "a": [
+       0,
+       -100
+      ],
+      "colores": [
+       [
+        0,
+        "#ffd738"
+       ],
+       [
+        1,
+        "#f2bc15"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "co_ojo",
+     "en": [
+      0,
+      -117
+     ],
+     "circulo": {
+      "r": 4.5,
+      "lados": 10
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -4.5
+      ],
+      "a": [
+       0,
+       4.5
+      ],
+      "colores": [
+       [
+        0,
+        "#a07d37"
+       ],
+       [
+        1,
+        "#825d14"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "rotacion": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      7.61,
+      "lineal"
+     ],
+     [
+      1300,
+      4.7,
+      "lineal"
+     ],
+     [
+      1350,
+      -4.7,
+      "lineal"
+     ],
+     [
+      1400,
+      -7.61,
+      "lineal"
+     ],
+     [
+      1450,
+      0,
+      "lineal"
+     ],
+     [
+      1500,
+      7.61,
+      "lineal"
+     ],
+     [
+      1550,
+      4.7,
+      "lineal"
+     ],
+     [
+      1600,
+      -4.7,
+      "lineal"
+     ],
+     [
+      1650,
+      -7.61,
+      "lineal"
+     ],
+     [
+      1700,
+      0,
+      "lineal"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      1.76,
+      "lineal"
+     ],
+     [
+      1300,
+      2.85,
+      "lineal"
+     ],
+     [
+      1350,
+      2.85,
+      "lineal"
+     ],
+     [
+      1400,
+      1.76,
+      "lineal"
+     ],
+     [
+      1450,
+      0,
+      "lineal"
+     ],
+     [
+      1500,
+      1.76,
+      "lineal"
+     ],
+     [
+      1550,
+      2.85,
+      "lineal"
+     ],
+     [
+      1600,
+      2.85,
+      "lineal"
+     ],
+     [
+      1650,
+      1.76,
+      "lineal"
+     ],
+     [
+      1700,
+      0,
+      "lineal"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,794 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo primer plano (plano)",
+ "partes": [
+  {
+   "nombre": "fondo_primer_plano_todo",
+   "partes": [
+    {
+     "nombre": "pp_fondo",
+     "rect": [
+      -1100,
+      -1500,
+      1100,
+      1100
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       1100
+      ],
+      "colores": [
+       [
+        0,
+        "#5a3a2a"
+       ],
+       [
+        0.5,
+        "#3a2418"
+       ],
+       [
+        1,
+        "#2a1a12"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz0",
+     "en": [
+      -1060,
+      -1300
+     ],
+     "circulo": {
+      "r": 30,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 30,
+      "colores": [
+       [
+        0,
+        "rgba(255,190,110,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,190,110,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,190,110,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz1",
+     "en": [
+      -849,
+      -963
+     ],
+     "circulo": {
+      "r": 53,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 53,
+      "colores": [
+       [
+        0,
+        "rgba(255,150,90,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,150,90,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,150,90,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz2",
+     "en": [
+      -638,
+      -626
+     ],
+     "circulo": {
+      "r": 76,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 76,
+      "colores": [
+       [
+        0,
+        "rgba(255,220,150,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,220,150,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,220,150,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz3",
+     "en": [
+      -427,
+      -289
+     ],
+     "circulo": {
+      "r": 99,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 99,
+      "colores": [
+       [
+        0,
+        "rgba(255,190,110,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,190,110,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,190,110,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz4",
+     "en": [
+      -216,
+      48
+     ],
+     "circulo": {
+      "r": 52,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 52,
+      "colores": [
+       [
+        0,
+        "rgba(255,150,90,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,150,90,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,150,90,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz5",
+     "en": [
+      -865,
+      385
+     ],
+     "circulo": {
+      "r": 75,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 75,
+      "colores": [
+       [
+        0,
+        "rgba(255,220,150,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,220,150,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,220,150,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz6",
+     "en": [
+      -654,
+      -1178
+     ],
+     "circulo": {
+      "r": 98,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 98,
+      "colores": [
+       [
+        0,
+        "rgba(255,190,110,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,190,110,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,190,110,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz7",
+     "en": [
+      -443,
+      -841
+     ],
+     "circulo": {
+      "r": 51,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 51,
+      "colores": [
+       [
+        0,
+        "rgba(255,150,90,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,150,90,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,150,90,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz8",
+     "en": [
+      -232,
+      -504
+     ],
+     "circulo": {
+      "r": 74,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 74,
+      "colores": [
+       [
+        0,
+        "rgba(255,220,150,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,220,150,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,220,150,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz9",
+     "en": [
+      -881,
+      -167
+     ],
+     "circulo": {
+      "r": 97,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 97,
+      "colores": [
+       [
+        0,
+        "rgba(255,190,110,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,190,110,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,190,110,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz10",
+     "en": [
+      -670,
+      170
+     ],
+     "circulo": {
+      "r": 50,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 50,
+      "colores": [
+       [
+        0,
+        "rgba(255,150,90,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,150,90,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,150,90,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz11",
+     "en": [
+      -459,
+      507
+     ],
+     "circulo": {
+      "r": 73,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 73,
+      "colores": [
+       [
+        0,
+        "rgba(255,220,150,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,220,150,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,220,150,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz12",
+     "en": [
+      -248,
+      -1056
+     ],
+     "circulo": {
+      "r": 96,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 96,
+      "colores": [
+       [
+        0,
+        "rgba(255,190,110,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,190,110,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,190,110,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz13",
+     "en": [
+      -897,
+      -719
+     ],
+     "circulo": {
+      "r": 49,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 49,
+      "colores": [
+       [
+        0,
+        "rgba(255,150,90,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,150,90,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,150,90,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz14",
+     "en": [
+      -686,
+      -382
+     ],
+     "circulo": {
+      "r": 72,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 72,
+      "colores": [
+       [
+        0,
+        "rgba(255,220,150,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,220,150,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,220,150,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz15",
+     "en": [
+      -475,
+      -45
+     ],
+     "circulo": {
+      "r": 95,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 95,
+      "colores": [
+       [
+        0,
+        "rgba(255,190,110,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,190,110,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,190,110,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz16",
+     "en": [
+      -264,
+      292
+     ],
+     "circulo": {
+      "r": 48,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 48,
+      "colores": [
+       [
+        0,
+        "rgba(255,150,90,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,150,90,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,150,90,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz17",
+     "en": [
+      -913,
+      -1271
+     ],
+     "circulo": {
+      "r": 71,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 71,
+      "colores": [
+       [
+        0,
+        "rgba(255,220,150,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,220,150,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,220,150,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz18",
+     "en": [
+      -702,
+      -934
+     ],
+     "circulo": {
+      "r": 94,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 94,
+      "colores": [
+       [
+        0,
+        "rgba(255,190,110,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,190,110,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,190,110,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz19",
+     "en": [
+      -491,
+      -597
+     ],
+     "circulo": {
+      "r": 47,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 47,
+      "colores": [
+       [
+        0,
+        "rgba(255,150,90,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,150,90,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,150,90,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz20",
+     "en": [
+      -280,
+      -260
+     ],
+     "circulo": {
+      "r": 70,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 70,
+      "colores": [
+       [
+        0,
+        "rgba(255,220,150,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,220,150,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,220,150,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pp_luz21",
+     "en": [
+      -929,
+      77
+     ],
+     "circulo": {
+      "r": 93,
+      "lados": 24
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 93,
+      "colores": [
+       [
+        0,
+        "rgba(255,190,110,0.45)"
+       ],
+       [
+        0.7,
+        "rgba(255,190,110,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,190,110,0)"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

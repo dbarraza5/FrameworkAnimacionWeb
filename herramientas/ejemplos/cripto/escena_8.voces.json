@@ -1,0 +1,2609 @@
+{
+ "tipo": "escena",
+ "nombre": "8. De muchos a uno",
+ "duracion": 19197,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     5548,
+     360,
+     "mantener"
+    ],
+    [
+     5549,
+     4360,
+     "suave"
+    ],
+    [
+     11974,
+     4360,
+     "mantener"
+    ],
+    [
+     11975,
+     8360,
+     "suave"
+    ],
+    [
+     19197,
+     8360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     600,
+     "suave"
+    ],
+    [
+     5548,
+     600,
+     "mantener"
+    ],
+    [
+     5549,
+     820,
+     "suave"
+    ],
+    [
+     11974,
+     820,
+     "mantener"
+    ],
+    [
+     11975,
+     700,
+     "suave"
+    ],
+    [
+     19197,
+     700,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.8,
+     "suave"
+    ],
+    [
+     5548,
+     0.74,
+     "mantener"
+    ],
+    [
+     5549,
+     0.86,
+     "suave"
+    ],
+    [
+     11974,
+     0.9,
+     "mantener"
+    ],
+    [
+     11975,
+     0.84,
+     "suave"
+    ],
+    [
+     19197,
+     0.88,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Vecino 1 (plano)",
+   "nombre": "vecino0",
+   "en": [
+    110,
+    300
+   ],
+   "escala": 0.36,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      200,
+      0,
+      "suave"
+     ],
+     [
+      500,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina 1 (plano)",
+   "nombre": "vecino1",
+   "en": [
+    98,
+    375
+   ],
+   "escala": 0.36,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      260,
+      0,
+      "suave"
+     ],
+     [
+      560,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino 2 (plano)",
+   "nombre": "vecino2",
+   "en": [
+    85,
+    450
+   ],
+   "escala": 0.36,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      320,
+      0,
+      "suave"
+     ],
+     [
+      620,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina 2 (plano)",
+   "nombre": "vecino3",
+   "en": [
+    73,
+    525
+   ],
+   "escala": 0.36,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      380,
+      0,
+      "suave"
+     ],
+     [
+      680,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino 1 (plano)",
+   "nombre": "vecino4",
+   "en": [
+    60,
+    600
+   ],
+   "escala": 0.36,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      440,
+      0,
+      "suave"
+     ],
+     [
+      740,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina 1 (plano)",
+   "nombre": "vecino5",
+   "en": [
+    73,
+    675
+   ],
+   "escala": 0.36,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      500,
+      0,
+      "suave"
+     ],
+     [
+      800,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino 2 (plano)",
+   "nombre": "vecino6",
+   "en": [
+    85,
+    750
+   ],
+   "escala": 0.36,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      560,
+      0,
+      "suave"
+     ],
+     [
+      860,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina 2 (plano)",
+   "nombre": "vecino7",
+   "en": [
+    98,
+    825
+   ],
+   "escala": 0.36,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      620,
+      0,
+      "suave"
+     ],
+     [
+      920,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino 1 (plano)",
+   "nombre": "vecino8",
+   "en": [
+    110,
+    900
+   ],
+   "escala": 0.36,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      680,
+      0,
+      "suave"
+     ],
+     [
+      980,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_izq0",
+   "en": [
+    110,
+    200
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      110,
+      "mantener"
+     ],
+     [
+      450,
+      110,
+      "suave"
+     ],
+     [
+      1150,
+      360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      200,
+      "mantener"
+     ],
+     [
+      450,
+      200,
+      "suave"
+     ],
+     [
+      1150,
+      570
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      450,
+      1,
+      "mantener"
+     ],
+     [
+      1150,
+      1,
+      "suave"
+     ],
+     [
+      1350,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_izq1",
+   "en": [
+    98,
+    275
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      98,
+      "mantener"
+     ],
+     [
+      540,
+      98,
+      "suave"
+     ],
+     [
+      1240,
+      360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      275,
+      "mantener"
+     ],
+     [
+      540,
+      275,
+      "suave"
+     ],
+     [
+      1240,
+      570
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      540,
+      1,
+      "mantener"
+     ],
+     [
+      1240,
+      1,
+      "suave"
+     ],
+     [
+      1440,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_izq2",
+   "en": [
+    85,
+    350
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      85,
+      "mantener"
+     ],
+     [
+      630,
+      85,
+      "suave"
+     ],
+     [
+      1330,
+      360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      350,
+      "mantener"
+     ],
+     [
+      630,
+      350,
+      "suave"
+     ],
+     [
+      1330,
+      570
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      630,
+      1,
+      "mantener"
+     ],
+     [
+      1330,
+      1,
+      "suave"
+     ],
+     [
+      1530,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_izq3",
+   "en": [
+    73,
+    425
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      73,
+      "mantener"
+     ],
+     [
+      720,
+      73,
+      "suave"
+     ],
+     [
+      1420,
+      360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      425,
+      "mantener"
+     ],
+     [
+      720,
+      425,
+      "suave"
+     ],
+     [
+      1420,
+      570
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      720,
+      1,
+      "mantener"
+     ],
+     [
+      1420,
+      1,
+      "suave"
+     ],
+     [
+      1620,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_izq4",
+   "en": [
+    60,
+    500
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      60,
+      "mantener"
+     ],
+     [
+      810,
+      60,
+      "suave"
+     ],
+     [
+      1510,
+      360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      500,
+      "mantener"
+     ],
+     [
+      810,
+      500,
+      "suave"
+     ],
+     [
+      1510,
+      570
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      810,
+      1,
+      "mantener"
+     ],
+     [
+      1510,
+      1,
+      "suave"
+     ],
+     [
+      1710,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_izq5",
+   "en": [
+    73,
+    575
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      73,
+      "mantener"
+     ],
+     [
+      900,
+      73,
+      "suave"
+     ],
+     [
+      1600,
+      360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      575,
+      "mantener"
+     ],
+     [
+      900,
+      575,
+      "suave"
+     ],
+     [
+      1600,
+      570
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      900,
+      1,
+      "mantener"
+     ],
+     [
+      1600,
+      1,
+      "suave"
+     ],
+     [
+      1800,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_izq6",
+   "en": [
+    85,
+    650
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      85,
+      "mantener"
+     ],
+     [
+      990,
+      85,
+      "suave"
+     ],
+     [
+      1690,
+      360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      650,
+      "mantener"
+     ],
+     [
+      990,
+      650,
+      "suave"
+     ],
+     [
+      1690,
+      570
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      990,
+      1,
+      "mantener"
+     ],
+     [
+      1690,
+      1,
+      "suave"
+     ],
+     [
+      1890,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_izq7",
+   "en": [
+    98,
+    725
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      98,
+      "mantener"
+     ],
+     [
+      1080,
+      98,
+      "suave"
+     ],
+     [
+      1780,
+      360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      725,
+      "mantener"
+     ],
+     [
+      1080,
+      725,
+      "suave"
+     ],
+     [
+      1780,
+      570
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      1080,
+      1,
+      "mantener"
+     ],
+     [
+      1780,
+      1,
+      "suave"
+     ],
+     [
+      1980,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_izq8",
+   "en": [
+    110,
+    800
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      110,
+      "mantener"
+     ],
+     [
+      1170,
+      110,
+      "suave"
+     ],
+     [
+      1870,
+      360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      800,
+      "mantener"
+     ],
+     [
+      1170,
+      800,
+      "suave"
+     ],
+     [
+      1870,
+      570
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      1170,
+      1,
+      "mantener"
+     ],
+     [
+      1870,
+      1,
+      "suave"
+     ],
+     [
+      2070,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Edificio de la memoria (plano)",
+   "nombre": "edificio",
+   "en": [
+    360,
+    630
+   ],
+   "escala": 0.24,
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      450,
+      0,
+      "suave"
+     ],
+     [
+      750,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_der0",
+   "en": [
+    640,
+    250
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2497,
+      0.01,
+      "suave"
+     ],
+     [
+      2717,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      2857,
+      0.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2497,
+      0.01,
+      "suave"
+     ],
+     [
+      2717,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      2857,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_der1",
+   "en": [
+    653,
+    325
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2587,
+      0.01,
+      "suave"
+     ],
+     [
+      2807,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      2947,
+      0.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2587,
+      0.01,
+      "suave"
+     ],
+     [
+      2807,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      2947,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_der2",
+   "en": [
+    665,
+    400
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2677,
+      0.01,
+      "suave"
+     ],
+     [
+      2897,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3037,
+      0.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2677,
+      0.01,
+      "suave"
+     ],
+     [
+      2897,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3037,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_der3",
+   "en": [
+    678,
+    475
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2767,
+      0.01,
+      "suave"
+     ],
+     [
+      2987,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3127,
+      0.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2767,
+      0.01,
+      "suave"
+     ],
+     [
+      2987,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3127,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_der4",
+   "en": [
+    690,
+    550
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2857,
+      0.01,
+      "suave"
+     ],
+     [
+      3077,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3217,
+      0.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2857,
+      0.01,
+      "suave"
+     ],
+     [
+      3077,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3217,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_der5",
+   "en": [
+    678,
+    625
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2947,
+      0.01,
+      "suave"
+     ],
+     [
+      3167,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3307,
+      0.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      2947,
+      0.01,
+      "suave"
+     ],
+     [
+      3167,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3307,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_der6",
+   "en": [
+    665,
+    700
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      3037,
+      0.01,
+      "suave"
+     ],
+     [
+      3257,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3397,
+      0.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      3037,
+      0.01,
+      "suave"
+     ],
+     [
+      3257,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3397,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_der7",
+   "en": [
+    653,
+    775
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      3127,
+      0.01,
+      "suave"
+     ],
+     [
+      3347,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3487,
+      0.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      3127,
+      0.01,
+      "suave"
+     ],
+     [
+      3347,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3487,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tab_der8",
+   "en": [
+    640,
+    850
+   ],
+   "escala": 0.4,
+   "plano": 4,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      3217,
+      0.01,
+      "suave"
+     ],
+     [
+      3437,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3577,
+      0.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      3217,
+      0.01,
+      "suave"
+     ],
+     [
+      3437,
+      0.44800000000000006,
+      "suave"
+     ],
+     [
+      3577,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc0",
+   "en": [
+    610,
+    290
+   ],
+   "escala": 0.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2397,
+      0,
+      "suave"
+     ],
+     [
+      2697,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc1",
+   "en": [
+    623,
+    365
+   ],
+   "escala": 0.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2457,
+      0,
+      "suave"
+     ],
+     [
+      2757,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc2",
+   "en": [
+    635,
+    440
+   ],
+   "escala": 0.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2517,
+      0,
+      "suave"
+     ],
+     [
+      2817,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc3",
+   "en": [
+    648,
+    515
+   ],
+   "escala": 0.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2577,
+      0,
+      "suave"
+     ],
+     [
+      2877,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc4",
+   "en": [
+    660,
+    590
+   ],
+   "escala": 0.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2637,
+      0,
+      "suave"
+     ],
+     [
+      2937,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc5",
+   "en": [
+    648,
+    665
+   ],
+   "escala": 0.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2697,
+      0,
+      "suave"
+     ],
+     [
+      2997,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc6",
+   "en": [
+    635,
+    740
+   ],
+   "escala": 0.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2757,
+      0,
+      "suave"
+     ],
+     [
+      3057,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc7",
+   "en": [
+    623,
+    815
+   ],
+   "escala": 0.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2817,
+      0,
+      "suave"
+     ],
+     [
+      3117,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc8",
+   "en": [
+    610,
+    890
+   ],
+   "escala": 0.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2877,
+      0,
+      "suave"
+     ],
+     [
+      3177,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo ciudad (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Moneda bitcoin (plano)",
+   "nombre": "moneda",
+   "en": [
+    4360,
+    640
+   ],
+   "escala": 2.6,
+   "acciones": [
+    [
+     0,
+     "Girar"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Vecino 1 (plano)",
+   "nombre": "ofrece0",
+   "en": [
+    4030,
+    1090
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     6449,
+     "Dar"
+    ]
+   ],
+   "plano": 4,
+   "espejo": false
+  },
+  {
+   "instancia": "Panadera (plano)",
+   "nombre": "ofrece1",
+   "en": [
+    4160,
+    1120
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     6799,
+     "Dar"
+    ]
+   ],
+   "plano": 4,
+   "espejo": false
+  },
+  {
+   "instancia": "Taxista (plano)",
+   "nombre": "ofrece2",
+   "en": [
+    4560,
+    1090
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     7149,
+     "Dar"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true
+  },
+  {
+   "instancia": "Banquero (plano)",
+   "nombre": "ofrece3",
+   "en": [
+    4690,
+    1120
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     7499,
+     "Dar"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Riel del precio (plano)",
+   "nombre": "riel",
+   "en": [
+    8030,
+    860
+   ],
+   "escala": 1,
+   "plano": 1
+  },
+  {
+   "nombre": "linea_maximo",
+   "en": [
+    8350,
+    400
+   ],
+   "plano": 1,
+   "rect": [
+    -360,
+    -2,
+    330,
+    2
+   ],
+   "color": "rgba(242,194,48,0.7)",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      14982,
+      0,
+      "suave"
+     ],
+     [
+      15282,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pasajero (plano)",
+   "nombre": "pasajero",
+   "en": [
+    8030,
+    774
+   ],
+   "escala": 0.8370000000000001,
+   "acciones": [
+    [
+     0,
+     "Brazos arriba"
+    ],
+    [
+     12175,
+     "Brazos arriba"
+    ],
+    [
+     12493,
+     "Agarrarse"
+    ],
+    [
+     12748,
+     "Brazos arriba"
+    ],
+    [
+     13341,
+     "Agarrarse"
+    ],
+    [
+     13617,
+     "Brazos arriba"
+    ],
+    [
+     14982,
+     "Agarrarse"
+    ],
+    [
+     16363,
+     "Brazos arriba"
+    ],
+    [
+     16666,
+     "Agarrarse"
+    ],
+    [
+     17073,
+     "Brazos arriba"
+    ],
+    [
+     18224,
+     "Agarrarse"
+    ]
+   ],
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      12175,
+      8030
+     ],
+     [
+      12493,
+      8090
+     ],
+     [
+      12748,
+      8140
+     ],
+     [
+      13341,
+      8200
+     ],
+     [
+      13617,
+      8250
+     ],
+     [
+      14516,
+      8310
+     ],
+     [
+      14982,
+      8350
+     ],
+     [
+      15581,
+      8390
+     ],
+     [
+      16363,
+      8430
+     ],
+     [
+      16666,
+      8470
+     ],
+     [
+      17073,
+      8520
+     ],
+     [
+      17777,
+      8570
+     ],
+     [
+      18224,
+      8620
+     ],
+     [
+      18673,
+      8650
+     ],
+     [
+      19097,
+      8690
+     ]
+    ],
+    "y": [
+     [
+      12175,
+      774
+     ],
+     [
+      12493,
+      744
+     ],
+     [
+      12748,
+      764
+     ],
+     [
+      13341,
+      654
+     ],
+     [
+      13617,
+      684
+     ],
+     [
+      14516,
+      504
+     ],
+     [
+      14982,
+      414
+     ],
+     [
+      15581,
+      534
+     ],
+     [
+      16363,
+      694
+     ],
+     [
+      16666,
+      644
+     ],
+     [
+      17073,
+      714
+     ],
+     [
+      17777,
+      574
+     ],
+     [
+      18224,
+      494
+     ],
+     [
+      18673,
+      584
+     ],
+     [
+      19097,
+      664
+     ]
+    ],
+    "rotacion": [
+     [
+      12175,
+      -7
+     ],
+     [
+      12493,
+      -1
+     ],
+     [
+      12748,
+      -10
+     ],
+     [
+      13341,
+      -9
+     ],
+     [
+      13617,
+      -13
+     ],
+     [
+      14516,
+      -17
+     ],
+     [
+      14982,
+      5
+     ],
+     [
+      15581,
+      19
+     ],
+     [
+      16363,
+      14
+     ],
+     [
+      16666,
+      3
+     ],
+     [
+      17073,
+      -9
+     ],
+     [
+      17777,
+      -16
+     ],
+     [
+      18224,
+      2
+     ],
+     [
+      18673,
+      17
+     ],
+     [
+      19097,
+      16
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Carrito (plano)",
+   "nombre": "carrito",
+   "en": [
+    8030,
+    800
+   ],
+   "escala": 0.9,
+   "plano": 3,
+   "claves": {
+    "x": [
+     [
+      12175,
+      8030
+     ],
+     [
+      12493,
+      8090
+     ],
+     [
+      12748,
+      8140
+     ],
+     [
+      13341,
+      8200
+     ],
+     [
+      13617,
+      8250
+     ],
+     [
+      14516,
+      8310
+     ],
+     [
+      14982,
+      8350
+     ],
+     [
+      15581,
+      8390
+     ],
+     [
+      16363,
+      8430
+     ],
+     [
+      16666,
+      8470
+     ],
+     [
+      17073,
+      8520
+     ],
+     [
+      17777,
+      8570
+     ],
+     [
+      18224,
+      8620
+     ],
+     [
+      18673,
+      8650
+     ],
+     [
+      19097,
+      8690
+     ]
+    ],
+    "y": [
+     [
+      12175,
+      800
+     ],
+     [
+      12493,
+      770
+     ],
+     [
+      12748,
+      790
+     ],
+     [
+      13341,
+      680
+     ],
+     [
+      13617,
+      710
+     ],
+     [
+      14516,
+      530
+     ],
+     [
+      14982,
+      440
+     ],
+     [
+      15581,
+      560
+     ],
+     [
+      16363,
+      720
+     ],
+     [
+      16666,
+      670
+     ],
+     [
+      17073,
+      740
+     ],
+     [
+      17777,
+      600
+     ],
+     [
+      18224,
+      520
+     ],
+     [
+      18673,
+      610
+     ],
+     [
+      19097,
+      690
+     ]
+    ],
+    "rotacion": [
+     [
+      12175,
+      -15
+     ],
+     [
+      12493,
+      -3
+     ],
+     [
+      12748,
+      -21
+     ],
+     [
+      13341,
+      -20
+     ],
+     [
+      13617,
+      -30
+     ],
+     [
+      14516,
+      -38
+     ],
+     [
+      14982,
+      12
+     ],
+     [
+      15581,
+      41
+     ],
+     [
+      16363,
+      30
+     ],
+     [
+      16666,
+      7
+     ],
+     [
+      17073,
+      -19
+     ],
+     [
+      17777,
+      -36
+     ],
+     [
+      18224,
+      4
+     ],
+     [
+      18673,
+      37
+     ],
+     [
+      19097,
+      35
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "De muchos testigos, a uno solo… y de vuelta a muchos.",
+   "desde": 150,
+   "hasta": 5449,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 13
+  },
+  {
+   "texto": "Pero algo no cambia: un bitcoin vale lo que otros estén dispuestos a dar por él.",
+   "desde": 5549,
+   "hasta": 11875,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "Por eso su precio es una montaña rusa: hoy vale la mitad que en su máximo histórico.",
+   "desde": 11975,
+   "hasta": 18597,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "Antes: todo el pueblo",
+   "desde": 300,
+   "hasta": 1550,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Después: una entidad",
+   "desde": 1650,
+   "hasta": 2297,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Bitcoin: de vuelta a todos",
+   "desde": 2397,
+   "hasta": 4476,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#f2c230",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Vale lo que otros den por él",
+   "desde": 5849,
+   "hasta": 11875,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "MÁXIMO",
+   "desde": 14982,
+   "hasta": 19197,
+   "estilo": "texto",
+   "en": [
+    8380,
+    376
+   ],
+   "tamano": 20,
+   "color": "#f2c230",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "HOY ≈ ½",
+   "desde": 18897,
+   "hasta": 19197,
+   "estilo": "texto",
+   "en": [
+    8650,
+    610
+   ],
+   "tamano": 20,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 3e6235c9",
+   "t": 150,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador b9333efe",
+   "t": 5549,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador b93f0f8c",
+   "t": 11975,
+   "volumen": 1
+  },
+  {
+   "sonido": "Montaña rusa",
+   "t": 12175,
+   "volumen": 0.35
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.18,
+   "recorte": [
+    122724,
+    141921
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería (papel)",
+ "duracion": 20800,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "mantener"
+    ],
+    [
+     2599,
+     360,
+     "mantener"
+    ],
+    [
+     2600,
+     4360,
+     "mantener"
+    ],
+    [
+     5199,
+     4360,
+     "mantener"
+    ],
+    [
+     5200,
+     8360,
+     "mantener"
+    ],
+    [
+     7799,
+     8360,
+     "mantener"
+    ],
+    [
+     7800,
+     12360,
+     "mantener"
+    ],
+    [
+     10399,
+     12360,
+     "mantener"
+    ],
+    [
+     10400,
+     16360,
+     "mantener"
+    ],
+    [
+     12999,
+     16360,
+     "mantener"
+    ],
+    [
+     13000,
+     20360,
+     "mantener"
+    ],
+    [
+     15599,
+     20360,
+     "mantener"
+    ],
+    [
+     15600,
+     24360,
+     "mantener"
+    ],
+    [
+     18199,
+     24360,
+     "mantener"
+    ],
+    [
+     18200,
+     28360,
+     "mantener"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     820
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.15
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo granja atardecer (papel)",
+   "nombre": "fondo_0",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo corral (papel)",
+   "nombre": "fondo_1",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo feria (papel)",
+   "nombre": "fondo_2",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo feria vacía (papel)",
+   "nombre": "fondo_3",
+   "en": [
+    12360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo motel (papel)",
+   "nombre": "fondo_4",
+   "en": [
+    16360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo habitación del motel (papel)",
+   "nombre": "fondo_5",
+   "en": [
+    20360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo fiesta de Fruita (papel)",
+   "nombre": "fondo_6",
+   "en": [
+    24360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cocina (papel)",
+   "nombre": "fondo_7",
+   "en": [
+    28360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Olsen (papel) (sombra)",
+   "nombre": "olsen0_s",
+   "en": [
+    246,
+    1004
+   ],
+   "escala": 1.35,
+   "evento": "Levantar hacha",
+   "plano": -1
+  },
+  {
+   "instancia": "Olsen (papel)",
+   "nombre": "olsen0",
+   "en": [
+    240,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Levantar hacha"
+  },
+  {
+   "instancia": "Mike con cabeza (papel) (sombra)",
+   "nombre": "mike0_s",
+   "en": [
+    486,
+    1004
+   ],
+   "escala": 2.3,
+   "evento": "Quieto",
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Mike con cabeza (papel)",
+   "nombre": "mike0",
+   "en": [
+    480,
+    1000
+   ],
+   "escala": 2.3,
+   "evento": "Quieto",
+   "espejo": true
+  },
+  {
+   "instancia": "Mike (papel) (sombra)",
+   "nombre": "mike1_s",
+   "en": [
+    4306,
+    1014
+   ],
+   "escala": 2.3,
+   "evento": "Caminar",
+   "plano": -1
+  },
+  {
+   "instancia": "Mike (papel)",
+   "nombre": "mike1",
+   "en": [
+    4300,
+    1010
+   ],
+   "escala": 2.3,
+   "evento": "Caminar"
+  },
+  {
+   "instancia": "Gallina (papel)",
+   "nombre": "gallina1",
+   "en": [
+    4560,
+    1020
+   ],
+   "escala": 2.3,
+   "evento": "Picotear",
+   "espejo": true
+  },
+  {
+   "instancia": "Hacha en el suelo (papel)",
+   "nombre": "hacha1",
+   "en": [
+    4140,
+    1080
+   ],
+   "escala": 1.6
+  },
+  {
+   "instancia": "Hombre de feria (papel) (sombra)",
+   "nombre": "pub1_s",
+   "en": [
+    8136,
+    1044
+   ],
+   "escala": 1.35,
+   "evento": "Pagar",
+   "plano": -1
+  },
+  {
+   "instancia": "Hombre de feria (papel)",
+   "nombre": "pub1",
+   "en": [
+    8130,
+    1040
+   ],
+   "escala": 1.35,
+   "evento": "Pagar"
+  },
+  {
+   "instancia": "Mujer de feria (papel) (sombra)",
+   "nombre": "pub2_s",
+   "en": [
+    8236,
+    1054
+   ],
+   "escala": 1.35,
+   "evento": "Quieto",
+   "plano": -1
+  },
+  {
+   "instancia": "Mujer de feria (papel)",
+   "nombre": "pub2",
+   "en": [
+    8230,
+    1050
+   ],
+   "escala": 1.35,
+   "evento": "Quieto"
+  },
+  {
+   "instancia": "Niño de feria (papel) (sombra)",
+   "nombre": "pub3_s",
+   "en": [
+    8326,
+    1064
+   ],
+   "escala": 1.0125000000000002,
+   "evento": "Pagar",
+   "plano": -1
+  },
+  {
+   "instancia": "Niño de feria (papel)",
+   "nombre": "pub3",
+   "en": [
+    8320,
+    1060
+   ],
+   "escala": 1.0125000000000002,
+   "evento": "Pagar"
+  },
+  {
+   "instancia": "Mike (papel) (sombra)",
+   "nombre": "mike2_s",
+   "en": [
+    8566,
+    1044
+   ],
+   "escala": 2.3,
+   "evento": "Quieto",
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Mike (papel)",
+   "nombre": "mike2",
+   "en": [
+    8560,
+    1040
+   ],
+   "escala": 2.3,
+   "evento": "Quieto",
+   "espejo": true
+  },
+  {
+   "instancia": "Moneda (papel)",
+   "nombre": "moneda2",
+   "en": [
+    8480,
+    1060
+   ],
+   "escala": 2
+  },
+  {
+   "instancia": "Jeringa (papel)",
+   "nombre": "jeringa3",
+   "en": [
+    12170,
+    890
+   ],
+   "escala": 1.6
+  },
+  {
+   "instancia": "Olsen (papel) (sombra)",
+   "nombre": "olsen5_s",
+   "en": [
+    20106,
+    1004
+   ],
+   "escala": 1.35,
+   "evento": "Buscar",
+   "plano": -1
+  },
+  {
+   "instancia": "Olsen (papel)",
+   "nombre": "olsen5",
+   "en": [
+    20100,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Buscar"
+  },
+  {
+   "instancia": "Mike (papel) (sombra)",
+   "nombre": "mike5_s",
+   "en": [
+    20506,
+    914
+   ],
+   "escala": 1.7,
+   "evento": "Atragantarse",
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Mike (papel)",
+   "nombre": "mike5",
+   "en": [
+    20500,
+    910
+   ],
+   "escala": 1.7,
+   "evento": "Atragantarse",
+   "espejo": true
+  },
+  {
+   "instancia": "Estatua de Mike (papel)",
+   "nombre": "estatua6",
+   "en": [
+    24380,
+    960
+   ],
+   "escala": 3.2
+  },
+  {
+   "instancia": "Disfrazado de pollo (papel) (sombra)",
+   "nombre": "disfraz6a_s",
+   "en": [
+    24146,
+    1044
+   ],
+   "escala": 1.35,
+   "evento": "Bailar pollo",
+   "plano": -1
+  },
+  {
+   "instancia": "Disfrazado de pollo (papel)",
+   "nombre": "disfraz6a",
+   "en": [
+    24140,
+    1040
+   ],
+   "escala": 1.35,
+   "evento": "Bailar pollo"
+  },
+  {
+   "instancia": "Disfrazado de pollo (papel) (sombra)",
+   "nombre": "disfraz6b_s",
+   "en": [
+    24596,
+    1054
+   ],
+   "escala": 1.35,
+   "evento": "Bailar pollo",
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Disfrazado de pollo (papel)",
+   "nombre": "disfraz6b",
+   "en": [
+    24590,
+    1050
+   ],
+   "escala": 1.35,
+   "evento": "Bailar pollo",
+   "espejo": true
+  },
+  {
+   "instancia": "Revista (papel)",
+   "nombre": "revista7",
+   "en": [
+    28420,
+    850
+   ],
+   "escala": 0.6
+  },
+  {
+   "instancia": "Mike (papel) (sombra)",
+   "nombre": "mike7_s",
+   "en": [
+    28421,
+    812
+   ],
+   "escala": 1.3,
+   "evento": "Quieto",
+   "plano": -1
+  },
+  {
+   "instancia": "Mike (papel)",
+   "nombre": "mike7",
+   "en": [
+    28415,
+    808
+   ],
+   "escala": 1.3,
+   "evento": "Quieto"
+  },
+  {
+   "instancia": "Olsen (papel) (sombra)",
+   "nombre": "olsen7_s",
+   "en": [
+    28166,
+    1004
+   ],
+   "escala": 1.35,
+   "evento": "Gotero",
+   "plano": -1
+  },
+  {
+   "instancia": "Olsen (papel)",
+   "nombre": "olsen7",
+   "en": [
+    28160,
+    1000
+   ],
+   "escala": 1.35,
+   "evento": "Gotero"
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Fondo granja atardecer (papel)",
+   "desde": 100,
+   "hasta": 2500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 24,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo corral (papel)",
+   "desde": 2700,
+   "hasta": 5100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 24,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo feria (papel)",
+   "desde": 5300,
+   "hasta": 7700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 24,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo feria vacía (papel)",
+   "desde": 7900,
+   "hasta": 10300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 24,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo motel (papel)",
+   "desde": 10500,
+   "hasta": 12900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 24,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo habitación del motel (papel)",
+   "desde": 13100,
+   "hasta": 15500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 24,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo fiesta de Fruita (papel)",
+   "desde": 15700,
+   "hasta": 18100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 24,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo cocina (papel)",
+   "desde": 18300,
+   "hasta": 20700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 24,
+   "color": "#3a2a1e",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "MIKE EL MILAGROSO",
+   "desde": 5300,
+   "hasta": 7700,
+   "estilo": "texto",
+   "en": [
+    8188,
+    600
+   ],
+   "tamano": 30,
+   "color": "#a83424",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "25¢",
+   "desde": 5300,
+   "hasta": 7700,
+   "estilo": "texto",
+   "en": [
+    8362,
+    638
+   ],
+   "tamano": 28,
+   "color": "#2a1a14",
+   "fuente": "serif",
+   "velocidad": 0
+  }
+ ]
+}

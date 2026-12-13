@@ -1,0 +1,67 @@
+{
+ "tipo": "asset",
+ "nombre": "Plata (cartoon)",
+ "partes": [
+  {
+   "nombre": "plata_todo",
+   "partes": [
+    {
+     "nombre": "plata",
+     "partes": [
+      {
+       "nombre": "plata_trozo",
+       "color": "#c6ced8",
+       "poligono": [
+        [
+         -14,
+         0
+        ],
+        [
+         -16,
+         -8
+        ],
+        [
+         -8,
+         -16
+        ],
+        [
+         6,
+         -15
+        ],
+        [
+         15,
+         -8
+        ],
+        [
+         13,
+         0
+        ]
+       ],
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "plata_brillo",
+       "color": "#f3f8fd",
+       "poligono": [
+        [
+         -6,
+         -12
+        ],
+        [
+         2,
+         -13
+        ],
+        [
+         -2,
+         -9
+        ]
+       ],
+       "borde": "#5a3a28"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

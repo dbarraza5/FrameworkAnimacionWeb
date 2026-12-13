@@ -1,0 +1,2345 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería de personajes",
+ "duracion": 33000,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "y": [
+    [
+     0,
+     760
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo esquina",
+   "nombre": "fondo",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Konerak (sombra)",
+   "nombre": "p0_sombra",
+   "en": [
+    50,
+    1005
+   ],
+   "acciones": [
+    [
+     0,
+     "Quieto",
+     true
+    ],
+    [
+     2200,
+     "Caminar",
+     true
+    ],
+    [
+     4400,
+     "Correr",
+     true
+    ],
+    [
+     6600,
+     "Tambalearse",
+     true
+    ],
+    [
+     8800,
+     "Señalar",
+     false
+    ],
+    [
+     11000,
+     "Insistir",
+     true
+    ],
+    [
+     13200,
+     "Explicar",
+     true
+    ],
+    [
+     15400,
+     "Callar",
+     true
+    ],
+    [
+     17600,
+     "Reír",
+     true
+    ],
+    [
+     19800,
+     "Teléfono",
+     true
+    ],
+    [
+     22000,
+     "Hacer señas",
+     true
+    ],
+    [
+     24200,
+     "Guiar",
+     true
+    ],
+    [
+     26400,
+     "Espanto",
+     true
+    ],
+    [
+     28600,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     30800,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 0.92
+  },
+  {
+   "instancia": "Konerak",
+   "nombre": "p0",
+   "en": [
+    40,
+    1000
+   ],
+   "acciones": [
+    [
+     0,
+     "Quieto",
+     true
+    ],
+    [
+     2200,
+     "Caminar",
+     true
+    ],
+    [
+     4400,
+     "Correr",
+     true
+    ],
+    [
+     6600,
+     "Tambalearse",
+     true
+    ],
+    [
+     8800,
+     "Señalar",
+     false
+    ],
+    [
+     11000,
+     "Insistir",
+     true
+    ],
+    [
+     13200,
+     "Explicar",
+     true
+    ],
+    [
+     15400,
+     "Callar",
+     true
+    ],
+    [
+     17600,
+     "Reír",
+     true
+    ],
+    [
+     19800,
+     "Teléfono",
+     true
+    ],
+    [
+     22000,
+     "Hacer señas",
+     true
+    ],
+    [
+     24200,
+     "Guiar",
+     true
+    ],
+    [
+     26400,
+     "Espanto",
+     true
+    ],
+    [
+     28600,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     30800,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 0.92
+  },
+  {
+   "instancia": "Konerak sin manta (sombra)",
+   "nombre": "p1_sombra",
+   "en": [
+    210,
+    1005
+   ],
+   "acciones": [
+    [
+     90,
+     "Quieto",
+     true
+    ],
+    [
+     2290,
+     "Caminar",
+     true
+    ],
+    [
+     4490,
+     "Correr",
+     true
+    ],
+    [
+     6690,
+     "Tambalearse",
+     true
+    ],
+    [
+     8890,
+     "Señalar",
+     false
+    ],
+    [
+     11090,
+     "Insistir",
+     true
+    ],
+    [
+     13290,
+     "Explicar",
+     true
+    ],
+    [
+     15490,
+     "Callar",
+     true
+    ],
+    [
+     17690,
+     "Reír",
+     true
+    ],
+    [
+     19890,
+     "Teléfono",
+     true
+    ],
+    [
+     22090,
+     "Hacer señas",
+     true
+    ],
+    [
+     24290,
+     "Guiar",
+     true
+    ],
+    [
+     26490,
+     "Espanto",
+     true
+    ],
+    [
+     28690,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     30890,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 0.92
+  },
+  {
+   "instancia": "Konerak sin manta",
+   "nombre": "p1",
+   "en": [
+    200,
+    1000
+   ],
+   "acciones": [
+    [
+     90,
+     "Quieto",
+     true
+    ],
+    [
+     2290,
+     "Caminar",
+     true
+    ],
+    [
+     4490,
+     "Correr",
+     true
+    ],
+    [
+     6690,
+     "Tambalearse",
+     true
+    ],
+    [
+     8890,
+     "Señalar",
+     false
+    ],
+    [
+     11090,
+     "Insistir",
+     true
+    ],
+    [
+     13290,
+     "Explicar",
+     true
+    ],
+    [
+     15490,
+     "Callar",
+     true
+    ],
+    [
+     17690,
+     "Reír",
+     true
+    ],
+    [
+     19890,
+     "Teléfono",
+     true
+    ],
+    [
+     22090,
+     "Hacer señas",
+     true
+    ],
+    [
+     24290,
+     "Guiar",
+     true
+    ],
+    [
+     26490,
+     "Espanto",
+     true
+    ],
+    [
+     28690,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     30890,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 0.92
+  },
+  {
+   "instancia": "Joven 1 (sombra)",
+   "nombre": "p2_sombra",
+   "en": [
+    370,
+    1005
+   ],
+   "acciones": [
+    [
+     180,
+     "Quieto",
+     true
+    ],
+    [
+     2380,
+     "Caminar",
+     true
+    ],
+    [
+     4580,
+     "Correr",
+     true
+    ],
+    [
+     6780,
+     "Tambalearse",
+     true
+    ],
+    [
+     8980,
+     "Señalar",
+     false
+    ],
+    [
+     11180,
+     "Insistir",
+     true
+    ],
+    [
+     13380,
+     "Explicar",
+     true
+    ],
+    [
+     15580,
+     "Callar",
+     true
+    ],
+    [
+     17780,
+     "Reír",
+     true
+    ],
+    [
+     19980,
+     "Teléfono",
+     true
+    ],
+    [
+     22180,
+     "Hacer señas",
+     true
+    ],
+    [
+     24380,
+     "Guiar",
+     true
+    ],
+    [
+     26580,
+     "Espanto",
+     true
+    ],
+    [
+     28780,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     30980,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1
+  },
+  {
+   "instancia": "Joven 1",
+   "nombre": "p2",
+   "en": [
+    360,
+    1000
+   ],
+   "acciones": [
+    [
+     180,
+     "Quieto",
+     true
+    ],
+    [
+     2380,
+     "Caminar",
+     true
+    ],
+    [
+     4580,
+     "Correr",
+     true
+    ],
+    [
+     6780,
+     "Tambalearse",
+     true
+    ],
+    [
+     8980,
+     "Señalar",
+     false
+    ],
+    [
+     11180,
+     "Insistir",
+     true
+    ],
+    [
+     13380,
+     "Explicar",
+     true
+    ],
+    [
+     15580,
+     "Callar",
+     true
+    ],
+    [
+     17780,
+     "Reír",
+     true
+    ],
+    [
+     19980,
+     "Teléfono",
+     true
+    ],
+    [
+     22180,
+     "Hacer señas",
+     true
+    ],
+    [
+     24380,
+     "Guiar",
+     true
+    ],
+    [
+     26580,
+     "Espanto",
+     true
+    ],
+    [
+     28780,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     30980,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 1
+  },
+  {
+   "instancia": "Joven 2 (sombra)",
+   "nombre": "p3_sombra",
+   "en": [
+    530,
+    1005
+   ],
+   "acciones": [
+    [
+     270,
+     "Quieto",
+     true
+    ],
+    [
+     2470,
+     "Caminar",
+     true
+    ],
+    [
+     4670,
+     "Correr",
+     true
+    ],
+    [
+     6870,
+     "Tambalearse",
+     true
+    ],
+    [
+     9070,
+     "Señalar",
+     false
+    ],
+    [
+     11270,
+     "Insistir",
+     true
+    ],
+    [
+     13470,
+     "Explicar",
+     true
+    ],
+    [
+     15670,
+     "Callar",
+     true
+    ],
+    [
+     17870,
+     "Reír",
+     true
+    ],
+    [
+     20070,
+     "Teléfono",
+     true
+    ],
+    [
+     22270,
+     "Hacer señas",
+     true
+    ],
+    [
+     24470,
+     "Guiar",
+     true
+    ],
+    [
+     26670,
+     "Espanto",
+     true
+    ],
+    [
+     28870,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31070,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1
+  },
+  {
+   "instancia": "Joven 2",
+   "nombre": "p3",
+   "en": [
+    520,
+    1000
+   ],
+   "acciones": [
+    [
+     270,
+     "Quieto",
+     true
+    ],
+    [
+     2470,
+     "Caminar",
+     true
+    ],
+    [
+     4670,
+     "Correr",
+     true
+    ],
+    [
+     6870,
+     "Tambalearse",
+     true
+    ],
+    [
+     9070,
+     "Señalar",
+     false
+    ],
+    [
+     11270,
+     "Insistir",
+     true
+    ],
+    [
+     13470,
+     "Explicar",
+     true
+    ],
+    [
+     15670,
+     "Callar",
+     true
+    ],
+    [
+     17870,
+     "Reír",
+     true
+    ],
+    [
+     20070,
+     "Teléfono",
+     true
+    ],
+    [
+     22270,
+     "Hacer señas",
+     true
+    ],
+    [
+     24470,
+     "Guiar",
+     true
+    ],
+    [
+     26670,
+     "Espanto",
+     true
+    ],
+    [
+     28870,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31070,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 1
+  },
+  {
+   "instancia": "Joven 3 (sombra)",
+   "nombre": "p4_sombra",
+   "en": [
+    690,
+    1005
+   ],
+   "acciones": [
+    [
+     360,
+     "Quieto",
+     true
+    ],
+    [
+     2560,
+     "Caminar",
+     true
+    ],
+    [
+     4760,
+     "Correr",
+     true
+    ],
+    [
+     6960,
+     "Tambalearse",
+     true
+    ],
+    [
+     9160,
+     "Señalar",
+     false
+    ],
+    [
+     11360,
+     "Insistir",
+     true
+    ],
+    [
+     13560,
+     "Explicar",
+     true
+    ],
+    [
+     15760,
+     "Callar",
+     true
+    ],
+    [
+     17960,
+     "Reír",
+     true
+    ],
+    [
+     20160,
+     "Teléfono",
+     true
+    ],
+    [
+     22360,
+     "Hacer señas",
+     true
+    ],
+    [
+     24560,
+     "Guiar",
+     true
+    ],
+    [
+     26760,
+     "Espanto",
+     true
+    ],
+    [
+     28960,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31160,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1
+  },
+  {
+   "instancia": "Joven 3",
+   "nombre": "p4",
+   "en": [
+    680,
+    1000
+   ],
+   "acciones": [
+    [
+     360,
+     "Quieto",
+     true
+    ],
+    [
+     2560,
+     "Caminar",
+     true
+    ],
+    [
+     4760,
+     "Correr",
+     true
+    ],
+    [
+     6960,
+     "Tambalearse",
+     true
+    ],
+    [
+     9160,
+     "Señalar",
+     false
+    ],
+    [
+     11360,
+     "Insistir",
+     true
+    ],
+    [
+     13560,
+     "Explicar",
+     true
+    ],
+    [
+     15760,
+     "Callar",
+     true
+    ],
+    [
+     17960,
+     "Reír",
+     true
+    ],
+    [
+     20160,
+     "Teléfono",
+     true
+    ],
+    [
+     22360,
+     "Hacer señas",
+     true
+    ],
+    [
+     24560,
+     "Guiar",
+     true
+    ],
+    [
+     26760,
+     "Espanto",
+     true
+    ],
+    [
+     28960,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31160,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 1
+  },
+  {
+   "instancia": "Dahmer (sombra)",
+   "nombre": "p5_sombra",
+   "en": [
+    50,
+    1335
+   ],
+   "acciones": [
+    [
+     450,
+     "Quieto",
+     true
+    ],
+    [
+     2650,
+     "Caminar",
+     true
+    ],
+    [
+     4850,
+     "Correr",
+     true
+    ],
+    [
+     7050,
+     "Tambalearse",
+     true
+    ],
+    [
+     9250,
+     "Señalar",
+     false
+    ],
+    [
+     11450,
+     "Insistir",
+     true
+    ],
+    [
+     13650,
+     "Explicar",
+     true
+    ],
+    [
+     15850,
+     "Callar",
+     true
+    ],
+    [
+     18050,
+     "Reír",
+     true
+    ],
+    [
+     20250,
+     "Teléfono",
+     true
+    ],
+    [
+     22450,
+     "Hacer señas",
+     true
+    ],
+    [
+     24650,
+     "Guiar",
+     true
+    ],
+    [
+     26850,
+     "Espanto",
+     true
+    ],
+    [
+     29050,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31250,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1.12
+  },
+  {
+   "instancia": "Dahmer",
+   "nombre": "p5",
+   "en": [
+    40,
+    1330
+   ],
+   "acciones": [
+    [
+     450,
+     "Quieto",
+     true
+    ],
+    [
+     2650,
+     "Caminar",
+     true
+    ],
+    [
+     4850,
+     "Correr",
+     true
+    ],
+    [
+     7050,
+     "Tambalearse",
+     true
+    ],
+    [
+     9250,
+     "Señalar",
+     false
+    ],
+    [
+     11450,
+     "Insistir",
+     true
+    ],
+    [
+     13650,
+     "Explicar",
+     true
+    ],
+    [
+     15850,
+     "Callar",
+     true
+    ],
+    [
+     18050,
+     "Reír",
+     true
+    ],
+    [
+     20250,
+     "Teléfono",
+     true
+    ],
+    [
+     22450,
+     "Hacer señas",
+     true
+    ],
+    [
+     24650,
+     "Guiar",
+     true
+    ],
+    [
+     26850,
+     "Espanto",
+     true
+    ],
+    [
+     29050,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31250,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 1.12
+  },
+  {
+   "instancia": "Policía 1 (sombra)",
+   "nombre": "p6_sombra",
+   "en": [
+    210,
+    1335
+   ],
+   "acciones": [
+    [
+     540,
+     "Quieto",
+     true
+    ],
+    [
+     2740,
+     "Caminar",
+     true
+    ],
+    [
+     4940,
+     "Correr",
+     true
+    ],
+    [
+     7140,
+     "Tambalearse",
+     true
+    ],
+    [
+     9340,
+     "Señalar",
+     false
+    ],
+    [
+     11540,
+     "Insistir",
+     true
+    ],
+    [
+     13740,
+     "Explicar",
+     true
+    ],
+    [
+     15940,
+     "Callar",
+     true
+    ],
+    [
+     18140,
+     "Reír",
+     true
+    ],
+    [
+     20340,
+     "Teléfono",
+     true
+    ],
+    [
+     22540,
+     "Hacer señas",
+     true
+    ],
+    [
+     24740,
+     "Guiar",
+     true
+    ],
+    [
+     26940,
+     "Espanto",
+     true
+    ],
+    [
+     29140,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31340,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1
+  },
+  {
+   "instancia": "Policía 1",
+   "nombre": "p6",
+   "en": [
+    200,
+    1330
+   ],
+   "acciones": [
+    [
+     540,
+     "Quieto",
+     true
+    ],
+    [
+     2740,
+     "Caminar",
+     true
+    ],
+    [
+     4940,
+     "Correr",
+     true
+    ],
+    [
+     7140,
+     "Tambalearse",
+     true
+    ],
+    [
+     9340,
+     "Señalar",
+     false
+    ],
+    [
+     11540,
+     "Insistir",
+     true
+    ],
+    [
+     13740,
+     "Explicar",
+     true
+    ],
+    [
+     15940,
+     "Callar",
+     true
+    ],
+    [
+     18140,
+     "Reír",
+     true
+    ],
+    [
+     20340,
+     "Teléfono",
+     true
+    ],
+    [
+     22540,
+     "Hacer señas",
+     true
+    ],
+    [
+     24740,
+     "Guiar",
+     true
+    ],
+    [
+     26940,
+     "Espanto",
+     true
+    ],
+    [
+     29140,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31340,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 1
+  },
+  {
+   "instancia": "Policía 2 (sombra)",
+   "nombre": "p7_sombra",
+   "en": [
+    370,
+    1335
+   ],
+   "acciones": [
+    [
+     630,
+     "Quieto",
+     true
+    ],
+    [
+     2830,
+     "Caminar",
+     true
+    ],
+    [
+     5030,
+     "Correr",
+     true
+    ],
+    [
+     7230,
+     "Tambalearse",
+     true
+    ],
+    [
+     9430,
+     "Señalar",
+     false
+    ],
+    [
+     11630,
+     "Insistir",
+     true
+    ],
+    [
+     13830,
+     "Explicar",
+     true
+    ],
+    [
+     16030,
+     "Callar",
+     true
+    ],
+    [
+     18230,
+     "Reír",
+     true
+    ],
+    [
+     20430,
+     "Teléfono",
+     true
+    ],
+    [
+     22630,
+     "Hacer señas",
+     true
+    ],
+    [
+     24830,
+     "Guiar",
+     true
+    ],
+    [
+     27030,
+     "Espanto",
+     true
+    ],
+    [
+     29230,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31430,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1
+  },
+  {
+   "instancia": "Policía 2",
+   "nombre": "p7",
+   "en": [
+    360,
+    1330
+   ],
+   "acciones": [
+    [
+     630,
+     "Quieto",
+     true
+    ],
+    [
+     2830,
+     "Caminar",
+     true
+    ],
+    [
+     5030,
+     "Correr",
+     true
+    ],
+    [
+     7230,
+     "Tambalearse",
+     true
+    ],
+    [
+     9430,
+     "Señalar",
+     false
+    ],
+    [
+     11630,
+     "Insistir",
+     true
+    ],
+    [
+     13830,
+     "Explicar",
+     true
+    ],
+    [
+     16030,
+     "Callar",
+     true
+    ],
+    [
+     18230,
+     "Reír",
+     true
+    ],
+    [
+     20430,
+     "Teléfono",
+     true
+    ],
+    [
+     22630,
+     "Hacer señas",
+     true
+    ],
+    [
+     24830,
+     "Guiar",
+     true
+    ],
+    [
+     27030,
+     "Espanto",
+     true
+    ],
+    [
+     29230,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31430,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 1
+  },
+  {
+   "instancia": "Tracy Edwards (sombra)",
+   "nombre": "p8_sombra",
+   "en": [
+    530,
+    1335
+   ],
+   "acciones": [
+    [
+     720,
+     "Quieto",
+     true
+    ],
+    [
+     2920,
+     "Caminar",
+     true
+    ],
+    [
+     5120,
+     "Correr",
+     true
+    ],
+    [
+     7320,
+     "Tambalearse",
+     true
+    ],
+    [
+     9520,
+     "Señalar",
+     false
+    ],
+    [
+     11720,
+     "Insistir",
+     true
+    ],
+    [
+     13920,
+     "Explicar",
+     true
+    ],
+    [
+     16120,
+     "Callar",
+     true
+    ],
+    [
+     18320,
+     "Reír",
+     true
+    ],
+    [
+     20520,
+     "Teléfono",
+     true
+    ],
+    [
+     22720,
+     "Hacer señas",
+     true
+    ],
+    [
+     24920,
+     "Guiar",
+     true
+    ],
+    [
+     27120,
+     "Espanto",
+     true
+    ],
+    [
+     29320,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31520,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1
+  },
+  {
+   "instancia": "Tracy Edwards",
+   "nombre": "p8",
+   "en": [
+    520,
+    1330
+   ],
+   "acciones": [
+    [
+     720,
+     "Quieto",
+     true
+    ],
+    [
+     2920,
+     "Caminar",
+     true
+    ],
+    [
+     5120,
+     "Correr",
+     true
+    ],
+    [
+     7320,
+     "Tambalearse",
+     true
+    ],
+    [
+     9520,
+     "Señalar",
+     false
+    ],
+    [
+     11720,
+     "Insistir",
+     true
+    ],
+    [
+     13920,
+     "Explicar",
+     true
+    ],
+    [
+     16120,
+     "Callar",
+     true
+    ],
+    [
+     18320,
+     "Reír",
+     true
+    ],
+    [
+     20520,
+     "Teléfono",
+     true
+    ],
+    [
+     22720,
+     "Hacer señas",
+     true
+    ],
+    [
+     24920,
+     "Guiar",
+     true
+    ],
+    [
+     27120,
+     "Espanto",
+     true
+    ],
+    [
+     29320,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31520,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 1
+  },
+  {
+   "instancia": "Dahmer preso (sombra)",
+   "nombre": "p9_sombra",
+   "en": [
+    690,
+    1335
+   ],
+   "acciones": [
+    [
+     810,
+     "Quieto",
+     true
+    ],
+    [
+     3010,
+     "Caminar",
+     true
+    ],
+    [
+     5210,
+     "Correr",
+     true
+    ],
+    [
+     7410,
+     "Tambalearse",
+     true
+    ],
+    [
+     9610,
+     "Señalar",
+     false
+    ],
+    [
+     11810,
+     "Insistir",
+     true
+    ],
+    [
+     14010,
+     "Explicar",
+     true
+    ],
+    [
+     16210,
+     "Callar",
+     true
+    ],
+    [
+     18410,
+     "Reír",
+     true
+    ],
+    [
+     20610,
+     "Teléfono",
+     true
+    ],
+    [
+     22810,
+     "Hacer señas",
+     true
+    ],
+    [
+     25010,
+     "Guiar",
+     true
+    ],
+    [
+     27210,
+     "Espanto",
+     true
+    ],
+    [
+     29410,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31610,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1
+  },
+  {
+   "instancia": "Dahmer preso",
+   "nombre": "p9",
+   "en": [
+    680,
+    1330
+   ],
+   "acciones": [
+    [
+     810,
+     "Quieto",
+     true
+    ],
+    [
+     3010,
+     "Caminar",
+     true
+    ],
+    [
+     5210,
+     "Correr",
+     true
+    ],
+    [
+     7410,
+     "Tambalearse",
+     true
+    ],
+    [
+     9610,
+     "Señalar",
+     false
+    ],
+    [
+     11810,
+     "Insistir",
+     true
+    ],
+    [
+     14010,
+     "Explicar",
+     true
+    ],
+    [
+     16210,
+     "Callar",
+     true
+    ],
+    [
+     18410,
+     "Reír",
+     true
+    ],
+    [
+     20610,
+     "Teléfono",
+     true
+    ],
+    [
+     22810,
+     "Hacer señas",
+     true
+    ],
+    [
+     25010,
+     "Guiar",
+     true
+    ],
+    [
+     27210,
+     "Espanto",
+     true
+    ],
+    [
+     29410,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31610,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 1
+  },
+  {
+   "instancia": "Juez (sombra)",
+   "nombre": "p10_sombra",
+   "en": [
+    50,
+    1335
+   ],
+   "acciones": [
+    [
+     900,
+     "Quieto",
+     true
+    ],
+    [
+     3100,
+     "Caminar",
+     true
+    ],
+    [
+     5300,
+     "Correr",
+     true
+    ],
+    [
+     7500,
+     "Tambalearse",
+     true
+    ],
+    [
+     9700,
+     "Señalar",
+     false
+    ],
+    [
+     11900,
+     "Insistir",
+     true
+    ],
+    [
+     14100,
+     "Explicar",
+     true
+    ],
+    [
+     16300,
+     "Callar",
+     true
+    ],
+    [
+     18500,
+     "Reír",
+     true
+    ],
+    [
+     20700,
+     "Teléfono",
+     true
+    ],
+    [
+     22900,
+     "Hacer señas",
+     true
+    ],
+    [
+     25100,
+     "Guiar",
+     true
+    ],
+    [
+     27300,
+     "Espanto",
+     true
+    ],
+    [
+     29500,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31700,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1
+  },
+  {
+   "instancia": "Juez",
+   "nombre": "p10",
+   "en": [
+    40,
+    1330
+   ],
+   "acciones": [
+    [
+     900,
+     "Quieto",
+     true
+    ],
+    [
+     3100,
+     "Caminar",
+     true
+    ],
+    [
+     5300,
+     "Correr",
+     true
+    ],
+    [
+     7500,
+     "Tambalearse",
+     true
+    ],
+    [
+     9700,
+     "Señalar",
+     false
+    ],
+    [
+     11900,
+     "Insistir",
+     true
+    ],
+    [
+     14100,
+     "Explicar",
+     true
+    ],
+    [
+     16300,
+     "Callar",
+     true
+    ],
+    [
+     18500,
+     "Reír",
+     true
+    ],
+    [
+     20700,
+     "Teléfono",
+     true
+    ],
+    [
+     22900,
+     "Hacer señas",
+     true
+    ],
+    [
+     25100,
+     "Guiar",
+     true
+    ],
+    [
+     27300,
+     "Espanto",
+     true
+    ],
+    [
+     29500,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31700,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 1
+  },
+  {
+   "instancia": "Vecino (sombra)",
+   "nombre": "p11_sombra",
+   "en": [
+    210,
+    1335
+   ],
+   "acciones": [
+    [
+     990,
+     "Quieto",
+     true
+    ],
+    [
+     3190,
+     "Caminar",
+     true
+    ],
+    [
+     5390,
+     "Correr",
+     true
+    ],
+    [
+     7590,
+     "Tambalearse",
+     true
+    ],
+    [
+     9790,
+     "Señalar",
+     false
+    ],
+    [
+     11990,
+     "Insistir",
+     true
+    ],
+    [
+     14190,
+     "Explicar",
+     true
+    ],
+    [
+     16390,
+     "Callar",
+     true
+    ],
+    [
+     18590,
+     "Reír",
+     true
+    ],
+    [
+     20790,
+     "Teléfono",
+     true
+    ],
+    [
+     22990,
+     "Hacer señas",
+     true
+    ],
+    [
+     25190,
+     "Guiar",
+     true
+    ],
+    [
+     27390,
+     "Espanto",
+     true
+    ],
+    [
+     29590,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31790,
+     "Radio",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1
+  },
+  {
+   "instancia": "Vecino",
+   "nombre": "p11",
+   "en": [
+    200,
+    1330
+   ],
+   "acciones": [
+    [
+     990,
+     "Quieto",
+     true
+    ],
+    [
+     3190,
+     "Caminar",
+     true
+    ],
+    [
+     5390,
+     "Correr",
+     true
+    ],
+    [
+     7590,
+     "Tambalearse",
+     true
+    ],
+    [
+     9790,
+     "Señalar",
+     false
+    ],
+    [
+     11990,
+     "Insistir",
+     true
+    ],
+    [
+     14190,
+     "Explicar",
+     true
+    ],
+    [
+     16390,
+     "Callar",
+     true
+    ],
+    [
+     18590,
+     "Reír",
+     true
+    ],
+    [
+     20790,
+     "Teléfono",
+     true
+    ],
+    [
+     22990,
+     "Hacer señas",
+     true
+    ],
+    [
+     25190,
+     "Guiar",
+     true
+    ],
+    [
+     27390,
+     "Espanto",
+     true
+    ],
+    [
+     29590,
+     "Mirar alrededor",
+     true
+    ],
+    [
+     31790,
+     "Radio",
+     true
+    ]
+   ],
+   "escala": 1
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -700,
+    -900,
+    700,
+    900
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 820,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Quieto",
+   "desde": 100,
+   "hasta": 2100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Caminar",
+   "desde": 2300,
+   "hasta": 4300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Correr",
+   "desde": 4500,
+   "hasta": 6500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Tambalearse",
+   "desde": 6700,
+   "hasta": 8700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Señalar",
+   "desde": 8900,
+   "hasta": 10900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Insistir",
+   "desde": 11100,
+   "hasta": 13100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Explicar",
+   "desde": 13300,
+   "hasta": 15300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Callar",
+   "desde": 15500,
+   "hasta": 17500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Reír",
+   "desde": 17700,
+   "hasta": 19700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Teléfono",
+   "desde": 19900,
+   "hasta": 21900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Hacer señas",
+   "desde": 22100,
+   "hasta": 24100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Guiar",
+   "desde": 24300,
+   "hasta": 26300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Espanto",
+   "desde": 26500,
+   "hasta": 28500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Mirar alrededor",
+   "desde": 28700,
+   "hasta": 30700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Radio",
+   "desde": 30900,
+   "hasta": 32900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  }
+ ]
+}

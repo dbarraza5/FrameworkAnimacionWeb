@@ -1,0 +1,541 @@
+{
+ "tipo": "asset",
+ "nombre": "Bloque con candado (plano)",
+ "duracion": 2000,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Abierto",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Sellar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 1800,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "bl_lado",
+   "poligono": [
+    [
+     40,
+     -100
+    ],
+    [
+     60,
+     -116
+    ],
+    [
+     60,
+     -16
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -116
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#4f95c7"
+     ],
+     [
+      1,
+      "#2e77ab"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "bl_tapa",
+   "poligono": [
+    [
+     -40,
+     -100
+    ],
+    [
+     -20,
+     -116
+    ],
+    [
+     60,
+     -116
+    ],
+    [
+     40,
+     -100
+    ]
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -116
+    ],
+    "a": [
+     0,
+     -100
+    ],
+    "colores": [
+     [
+      0,
+      "#84c8f3"
+     ],
+     [
+      1,
+      "#65acd9"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "bl_frente",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -40,
+     -100
+    ],
+    [
+     40,
+     -100
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     -40,
+     0
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -100
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#69afe1"
+     ],
+     [
+      1,
+      "#4992c6"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "bl_renglon0",
+   "color": "#d5eefd",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -30,
+     -88
+    ],
+    [
+     30,
+     -88
+    ],
+    [
+     30,
+     -84
+    ],
+    [
+     -30,
+     -84
+    ]
+   ]
+  },
+  {
+   "nombre": "bl_renglon1",
+   "color": "#d5eefd",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -30,
+     -74
+    ],
+    [
+     14,
+     -74
+    ],
+    [
+     14,
+     -70
+    ],
+    [
+     -30,
+     -70
+    ]
+   ]
+  },
+  {
+   "nombre": "bl_renglon2",
+   "color": "#d5eefd",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -30,
+     -60
+    ],
+    [
+     30,
+     -60
+    ],
+    [
+     30,
+     -56
+    ],
+    [
+     -30,
+     -56
+    ]
+   ]
+  },
+  {
+   "nombre": "bl_renglon3",
+   "color": "#d5eefd",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -30,
+     -46
+    ],
+    [
+     14,
+     -46
+    ],
+    [
+     14,
+     -42
+    ],
+    [
+     -30,
+     -42
+    ]
+   ]
+  },
+  {
+   "nombre": "bl_candado",
+   "partes": [
+    {
+     "nombre": "bl_arco",
+     "pivote": [
+      12,
+      -40
+     ],
+     "partes": [
+      {
+       "nombre": "bl_arco_l",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -8,
+         -40
+        ],
+        [
+         -8.07,
+         -53.47
+        ],
+        [
+         -3.01,
+         -60.26
+        ],
+        [
+         3.01,
+         -60.26
+        ],
+        [
+         8.07,
+         -53.47
+        ],
+        [
+         8,
+         -40
+        ],
+        [
+         12,
+         -40
+        ],
+        [
+         11.93,
+         -54.53
+        ],
+        [
+         4.99,
+         -63.74
+        ],
+        [
+         -4.99,
+         -63.74
+        ],
+        [
+         -11.93,
+         -54.53
+        ],
+        [
+         -12,
+         -40
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -63.74
+        ],
+        "a": [
+         0,
+         -40
+        ],
+        "colores": [
+         [
+          0,
+          "#9fa4af"
+         ],
+         [
+          1,
+          "#818692"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -35,
+        "lineal"
+       ],
+       [
+        1000,
+        -35,
+        "lineal"
+       ],
+       [
+        1200,
+        -35,
+        "lineal"
+       ],
+       [
+        1250,
+        -31.36,
+        "lineal"
+       ],
+       [
+        1300,
+        -22.68,
+        "lineal"
+       ],
+       [
+        1350,
+        -12.32,
+        "lineal"
+       ],
+       [
+        1400,
+        -3.64,
+        "lineal"
+       ],
+       [
+        1450,
+        0,
+        "lineal"
+       ],
+       [
+        1800,
+        0,
+        "lineal"
+       ]
+      ],
+      "y": [
+       [
+        0,
+        -6,
+        "lineal"
+       ],
+       [
+        1000,
+        -6,
+        "lineal"
+       ],
+       [
+        1200,
+        -6,
+        "lineal"
+       ],
+       [
+        1250,
+        -5.38,
+        "lineal"
+       ],
+       [
+        1300,
+        -3.89,
+        "lineal"
+       ],
+       [
+        1350,
+        -2.11,
+        "lineal"
+       ],
+       [
+        1400,
+        -0.62,
+        "lineal"
+       ],
+       [
+        1450,
+        0,
+        "lineal"
+       ],
+       [
+        1800,
+        0,
+        "lineal"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bl_cuerpo",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -14,
+       -42
+      ],
+      [
+       14,
+       -42
+      ],
+      [
+       14,
+       -18
+      ],
+      [
+       -14,
+       -18
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -42
+      ],
+      "a": [
+       0,
+       -18
+      ],
+      "colores": [
+       [
+        0,
+        "#ffd738"
+       ],
+       [
+        1,
+        "#f2bc15"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bl_ojo",
+     "en": [
+      0,
+      -32
+     ],
+     "circulo": {
+      "r": 3.5,
+      "lados": 10
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -3.5
+      ],
+      "a": [
+       0,
+       3.5
+      ],
+      "colores": [
+       [
+        0,
+        "#a07d37"
+       ],
+       [
+        1,
+        "#825d14"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)"
+  }
+ ]
+}

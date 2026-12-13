@@ -1,0 +1,557 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería de fondos y objetos",
+ "duracion": 18200,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "mantener"
+    ],
+    [
+     2599,
+     360,
+     "mantener"
+    ],
+    [
+     2600,
+     4360,
+     "mantener"
+    ],
+    [
+     5199,
+     4360,
+     "mantener"
+    ],
+    [
+     5200,
+     8360,
+     "mantener"
+    ],
+    [
+     7799,
+     8360,
+     "mantener"
+    ],
+    [
+     7800,
+     12360,
+     "mantener"
+    ],
+    [
+     10399,
+     12360,
+     "mantener"
+    ],
+    [
+     10400,
+     16360,
+     "mantener"
+    ],
+    [
+     12999,
+     16360,
+     "mantener"
+    ],
+    [
+     13000,
+     20360,
+     "mantener"
+    ],
+    [
+     15599,
+     20360,
+     "mantener"
+    ],
+    [
+     15600,
+     24360,
+     "mantener"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo esquina",
+   "nombre": "fondo_0",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo patrulla",
+   "nombre": "fondo_1",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo patrulla perfil",
+   "nombre": "fondo_2",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo sala 213",
+   "nombre": "fondo_3",
+   "en": [
+    12360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo escalera",
+   "nombre": "fondo_4",
+   "en": [
+    16360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo tribunal",
+   "nombre": "fondo_5",
+   "en": [
+    20360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cocina",
+   "nombre": "fondo_6",
+   "en": [
+    24360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Patrulla",
+   "nombre": "patrulla",
+   "en": [
+    360,
+    1150
+   ],
+   "escala": 1.3,
+   "evento": "Andar"
+  },
+  {
+   "instancia": "Manta en el suelo",
+   "nombre": "manta",
+   "en": [
+    160,
+    1040
+   ],
+   "escala": 1.4
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta0",
+   "en": [
+    8180,
+    1000
+   ],
+   "escala": 0.9,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta1",
+   "en": [
+    8250,
+    1000
+   ],
+   "escala": 0.9,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta2",
+   "en": [
+    8320,
+    1000
+   ],
+   "escala": 0.9,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta3",
+   "en": [
+    8390,
+    1000
+   ],
+   "escala": 0.9,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta4",
+   "en": [
+    8460,
+    1000
+   ],
+   "escala": 0.9,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Placa",
+   "nombre": "placa",
+   "en": [
+    16280,
+    660
+   ],
+   "escala": 1.6
+  },
+  {
+   "instancia": "Martillo del juez",
+   "nombre": "martillo",
+   "en": [
+    16420,
+    684
+   ],
+   "escala": 1.6,
+   "evento": "Golpe"
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -700,
+    -900,
+    700,
+    900
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 820,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_4360",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -700,
+    -900,
+    700,
+    900
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 820,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_8360",
+   "en": [
+    8360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -700,
+    -900,
+    700,
+    900
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 820,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_12360",
+   "en": [
+    12360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -700,
+    -900,
+    700,
+    900
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 820,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_16360",
+   "en": [
+    16360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -700,
+    -900,
+    700,
+    900
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 820,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Fondo esquina",
+   "desde": 100,
+   "hasta": 2500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo patrulla",
+   "desde": 2700,
+   "hasta": 5100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo patrulla perfil",
+   "desde": 5300,
+   "hasta": 7700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo sala 213",
+   "desde": 7900,
+   "hasta": 10300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo escalera",
+   "desde": 10500,
+   "hasta": 12900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo tribunal",
+   "desde": 13100,
+   "hasta": 15500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Fondo cocina",
+   "desde": 15700,
+   "hasta": 18100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0
+  }
+ ]
+}

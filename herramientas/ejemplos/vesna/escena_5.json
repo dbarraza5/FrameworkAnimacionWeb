@@ -1,0 +1,374 @@
+{
+ "tipo": "escena",
+ "nombre": "5. El récord",
+ "duracion": 10800,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     3499,
+     420,
+     "mantener"
+    ],
+    [
+     3500,
+     4360,
+     "suave"
+    ],
+    [
+     10800,
+     4360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     820,
+     "suave"
+    ],
+    [
+     3499,
+     820,
+     "mantener"
+    ],
+    [
+     3500,
+     760,
+     "suave"
+    ],
+    [
+     10800,
+     740,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.25,
+     "suave"
+    ],
+    [
+     3499,
+     1.3,
+     "mantener"
+    ],
+    [
+     3500,
+     1,
+     "suave"
+    ],
+    [
+     10800,
+     1.08,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo hospital",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Vesna con muletas (sombra)",
+   "nombre": "vesna_sombra",
+   "en": [
+    228,
+    1005
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Muletas"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      208,
+      null
+     ],
+     [
+      3500,
+      468,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vesna con muletas",
+   "nombre": "vesna",
+   "en": [
+    220,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Muletas"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      200
+     ],
+     [
+      3500,
+      460
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.06)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.25)"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo papel",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Libro de récords",
+   "nombre": "libro",
+   "en": [
+    4360,
+    1000
+   ],
+   "escala": 1.6,
+   "claves": {
+    "escala_y": [
+     [
+      0,
+      0.05
+     ],
+     [
+      3700,
+      0.05,
+      "suave"
+     ],
+     [
+      4400,
+      1
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      3700,
+      0,
+      "suave"
+     ],
+     [
+      4000,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Medalla",
+   "nombre": "medalla",
+   "en": [
+    4550,
+    520
+   ],
+   "escala": 1.6,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      -200
+     ],
+     [
+      6800,
+      -200,
+      "suave"
+     ],
+     [
+      7500,
+      520
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0
+     ],
+     [
+      7500,
+      0,
+      "suave"
+     ],
+     [
+      8000,
+      8,
+      "suave"
+     ],
+     [
+      8600,
+      -5,
+      "suave"
+     ],
+     [
+      9200,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Volvió a caminar. Y entró al Guinness: la caída más alta sobrevivida sin paracaídas.",
+   "desde": 300,
+   "hasta": 6600,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "LA CAÍDA MÁS ALTA SOBREVIVIDA SIN PARACAÍDAS",
+   "desde": 4400,
+   "hasta": 10800,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     40
+    ]
+   },
+   "ancho": 560,
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 400
+  },
+  {
+   "texto": "10.160 m",
+   "desde": 4800,
+   "hasta": 10800,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     150
+    ]
+   },
+   "tamano": 64,
+   "color": "#a8282a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 400
+  },
+  {
+   "texto": "La medalla se la dio… Paul McCartney.",
+   "desde": 6800,
+   "hasta": 10600,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "1985 · PAUL McCARTNEY",
+   "desde": 7700,
+   "hasta": 10800,
+   "estilo": "texto",
+   "en": [
+    4240,
+    520
+   ],
+   "tamano": 18,
+   "color": "#2a2018",
+   "fuente": "mono",
+   "velocidad": 0,
+   "alinear": "centro",
+   "entrada": 300
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

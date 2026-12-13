@@ -1,0 +1,293 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo collado de noche (lejos)",
+ "partes": [
+  {
+   "nombre": "fondo_collado_de_noche_lejos_",
+   "partes": [
+    {
+     "nombre": "fn_cielo",
+     "poligono": [
+      [
+       -140,
+       -80
+      ],
+      [
+       860,
+       -80
+      ],
+      [
+       860,
+       1100
+      ],
+      [
+       -140,
+       1100
+      ]
+     ],
+     "color": "#323b4e",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       0
+      ],
+      "a": [
+       0,
+       950
+      ],
+      "colores": [
+       [
+        0,
+        "#24272f"
+       ],
+       [
+        0.6,
+        "#323b4e"
+       ],
+       [
+        1,
+        "#323b4e"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "fn_estrella_0",
+     "en": [
+      297,
+      259
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_1",
+     "en": [
+      454,
+      470
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_2",
+     "en": [
+      611,
+      181
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_3",
+     "en": [
+      768,
+      392
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_4",
+     "en": [
+      -55,
+      103
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_5",
+     "en": [
+      102,
+      314
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_6",
+     "en": [
+      259,
+      25
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_7",
+     "en": [
+      416,
+      236
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_8",
+     "en": [
+      573,
+      447
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_9",
+     "en": [
+      730,
+      158
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_10",
+     "en": [
+      -93,
+      369
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_estrella_11",
+     "en": [
+      64,
+      80
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_lomas_sombra_papel",
+     "poligono": [
+      [
+       -135,
+       867
+      ],
+      [
+       85,
+       827
+      ],
+      [
+       265,
+       857
+      ],
+      [
+       485,
+       817
+      ],
+      [
+       705,
+       853
+      ],
+      [
+       865,
+       837
+      ],
+      [
+       865,
+       967
+      ],
+      [
+       -135,
+       967
+      ]
+     ],
+     "color": "rgba(38,43,57,0.26)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fn_lomas",
+     "poligono": [
+      [
+       -140,
+       860
+      ],
+      [
+       80,
+       820
+      ],
+      [
+       260,
+       850
+      ],
+      [
+       480,
+       810
+      ],
+      [
+       700,
+       846
+      ],
+      [
+       860,
+       830
+      ],
+      [
+       860,
+       960
+      ],
+      [
+       -140,
+       960
+      ]
+     ],
+     "color": "#4b596e",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

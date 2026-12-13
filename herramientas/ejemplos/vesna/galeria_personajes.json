@@ -1,0 +1,845 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería de personajes",
+ "duracion": 24200,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "y": [
+    [
+     0,
+     860
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo pista",
+   "nombre": "fondo",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Vesna (sombra)",
+   "nombre": "p0_sombra",
+   "en": [
+    88,
+    1005
+   ],
+   "acciones": [
+    [
+     0,
+     "Quieto",
+     true
+    ],
+    [
+     2200,
+     "Caminar",
+     true
+    ],
+    [
+     4400,
+     "Subir",
+     true
+    ],
+    [
+     6600,
+     "Empujar",
+     true
+    ],
+    [
+     8800,
+     "Sonreír",
+     true
+    ],
+    [
+     11000,
+     "Saludar",
+     true
+    ],
+    [
+     13200,
+     "Señalar",
+     false
+    ],
+    [
+     15400,
+     "Espanto",
+     true
+    ],
+    [
+     17600,
+     "Muletas",
+     true
+    ],
+    [
+     19800,
+     "Arrodillarse",
+     false
+    ],
+    [
+     22000,
+     "Mirar arriba",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1.3
+  },
+  {
+   "instancia": "Vesna",
+   "nombre": "p0",
+   "en": [
+    80,
+    1000
+   ],
+   "acciones": [
+    [
+     0,
+     "Quieto",
+     true
+    ],
+    [
+     2200,
+     "Caminar",
+     true
+    ],
+    [
+     4400,
+     "Subir",
+     true
+    ],
+    [
+     6600,
+     "Empujar",
+     true
+    ],
+    [
+     8800,
+     "Sonreír",
+     true
+    ],
+    [
+     11000,
+     "Saludar",
+     true
+    ],
+    [
+     13200,
+     "Señalar",
+     false
+    ],
+    [
+     15400,
+     "Espanto",
+     true
+    ],
+    [
+     17600,
+     "Muletas",
+     true
+    ],
+    [
+     19800,
+     "Arrodillarse",
+     false
+    ],
+    [
+     22000,
+     "Mirar arriba",
+     true
+    ]
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Vesna con muletas (sombra)",
+   "nombre": "p1_sombra",
+   "en": [
+    218,
+    1005
+   ],
+   "acciones": [
+    [
+     90,
+     "Quieto",
+     true
+    ],
+    [
+     2290,
+     "Caminar",
+     true
+    ],
+    [
+     4490,
+     "Subir",
+     true
+    ],
+    [
+     6690,
+     "Empujar",
+     true
+    ],
+    [
+     8890,
+     "Sonreír",
+     true
+    ],
+    [
+     11090,
+     "Saludar",
+     true
+    ],
+    [
+     13290,
+     "Señalar",
+     false
+    ],
+    [
+     15490,
+     "Espanto",
+     true
+    ],
+    [
+     17690,
+     "Muletas",
+     true
+    ],
+    [
+     19890,
+     "Arrodillarse",
+     false
+    ],
+    [
+     22090,
+     "Mirar arriba",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1.3
+  },
+  {
+   "instancia": "Vesna con muletas",
+   "nombre": "p1",
+   "en": [
+    210,
+    1000
+   ],
+   "acciones": [
+    [
+     90,
+     "Quieto",
+     true
+    ],
+    [
+     2290,
+     "Caminar",
+     true
+    ],
+    [
+     4490,
+     "Subir",
+     true
+    ],
+    [
+     6690,
+     "Empujar",
+     true
+    ],
+    [
+     8890,
+     "Sonreír",
+     true
+    ],
+    [
+     11090,
+     "Saludar",
+     true
+    ],
+    [
+     13290,
+     "Señalar",
+     false
+    ],
+    [
+     15490,
+     "Espanto",
+     true
+    ],
+    [
+     17690,
+     "Muletas",
+     true
+    ],
+    [
+     19890,
+     "Arrodillarse",
+     false
+    ],
+    [
+     22090,
+     "Mirar arriba",
+     true
+    ]
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Vesna mayor (sombra)",
+   "nombre": "p2_sombra",
+   "en": [
+    348,
+    1005
+   ],
+   "acciones": [
+    [
+     180,
+     "Quieto",
+     true
+    ],
+    [
+     2380,
+     "Caminar",
+     true
+    ],
+    [
+     4580,
+     "Subir",
+     true
+    ],
+    [
+     6780,
+     "Empujar",
+     true
+    ],
+    [
+     8980,
+     "Sonreír",
+     true
+    ],
+    [
+     11180,
+     "Saludar",
+     true
+    ],
+    [
+     13380,
+     "Señalar",
+     false
+    ],
+    [
+     15580,
+     "Espanto",
+     true
+    ],
+    [
+     17780,
+     "Muletas",
+     true
+    ],
+    [
+     19980,
+     "Arrodillarse",
+     false
+    ],
+    [
+     22180,
+     "Mirar arriba",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1.3
+  },
+  {
+   "instancia": "Vesna mayor",
+   "nombre": "p2",
+   "en": [
+    340,
+    1000
+   ],
+   "acciones": [
+    [
+     180,
+     "Quieto",
+     true
+    ],
+    [
+     2380,
+     "Caminar",
+     true
+    ],
+    [
+     4580,
+     "Subir",
+     true
+    ],
+    [
+     6780,
+     "Empujar",
+     true
+    ],
+    [
+     8980,
+     "Sonreír",
+     true
+    ],
+    [
+     11180,
+     "Saludar",
+     true
+    ],
+    [
+     13380,
+     "Señalar",
+     false
+    ],
+    [
+     15580,
+     "Espanto",
+     true
+    ],
+    [
+     17780,
+     "Muletas",
+     true
+    ],
+    [
+     19980,
+     "Arrodillarse",
+     false
+    ],
+    [
+     22180,
+     "Mirar arriba",
+     true
+    ]
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Otra azafata (sombra)",
+   "nombre": "p3_sombra",
+   "en": [
+    478,
+    1005
+   ],
+   "acciones": [
+    [
+     270,
+     "Quieto",
+     true
+    ],
+    [
+     2470,
+     "Caminar",
+     true
+    ],
+    [
+     4670,
+     "Subir",
+     true
+    ],
+    [
+     6870,
+     "Empujar",
+     true
+    ],
+    [
+     9070,
+     "Sonreír",
+     true
+    ],
+    [
+     11270,
+     "Saludar",
+     true
+    ],
+    [
+     13470,
+     "Señalar",
+     false
+    ],
+    [
+     15670,
+     "Espanto",
+     true
+    ],
+    [
+     17870,
+     "Muletas",
+     true
+    ],
+    [
+     20070,
+     "Arrodillarse",
+     false
+    ],
+    [
+     22270,
+     "Mirar arriba",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1.3
+  },
+  {
+   "instancia": "Otra azafata",
+   "nombre": "p3",
+   "en": [
+    470,
+    1000
+   ],
+   "acciones": [
+    [
+     270,
+     "Quieto",
+     true
+    ],
+    [
+     2470,
+     "Caminar",
+     true
+    ],
+    [
+     4670,
+     "Subir",
+     true
+    ],
+    [
+     6870,
+     "Empujar",
+     true
+    ],
+    [
+     9070,
+     "Sonreír",
+     true
+    ],
+    [
+     11270,
+     "Saludar",
+     true
+    ],
+    [
+     13470,
+     "Señalar",
+     false
+    ],
+    [
+     15670,
+     "Espanto",
+     true
+    ],
+    [
+     17870,
+     "Muletas",
+     true
+    ],
+    [
+     20070,
+     "Arrodillarse",
+     false
+    ],
+    [
+     22270,
+     "Mirar arriba",
+     true
+    ]
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Bruno Honke (sombra)",
+   "nombre": "p4_sombra",
+   "en": [
+    608,
+    1005
+   ],
+   "acciones": [
+    [
+     360,
+     "Quieto",
+     true
+    ],
+    [
+     2560,
+     "Caminar",
+     true
+    ],
+    [
+     4760,
+     "Subir",
+     true
+    ],
+    [
+     6960,
+     "Empujar",
+     true
+    ],
+    [
+     9160,
+     "Sonreír",
+     true
+    ],
+    [
+     11360,
+     "Saludar",
+     true
+    ],
+    [
+     13560,
+     "Señalar",
+     false
+    ],
+    [
+     15760,
+     "Espanto",
+     true
+    ],
+    [
+     17960,
+     "Muletas",
+     true
+    ],
+    [
+     20160,
+     "Arrodillarse",
+     false
+    ],
+    [
+     22360,
+     "Mirar arriba",
+     true
+    ]
+   ],
+   "plano": -1,
+   "escala": 1.3
+  },
+  {
+   "instancia": "Bruno Honke",
+   "nombre": "p4",
+   "en": [
+    600,
+    1000
+   ],
+   "acciones": [
+    [
+     360,
+     "Quieto",
+     true
+    ],
+    [
+     2560,
+     "Caminar",
+     true
+    ],
+    [
+     4760,
+     "Subir",
+     true
+    ],
+    [
+     6960,
+     "Empujar",
+     true
+    ],
+    [
+     9160,
+     "Sonreír",
+     true
+    ],
+    [
+     11360,
+     "Saludar",
+     true
+    ],
+    [
+     13560,
+     "Señalar",
+     false
+    ],
+    [
+     15760,
+     "Espanto",
+     true
+    ],
+    [
+     17960,
+     "Muletas",
+     true
+    ],
+    [
+     20160,
+     "Arrodillarse",
+     false
+    ],
+    [
+     22360,
+     "Mirar arriba",
+     true
+    ]
+   ],
+   "escala": 1.3
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Quieto",
+   "desde": 100,
+   "hasta": 2100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Caminar",
+   "desde": 2300,
+   "hasta": 4300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Subir",
+   "desde": 4500,
+   "hasta": 6500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Empujar",
+   "desde": 6700,
+   "hasta": 8700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Sonreír",
+   "desde": 8900,
+   "hasta": 10900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Saludar",
+   "desde": 11100,
+   "hasta": 13100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Señalar",
+   "desde": 13300,
+   "hasta": 15300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Espanto",
+   "desde": 15500,
+   "hasta": 17500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Muletas",
+   "desde": 17700,
+   "hasta": 19700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Arrodillarse",
+   "desde": 19900,
+   "hasta": 21900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Mirar arriba",
+   "desde": 22100,
+   "hasta": 24100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  }
+ ]
+}

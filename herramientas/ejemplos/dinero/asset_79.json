@@ -1,0 +1,77 @@
+{
+ "tipo": "asset",
+ "nombre": "Viga (plano)",
+ "partes": [
+  {
+   "nombre": "viga_todo",
+   "partes": [
+    {
+     "nombre": "viga",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -90,
+       -10
+      ],
+      [
+       90,
+       -10
+      ],
+      [
+       90,
+       0
+      ],
+      [
+       -90,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#ba8658"
+       ],
+       [
+        1,
+        "#9e6737"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "viga_veta",
+     "color": "#a06333",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -80,
+       -6
+      ],
+      [
+       70,
+       -6
+      ],
+      [
+       70,
+       -4
+      ],
+      [
+       -80,
+       -4
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

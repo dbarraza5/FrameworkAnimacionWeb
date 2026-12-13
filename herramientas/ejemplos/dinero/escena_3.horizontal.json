@@ -1,0 +1,744 @@
+{
+ "tipo": "escena",
+ "nombre": "3. La promesa (horizontal)",
+ "duracion": 11789,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   1280,
+   720
+  ],
+  "centro": [
+   640,
+   360
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     150,
+     "suave"
+    ],
+    [
+     5388,
+     150,
+     "mantener"
+    ],
+    [
+     5389,
+     675,
+     "suave"
+    ],
+    [
+     8588,
+     675,
+     "mantener"
+    ],
+    [
+     8589,
+     400,
+     "suave"
+    ],
+    [
+     11789,
+     400,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     808,
+     "suave"
+    ],
+    [
+     5388,
+     815,
+     "mantener"
+    ],
+    [
+     5389,
+     808,
+     "suave"
+    ],
+    [
+     8588,
+     815,
+     "mantener"
+    ],
+    [
+     8589,
+     790,
+     "suave"
+    ],
+    [
+     11789,
+     790,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.972,
+     "suave"
+    ],
+    [
+     5388,
+     1.008,
+     "mantener"
+    ],
+    [
+     5389,
+     0.972,
+     "suave"
+    ],
+    [
+     8588,
+     1.008,
+     "mantener"
+    ],
+    [
+     8589,
+     0.8,
+     "suave"
+    ],
+    [
+     11789,
+     0.8,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo aldea (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Vecina 1 (plano)",
+   "nombre": "vecina1",
+   "en": [
+    0,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     500,
+     "Dar",
+     false
+    ],
+    [
+     2000,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecina 2 (plano)",
+   "nombre": "vecina2",
+   "en": [
+    300,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     1500,
+     "Dar",
+     false
+    ],
+    [
+     2300,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Saco (plano)",
+   "nombre": "saco",
+   "en": [
+    80,
+    790
+   ],
+   "escala": 1.3,
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      80,
+      "mantener"
+     ],
+     [
+      800,
+      80,
+      "suave"
+     ],
+     [
+      1600,
+      230
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino 1 (plano)",
+   "nombre": "vecino1",
+   "en": [
+    550,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     6089,
+     "Dar",
+     false
+    ],
+    [
+     7089,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecino 2 (plano)",
+   "nombre": "vecino2",
+   "en": [
+    800,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     5689,
+     "Dar",
+     false
+    ],
+    [
+     6889,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Vasija (plano)",
+   "nombre": "vasija",
+   "en": [
+    720,
+    790
+   ],
+   "escala": 1.2,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      790,
+      "mantener"
+     ],
+     [
+      6889,
+      790,
+      "suave"
+     ],
+     [
+      7289,
+      1010
+     ]
+    ],
+    "x": [
+     [
+      0,
+      720,
+      "mantener"
+     ],
+     [
+      5889,
+      720,
+      "suave"
+     ],
+     [
+      6689,
+      630
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Feriante 1 (plano)",
+   "nombre": "vecina3",
+   "en": [
+    150,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8589,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Feriante 2 (plano)",
+   "nombre": "vecino3",
+   "en": [
+    430,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8589,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Globo de deuda (plano)",
+   "nombre": "deuda_trigo_globo",
+   "en": [
+    286,
+    662.5
+   ],
+   "escala": 1.25,
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2100,
+      0,
+      "suave"
+     ],
+     [
+      2400,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Saco (plano)",
+   "nombre": "deuda_trigo_icono",
+   "en": [
+    256,
+    587
+   ],
+   "escala": 0.65,
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2100,
+      0,
+      "suave"
+     ],
+     [
+      2400,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Globo de deuda (plano)",
+   "nombre": "deuda_vasija_globo",
+   "en": [
+    564,
+    662.5
+   ],
+   "escala": 1.25,
+   "plano": 4,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6989,
+      0,
+      "suave"
+     ],
+     [
+      7289,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vasija (plano)",
+   "nombre": "deuda_vasija_icono",
+   "en": [
+    594,
+    587
+   ],
+   "escala": 0.75,
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6989,
+      0,
+      "suave"
+     ],
+     [
+      7289,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Globo de deuda (plano)",
+   "nombre": "deuda_gallina_globo",
+   "en": [
+    164,
+    662.5
+   ],
+   "escala": 1.25,
+   "plano": 4,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9089,
+      0,
+      "suave"
+     ],
+     [
+      9389,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Gallina (plano)",
+   "nombre": "deuda_gallina_icono",
+   "en": [
+    194,
+    587
+   ],
+   "escala": 0.9,
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9089,
+      0,
+      "suave"
+     ],
+     [
+      9389,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Globo de deuda (plano)",
+   "nombre": "deuda_lana_globo",
+   "en": [
+    416,
+    662.5
+   ],
+   "escala": 1.25,
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9489,
+      0,
+      "suave"
+     ],
+     [
+      9789,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Ovillo (plano)",
+   "nombre": "deuda_lana_icono",
+   "en": [
+    386,
+    587
+   ],
+   "escala": 0.8,
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9489,
+      0,
+      "suave"
+     ],
+     [
+      9789,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Globo de deuda (plano)",
+   "nombre": "deuda_canasta_globo",
+   "en": [
+    14,
+    662.5
+   ],
+   "escala": 1.25,
+   "plano": 4,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9889,
+      0,
+      "suave"
+     ],
+     [
+      10189,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Canasta (plano)",
+   "nombre": "deuda_canasta_icono",
+   "en": [
+    44,
+    587
+   ],
+   "escala": 0.75,
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9889,
+      0,
+      "suave"
+     ],
+     [
+      10189,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "\"Te debo una\"",
+   "desde": 2300,
+   "hasta": 8400,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 42,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Hoy te doy trigo; algún día me devuelves el favor, con lo que sea.",
+   "desde": 300,
+   "hasta": 5189,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 18
+  },
+  {
+   "texto": "Eso, una promesa, es la semilla del dinero.",
+   "desde": 5589,
+   "hasta": 11589,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 13
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "nino": {
+   "motor": "elevenlabs",
+   "voz": "AMBVcbDUrtlxvHXHb36e"
+  },
+  "papa": {
+   "motor": "elevenlabs",
+   "voz": "1PMzENuZ9EgltcPvPcD7"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 4d066fff",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador f23b4130",
+   "t": 5589,
+   "volumen": 1
+  },
+  {
+   "sonido": "Mercado antiguo",
+   "t": 0,
+   "volumen": 0.06,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 400,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Mercado antiguo",
+   "t": 5200,
+   "volumen": 0.06,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Mercado antiguo",
+   "t": 10400,
+   "volumen": 0.06,
+   "recorte": [
+    0,
+    1389
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 500
+   }
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.2,
+   "recorte": [
+    48115,
+    59904
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

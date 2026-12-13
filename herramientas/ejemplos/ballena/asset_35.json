@@ -1,0 +1,392 @@
+{
+ "tipo": "asset",
+ "nombre": "Detonador (plano)",
+ "duracion": 2000,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Arriba",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Bajar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 1800,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "de_cable",
+   "partes": [
+    {
+     "nombre": "de_cable_l",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -40.06,
+       -7.5
+      ],
+      [
+       -139.99,
+       -3.5
+      ],
+      [
+       -260,
+       -9.5
+      ],
+      [
+       -400.06,
+       -3.5
+      ],
+      [
+       -399.94,
+       -0.5
+      ],
+      [
+       -260,
+       -6.5
+      ],
+      [
+       -140.01,
+       -0.5
+      ],
+      [
+       -39.94,
+       -4.5
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -9.5
+      ],
+      "a": [
+       0,
+       -0.5
+      ],
+      "colores": [
+       [
+        0,
+        "#535353"
+       ],
+       [
+        1,
+        "#313131"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "nombre": "de_caja",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -34,
+     -70
+    ],
+    [
+     34,
+     -70
+    ],
+    [
+     34,
+     0
+    ],
+    [
+     -34,
+     0
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -70
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#de5e47"
+     ],
+     [
+      1,
+      "#c33d25"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "de_tapa",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -38,
+     -76
+    ],
+    [
+     38,
+     -76
+    ],
+    [
+     38,
+     -66
+    ],
+    [
+     -38,
+     -66
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -76
+    ],
+    "a": [
+     0,
+     -66
+    ],
+    "colores": [
+     [
+      0,
+      "#a44c3f"
+     ],
+     [
+      1,
+      "#862b1d"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "de_rotulo",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -24,
+     -50
+    ],
+    [
+     24,
+     -50
+    ],
+    [
+     24,
+     -30
+    ],
+    [
+     -24,
+     -30
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -50
+    ],
+    "a": [
+     0,
+     -30
+    ],
+    "colores": [
+     [
+      0,
+      "#faeccc"
+     ],
+     [
+      1,
+      "#e0d2b0"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "de_manija",
+   "partes": [
+    {
+     "nombre": "de_varilla",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -4,
+       -150
+      ],
+      [
+       4,
+       -150
+      ],
+      [
+       4,
+       -72
+      ],
+      [
+       -4,
+       -72
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -150
+      ],
+      "a": [
+       0,
+       -72
+      ],
+      "colores": [
+       [
+        0,
+        "#a0a0a0"
+       ],
+       [
+        1,
+        "#838383"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "de_mango",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -34,
+       -160
+      ],
+      [
+       34,
+       -160
+      ],
+      [
+       34,
+       -148
+      ],
+      [
+       -34,
+       -148
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -160
+      ],
+      "a": [
+       0,
+       -148
+      ],
+      "colores": [
+       [
+        0,
+        "#606060"
+       ],
+       [
+        1,
+        "#3f3f3f"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "y": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      7.36,
+      "lineal"
+     ],
+     [
+      1300,
+      24.19,
+      "lineal"
+     ],
+     [
+      1350,
+      42.6,
+      "lineal"
+     ],
+     [
+      1400,
+      54.7,
+      "lineal"
+     ],
+     [
+      1450,
+      56,
+      "lineal"
+     ],
+     [
+      1800,
+      56,
+      "lineal"
+     ]
+    ]
+   }
+  }
+ ]
+}

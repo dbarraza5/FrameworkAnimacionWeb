@@ -13,7 +13,8 @@ import * as Claves from "./Claves";
 import {aplicarIk, tieneIk} from "./Ik";
 import {aplicarInercia} from "./Inercia";
 import {clipsEscena} from "../Sonido/Pista";
-import {SimFisica, grupoEsEfecto, particulasEn, TIPOS_EFECTO, efectoDefecto} from "./Fisica";
+import {SimFisica, grupoEsEfecto, particulasEn, tiempoDeEfecto, TIPOS_EFECTO, efectoDefecto} from "./Fisica";
+import {crearProyeccion, escenaEs3d} from "../Tres/Proyeccion";
 
 let tiempo_universal=performance.now();
 
@@ -548,9 +549,26 @@ class GestionEvento{
         this._ambos(nombre).forEach((g) => { if(p) g.plano = p; else delete g.plano; });
     }
 
+    // 3D proyectado (planeacion_3d.md): la proyeccion del cuadro actual, o null si la escena
+    // no es 3D. Se arma con la copia en vivo (necesita cx_solid: procesarPosicionFinalFiguras)
+    // y se guarda hasta el proximo cuadro (procesandoEventos) o hasta pedir una `nueva`.
+    proyeccion3d(nueva = false){
+        if(!escenaEs3d(this.escena)) return null;
+        if(!nueva && this._proy && this._proy_cuadro === this._cuadro) return this._proy;
+        const grupos = this.gestion_grupos.grupos_figuras;
+        if(grupos.some((g) => !Number.isFinite(g.cx_solid))) this.gestion_grupos.procesarPosicionFinalFiguras();
+        const nombre = this.nombreCamara();
+        const gcam = nombre ? this.gestion_grupos.getGrupo(nombre) : null;
+        if(!Object.prototype.hasOwnProperty.call(this, "_proy")) Object.defineProperty(this, "_proy", {value: null, enumerable: false, writable: true});
+        this._proy = crearProyeccion(this.escena, grupos, gcam, this.tiempoActualMs());
+        this._proy_cuadro = this._cuadro;
+        return this._proy;
+    }
+
     // Lista de grupos en orden de dibujo (de atras hacia adelante), con sus partes
     // a continuacion de cada objeto. Usa la copia en vivo (posiciones del cuadro).
-    ordenDibujo(){
+    // En una escena 3D, en cada nivel se ordena primero por distancia a la camara.
+    ordenDibujo(proy = this.proyeccion3d()){
         const lista = this.gestion_grupos.grupos_figuras;
         const hijos = new Map();
         for(const g of lista){
@@ -570,11 +588,17 @@ class GestionEvento{
         const vistos = new Set();
         const visitar = (padre, profundo) => {
             const hs = (hijos.get(padre) || []).slice();
+            // 3D: lo mas lejos primero (con medio pixel de tolerancia; si empatan, decide lo de siempre)
+            const lejania = (a, b) => {
+                if(!proy) return 0;
+                const d = proy.profundidad(b) - proy.profundidad(a);
+                return Math.abs(d) > 0.5 ? d : 0;
+            };
             if(profundo){
                 const plano = (g) => parseInt((originales.get(g.nombre) || g).plano, 10) || 0;
-                hs.sort((a, b) => (plano(a) - plano(b)) || (pie(a) - pie(b)) || (capa(a) - capa(b)));
+                hs.sort((a, b) => lejania(a, b) || (plano(a) - plano(b)) || (pie(a) - pie(b)) || (capa(a) - capa(b)));
             } else {
-                hs.sort((a, b) => capa(a) - capa(b));
+                hs.sort((a, b) => lejania(a, b) || (capa(a) - capa(b)));
             }
             for(const g of hs){
                 if(vistos.has(g.nombre)) continue;
@@ -649,7 +673,14 @@ class GestionEvento{
             const suave = ef.suave === "si";
             const modo = ef.mezcla === "suma" ? "lighter" : ef.mezcla === "pantalla" ? "screen" : null;
             if(modo) ctx.globalCompositeOperation = modo;
-            for(const p of particulasEn(ef, pos, t)){
+            // 3D proyectado: las particulas van a la profundidad de su efecto
+            const proy = this.proyeccion3d();
+            const g3 = proy ? this.gestion_grupos.getGrupo(g.nombre) : null;
+            if(g3){
+                ctx.save();
+                if(!proy.aplicarEnCanvas(ctx, g3, ox, oy)){ ctx.restore(); if(modo) ctx.globalCompositeOperation = "source-over"; continue; }
+            }
+            for(const p of particulasEn(ef, pos, tiempoDeEfecto(ef, t))){      // (con su reloj propio: congelar, rebobinar)
                 ctx.globalAlpha = Math.max(0, Math.min(1, p.alfa));
                 const r = Math.max(0.5, p.tam / 2);
                 // (contextos de prueba, como el del reporte, pueden no crear degradados)
@@ -663,6 +694,7 @@ class GestionEvento{
                 ctx.arc(p.x + ox, p.y + oy, r, 0, Math.PI * 2);
                 ctx.fill();
             }
+            if(g3) ctx.restore();
             ctx.globalAlpha = 1;
             if(modo) ctx.globalCompositeOperation = "source-over";
         }
@@ -919,6 +951,7 @@ class GestionEvento{
         if(!o || !d) return;
         if(prop === "opacidad") d.opacidad = o.opacidad;
         else if(prop === "zoom") d.camara = o.camara ? {...o.camara} : o.camara;
+        else if(Claves.PROPIEDADES[prop] && Claves.PROPIEDADES[prop].tres_d) d.tres_d = o.tres_d ? {...o.tres_d} : o.tres_d;
         else if(prop !== "x" && prop !== "y") d.transformacion = o.transformacion ? {...o.transformacion} : o.transformacion;
     }
 
@@ -1051,6 +1084,38 @@ class GestionEvento{
         return [...ts];
     }
 
+    // Paralaje (profundidad): un objeto de primer nivel con `paralaje: {factor: f, centro?: [x, y]}` se ve como si
+    // la camara estuviera amortiguada: centro c' = r + (c - r)(1 - f) y zoom z' = z^(1 - f), con r = centro (donde
+    // se ve tal como esta dibujado; por defecto, donde mira la camara en t = 0). Se logra moviendo el objeto y
+    // escalandolo alrededor de su ancla por k = z' / z. f = 0: normal; 1: fijo en la pantalla. Sirve con cortes y zoom.
+    _aplicarParalaje(t_ms){
+        const con = this.gestion_grupos_originales.grupos_figuras.filter((o) => o.paralaje && o.paralaje.factor > 0 && (o.nodo_padre || "root") === "root");
+        if(!con.length) return;
+        const cam = this.rectCamara();
+        if(!cam) return;
+        const camO = this.gestion_grupos_originales.getGrupo(cam.nombre);
+        const camEn0 = (p, base) => (camO && Claves.tienePista(camO.claves, p) ? Claves.valorObjeto(camO.claves, p, 0, camO.claves_bucle) : base);
+        const vivos = new Map(this.gestion_grupos.grupos_figuras.map((g) => [g.nombre, g]));
+        for(const o of con){
+            const d = vivos.get(o.nombre);
+            if(!d) continue;
+            const f = Math.min(1, o.paralaje.factor);
+            const [rx, ry] = o.paralaje.centro || [camEn0("x", parseFloat(camO && camO.cx) || 0), camEn0("y", parseFloat(camO && camO.cy) || 0)];
+            // posicion propia de este cuadro (claves y movimientos), sin el paralaje del cuadro anterior
+            const c = o.claves || {};
+            const mov = transformarVector(o.transformacion, this.movimientos_grupos[o.nombre] || {x: 0, y: 0});
+            const ox = Claves.tienePista(c, "x") ? Claves.valorObjeto(c, "x", t_ms, o.claves_bucle) + mov.x : (parseFloat(o.cx) || 0) + mov.x;
+            const oy = Claves.tienePista(c, "y") ? Claves.valorObjeto(c, "y", t_ms, o.claves_bucle) + mov.y : (parseFloat(o.cy) || 0) + mov.y;
+            const conEscala = ["rotacion", "escala_x", "escala_y"].some((p) => Claves.tienePista(c, p));
+            const t = normalizarTransformacion(conEscala ? d.transformacion : o.transformacion) || {rotacion: 0, escala_x: 1, escala_y: 1, ancla_x: 0, ancla_y: 0};
+            const k = Math.pow(cam.zoom, -f);
+            const cpx = rx + (cam.cx - rx) * (1 - f), cpy = ry + (cam.cy - ry) * (1 - f);
+            d.cx = cam.cx + k * (ox + t.ancla_x - cpx) - t.ancla_x;
+            d.cy = cam.cy + k * (oy + t.ancla_y - cpy) - t.ancla_y;
+            d.transformacion = {...t, escala_x: t.escala_x * k, escala_y: t.escala_y * k};
+        }
+    }
+
     // En cada cuadro: valores interpolados -> copia en vivo. Posicion: reemplaza la
     // base y conserva el desplazamiento de los movimientos del cuadro.
     _aplicarClaves(t_ms){
@@ -1069,6 +1134,15 @@ class GestionEvento{
             }
             if(Claves.tienePista(c, "opacidad")) d.opacidad = Math.max(0, Math.min(1, Claves.valorObjeto(c, "opacidad", t_ms, o.claves_bucle)));
             if(Claves.tienePista(c, "zoom") && o.camara) d.camara = {...o.camara, zoom: Math.max(0.05, Claves.valorObjeto(c, "zoom", t_ms, o.claves_bucle))};
+            // 3D proyectado: z (objetos) y giro_x/y/z, fov (camara) van en tres_d
+            const props_3d = Claves.PROPIEDADES_3D.filter((p) => Claves.tienePista(c, p));
+            if(props_3d.length){
+                const t3 = {...(o.tres_d || {})};
+                // fov animado = zoom de lente: la camara queda donde la pone el fov sin claves
+                if(props_3d.includes("fov")) t3.fov_base = Claves.PROPIEDADES.fov.base(o);
+                for(const p of props_3d) t3[p] = Claves.valorObjeto(c, p, t_ms, o.claves_bucle);
+                d.tres_d = t3;
+            }
             // morphing: la forma de la parte se interpola entre grupos hermanos (Claves.formaEn)
             if(Claves.tienePista(c, Claves.PISTA_FORMA)){
                 const f = Claves.formaEn(c, t_ms, o.claves_bucle);
@@ -1447,6 +1521,7 @@ class GestionEvento{
 
             // Fase 7: fotogramas clave de propiedades de objeto
             this._aplicarClaves((this._t_escena || 0) * 1000);
+            this._aplicarParalaje((this._t_escena || 0) * 1000);
 
             // Fase 6: instancias por referencia (sus partes las anima el motor de su asset)
             this.aplicarInstancias(this._t_escena || 0);
@@ -1457,6 +1532,7 @@ class GestionEvento{
 
             // Fase 9A: efectos y fisica de piezas (despues de claves e instancias)
             try { this.fisica.aplicar(this.tiempoActualMs()); } catch (err) { console.error("fisica", err); }
+            this._cuadro = (this._cuadro || 0) + 1;      // (invalida la proyeccion 3D del cuadro anterior)
         }
         if(this.detener){
             //this.tiempo.pausar();
@@ -1564,6 +1640,7 @@ class GestionEvento{
             nombre: g.nombre, cx: g.cx, cy: g.cy, visible: g.visible, lista_figuras: g.lista_figuras,
             transformacion: g.transformacion, opacidad: g.opacidad,
             ...(g._color_animado ? {lista_pintado: g.lista_pintado, color: g.color} : {}),
+            ...(g.tres_d ? {tres_d: g.tres_d} : {}),          // 3D proyectado: z y giros de las partes del asset
         }));
     }
 
@@ -1741,6 +1818,7 @@ class GestionEvento{
                 // Fase 7: claves del asset (rotacion, escala, opacidad de sus partes)
                 if(p.transformacion !== undefined) v.transformacion = p.transformacion;
                 if(p.opacidad !== undefined) v.opacidad = p.opacidad;
+                if(p.tres_d !== undefined) v.tres_d = p.tres_d;
                 if(p.lista_pintado !== undefined){ v.lista_pintado = p.lista_pintado; v.color = p.color; }
             }
             // claves propias de partes en esta instancia (p. ej. la boca desde la voz)
@@ -1859,8 +1937,11 @@ class GestionEvento{
         //ctx.clearRect(0, 0, canvas.width, canvas.height);
 
         this.gestion_grupos.procesarPosicionFinalFiguras()
+        // 3D proyectado: proyeccion de este cuadro (null en escenas 2D)
+        const proy = this.proyeccion3d(true);
+        this.imprimir_animacion.proyeccion = proy;
         // Fase 8B: orden de dibujo con profundidad (por capa, o por plano y altura)
-        const lista_grupo_root = this.ordenDibujo();
+        const lista_grupo_root = this.ordenDibujo(proy);
         this.imprimir_animacion.imprimirListaGrupos(lista_grupo_root, [], [], [],
             null, null, null, null, true)
     }

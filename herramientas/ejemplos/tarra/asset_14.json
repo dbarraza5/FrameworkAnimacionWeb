@@ -1,0 +1,50 @@
+{
+ "tipo": "asset",
+ "nombre": "Camita (papel)",
+ "partes": [
+  {
+   "nombre": "camita",
+   "partes": [
+    {
+     "nombre": "camita_base",
+     "en": [
+      0,
+      -14
+     ],
+     "elipse": [
+      70,
+      18
+     ],
+     "color": "#ce8294",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "camita_borde",
+     "en": [
+      0,
+      -22
+     ],
+     "elipse": [
+      64,
+      12
+     ],
+     "color": "#e89bad",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "camita_colchon",
+     "en": [
+      0,
+      -24
+     ],
+     "elipse": [
+      54,
+      9
+     ],
+     "color": "#f7dade",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "tipo": "asset",
+ "nombre": "Vela",
+ "partes": [
+  {
+   "nombre": "vela",
+   "partes": [
+    {
+     "nombre": "vela_halo",
+     "en": [
+      0,
+      -46
+     ],
+     "circulo": {
+      "r": 46,
+      "lados": 24
+     },
+     "mezcla": "suma",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 46,
+      "colores": [
+       [
+        0,
+        "rgba(255,200,110,0.45)"
+       ],
+       [
+        1,
+        "rgba(255,170,60,0)"
+       ]
+      ]
+     },
+     "claves": {
+      "opacidad": [
+       [
+        0,
+        0.85,
+        "suave"
+       ],
+       [
+        700,
+        1,
+        "suave"
+       ],
+       [
+        1400,
+        0.85
+       ]
+      ]
+     },
+     "bucle": "repetir"
+    },
+    {
+     "nombre": "vela_cera",
+     "color": "#e9e0c8",
+     "borde": "#2a2018",
+     "poligono": [
+      [
+       -4,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       -32
+      ],
+      [
+       -4,
+       -32
+      ]
+     ]
+    },
+    {
+     "nombre": "vela_llama",
+     "color": "#ffcf5a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -3,
+       -33
+      ],
+      [
+       -1.5,
+       -41
+      ],
+      [
+       0,
+       -46
+      ],
+      [
+       1.5,
+       -41
+      ],
+      [
+       3,
+       -33
+      ]
+     ],
+     "formas": {
+      "b": {
+       "poligono": [
+        [
+         -3,
+         -33
+        ],
+        [
+         -2.4,
+         -40
+        ],
+        [
+         0.8,
+         -47
+        ],
+        [
+         2,
+         -40
+        ],
+        [
+         3,
+         -33
+        ]
+       ]
+      }
+     },
+     "claves": {
+      "forma": [
+       [
+        0,
+        ""
+       ],
+       [
+        350,
+        "b"
+       ],
+       [
+        700,
+        ""
+       ]
+      ]
+     },
+     "bucle": "repetir"
+    }
+   ]
+  }
+ ]
+}

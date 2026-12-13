@@ -144,6 +144,13 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
     - La luz es un objeto vacío en el foco, o `[x, y]`, o `angulo` para el sol.
     - Con las luces contra el fondo, usar `aplastar` negativo.
     - Ejemplo: `herramientas/ejemplos/sombras/`.
+  - **Paralaje (profundidad):** con `paralaje: f` (o `{factor: f, centro: [x, y]}`) el objeto ve una cámara amortiguada que se corre y hace zoom menos.
+    - `f`: 0 es normal, 0,5 es lejos y 1 lo deja fijo en la pantalla.
+    - `centro`: donde la capa se ve tal como está dibujada. Por defecto es donde mira la cámara al empezar. Con cortes de plano, conviene el centro de cada lugar.
+    - Funciona con zoom y con cortes, sin copiar las claves de la cámara (antes se hacía a mano, como en "apocalipsis").
+    - Solo va en objetos sin `padre`.
+    - En el editor, el objeto se ve corrido respecto de su `en`.
+    - Ejemplo: los fondos del Everest (`ejemplos/everest/escenas.mjs`) se parten en dos assets. "<Fondo> (lejos)" (cielo y montañas) va con `paralaje: {factor: 0.6, centro: [centro del lugar, 640]}`.
   - **Jerarquía:** un objeto de escena con `padre: "<otro objeto>"` va dentro del otro. Su `en` y sus claves `x`/`y` son relativos al origen del padre, y hereda la posición, la rotación, la escala, la opacidad y la visibilidad.
     - Un pivote sin dibujo es `{nombre: "Cabeza", en, partes: [], claves}`.
     - Los hijos se dibujan junto con el padre, en el orden de su `capa`, y **no se reordenan por profundidad** con el resto. Así se resuelve el problema de Lía sin desactivar `profundidad`.
@@ -302,3 +309,77 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
   - **Cuervo:** mira a la derecha; en la escena se usa con `espejo`. Punta del pico en `[70, -92]`.
   - **Árbol del cuervo:** percha en `[-232, -628]`.
   - **Bosque:** suelo en y = 0.
+
+## 3D proyectado (planeacion_3d.md)
+
+Solo por la API: el editor no tiene controles para esto. Todo es opcional; sin `tres_d` en la escena, nada cambia.
+
+- **Activar:** en la escena, `tres_d: true` o `tres_d: {cerca?, lejos?}`. Lo que queda más cerca que `cerca` (10 por defecto) o más lejos que `lejos` no se dibuja, igual que lo que queda detrás de la cámara.
+- **Ejes:** `x` a la derecha, `y` hacia abajo, `z` hacia adentro (positivo = más lejos). Con la cámara por defecto, el plano `z = 0` se ve **exactamente** como en 2D.
+- **Objetos, partes y efectos:**
+  - `z: 800` y claves `z`;
+  - la `z` de una parte se **suma** a la de su objeto;
+  - sin giro son **cartones**: siempre de frente a la cámara, se agrandan y achican alrededor de sus pies (su ancla).
+- **Giro 3D** (fase 2) de objetos y partes: `rot_y` (sobre el eje vertical; + = el lado derecho se aleja) y `rot_x` (sobre el horizontal; + = el borde de arriba se aleja), ambos con claves y `bucle`.
+  - **Pivote:** giran alrededor de su ancla: los pies en los objetos, `pivote` en las partes. Para una puerta, el pivote va en la bisagra.
+  - **Jerarquía:** los giros se encadenan. El picaporte, hijo de la hoja, gira con ella.
+  - **Perspectiva:** el lado que se aleja se ve más chico, como un trapecio; el dibujo pasa cada punto por la proyección.
+  - **De espaldas:** por defecto se ve el dibujo espejado. `dorso: "oculto"` no lo dibuja.
+  - **Frente y reverso:** partes con `cara: "frente"` o `cara: "atras"`, cada una se ve solo de su lado. La de atrás se dibuja **como se ve desde atrás** y el motor la refleja (ejemplo: la carta de `herramientas/ejemplos/tres_d/giros/`). Sin giro, la cara de atrás no se ve.
+  - **Límites:** los giros 3D se aplican después de la rotación 2D de toda la cadena. Si un objeto girado atraviesa a otro, el orden por distancia puede fallar: el pintor no corta polígonos.
+- **Sólidos** (fase 3): en objetos y partes, `solido: {...}` en vez de una forma, con `color` (el color base; la luz lo sombrea por cara). Coordenadas desde los pies, `z` hacia adentro:
+  - `{tipo: "caja", ancho, alto, fondo, caras?: {frente, atras, izquierda, derecha, arriba, abajo}}`: apoyada en el piso y centrada en x y z. `frente` mira a la cámara;
+  - `{tipo: "cilindro", radio, alto, lados? (24), caras?: {costado, arriba, abajo}}`: eje vertical. Para una rueda, `rotacion: 90` (la rotación 2D gira sobre el eje z);
+  - `{tipo: "esfera", radio, divisiones? (12)}`: apoyada en el piso, con caras planas;
+  - `{tipo: "suelo", ancho, fondo, cuadros?, colores?: [c1, c2]}`: plano horizontal desde `z = 0` hacia adentro (damero con `cuadros`). **Siempre se dibuja detrás de lo que tiene encima**, porque se ordena por su borde más lejano;
+  - `{tipo: "extruir", forma: [[x, y]...], fondo, caras?: {frente, atras, costado}}`: una forma 2D con grosor (una casa con techo a dos aguas es un pentágono).
+  - `{tipo: "terreno", ancho, fondo, cuadros? (24, hasta 64), alturas?, picos?, ruido?, bandas?, roca?}` (Everest 3D, fase 2): una **malla de alturas** sobre el mismo rectángulo que el `suelo` (x centrado, z desde 0 hacia adentro), para montañas, dunas o colinas. Cada cuadro son dos triángulos con su luz (estilo low poly). La altura sube hacia `-y` y es la suma de:
+    - `alturas: [[...], ...]`: una tabla de al menos 2 × 2, con filas de cerca a lejos y cada fila de izquierda a derecha. Se interpola sobre todo el rectángulo. Para formas a medida (una cresta, un mar de nubes plano), **calcular la tabla en el generador** con una función;
+    - `picos: [{x, z, alto, radio, forma?: "suave" | "cono"}]`: cuando se tocan, cuenta el más alto;
+    - `ruido: {alto, escala?, semilla?}`: rugosidad, siempre igual con la misma semilla.
+    - **Color:** `bandas: [[altura, color], ...]` pinta cada cara según su altura media (por ejemplo, nubes abajo y nieve arriba), y `roca: {color, pendiente? (40)}` pinta las caras más empinadas que esos grados.
+    - **Apoyar algo encima:** `Solidos.alturaTerreno(def, x, z)` (de `cargarMotor()`) da la altura de la superficie dibujada en coordenadas locales: `y = -alturaTerreno(...)`. Para que alguien camine por el terreno, poner claves `x`, `y` y `z` cada 200 ms siguiendo esa altura.
+    - **Se ordena como el `suelo`,** por su punto más lejano, así que lo que está encima se dibuja después. Por eso el **cielo** (un cartón al fondo) tiene que estar **más lejos que el borde lejano de todos los terrenos**: si no, se dibuja después y los tapa. Pasó en la prueba del Everest: los picos lejanos aparecían y desaparecían según la cámara.
+    - **Límite:** algo que está detrás de una loma del mismo terreno igual se dibuja encima (no hay z-buffer). Por eso los alpinistas se ponen del lado que ve la cámara.
+    - Ejemplo: `herramientas/ejemplos/tres_d/everest/estilo/` (la cresta con una tabla calculada, un mar de nubes y picos lejanos).
+  - **Luz:** en la escena, `tres_d: {luz: {direccion: [x, y, z], color, intensidad, ambiente, claves: {direccion: [[t, [x, y, z]]], intensidad, ambiente}}}`. `direccion` es hacia dónde va la luz (`y` + = hacia abajo). Por defecto vale `[0.45, 1, 0.75]`, con intensidad 0.6 y ambiente 0.5.
+  - **Luz en los cartones:** con `luz: {cartones: true}`, los dibujos planos también se oscurecen según la luz y hacia dónde miran, como las caras de los sólidos. No se oscurece lo que brilla: `mezcla: "suma"` o `"pantalla"`, como focos y ventanas encendidas. Sirve para hacer de noche o apagar una lámpara con claves de `intensidad` y `ambiente`. Ejemplo: `herramientas/ejemplos/tres_d/desplegable/`.
+  - **Orden:** las caras que miran para atrás no se dibujan. Las caras de todas las partes sólidas de **un mismo objeto** se ordenan juntas; entre objetos manda la distancia. Si dos sólidos de objetos distintos se tocan o se atraviesan, conviene que sean partes del mismo objeto. Dos caras paralelas que se tapan (una hoja apoyada sobre una página) se ordenan por su altura sobre el plano, así no parpadean al mover la cámara.
+  - **Combinan** con `z`, `rot_x`, `rot_y`, `padre`, claves, opacidad y `mezcla`. No usan `degradado`.
+  - **Ejemplo:** `herramientas/ejemplos/tres_d/ciudad/`.
+- **Cámara** (en `camara`, con sus claves):
+  - `z`: avanzar o retroceder (travelling);
+  - `giro_y`: mirar a la derecha (+);
+  - `giro_x`: mirar hacia arriba (+);
+  - `giro_z`: inclinar la cámara en sentido horario;
+  - `fov`: el valor fijo da la fuerza de la perspectiva (45 por defecto, entre 1 y 170). Con claves es un **zoom de lente**: la cámara no se mueve. Para un "vértigo", animar `fov` y `z` juntos;
+  - `mira: [x, y, z]` o `mira: "<objeto>"`: calcula `giro_x` y `giro_y` para apuntar ahí (y los ignora si también vienen);
+  - `centro`, `zoom` y `tamano` siguen funcionando como en 2D.
+- **Orden de dibujo:** en cada nivel, primero lo más lejos. Si dos objetos están a la misma distancia, decide lo de siempre (`plano`, pies, `capa`).
+- **Tamaños:** a una distancia `z`, todo se ve multiplicado por `D / (D + z - z_cámara)`, donde `D = (ancho / 2) / tan(fov / 2)`, que es 1545 con 1280 de ancho y fov 45. Un fondo muy lejano tiene que ser enorme: a `z = 30000` mide un 5 %.
+- **Piso en perspectiva:** con cartones no hay planos horizontales. Se arma con **franjas** (rectángulos anchos con su borde de arriba en la línea del piso), cada una a su `z`, de lejos a cerca. Ejemplo: `herramientas/ejemplos/tres_d/bosque/`.
+- **Perspectiva aérea:** no hay niebla automática. Los colores lejanos se mezclan a mano con el color del aire (`brumoso()` en el ejemplo).
+- **Sombras sobre el piso** (fase 4): en un objeto, `sombra3d: true | {opacidad? (0.35), color?, desenfoque? (3), piso?}`.
+  - La silueta de todo el objeto (sus partes, sus sólidos y sus cartones) se lleva al plano `y = piso` siguiendo la `direccion` de la luz de la escena.
+  - **Piso:** el de la sombra, o `tres_d: {piso: y}` de la escena, o la altura de los pies del objeto. Si el objeto salta, conviene fijar `tres_d.piso`.
+  - **Orden:** se dibujan todas juntas, justo después del último objeto que hace de piso: un sólido `suelo` o un objeto con `piso: true` (por ejemplo, franjas de cartón). Si no hay piso, antes del primer objeto con sombra.
+  - **`piso: true` también ordena:** el objeto se ordena por su punto más lejano, como el `suelo`, y queda detrás de lo que tiene encima. Sirve para un libro sobre la mesa con figuras paradas en sus páginas, o para una tarima. Ejemplo: `herramientas/ejemplos/tres_d/desplegable/`.
+  - **Cartones:** la sombra de un cartón vertical necesita una luz con componente `z`; si no, cae sobre una línea.
+  - **Límites:** las sombras no se cortan donde termina el piso, y no caen sobre otros objetos. Las sombras 2D (`sombra`) siguen existiendo aparte.
+- **Lo que sigue en 2D:** la física, el IK y la inercia. Las partículas se dibujan a la profundidad de su efecto (si el efecto se mueve en `z`, toda la nube va a la `z` actual). Los globos siguen a su personaje con la caja proyectada.
+- **Reloj de las partículas** (también en 2D): `reloj: [[t_escena, t_efecto], ...]` en un efecto de partículas remapea su tiempo, lineal entre claves.
+  - **Congelar:** un tramo plano, o una sola clave `[[t, t]]`, congela desde `t`. Sirve para una pausa o un "bullet time".
+  - **Rebobinar:** un tramo que baja rebobina; por ejemplo, `[[0, 1780], [1200, 960]]`.
+  - **Antes de la primera clave** el tiempo corre normal; **después de la última**, queda quieto.
+  - **Ejemplo:** `herramientas/ejemplos/tres_d/ballena/` (escenas 1 y 2).
+- **Encuadre con subtítulos (vertical):** la cámara mira al centro del cuadro. Para que la acción quede por encima de la franja del narrador, se apunta un poco **por debajo** del tema (en la ballena, unos 330 px a la distancia de la órbita).
+- **Editor:** en una escena 3D, el lienzo muestra la vista proyectada con un aviso arriba. **No selecciona ni arrastra** objetos con el mouse ni con las flechas: el arrastre del mouse panea la vista. Los objetos se eligen en la lista (se marcan con su caja proyectada) y se cambian con el Inspector o desde la autoría.
+- **Validación:** el compilador avisa si dos objetos quietos con sólido se atraviesan. Se pueden dibujar en mal orden: conviene separarlos o hacerlos partes de un mismo objeto.
+- **Objetos en pantalla:** `pantalla: true` en un objeto (y sus partes) hace que no pase por la cámara 3D.
+  - **Coordenadas:** son **de la pantalla**, en px del cuadro de la cámara (0, 0 arriba a la izquierda; en vertical, de 720 × 1280), y no se mueven con la cámara.
+  - **Orden:** se dibujan encima de todo.
+  - **Usos:** franjas de rótulos, velos, rayas de VHS.
+  - **Textos:** para letras pegadas a la pantalla, usar los textos de `dialogos` con `en: {cuadro: ...}`.
+  - **Ejemplo:** `herramientas/ejemplos/tres_d/ballena/estilo/`.
+- **Video:** el MP4 sale de *Ver y exportar* en el editor, con el mismo dibujo que `render_memoria`. En Node no hay codificador de video: para revisar, usar GIF.
+- **Verificar:** `node herramientas/pruebas/render_memoria.mjs <carpeta> --t ... --hoja ...` y `reporte.mjs --carpeta`. Las cajas del reporte y de los globos ya son las proyectadas.

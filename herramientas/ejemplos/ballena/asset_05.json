@@ -1,0 +1,1639 @@
+{
+ "tipo": "asset",
+ "nombre": "Gaviota (cartoon)",
+ "duracion": 4860,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 4860,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Quieta",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1600,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Picotear",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1800,
+   "tiempo_final": 2700,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Volar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 2900,
+   "tiempo_final": 3260,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Comer con servilleta",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 3460,
+   "tiempo_final": 4660,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "ga_patas",
+   "partes": [
+    {
+     "nombre": "ga_pata1",
+     "color": "#fda323",
+     "borde": "#5a3a28",
+     "poligono": [
+      [
+       -5.2,
+       -26.09
+      ],
+      [
+       -7.2,
+       -0.09
+      ],
+      [
+       -4.8,
+       0.09
+      ],
+      [
+       -2.8,
+       -25.91
+      ]
+     ]
+    },
+    {
+     "nombre": "ga_pata2",
+     "color": "#fda323",
+     "borde": "#5a3a28",
+     "poligono": [
+      [
+       2.8,
+       -25.91
+      ],
+      [
+       4.8,
+       0.09
+      ],
+      [
+       7.2,
+       -0.09
+      ],
+      [
+       5.2,
+       -26.09
+      ]
+     ]
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1,
+      "lineal"
+     ],
+     [
+      1600,
+      1,
+      "lineal"
+     ],
+     [
+      1800,
+      1,
+      "lineal"
+     ],
+     [
+      2700,
+      1,
+      "lineal"
+     ],
+     [
+      2900,
+      0,
+      "lineal"
+     ],
+     [
+      3260,
+      0,
+      "lineal"
+     ],
+     [
+      3460,
+      1,
+      "lineal"
+     ],
+     [
+      4660,
+      1,
+      "lineal"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "ga_cuerpo",
+   "pivote": [
+    0,
+    -30
+   ],
+   "partes": [
+    {
+     "nombre": "ga_cola",
+     "color": "#393d45",
+     "poligono": [
+      [
+       -26,
+       -42
+      ],
+      [
+       -48,
+       -48
+      ],
+      [
+       -40,
+       -36
+      ]
+     ],
+     "borde": "#5a3a28"
+    },
+    {
+     "nombre": "ga_torso",
+     "en": [
+      0,
+      -40
+     ],
+     "elipse": [
+      28,
+      15
+     ],
+     "color": "#fafafa",
+     "borde": "#5a3a28"
+    },
+    {
+     "nombre": "ga_cabeza",
+     "pivote": [
+      20,
+      -50
+     ],
+     "partes": [
+      {
+       "nombre": "ga_craneo",
+       "en": [
+        24,
+        -60
+       ],
+       "circulo": {
+        "r": 11,
+        "lados": 14
+       },
+       "color": "#fafafa",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "ga_pico",
+       "color": "#ffc720",
+       "poligono": [
+        [
+         33,
+         -62
+        ],
+        [
+         48,
+         -59
+        ],
+        [
+         33,
+         -56
+        ]
+       ],
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "ga_pico_punta",
+       "en": [
+        43,
+        -58
+       ],
+       "circulo": {
+        "r": 1.6,
+        "lados": 6
+       },
+       "color": "#f3351e",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "ga_ojo",
+       "en": [
+        28,
+        -63
+       ],
+       "circulo": {
+        "r": 2,
+        "lados": 8
+       },
+       "color": "#1a1a1a",
+       "borde": "#5a3a28"
+      },
+      {
+       "nombre": "ga_servilleta",
+       "color": "#ffffff",
+       "borde": "#5a3a28",
+       "poligono": [
+        [
+         22,
+         -52
+        ],
+        [
+         34,
+         -52
+        ],
+        [
+         36,
+         -34
+        ],
+        [
+         20,
+         -34
+        ]
+       ],
+       "claves": {
+        "opacidad": [
+         [
+          0,
+          0,
+          "lineal"
+         ],
+         [
+          1600,
+          0,
+          "lineal"
+         ],
+         [
+          1800,
+          0,
+          "lineal"
+         ],
+         [
+          2700,
+          0,
+          "lineal"
+         ],
+         [
+          2900,
+          0,
+          "lineal"
+         ],
+         [
+          3260,
+          0,
+          "lineal"
+         ],
+         [
+          3460,
+          1,
+          "lineal"
+         ],
+         [
+          4660,
+          1,
+          "lineal"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        0,
+        "lineal"
+       ],
+       [
+        50,
+        1.17,
+        "lineal"
+       ],
+       [
+        100,
+        2.3,
+        "lineal"
+       ],
+       [
+        150,
+        3.33,
+        "lineal"
+       ],
+       [
+        200,
+        4.24,
+        "lineal"
+       ],
+       [
+        250,
+        4.99,
+        "lineal"
+       ],
+       [
+        300,
+        5.54,
+        "lineal"
+       ],
+       [
+        350,
+        5.88,
+        "lineal"
+       ],
+       [
+        400,
+        6,
+        "lineal"
+       ],
+       [
+        450,
+        5.88,
+        "lineal"
+       ],
+       [
+        500,
+        5.54,
+        "lineal"
+       ],
+       [
+        550,
+        4.99,
+        "lineal"
+       ],
+       [
+        600,
+        4.24,
+        "lineal"
+       ],
+       [
+        650,
+        3.33,
+        "lineal"
+       ],
+       [
+        700,
+        2.3,
+        "lineal"
+       ],
+       [
+        750,
+        1.17,
+        "lineal"
+       ],
+       [
+        800,
+        0,
+        "lineal"
+       ],
+       [
+        850,
+        -1.17,
+        "lineal"
+       ],
+       [
+        900,
+        -2.3,
+        "lineal"
+       ],
+       [
+        950,
+        -3.33,
+        "lineal"
+       ],
+       [
+        1000,
+        -4.24,
+        "lineal"
+       ],
+       [
+        1050,
+        -4.99,
+        "lineal"
+       ],
+       [
+        1100,
+        -5.54,
+        "lineal"
+       ],
+       [
+        1150,
+        -5.88,
+        "lineal"
+       ],
+       [
+        1200,
+        -6,
+        "lineal"
+       ],
+       [
+        1250,
+        -5.88,
+        "lineal"
+       ],
+       [
+        1300,
+        -5.54,
+        "lineal"
+       ],
+       [
+        1350,
+        -4.99,
+        "lineal"
+       ],
+       [
+        1400,
+        -4.24,
+        "lineal"
+       ],
+       [
+        1450,
+        -3.33,
+        "lineal"
+       ],
+       [
+        1500,
+        -2.3,
+        "lineal"
+       ],
+       [
+        1550,
+        -1.17,
+        "lineal"
+       ],
+       [
+        1600,
+        0,
+        "lineal"
+       ],
+       [
+        1800,
+        0,
+        "lineal"
+       ],
+       [
+        1850,
+        5.85,
+        "lineal"
+       ],
+       [
+        1900,
+        20.66,
+        "lineal"
+       ],
+       [
+        1950,
+        37.5,
+        "lineal"
+       ],
+       [
+        2000,
+        48.49,
+        "lineal"
+       ],
+       [
+        2050,
+        48.49,
+        "lineal"
+       ],
+       [
+        2100,
+        37.5,
+        "lineal"
+       ],
+       [
+        2150,
+        20.66,
+        "lineal"
+       ],
+       [
+        2200,
+        5.85,
+        "lineal"
+       ],
+       [
+        2250,
+        0,
+        "lineal"
+       ],
+       [
+        2700,
+        0,
+        "lineal"
+       ],
+       [
+        2900,
+        0,
+        "lineal"
+       ],
+       [
+        3260,
+        0,
+        "lineal"
+       ],
+       [
+        3460,
+        -8,
+        "lineal"
+       ],
+       [
+        3510,
+        -6.45,
+        "lineal"
+       ],
+       [
+        3560,
+        -5,
+        "lineal"
+       ],
+       [
+        3610,
+        -3.76,
+        "lineal"
+       ],
+       [
+        3660,
+        -2.8,
+        "lineal"
+       ],
+       [
+        3710,
+        -2.2,
+        "lineal"
+       ],
+       [
+        3760,
+        -2,
+        "lineal"
+       ],
+       [
+        3810,
+        -2.2,
+        "lineal"
+       ],
+       [
+        3860,
+        -2.8,
+        "lineal"
+       ],
+       [
+        3910,
+        -3.76,
+        "lineal"
+       ],
+       [
+        3960,
+        -5,
+        "lineal"
+       ],
+       [
+        4010,
+        -6.45,
+        "lineal"
+       ],
+       [
+        4060,
+        -8,
+        "lineal"
+       ],
+       [
+        4110,
+        -9.55,
+        "lineal"
+       ],
+       [
+        4160,
+        -11,
+        "lineal"
+       ],
+       [
+        4210,
+        -12.24,
+        "lineal"
+       ],
+       [
+        4260,
+        -13.2,
+        "lineal"
+       ],
+       [
+        4310,
+        -13.8,
+        "lineal"
+       ],
+       [
+        4360,
+        -14,
+        "lineal"
+       ],
+       [
+        4410,
+        -13.8,
+        "lineal"
+       ],
+       [
+        4460,
+        -13.2,
+        "lineal"
+       ],
+       [
+        4510,
+        -12.24,
+        "lineal"
+       ],
+       [
+        4560,
+        -11,
+        "lineal"
+       ],
+       [
+        4610,
+        -9.55,
+        "lineal"
+       ],
+       [
+        4660,
+        -8,
+        "lineal"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ga_ala",
+     "pivote": [
+      -4,
+      -48
+     ],
+     "color": "#98a2ae",
+     "poligono": [
+      [
+       6,
+       -50
+      ],
+      [
+       -30,
+       -52
+      ],
+      [
+       -40,
+       -38
+      ],
+      [
+       -6,
+       -34
+      ]
+     ],
+     "borde": "#5a3a28",
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        0,
+        "lineal"
+       ],
+       [
+        1600,
+        0,
+        "lineal"
+       ],
+       [
+        1800,
+        0,
+        "lineal"
+       ],
+       [
+        2700,
+        0,
+        "lineal"
+       ],
+       [
+        2900,
+        0,
+        "lineal"
+       ],
+       [
+        2950,
+        45.96,
+        "lineal"
+       ],
+       [
+        3000,
+        59.09,
+        "lineal"
+       ],
+       [
+        3050,
+        30,
+        "lineal"
+       ],
+       [
+        3100,
+        -20.52,
+        "lineal"
+       ],
+       [
+        3150,
+        -56.38,
+        "lineal"
+       ],
+       [
+        3200,
+        -51.96,
+        "lineal"
+       ],
+       [
+        3250,
+        -10.42,
+        "lineal"
+       ],
+       [
+        3260,
+        0,
+        "lineal"
+       ],
+       [
+        3460,
+        0,
+        "lineal"
+       ],
+       [
+        3510,
+        2.59,
+        "lineal"
+       ],
+       [
+        3560,
+        5,
+        "lineal"
+       ],
+       [
+        3610,
+        7.07,
+        "lineal"
+       ],
+       [
+        3660,
+        8.66,
+        "lineal"
+       ],
+       [
+        3710,
+        9.66,
+        "lineal"
+       ],
+       [
+        3760,
+        10,
+        "lineal"
+       ],
+       [
+        3810,
+        9.66,
+        "lineal"
+       ],
+       [
+        3860,
+        8.66,
+        "lineal"
+       ],
+       [
+        3910,
+        7.07,
+        "lineal"
+       ],
+       [
+        3960,
+        5,
+        "lineal"
+       ],
+       [
+        4010,
+        2.59,
+        "lineal"
+       ],
+       [
+        4060,
+        0,
+        "lineal"
+       ],
+       [
+        4660,
+        0,
+        "lineal"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ga_cubiertos",
+     "partes": [
+      {
+       "nombre": "ga_brazo_tenedor",
+       "pivote": [
+        8,
+        -40
+       ],
+       "partes": [
+        {
+         "nombre": "ga_palo1",
+         "color": "#393d45",
+         "borde": "#5a3a28",
+         "poligono": [
+          [
+           7.25,
+           -39.5
+          ],
+          [
+           15.7,
+           -27.15
+          ],
+          [
+           28.35,
+           -32.17
+          ],
+          [
+           27.65,
+           -33.83
+          ],
+          [
+           16.3,
+           -28.85
+          ],
+          [
+           8.75,
+           -40.5
+          ]
+         ]
+        },
+        {
+         "nombre": "ga_mano1",
+         "en": [
+          28,
+          -33
+         ],
+         "circulo": {
+          "r": 2.4,
+          "lados": 8
+         },
+         "color": "#393d45",
+         "borde": "#5a3a28"
+        },
+        {
+         "nombre": "ga_tenedor_mango",
+         "color": "#b6bec8",
+         "borde": "#5a3a28",
+         "poligono": [
+          [
+           29,
+           -28
+          ],
+          [
+           29,
+           -50
+          ],
+          [
+           27,
+           -50
+          ],
+          [
+           27,
+           -28
+          ]
+         ]
+        },
+        {
+         "nombre": "ga_tenedor_base",
+         "color": "#b6bec8",
+         "borde": "#5a3a28",
+         "poligono": [
+          [
+           25,
+           -49.2
+          ],
+          [
+           31,
+           -49.2
+          ],
+          [
+           31,
+           -50.8
+          ],
+          [
+           25,
+           -50.8
+          ]
+         ]
+        },
+        {
+         "nombre": "ga_diente0",
+         "color": "#b6bec8",
+         "borde": "#5a3a28",
+         "poligono": [
+          [
+           25.6,
+           -50
+          ],
+          [
+           25.6,
+           -57
+          ],
+          [
+           24.4,
+           -57
+          ],
+          [
+           24.4,
+           -50
+          ]
+         ]
+        },
+        {
+         "nombre": "ga_diente1",
+         "color": "#b6bec8",
+         "borde": "#5a3a28",
+         "poligono": [
+          [
+           28.6,
+           -50
+          ],
+          [
+           28.6,
+           -57
+          ],
+          [
+           27.4,
+           -57
+          ],
+          [
+           27.4,
+           -50
+          ]
+         ]
+        },
+        {
+         "nombre": "ga_diente2",
+         "color": "#b6bec8",
+         "borde": "#5a3a28",
+         "poligono": [
+          [
+           31.6,
+           -50
+          ],
+          [
+           31.6,
+           -57
+          ],
+          [
+           30.4,
+           -57
+          ],
+          [
+           30.4,
+           -50
+          ]
+         ]
+        }
+       ],
+       "borde": "rgba(0,0,0,0)",
+       "claves": {
+        "rotacion": [
+         [
+          0,
+          0,
+          "lineal"
+         ],
+         [
+          1600,
+          0,
+          "lineal"
+         ],
+         [
+          1800,
+          0,
+          "lineal"
+         ],
+         [
+          2700,
+          0,
+          "lineal"
+         ],
+         [
+          2900,
+          0,
+          "lineal"
+         ],
+         [
+          3260,
+          0,
+          "lineal"
+         ],
+         [
+          3460,
+          -6,
+          "lineal"
+         ],
+         [
+          3510,
+          -3.41,
+          "lineal"
+         ],
+         [
+          3560,
+          -1,
+          "lineal"
+         ],
+         [
+          3610,
+          1.07,
+          "lineal"
+         ],
+         [
+          3660,
+          2.66,
+          "lineal"
+         ],
+         [
+          3710,
+          3.66,
+          "lineal"
+         ],
+         [
+          3760,
+          4,
+          "lineal"
+         ],
+         [
+          3810,
+          3.66,
+          "lineal"
+         ],
+         [
+          3860,
+          2.66,
+          "lineal"
+         ],
+         [
+          3910,
+          1.07,
+          "lineal"
+         ],
+         [
+          3960,
+          -1,
+          "lineal"
+         ],
+         [
+          4010,
+          -3.41,
+          "lineal"
+         ],
+         [
+          4060,
+          -6,
+          "lineal"
+         ],
+         [
+          4660,
+          -6,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ga_brazo_cuchillo",
+       "pivote": [
+        14,
+        -38
+       ],
+       "partes": [
+        {
+         "nombre": "ga_palo2",
+         "color": "#393d45",
+         "borde": "#5a3a28",
+         "poligono": [
+          [
+           13.43,
+           -37.3
+          ],
+          [
+           29.8,
+           -24.12
+          ],
+          [
+           44.35,
+           -30.17
+          ],
+          [
+           43.65,
+           -31.83
+          ],
+          [
+           30.2,
+           -25.88
+          ],
+          [
+           14.57,
+           -38.7
+          ]
+         ]
+        },
+        {
+         "nombre": "ga_mano2",
+         "en": [
+          44,
+          -31
+         ],
+         "circulo": {
+          "r": 2.4,
+          "lados": 8
+         },
+         "color": "#393d45",
+         "borde": "#5a3a28"
+        },
+        {
+         "nombre": "ga_cuchillo_mango",
+         "color": "#835129",
+         "borde": "#5a3a28",
+         "poligono": [
+          [
+           45.2,
+           -26
+          ],
+          [
+           45.2,
+           -36
+          ],
+          [
+           42.8,
+           -36
+          ],
+          [
+           42.8,
+           -26
+          ]
+         ]
+        },
+        {
+         "nombre": "ga_cuchillo_hoja",
+         "color": "#d7dde3",
+         "borde": "#5a3a28",
+         "poligono": [
+          [
+           42.5,
+           -36
+          ],
+          [
+           46,
+           -36
+          ],
+          [
+           46.5,
+           -52
+          ],
+          [
+           43,
+           -56
+          ],
+          [
+           42.5,
+           -52
+          ]
+         ]
+        }
+       ],
+       "borde": "rgba(0,0,0,0)",
+       "claves": {
+        "rotacion": [
+         [
+          0,
+          0,
+          "lineal"
+         ],
+         [
+          1600,
+          0,
+          "lineal"
+         ],
+         [
+          1800,
+          0,
+          "lineal"
+         ],
+         [
+          2700,
+          0,
+          "lineal"
+         ],
+         [
+          2900,
+          0,
+          "lineal"
+         ],
+         [
+          3260,
+          0,
+          "lineal"
+         ],
+         [
+          3460,
+          -4,
+          "lineal"
+         ],
+         [
+          3510,
+          0,
+          "lineal"
+         ],
+         [
+          3560,
+          2.93,
+          "lineal"
+         ],
+         [
+          3610,
+          4,
+          "lineal"
+         ],
+         [
+          3660,
+          2.93,
+          "lineal"
+         ],
+         [
+          3710,
+          0,
+          "lineal"
+         ],
+         [
+          3760,
+          -4,
+          "lineal"
+         ],
+         [
+          3810,
+          -8,
+          "lineal"
+         ],
+         [
+          3860,
+          -10.93,
+          "lineal"
+         ],
+         [
+          3910,
+          -12,
+          "lineal"
+         ],
+         [
+          3960,
+          -10.93,
+          "lineal"
+         ],
+         [
+          4010,
+          -8,
+          "lineal"
+         ],
+         [
+          4060,
+          -4,
+          "lineal"
+         ],
+         [
+          4110,
+          0,
+          "lineal"
+         ],
+         [
+          4160,
+          2.93,
+          "lineal"
+         ],
+         [
+          4210,
+          4,
+          "lineal"
+         ],
+         [
+          4260,
+          2.93,
+          "lineal"
+         ],
+         [
+          4310,
+          0,
+          "lineal"
+         ],
+         [
+          4360,
+          -4,
+          "lineal"
+         ],
+         [
+          4410,
+          -8,
+          "lineal"
+         ],
+         [
+          4460,
+          -10.93,
+          "lineal"
+         ],
+         [
+          4510,
+          -12,
+          "lineal"
+         ],
+         [
+          4560,
+          -10.93,
+          "lineal"
+         ],
+         [
+          4610,
+          -8,
+          "lineal"
+         ],
+         [
+          4660,
+          -4,
+          "lineal"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "claves": {
+      "opacidad": [
+       [
+        0,
+        0,
+        "lineal"
+       ],
+       [
+        1600,
+        0,
+        "lineal"
+       ],
+       [
+        1800,
+        0,
+        "lineal"
+       ],
+       [
+        2700,
+        0,
+        "lineal"
+       ],
+       [
+        2900,
+        0,
+        "lineal"
+       ],
+       [
+        3260,
+        0,
+        "lineal"
+       ],
+       [
+        3460,
+        1,
+        "lineal"
+       ],
+       [
+        4660,
+        1,
+        "lineal"
+       ]
+      ]
+     }
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "y": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1600,
+      0,
+      "lineal"
+     ],
+     [
+      1800,
+      0,
+      "lineal"
+     ],
+     [
+      2700,
+      0,
+      "lineal"
+     ],
+     [
+      2900,
+      0,
+      "lineal"
+     ],
+     [
+      2950,
+      -2.3,
+      "lineal"
+     ],
+     [
+      3000,
+      -2.95,
+      "lineal"
+     ],
+     [
+      3050,
+      -1.5,
+      "lineal"
+     ],
+     [
+      3100,
+      1.03,
+      "lineal"
+     ],
+     [
+      3150,
+      2.82,
+      "lineal"
+     ],
+     [
+      3200,
+      2.6,
+      "lineal"
+     ],
+     [
+      3250,
+      0.52,
+      "lineal"
+     ],
+     [
+      3260,
+      0,
+      "lineal"
+     ],
+     [
+      3460,
+      0,
+      "lineal"
+     ],
+     [
+      4660,
+      0,
+      "lineal"
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1600,
+      0,
+      "lineal"
+     ],
+     [
+      1800,
+      0,
+      "lineal"
+     ],
+     [
+      1850,
+      1.64,
+      "lineal"
+     ],
+     [
+      1900,
+      5.78,
+      "lineal"
+     ],
+     [
+      1950,
+      10.5,
+      "lineal"
+     ],
+     [
+      2000,
+      13.58,
+      "lineal"
+     ],
+     [
+      2050,
+      13.58,
+      "lineal"
+     ],
+     [
+      2100,
+      10.5,
+      "lineal"
+     ],
+     [
+      2150,
+      5.78,
+      "lineal"
+     ],
+     [
+      2200,
+      1.64,
+      "lineal"
+     ],
+     [
+      2250,
+      0,
+      "lineal"
+     ],
+     [
+      2700,
+      0,
+      "lineal"
+     ],
+     [
+      2900,
+      0,
+      "lineal"
+     ],
+     [
+      3260,
+      0,
+      "lineal"
+     ],
+     [
+      3460,
+      0,
+      "lineal"
+     ],
+     [
+      4660,
+      0,
+      "lineal"
+     ]
+    ]
+   }
+  }
+ ]
+}

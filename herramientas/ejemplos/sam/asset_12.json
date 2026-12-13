@@ -1,0 +1,90 @@
+{
+ "tipo": "asset",
+ "nombre": "Pescado",
+ "partes": [
+  {
+   "nombre": "pescado",
+   "partes": [
+    {
+     "nombre": "plato",
+     "en": [
+      0,
+      -4
+     ],
+     "elipse": [
+      30,
+      6
+     ],
+     "color": "#f2efe6",
+     "borde": "#a8a294"
+    },
+    {
+     "nombre": "pez_cuerpo",
+     "color": "#9fb4c2",
+     "borde": "#5a6e7c",
+     "poligono": [
+      [
+       -18,
+       -8
+      ],
+      [
+       -4,
+       -15
+      ],
+      [
+       12,
+       -14
+      ],
+      [
+       22,
+       -9
+      ],
+      [
+       12,
+       -5
+      ],
+      [
+       -4,
+       -4
+      ]
+     ]
+    },
+    {
+     "nombre": "pez_cola",
+     "color": "#8aa0ae",
+     "borde": "#5a6e7c",
+     "poligono": [
+      [
+       -18,
+       -8
+      ],
+      [
+       -28,
+       -15
+      ],
+      [
+       -26,
+       -9
+      ],
+      [
+       -28,
+       -2
+      ]
+     ]
+    },
+    {
+     "nombre": "pez_ojo",
+     "en": [
+      15,
+      -11
+     ],
+     "circulo": {
+      "r": 1.4,
+      "lados": 8
+     },
+     "color": "#1a1a1a"
+    }
+   ]
+  }
+ ]
+}

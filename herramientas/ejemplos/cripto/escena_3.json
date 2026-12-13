@@ -1,0 +1,1509 @@
+{
+ "tipo": "escena",
+ "nombre": "3. La puerta de la ciudad",
+ "duracion": 22550,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     510,
+     "suave"
+    ],
+    [
+     5538,
+     510,
+     "mantener"
+    ],
+    [
+     5539,
+     360,
+     "suave"
+    ],
+    [
+     9038,
+     360,
+     "mantener"
+    ],
+    [
+     9039,
+     360,
+     "suave"
+    ],
+    [
+     13075,
+     360,
+     "mantener"
+    ],
+    [
+     13076,
+     360,
+     "suave"
+    ],
+    [
+     22550,
+     360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     860,
+     "suave"
+    ],
+    [
+     5538,
+     860,
+     "mantener"
+    ],
+    [
+     5539,
+     880,
+     "suave"
+    ],
+    [
+     9038,
+     880,
+     "mantener"
+    ],
+    [
+     9039,
+     930,
+     "suave"
+    ],
+    [
+     13075,
+     930,
+     "mantener"
+    ],
+    [
+     13076,
+     870,
+     "suave"
+    ],
+    [
+     22550,
+     870,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.85,
+     "suave"
+    ],
+    [
+     5538,
+     0.9,
+     "mantener"
+    ],
+    [
+     5539,
+     0.66,
+     "suave"
+    ],
+    [
+     9038,
+     0.7,
+     "mantener"
+    ],
+    [
+     9039,
+     1.2,
+     "suave"
+    ],
+    [
+     13075,
+     1.3,
+     "mantener"
+    ],
+    [
+     13076,
+     0.66,
+     "suave"
+    ],
+    [
+     22550,
+     0.68,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo puerta de Belén (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Terreno (plano)",
+   "nombre": "terreno",
+   "en": [
+    690,
+    1030
+   ],
+   "escala": 0.5,
+   "plano": 1
+  },
+  {
+   "instancia": "Banco de piedra (plano)",
+   "nombre": "banco",
+   "en": [
+    358,
+    962
+   ],
+   "escala": 1.25,
+   "plano": 1,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5239,
+      0,
+      "suave"
+     ],
+     [
+      5539,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciano 1 (plano)",
+   "nombre": "anciano0",
+   "en": [
+    -20,
+    960
+   ],
+   "escala": 1.0530000000000002,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     13526,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5839,
+      0,
+      "suave"
+     ],
+     [
+      6089,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciano 2 (plano)",
+   "nombre": "anciano1",
+   "en": [
+    64,
+    960
+   ],
+   "escala": 1.0530000000000002,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     13616,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6019,
+      0,
+      "suave"
+     ],
+     [
+      6269,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciano 3 (plano)",
+   "nombre": "anciano2",
+   "en": [
+    148,
+    960
+   ],
+   "escala": 1.0530000000000002,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     13706,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6199,
+      0,
+      "suave"
+     ],
+     [
+      6449,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciano 4 (plano)",
+   "nombre": "anciano3",
+   "en": [
+    232,
+    960
+   ],
+   "escala": 1.0530000000000002,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     13796,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6379,
+      0,
+      "suave"
+     ],
+     [
+      6629,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciano 1 (plano)",
+   "nombre": "anciano4",
+   "en": [
+    316,
+    960
+   ],
+   "escala": 1.0530000000000002,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     13886,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6559,
+      0,
+      "suave"
+     ],
+     [
+      6809,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciano 2 (plano)",
+   "nombre": "anciano5",
+   "en": [
+    400,
+    960
+   ],
+   "escala": 1.0530000000000002,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     13976,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6739,
+      0,
+      "suave"
+     ],
+     [
+      6989,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciano 3 (plano)",
+   "nombre": "anciano6",
+   "en": [
+    484,
+    960
+   ],
+   "escala": 1.0530000000000002,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     14066,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6919,
+      0,
+      "suave"
+     ],
+     [
+      7169,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciano 4 (plano)",
+   "nombre": "anciano7",
+   "en": [
+    568,
+    960
+   ],
+   "escala": 1.0530000000000002,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     14156,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7099,
+      0,
+      "suave"
+     ],
+     [
+      7349,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciano 1 (plano)",
+   "nombre": "anciano8",
+   "en": [
+    652,
+    960
+   ],
+   "escala": 1.0530000000000002,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     14246,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7279,
+      0,
+      "suave"
+     ],
+     [
+      7529,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciano 2 (plano)",
+   "nombre": "anciano9",
+   "en": [
+    736,
+    960
+   ],
+   "escala": 1.0530000000000002,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     14336,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7459,
+      0,
+      "suave"
+     ],
+     [
+      7709,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina 2 (plano)",
+   "nombre": "pueblo0",
+   "en": [
+    -120,
+    1150
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     13376,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 4,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8139,
+      0,
+      "suave"
+     ],
+     [
+      8439,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Feriante 1 (plano)",
+   "nombre": "pueblo1",
+   "en": [
+    -20,
+    1170
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     13496,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 4,
+   "espejo": false,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8339,
+      0,
+      "suave"
+     ],
+     [
+      8639,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Cliente 1 (plano)",
+   "nombre": "pueblo2",
+   "en": [
+    760,
+    1170
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     13616,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8539,
+      0,
+      "suave"
+     ],
+     [
+      8839,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Cliente 2 (plano)",
+   "nombre": "pueblo3",
+   "en": [
+    850,
+    1150
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     13736,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8739,
+      0,
+      "suave"
+     ],
+     [
+      9039,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Booz (plano)",
+   "nombre": "booz",
+   "en": [
+    240,
+    1140
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Señalar"
+    ],
+    [
+     5539,
+     "Quieto"
+    ],
+    [
+     10439,
+     "Dar"
+    ],
+    [
+     13376,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 5,
+   "claves": {
+    "x": [
+     [
+      0,
+      480,
+      "mantener"
+     ],
+     [
+      5539,
+      480
+     ],
+     [
+      5540,
+      240
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pariente (plano)",
+   "nombre": "pariente",
+   "en": [
+    480,
+    1140
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     9339,
+     "Dar"
+    ],
+    [
+     10639,
+     "Quieto"
+    ]
+   ],
+   "plano": 5,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7539,
+      0,
+      "suave"
+     ],
+     [
+      7839,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Sandalia (plano)",
+   "nombre": "sandalia",
+   "en": [
+    384.15,
+    902.4
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      9539,
+      0,
+      "suave"
+     ],
+     [
+      9739,
+      1
+     ],
+     [
+      13476,
+      1,
+      "suave"
+     ],
+     [
+      13676,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      384.15,
+      "mantener"
+     ],
+     [
+      9939,
+      384.15,
+      "suave"
+     ],
+     [
+      10539,
+      335.85
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja0",
+   "en": [
+    -14,
+    696.75
+   ],
+   "escala": 0.62,
+   "plano": 7,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16565,
+      0.01,
+      "suave"
+     ],
+     [
+      16785,
+      0.6944,
+      "suave"
+     ],
+     [
+      16925,
+      0.62
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16565,
+      0.01,
+      "suave"
+     ],
+     [
+      16785,
+      0.6944,
+      "suave"
+     ],
+     [
+      16925,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja1",
+   "en": [
+    70,
+    696.75
+   ],
+   "escala": 0.62,
+   "plano": 7,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16675,
+      0.01,
+      "suave"
+     ],
+     [
+      16895,
+      0.6944,
+      "suave"
+     ],
+     [
+      17035,
+      0.62
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16675,
+      0.01,
+      "suave"
+     ],
+     [
+      16895,
+      0.6944,
+      "suave"
+     ],
+     [
+      17035,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja2",
+   "en": [
+    154,
+    696.75
+   ],
+   "escala": 0.62,
+   "plano": 7,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16785,
+      0.01,
+      "suave"
+     ],
+     [
+      17005,
+      0.6944,
+      "suave"
+     ],
+     [
+      17145,
+      0.62
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16785,
+      0.01,
+      "suave"
+     ],
+     [
+      17005,
+      0.6944,
+      "suave"
+     ],
+     [
+      17145,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja3",
+   "en": [
+    238,
+    696.75
+   ],
+   "escala": 0.62,
+   "plano": 7,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16895,
+      0.01,
+      "suave"
+     ],
+     [
+      17115,
+      0.6944,
+      "suave"
+     ],
+     [
+      17255,
+      0.62
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      16895,
+      0.01,
+      "suave"
+     ],
+     [
+      17115,
+      0.6944,
+      "suave"
+     ],
+     [
+      17255,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja4",
+   "en": [
+    322,
+    696.75
+   ],
+   "escala": 0.62,
+   "plano": 7,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17005,
+      0.01,
+      "suave"
+     ],
+     [
+      17225,
+      0.6944,
+      "suave"
+     ],
+     [
+      17365,
+      0.62
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17005,
+      0.01,
+      "suave"
+     ],
+     [
+      17225,
+      0.6944,
+      "suave"
+     ],
+     [
+      17365,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja5",
+   "en": [
+    406,
+    696.75
+   ],
+   "escala": 0.62,
+   "plano": 7,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17115,
+      0.01,
+      "suave"
+     ],
+     [
+      17335,
+      0.6944,
+      "suave"
+     ],
+     [
+      17475,
+      0.62
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17115,
+      0.01,
+      "suave"
+     ],
+     [
+      17335,
+      0.6944,
+      "suave"
+     ],
+     [
+      17475,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja6",
+   "en": [
+    490,
+    696.75
+   ],
+   "escala": 0.62,
+   "plano": 7,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17225,
+      0.01,
+      "suave"
+     ],
+     [
+      17445,
+      0.6944,
+      "suave"
+     ],
+     [
+      17585,
+      0.62
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17225,
+      0.01,
+      "suave"
+     ],
+     [
+      17445,
+      0.6944,
+      "suave"
+     ],
+     [
+      17585,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja7",
+   "en": [
+    574,
+    696.75
+   ],
+   "escala": 0.62,
+   "plano": 7,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17335,
+      0.01,
+      "suave"
+     ],
+     [
+      17555,
+      0.6944,
+      "suave"
+     ],
+     [
+      17695,
+      0.62
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17335,
+      0.01,
+      "suave"
+     ],
+     [
+      17555,
+      0.6944,
+      "suave"
+     ],
+     [
+      17695,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja8",
+   "en": [
+    658,
+    696.75
+   ],
+   "escala": 0.62,
+   "plano": 7,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17445,
+      0.01,
+      "suave"
+     ],
+     [
+      17665,
+      0.6944,
+      "suave"
+     ],
+     [
+      17805,
+      0.62
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17445,
+      0.01,
+      "suave"
+     ],
+     [
+      17665,
+      0.6944,
+      "suave"
+     ],
+     [
+      17805,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja9",
+   "en": [
+    742,
+    696.75
+   ],
+   "escala": 0.62,
+   "plano": 7,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17555,
+      0.01,
+      "suave"
+     ],
+     [
+      17775,
+      0.6944,
+      "suave"
+     ],
+     [
+      17915,
+      0.62
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      17555,
+      0.01,
+      "suave"
+     ],
+     [
+      17775,
+      0.6944,
+      "suave"
+     ],
+     [
+      17915,
+      0.62
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "En el libro de Rut, Booz quería comprar el terreno de una familia.",
+   "desde": 150,
+   "hasta": 5439,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Fue a la puerta de la ciudad, sentó a diez ancianos y cerró el trato delante de todo el pueblo.",
+   "desde": 5539,
+   "hasta": 12976,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Y la gente respondió: “Testigos somos”.",
+   "desde": 13076,
+   "hasta": 16365,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "La prueba no estaba en una oficina: estaba en todos los que la vieron.",
+   "desde": 16465,
+   "hasta": 22050,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Belén · Libro de Rut, cap. 4",
+   "desde": 300,
+   "hasta": 5339,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "“Testigos somos”",
+   "desde": 13376,
+   "hasta": 16365,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 46,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "La verdad, repartida entre todos",
+   "desde": 18065,
+   "hasta": 22450,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

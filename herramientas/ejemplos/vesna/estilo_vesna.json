@@ -1,0 +1,149 @@
+{
+ "tipo": "escena",
+ "nombre": "Prueba de estilo: Cayó desde 10.000 metros",
+ "duracion": 6000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     2000,
+     360,
+     "suave"
+    ],
+    [
+     6000,
+     330
+    ]
+   ],
+   "y": [
+    [
+     0,
+     620,
+     "suave"
+    ],
+    [
+     2200,
+     620,
+     "suave"
+    ],
+    [
+     6000,
+     900
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     2200,
+     1,
+     "suave"
+    ],
+    [
+     6000,
+     1.25
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo cielo alto",
+   "nombre": "fondo",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Avión DC-9",
+   "nombre": "avion",
+   "en": [
+    360,
+    560
+   ],
+   "escala": 1.05,
+   "acciones": [
+    [
+     0,
+     "Volar"
+    ],
+    [
+     2000,
+     "Estallar",
+     false
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      300
+     ],
+     [
+      2000,
+      380,
+      "lineal"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "CAYÓ DESDE 10.000 METROS",
+   "desde": 0,
+   "hasta": 6000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#f4f2ec",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "26 DE ENERO DE 1972",
+   "desde": 300,
+   "hasta": 6000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     56
+    ]
+   },
+   "tamano": 22,
+   "color": "#fff0c8",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 400
+  }
+ ]
+}

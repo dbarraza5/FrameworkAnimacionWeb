@@ -81,6 +81,21 @@ function mezclarColor(a, b, u) {
     return `rgb(${m(0)},${m(2)},${m(4)})`;
 }
 
+// Reloj propio de un emisor de particulas (ef.reloj = [[t_escena, t_efecto], ...], ordenado):
+// remapea el tiempo de la escena al del efecto, lineal entre claves. Un tramo plano CONGELA las
+// particulas (una pausa) y uno que baja las REBOBINA. Antes de la primera clave el tiempo corre
+// normal (desplazado); despues de la ultima queda quieto. Sin reloj, el tiempo de la escena.
+export function tiempoDeEfecto(ef, t) {
+    const r = ef && ef.reloj;
+    if (!Array.isArray(r) || !r.length) return t;
+    if (t <= r[0][0]) return r[0][1] - (r[0][0] - t);
+    for (let i = 1; i < r.length; i++) {
+        const [t0, v0] = r[i - 1], [t1, v1] = r[i];
+        if (t <= t1) return t1 > t0 ? v0 + (v1 - v0) * (t - t0) / (t1 - t0) : v1;
+    }
+    return r[r.length - 1][1];
+}
+
 // Particulas de un emisor en el instante t (ms), sin estado: cada particula i nace en
 // inicio + i/tasa y su posicion es una formula de su edad. posEn(t) = posicion del emisor.
 export function particulasEn(ef, posEn, t) {

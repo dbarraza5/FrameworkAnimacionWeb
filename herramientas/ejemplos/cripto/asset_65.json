@@ -1,0 +1,183 @@
+{
+ "tipo": "asset",
+ "nombre": "Banco de piedra (plano)",
+ "partes": [
+  {
+   "nombre": "banco_de_piedra_todo",
+   "partes": [
+    {
+     "nombre": "bc_asiento",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -330,
+       -66
+      ],
+      [
+       330,
+       -66
+      ],
+      [
+       330,
+       -46
+      ],
+      [
+       -330,
+       -46
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -66
+      ],
+      "a": [
+       0,
+       -46
+      ],
+      "colores": [
+       [
+        0,
+        "#ccba97"
+       ],
+       [
+        1,
+        "#b09d79"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bc_pata0",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -310,
+       -46
+      ],
+      [
+       -250,
+       -46
+      ],
+      [
+       -250,
+       0
+      ],
+      [
+       -310,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -46
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#bfad8a"
+       ],
+       [
+        1,
+        "#a2906b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bc_pata1",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -30,
+       -46
+      ],
+      [
+       30,
+       -46
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       -30,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -46
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#bfad8a"
+       ],
+       [
+        1,
+        "#a2906b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bc_pata2",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       250,
+       -46
+      ],
+      [
+       310,
+       -46
+      ],
+      [
+       310,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -46
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#bfad8a"
+       ],
+       [
+        1,
+        "#a2906b"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

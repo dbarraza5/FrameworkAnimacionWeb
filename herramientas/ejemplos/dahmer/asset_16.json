@@ -1,0 +1,199 @@
+{
+ "tipo": "asset",
+ "nombre": "Martillo del juez",
+ "duracion": 2100,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2100,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Quieto",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Golpe",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 1900,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "martillo",
+   "partes": [
+    {
+     "nombre": "base",
+     "en": [
+      0,
+      -4
+     ],
+     "elipse": [
+      36,
+      7
+     ],
+     "color": "#3a2a20",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "mazo",
+     "pivote": [
+      60,
+      -20
+     ],
+     "partes": [
+      {
+       "nombre": "mazo_mango",
+       "color": "#5a4030",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -10,
+         -24
+        ],
+        [
+         60,
+         -24
+        ],
+        [
+         60,
+         -16
+        ],
+        [
+         -10,
+         -16
+        ]
+       ]
+      },
+      {
+       "nombre": "mazo_cabeza",
+       "color": "#4a3428",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -28,
+         -40
+        ],
+        [
+         -2,
+         -40
+        ],
+        [
+         -2,
+         0
+        ],
+        [
+         -28,
+         0
+        ]
+       ]
+      }
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        0,
+        "lineal"
+       ],
+       [
+        1000,
+        0,
+        "lineal"
+       ],
+       [
+        1200,
+        0,
+        "lineal"
+       ],
+       [
+        1250,
+        5.71,
+        "lineal"
+       ],
+       [
+        1300,
+        11.43,
+        "lineal"
+       ],
+       [
+        1350,
+        17.14,
+        "lineal"
+       ],
+       [
+        1400,
+        22.86,
+        "lineal"
+       ],
+       [
+        1450,
+        28.57,
+        "lineal"
+       ],
+       [
+        1500,
+        32,
+        "lineal"
+       ],
+       [
+        1550,
+        32,
+        "lineal"
+       ],
+       [
+        1600,
+        12.95,
+        "lineal"
+       ],
+       [
+        1650,
+        0,
+        "lineal"
+       ],
+       [
+        1900,
+        0,
+        "lineal"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

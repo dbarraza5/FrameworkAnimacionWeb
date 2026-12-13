@@ -1,0 +1,2442 @@
+{
+ "tipo": "escena",
+ "nombre": "5. El final (3D)",
+ "duracion": 14953,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "sonido": "no_lleva",
+ "tres_d": {
+  "cerca": 40,
+  "luz": {
+   "direccion": [
+    0.6,
+    0.9,
+    0.8
+   ],
+   "color": "#fff4e0",
+   "intensidad": 0.7,
+   "ambiente": 0.45,
+   "cartones": true,
+   "claves": {
+    "direccion": [
+     [
+      0,
+      [
+       0.6,
+       0.9,
+       0.8
+      ]
+     ],
+     [
+      8699,
+      [
+       0.6,
+       0.9,
+       0.8
+      ],
+      "mantener"
+     ],
+     [
+      8700,
+      [
+       0.9,
+       0.45,
+       0.6
+      ]
+     ]
+    ],
+    "intensidad": [
+     [
+      0,
+      0.7
+     ],
+     [
+      8699,
+      0.7,
+      "mantener"
+     ],
+     [
+      8700,
+      0.8
+     ]
+    ],
+    "ambiente": [
+     [
+      0,
+      0.45
+     ],
+     [
+      8699,
+      0.45,
+      "mantener"
+     ],
+     [
+      8700,
+      0.4
+     ]
+    ]
+   }
+  }
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   800
+  ],
+  "mira": "objetivo",
+  "claves": {
+   "x": [
+    [
+     0,
+     160,
+     "suave"
+    ],
+    [
+     5600,
+     300,
+     "suave"
+    ],
+    [
+     8699,
+     480,
+     "mantener"
+    ],
+    [
+     8700,
+     -7060,
+     "suave"
+    ],
+    [
+     14953,
+     -6380
+    ]
+   ],
+   "y": [
+    [
+     0,
+     800,
+     "suave"
+    ],
+    [
+     5600,
+     840,
+     "suave"
+    ],
+    [
+     8699,
+     860,
+     "mantener"
+    ],
+    [
+     8700,
+     890,
+     "suave"
+    ],
+    [
+     14953,
+     840
+    ]
+   ],
+   "z": [
+    [
+     0,
+     -31,
+     "suave"
+    ],
+    [
+     5600,
+     269,
+     "suave"
+    ],
+    [
+     8699,
+     569,
+     "mantener"
+    ],
+    [
+     8700,
+     619,
+     "suave"
+    ],
+    [
+     14953,
+     769
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "nombre": "cielo",
+   "en": [
+    360,
+    1100
+   ],
+   "z": 30000,
+   "rect": [
+    -60000,
+    -80000,
+    60000,
+    3000
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -40000
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#7cc4ec"
+     ],
+     [
+      1,
+      "#d8f0fa"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "sol",
+   "en": [
+    -8640,
+    -19900
+   ],
+   "z": 28000,
+   "circulo": {
+    "r": 1800,
+    "lados": 40
+   },
+   "color": "#fff1b8",
+   "borde": "#fff1b8"
+  },
+  {
+   "nombre": "mar",
+   "en": [
+    360,
+    1102
+   ],
+   "z": 3400,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 40000,
+    "fondo": 22000
+   },
+   "color": "#2f86c4"
+  },
+  {
+   "nombre": "arena",
+   "en": [
+    360,
+    1100
+   ],
+   "z": -2400,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 12000,
+    "fondo": 6000
+   },
+   "color": "#f2d398"
+  },
+  {
+   "nombre": "dunas",
+   "en": [
+    -1140,
+    1100
+   ],
+   "z": 2000,
+   "rot_y": 70,
+   "sombra3d": {
+    "opacidad": 0.25
+   },
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      -1600,
+      0
+     ],
+     [
+      -1100,
+      -200
+     ],
+     [
+      -650,
+      -120
+     ],
+     [
+      -150,
+      -320
+     ],
+     [
+      300,
+      -170
+     ],
+     [
+      800,
+      -280
+     ],
+     [
+      1600,
+      0
+     ]
+    ],
+    "fondo": 520
+   },
+   "color": "#e6bf7c"
+  },
+  {
+   "nombre": "ballena",
+   "en": [
+    440,
+    1100
+   ],
+   "z": 1700,
+   "rot_y": -30,
+   "sombra3d": {
+    "opacidad": 0.3
+   },
+   "partes": [
+    {
+     "nombre": "cuerpo",
+     "solido": {
+      "tipo": "extruir",
+      "forma": [
+       [
+        -980,
+        -10
+       ],
+       [
+        -1130,
+        -120
+       ],
+       [
+        -1070,
+        -20
+       ],
+       [
+        -1120,
+        30
+       ],
+       [
+        -960,
+        0
+       ],
+       [
+        -700,
+        0
+       ],
+       [
+        -200,
+        0
+       ],
+       [
+        500,
+        0
+       ],
+       [
+        940,
+        0
+       ],
+       [
+        985,
+        -60
+       ],
+       [
+        990,
+        -230
+       ],
+       [
+        960,
+        -330
+       ],
+       [
+        700,
+        -370
+       ],
+       [
+        200,
+        -340
+       ],
+       [
+        -300,
+        -260
+       ],
+       [
+        -700,
+        -130
+       ]
+      ],
+      "fondo": 360,
+      "caras": {
+       "costado": "#7b8ba5"
+      }
+     },
+     "color": "#9fb0c8"
+    },
+    {
+     "nombre": "ojo",
+     "en": [
+      800,
+      -150
+     ],
+     "z": -182,
+     "circulo": {
+      "r": 16,
+      "lados": 14
+     },
+     "color": "#1f2633",
+     "borde": "#1f2633"
+    },
+    {
+     "nombre": "boca",
+     "en": [
+      620,
+      -36
+     ],
+     "z": -182,
+     "rect": [
+      -260,
+      -5,
+      340,
+      5
+     ],
+     "color": "#7b8ba5",
+     "borde": "#7b8ba5"
+    },
+    {
+     "nombre": "vientre",
+     "en": [
+      300,
+      -14
+     ],
+     "z": -181,
+     "poligono": [
+      [
+       -900,
+       14
+      ],
+      [
+       600,
+       14
+      ],
+      [
+       640,
+       -40
+      ],
+      [
+       -700,
+       -30
+      ]
+     ],
+     "color": "#c9d2de",
+     "borde": "#c9d2de"
+    }
+   ]
+  },
+  {
+   "nombre": "resto0",
+   "en": [
+    1019,
+    1088
+   ],
+   "z": 2388,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      29,
+      -4
+     ],
+     [
+      5,
+      16
+     ],
+     [
+      -17,
+      20
+     ],
+     [
+      -20,
+      1
+     ],
+     [
+      -6,
+      -15
+     ],
+     [
+      7,
+      -18
+     ]
+    ],
+    "fondo": 25,
+    "caras": {
+     "costado": "#d9c2b0"
+    }
+   },
+   "color": "#8d9cb4",
+   "rot_x": 82,
+   "rotacion": 101,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto1",
+   "en": [
+    439,
+    1082
+   ],
+   "z": 1326,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      36,
+      -4
+     ],
+     [
+      19,
+      21
+     ],
+     [
+      -12,
+      34
+     ],
+     [
+      -28,
+      6
+     ],
+     [
+      -46,
+      -13
+     ],
+     [
+      -18,
+      -31
+     ],
+     [
+      24,
+      -18
+     ]
+    ],
+    "fondo": 39,
+    "caras": {
+     "costado": "#e7a3a3"
+    }
+   },
+   "color": "#8d9cb4",
+   "rot_x": 82,
+   "rotacion": 153,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto2",
+   "en": [
+    1086,
+    1086
+   ],
+   "z": 1587,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      22,
+      -2
+     ],
+     [
+      20,
+      13
+     ],
+     [
+      -2,
+      27
+     ],
+     [
+      -15,
+      12
+     ],
+     [
+      -35,
+      -1
+     ],
+     [
+      -31,
+      -17
+     ],
+     [
+      -2,
+      -17
+     ],
+     [
+      19,
+      -12
+     ]
+    ],
+    "fondo": 34,
+    "caras": {
+     "costado": "#e7a3a3"
+    }
+   },
+   "color": "#d9c2b0",
+   "rot_x": 82,
+   "rotacion": 18,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto3",
+   "en": [
+    -438,
+    1090
+   ],
+   "z": 1817,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      25,
+      -1
+     ],
+     [
+      14,
+      12
+     ],
+     [
+      3,
+      19
+     ],
+     [
+      -18,
+      18
+     ],
+     [
+      -24,
+      4
+     ],
+     [
+      -16,
+      -7
+     ],
+     [
+      -12,
+      -19
+     ],
+     [
+      2,
+      -22
+     ],
+     [
+      20,
+      -13
+     ]
+    ],
+    "fondo": 19,
+    "caras": {
+     "costado": "#d9c2b0"
+    }
+   },
+   "color": "#8d9cb4",
+   "rot_x": 82,
+   "rotacion": 151,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto4",
+   "en": [
+    893,
+    1081
+   ],
+   "z": 2331,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      37,
+      -2
+     ],
+     [
+      18,
+      27
+     ],
+     [
+      -23,
+      29
+     ],
+     [
+      -50,
+      -1
+     ],
+     [
+      -24,
+      -26
+     ],
+     [
+      27,
+      -24
+     ]
+    ],
+    "fondo": 34,
+    "caras": {
+     "costado": "#e7a3a3"
+    }
+   },
+   "color": "#8d9cb4",
+   "rot_x": 82,
+   "rotacion": 49,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto5",
+   "en": [
+    526,
+    1083
+   ],
+   "z": 1734,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      26,
+      0
+     ],
+     [
+      26,
+      19
+     ],
+     [
+      -9,
+      29
+     ],
+     [
+      -35,
+      21
+     ],
+     [
+      -28,
+      -13
+     ],
+     [
+      -3,
+      -33
+     ],
+     [
+      20,
+      -21
+     ]
+    ],
+    "fondo": 45,
+    "caras": {
+     "costado": "#e7a3a3"
+    }
+   },
+   "color": "#d9c2b0",
+   "rot_x": 82,
+   "rotacion": 131,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto6",
+   "en": [
+    518,
+    1078
+   ],
+   "z": 1637,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      53,
+      0
+     ],
+     [
+      29,
+      31
+     ],
+     [
+      -1,
+      38
+     ],
+     [
+      -41,
+      30
+     ],
+     [
+      -38,
+      -6
+     ],
+     [
+      -38,
+      -39
+     ],
+     [
+      6,
+      -30
+     ],
+     [
+      39,
+      -37
+     ]
+    ],
+    "fondo": 40,
+    "caras": {
+     "costado": "#d9c2b0"
+    }
+   },
+   "color": "#8d9cb4",
+   "rot_x": 82,
+   "rotacion": 106,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto7",
+   "en": [
+    168,
+    1086
+   ],
+   "z": 1350,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      26,
+      1
+     ],
+     [
+      23,
+      15
+     ],
+     [
+      4,
+      22
+     ],
+     [
+      -13,
+      24
+     ],
+     [
+      -35,
+      12
+     ],
+     [
+      -23,
+      -9
+     ],
+     [
+      -20,
+      -24
+     ],
+     [
+      7,
+      -25
+     ],
+     [
+      26,
+      -13
+     ]
+    ],
+    "fondo": 26,
+    "caras": {
+     "costado": "#e7a3a3"
+    }
+   },
+   "color": "#8d9cb4",
+   "rot_x": 82,
+   "rotacion": 148,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto8",
+   "en": [
+    -56,
+    1078
+   ],
+   "z": 1707,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      59,
+      3
+     ],
+     [
+      33,
+      29
+     ],
+     [
+      -22,
+      29
+     ],
+     [
+      -49,
+      -4
+     ],
+     [
+      -23,
+      -40
+     ],
+     [
+      28,
+      -30
+     ]
+    ],
+    "fondo": 53,
+    "caras": {
+     "costado": "#e7a3a3"
+    }
+   },
+   "color": "#d9c2b0",
+   "rot_x": 82,
+   "rotacion": 114,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto9",
+   "en": [
+    561,
+    1091
+   ],
+   "z": 1141,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      20,
+      1
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      -4,
+      13
+     ],
+     [
+      -17,
+      8
+     ],
+     [
+      -20,
+      -4
+     ],
+     [
+      -3,
+      -17
+     ],
+     [
+      9,
+      -13
+     ]
+    ],
+    "fondo": 19,
+    "caras": {
+     "costado": "#d9c2b0"
+    }
+   },
+   "color": "#8d9cb4",
+   "rot_x": 82,
+   "rotacion": 172,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto10",
+   "en": [
+    1081,
+    1084
+   ],
+   "z": 2135,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      29,
+      2
+     ],
+     [
+      28,
+      20
+     ],
+     [
+      0,
+      23
+     ],
+     [
+      -26,
+      16
+     ],
+     [
+      -33,
+      1
+     ],
+     [
+      -16,
+      -15
+     ],
+     [
+      1,
+      -23
+     ],
+     [
+      29,
+      -20
+     ]
+    ],
+    "fondo": 33,
+    "caras": {
+     "costado": "#e7a3a3"
+    }
+   },
+   "color": "#8d9cb4",
+   "rot_x": 82,
+   "rotacion": 144,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto11",
+   "en": [
+    39,
+    1084
+   ],
+   "z": 1579,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      41,
+      4
+     ],
+     [
+      33,
+      16
+     ],
+     [
+      5,
+      21
+     ],
+     [
+      -14,
+      23
+     ],
+     [
+      -29,
+      6
+     ],
+     [
+      -27,
+      -9
+     ],
+     [
+      -15,
+      -33
+     ],
+     [
+      1,
+      -26
+     ],
+     [
+      23,
+      -19
+     ]
+    ],
+    "fondo": 31,
+    "caras": {
+     "costado": "#e7a3a3"
+    }
+   },
+   "color": "#d9c2b0",
+   "rot_x": 82,
+   "rotacion": 109,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto12",
+   "en": [
+    416,
+    1078
+   ],
+   "z": 1061,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      49,
+      8
+     ],
+     [
+      24,
+      41
+     ],
+     [
+      -18,
+      26
+     ],
+     [
+      -43,
+      -7
+     ],
+     [
+      -26,
+      -23
+     ],
+     [
+      26,
+      -34
+     ]
+    ],
+    "fondo": 48,
+    "caras": {
+     "costado": "#d9c2b0"
+    }
+   },
+   "color": "#8d9cb4",
+   "rot_x": 82,
+   "rotacion": 163,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "resto13",
+   "en": [
+    543,
+    1090
+   ],
+   "z": 2082,
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      18,
+      3
+     ],
+     [
+      19,
+      16
+     ],
+     [
+      -3,
+      13
+     ],
+     [
+      -17,
+      7
+     ],
+     [
+      -26,
+      -9
+     ],
+     [
+      -6,
+      -21
+     ],
+     [
+      17,
+      -13
+     ]
+    ],
+    "fondo": 27,
+    "caras": {
+     "costado": "#e7a3a3"
+    }
+   },
+   "color": "#8d9cb4",
+   "rot_x": 82,
+   "rotacion": 109,
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 3
+   }
+  },
+  {
+   "nombre": "nube0",
+   "en": [
+    527,
+    895
+   ],
+   "z": 1650,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 230,
+    "divisiones": 8
+   },
+   "color": "#ece6dc",
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.375
+     ],
+     [
+      2600,
+      1.875
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.375
+     ],
+     [
+      2600,
+      1.875
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0.85,
+      "suave"
+     ],
+     [
+      2600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "nube1",
+   "en": [
+    333,
+    887
+   ],
+   "z": 1762,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 170,
+    "divisiones": 8
+   },
+   "color": "#e6d8bc",
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.2100000000000002
+     ],
+     [
+      2600,
+      1.6500000000000001
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.2100000000000002
+     ],
+     [
+      2600,
+      1.6500000000000001
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0.85,
+      "suave"
+     ],
+     [
+      2600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "nube2",
+   "en": [
+    721,
+    833
+   ],
+   "z": 1538,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 190,
+    "divisiones": 8
+   },
+   "color": "#ece6dc",
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.265
+     ],
+     [
+      2600,
+      1.7249999999999999
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.265
+     ],
+     [
+      2600,
+      1.7249999999999999
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0.85,
+      "suave"
+     ],
+     [
+      2600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "nube3",
+   "en": [
+    457,
+    687
+   ],
+   "z": 1690,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 200,
+    "divisiones": 8
+   },
+   "color": "#ece6dc",
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.32
+     ],
+     [
+      2600,
+      1.7999999999999998
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.32
+     ],
+     [
+      2600,
+      1.7999999999999998
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0.85,
+      "suave"
+     ],
+     [
+      2600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "nube4",
+   "en": [
+    637,
+    577
+   ],
+   "z": 1586,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 160,
+    "divisiones": 8
+   },
+   "color": "#e6d8bc",
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.4300000000000002
+     ],
+     [
+      2600,
+      1.9500000000000002
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.4300000000000002
+     ],
+     [
+      2600,
+      1.9500000000000002
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0.85,
+      "suave"
+     ],
+     [
+      2600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "nube5",
+   "en": [
+    222,
+    946
+   ],
+   "z": 1826,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 130,
+    "divisiones": 8
+   },
+   "color": "#ece6dc",
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.045
+     ],
+     [
+      2600,
+      1.4249999999999998
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.045
+     ],
+     [
+      2600,
+      1.4249999999999998
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0.85,
+      "suave"
+     ],
+     [
+      2600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "nube6",
+   "en": [
+    859,
+    830
+   ],
+   "z": 1458,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 140,
+    "divisiones": 8
+   },
+   "color": "#ece6dc",
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.1
+     ],
+     [
+      2600,
+      1.5
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.1
+     ],
+     [
+      2600,
+      1.5
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0.85,
+      "suave"
+     ],
+     [
+      2600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "nube7",
+   "en": [
+    554,
+    420
+   ],
+   "z": 1634,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 150,
+    "divisiones": 8
+   },
+   "color": "#e6d8bc",
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.375
+     ],
+     [
+      2600,
+      1.875
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.375
+     ],
+     [
+      2600,
+      1.875
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0.85,
+      "suave"
+     ],
+     [
+      2600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "nube8",
+   "en": [
+    388,
+    538
+   ],
+   "z": 1730,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 120,
+    "divisiones": 8
+   },
+   "color": "#ece6dc",
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.2100000000000002
+     ],
+     [
+      2600,
+      1.6500000000000001
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.2100000000000002
+     ],
+     [
+      2600,
+      1.6500000000000001
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0.85,
+      "suave"
+     ],
+     [
+      2600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "nube9",
+   "en": [
+    748,
+    658
+   ],
+   "z": 1522,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 130,
+    "divisiones": 8
+   },
+   "color": "#ece6dc",
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      1.1550000000000002
+     ],
+     [
+      2600,
+      1.5750000000000002
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.1550000000000002
+     ],
+     [
+      2600,
+      1.5750000000000002
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0.85,
+      "suave"
+     ],
+     [
+      2600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gaviota0",
+   "en": [
+    249,
+    901
+   ],
+   "z": 1810,
+   "acciones": [
+    [
+     0,
+     "Picotear"
+    ],
+    [
+     1300,
+     "Volar"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      901,
+      "mantener"
+     ],
+     [
+      1300,
+      901,
+      "entrar"
+     ],
+     [
+      3900,
+      -499
+     ]
+    ],
+    "z": [
+     [
+      0,
+      1810,
+      "mantener"
+     ],
+     [
+      1300,
+      1810,
+      "entrar"
+     ],
+     [
+      3900,
+      4410
+     ]
+    ],
+    "x": [
+     [
+      0,
+      249,
+      "mantener"
+     ],
+     [
+      1300,
+      249,
+      "entrar"
+     ],
+     [
+      3900,
+      -351
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gaviota1",
+   "en": [
+    596,
+    834
+   ],
+   "z": 1610,
+   "acciones": [
+    [
+     0,
+     "Picotear"
+    ],
+    [
+     1450,
+     "Volar"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      834,
+      "mantener"
+     ],
+     [
+      1450,
+      834,
+      "entrar"
+     ],
+     [
+      4100,
+      -566
+     ]
+    ],
+    "z": [
+     [
+      0,
+      1610,
+      "mantener"
+     ],
+     [
+      1450,
+      1610,
+      "entrar"
+     ],
+     [
+      4100,
+      4210
+     ]
+    ],
+    "x": [
+     [
+      0,
+      596,
+      "mantener"
+     ],
+     [
+      1450,
+      596,
+      "entrar"
+     ],
+     [
+      4100,
+      596
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gaviota2",
+   "en": [
+    942,
+    781
+   ],
+   "z": 1410,
+   "acciones": [
+    [
+     0,
+     "Picotear"
+    ],
+    [
+     1600,
+     "Volar"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      781,
+      "mantener"
+     ],
+     [
+      1600,
+      781,
+      "entrar"
+     ],
+     [
+      4300,
+      -619
+     ]
+    ],
+    "z": [
+     [
+      0,
+      1410,
+      "mantener"
+     ],
+     [
+      1600,
+      1410,
+      "entrar"
+     ],
+     [
+      4300,
+      4010
+     ]
+    ],
+    "x": [
+     [
+      0,
+      942,
+      "mantener"
+     ],
+     [
+      1600,
+      942,
+      "entrar"
+     ],
+     [
+      4300,
+      1542
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cota",
+   "en": [
+    440,
+    1100
+   ],
+   "z": 1700,
+   "rot_y": -30,
+   "partes": [
+    {
+     "nombre": "cota_linea",
+     "en": [
+      -70,
+      -430
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 2120,
+      "alto": 6,
+      "fondo": 6
+     },
+     "color": "#2a2a3a"
+    },
+    {
+     "nombre": "cota_ext1",
+     "en": [
+      -1130,
+      -410
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 6,
+      "alto": 46,
+      "fondo": 6
+     },
+     "color": "#2a2a3a"
+    },
+    {
+     "nombre": "cota_ext2",
+     "en": [
+      990,
+      -410
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 6,
+      "alto": 46,
+      "fondo": 6
+     },
+     "color": "#2a2a3a"
+    }
+   ],
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      3300,
+      0.01,
+      "suave"
+     ],
+     [
+      3800,
+      1
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      3300,
+      1,
+      "mantener"
+     ],
+     [
+      5400,
+      1,
+      "suave"
+     ],
+     [
+      5700,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trabajador con pala (plano)",
+   "nombre": "pala1",
+   "en": [
+    20,
+    1100
+   ],
+   "z": 1080,
+   "sombra3d": {
+    "opacidad": 0.3
+   },
+   "acciones": [
+    [
+     0,
+     "Palear"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5600,
+      1,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trabajador con pala 2 (plano)",
+   "nombre": "pala2",
+   "en": [
+    700,
+    1100
+   ],
+   "z": 1000,
+   "sombra3d": {
+    "opacidad": 0.3
+   },
+   "acciones": [
+    [
+     0,
+     "Palear"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5600,
+      1,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "monticulo",
+   "en": [
+    440,
+    1100
+   ],
+   "z": 1700,
+   "rot_y": -30,
+   "sombra3d": {
+    "opacidad": 0.25
+   },
+   "solido": {
+    "tipo": "extruir",
+    "forma": [
+     [
+      -1250,
+      0
+     ],
+     [
+      -1000,
+      -220
+     ],
+     [
+      -500,
+      -420
+     ],
+     [
+      0,
+      -470
+     ],
+     [
+      500,
+      -440
+     ],
+     [
+      950,
+      -280
+     ],
+     [
+      1200,
+      0
+     ]
+    ],
+    "fondo": 560
+   },
+   "color": "#e6bf7c",
+   "claves": {
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      5800,
+      0.01,
+      "suave"
+     ],
+     [
+      8300,
+      1
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5800,
+      1,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "pasto",
+   "en": [
+    -6640,
+    1099
+   ],
+   "z": -1500,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 5000,
+    "fondo": 6000
+   },
+   "color": "#7cb35a"
+  },
+  {
+   "nombre": "sendero",
+   "en": [
+    -6640,
+    1098
+   ],
+   "z": 200,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 240,
+    "alto": 2,
+    "fondo": 1200
+   },
+   "color": "#d9c79c"
+  },
+  {
+   "instancia": "Cartel del parque (plano)",
+   "nombre": "cartel_parque",
+   "en": [
+    -6640,
+    1100
+   ],
+   "z": 900,
+   "sombra3d": {
+    "opacidad": 0.3
+   }
+  },
+  {
+   "instancia": "Turista con cámara (plano)",
+   "nombre": "turista",
+   "en": [
+    -6960,
+    1100
+   ],
+   "z": 540,
+   "sombra3d": {
+    "opacidad": 0.3
+   },
+   "acciones": [
+    [
+     0,
+     "Foto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gaviota_parque",
+   "en": [
+    -6520,
+    654
+   ],
+   "z": 896,
+   "acciones": [
+    [
+     0,
+     "Volar"
+    ],
+    [
+     11900,
+     "Comer con servilleta"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      -5740,
+      "mantener"
+     ],
+     [
+      10200,
+      -5740,
+      "salir"
+     ],
+     [
+      11900,
+      -6520
+     ]
+    ],
+    "y": [
+     [
+      0,
+      -200,
+      "mantener"
+     ],
+     [
+      10200,
+      -200,
+      "salir"
+     ],
+     [
+      11900,
+      654
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      10200,
+      1,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "objetivo",
+   "en": [
+    440,
+    1220
+   ],
+   "z": 1700,
+   "partes": [],
+   "claves": {
+    "x": [
+     [
+      0,
+      440,
+      "suave"
+     ],
+     [
+      5600,
+      380,
+      "suave"
+     ],
+     [
+      8699,
+      440,
+      "mantener"
+     ],
+     [
+      8700,
+      -6640,
+      "suave"
+     ],
+     [
+      14953,
+      -6640
+     ]
+    ],
+    "y": [
+     [
+      0,
+      1220,
+      "suave"
+     ],
+     [
+      5600,
+      1260,
+      "suave"
+     ],
+     [
+      8699,
+      1260,
+      "mantener"
+     ],
+     [
+      8700,
+      1080,
+      "suave"
+     ],
+     [
+      14953,
+      1040
+     ]
+    ],
+    "z": [
+     [
+      0,
+      1700,
+      "suave"
+     ],
+     [
+      5600,
+      1400,
+      "suave"
+     ],
+     [
+      8699,
+      1400,
+      "mantener"
+     ],
+     [
+      8700,
+      900
+     ],
+     [
+      14953,
+      900
+     ]
+    ]
+   }
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "olor_monticulo",
+   "en": [
+    440,
+    680
+   ],
+   "z": 1550,
+   "inicio": 6600,
+   "fin": 8700,
+   "tasa": 6,
+   "vida": 2400,
+   "velocidad": 60,
+   "angulo": -90,
+   "dispersion": 40,
+   "gravedad": -8,
+   "tam_ini": 40,
+   "tam_fin": 150,
+   "color_ini": "#9cc76a",
+   "color_fin": "#dfe9c4",
+   "opacidad": 0.6,
+   "suave": "si",
+   "sonido": "no_lleva"
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Las gaviotas huyeron espantadas, y casi toda la ballena seguía ahí. Al final… la enterraron igual.",
+   "desde": 150,
+   "hasta": 8403,
+   "estilo": "narrador",
+   "velocidad": 14,
+   "posicion": "abajo"
+  },
+  {
+   "texto": "PLAN: FALLIDO",
+   "desde": 3000,
+   "hasta": 5000,
+   "estilo": "texto",
+   "velocidad": 0,
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#b8302a",
+   "fuente": "sans",
+   "entrada": 500
+  },
+  {
+   "texto": "Hoy, Florence tiene un parque en su honor: el Parque Memorial de la Ballena Explosiva.",
+   "desde": 8703,
+   "hasta": 14803,
+   "estilo": "narrador",
+   "velocidad": 18,
+   "posicion": "abajo"
+  },
+  {
+   "texto": "HOY",
+   "desde": 8653,
+   "hasta": 10953,
+   "estilo": "texto",
+   "velocidad": 0,
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "entrada": 500
+  },
+  {
+   "texto": "TODAVÍA CASI 14 METROS",
+   "desde": 3500,
+   "hasta": 5600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": [
+     0.5,
+     0.3
+    ]
+   },
+   "tamano": 44,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "PARQUE MEMORIAL DE LA",
+   "desde": 8553,
+   "hasta": 14953,
+   "estilo": "texto",
+   "en": [
+    0,
+    -124
+   ],
+   "tamano": 26,
+   "color": "#f4f4f0",
+   "fuente": "sans",
+   "velocidad": 0,
+   "quien": "cartel_parque",
+   "alinear": "centro"
+  },
+  {
+   "texto": "BALLENA EXPLOSIVA",
+   "desde": 8553,
+   "hasta": 14953,
+   "estilo": "texto",
+   "en": [
+    0,
+    -92
+   ],
+   "tamano": 26,
+   "color": "#f4f4f0",
+   "fuente": "sans",
+   "velocidad": 0,
+   "quien": "cartel_parque",
+   "alinear": "centro"
+  }
+ ]
+}

@@ -1,0 +1,981 @@
+{
+ "tipo": "escena",
+ "nombre": "8. Lo que la sociedad te debe",
+ "duracion": 20700,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     10399,
+     360,
+     "mantener"
+    ],
+    [
+     10400,
+     180,
+     "suave"
+    ],
+    [
+     17499,
+     180,
+     "mantener"
+    ],
+    [
+     17500,
+     180,
+     "suave"
+    ],
+    [
+     20700,
+     360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     800,
+     "suave"
+    ],
+    [
+     10399,
+     800,
+     "mantener"
+    ],
+    [
+     10400,
+     760,
+     "suave"
+    ],
+    [
+     17499,
+     760,
+     "mantener"
+    ],
+    [
+     17500,
+     760,
+     "suave"
+    ],
+    [
+     20700,
+     800,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     10399,
+     1.05,
+     "mantener"
+    ],
+    [
+     10400,
+     1.9,
+     "suave"
+    ],
+    [
+     17499,
+     2,
+     "mantener"
+    ],
+    [
+     17500,
+     2,
+     "suave"
+    ],
+    [
+     20700,
+     1.1,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo panadería (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Panadera (plano)",
+   "nombre": "panadera",
+   "en": [
+    100,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     900,
+     "Dar"
+    ],
+    [
+     1800,
+     "Quieto"
+    ],
+    [
+     2100,
+     "Dar"
+    ],
+    [
+     3000,
+     "Quieto"
+    ],
+    [
+     3300,
+     "Dar"
+    ],
+    [
+     4200,
+     "Quieto"
+    ],
+    [
+     9400,
+     "Dar",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Niño (plano)",
+   "nombre": "cliente0",
+   "en": [
+    320,
+    1000
+   ],
+   "escala": 1.0125000000000002,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     1400,
+     "Saludar"
+    ],
+    [
+     2600,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Taxista (plano)",
+   "nombre": "cliente1",
+   "en": [
+    470,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     2600,
+     "Saludar"
+    ],
+    [
+     3800,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Enfermera (plano)",
+   "nombre": "cliente2",
+   "en": [
+    620,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     3800,
+     "Saludar"
+    ],
+    [
+     5000,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Pan (plano)",
+   "nombre": "pan0",
+   "en": [
+    215.85000000000002,
+    782.4
+   ],
+   "escala": 1.1,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      1000,
+      1,
+      "mantener"
+     ],
+     [
+      2600,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      215.85000000000002,
+      "mantener"
+     ],
+     [
+      1200,
+      215.85000000000002,
+      "suave"
+     ],
+     [
+      1900,
+      260
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pan (plano)",
+   "nombre": "pan1",
+   "en": [
+    215.85000000000002,
+    782.4
+   ],
+   "escala": 1.1,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2200,
+      1,
+      "mantener"
+     ],
+     [
+      3800,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      215.85000000000002,
+      "mantener"
+     ],
+     [
+      2400,
+      215.85000000000002,
+      "suave"
+     ],
+     [
+      3100,
+      410
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pan (plano)",
+   "nombre": "pan2",
+   "en": [
+    215.85000000000002,
+    782.4
+   ],
+   "escala": 1.1,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      3400,
+      1,
+      "mantener"
+     ],
+     [
+      5000,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      215.85000000000002,
+      "mantener"
+     ],
+     [
+      3600,
+      215.85000000000002,
+      "suave"
+     ],
+     [
+      4300,
+      560
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Globo de deuda (plano)",
+   "nombre": "deuda_pan0_globo",
+   "en": [
+    306,
+    662.5
+   ],
+   "escala": 1.25,
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2100,
+      0,
+      "suave"
+     ],
+     [
+      2400,
+      1
+     ],
+     [
+      9400,
+      1,
+      "suave"
+     ],
+     [
+      10300,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      306,
+      "mantener"
+     ],
+     [
+      9400,
+      306,
+      "suave"
+     ],
+     [
+      10300,
+      215.85000000000002
+     ]
+    ],
+    "y": [
+     [
+      0,
+      662.5,
+      "mantener"
+     ],
+     [
+      9400,
+      662.5,
+      "suave"
+     ],
+     [
+      10300,
+      702.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pan (plano)",
+   "nombre": "deuda_pan0_icono",
+   "en": [
+    276,
+    587
+   ],
+   "escala": 0.9,
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      2100,
+      0,
+      "suave"
+     ],
+     [
+      2400,
+      1
+     ],
+     [
+      9400,
+      1,
+      "suave"
+     ],
+     [
+      10300,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      276,
+      "mantener"
+     ],
+     [
+      9400,
+      276,
+      "suave"
+     ],
+     [
+      10300,
+      215.85000000000002
+     ]
+    ],
+    "y": [
+     [
+      0,
+      587,
+      "mantener"
+     ],
+     [
+      9400,
+      587,
+      "suave"
+     ],
+     [
+      10300,
+      702.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Globo de deuda (plano)",
+   "nombre": "deuda_pan1_globo",
+   "en": [
+    456,
+    662.5
+   ],
+   "escala": 1.25,
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      3300,
+      0,
+      "suave"
+     ],
+     [
+      3600,
+      1
+     ],
+     [
+      9600,
+      1,
+      "suave"
+     ],
+     [
+      10500,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      456,
+      "mantener"
+     ],
+     [
+      9600,
+      456,
+      "suave"
+     ],
+     [
+      10500,
+      215.85000000000002
+     ]
+    ],
+    "y": [
+     [
+      0,
+      662.5,
+      "mantener"
+     ],
+     [
+      9600,
+      662.5,
+      "suave"
+     ],
+     [
+      10500,
+      702.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pan (plano)",
+   "nombre": "deuda_pan1_icono",
+   "en": [
+    426,
+    587
+   ],
+   "escala": 0.9,
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      3300,
+      0,
+      "suave"
+     ],
+     [
+      3600,
+      1
+     ],
+     [
+      9600,
+      1,
+      "suave"
+     ],
+     [
+      10500,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      426,
+      "mantener"
+     ],
+     [
+      9600,
+      426,
+      "suave"
+     ],
+     [
+      10500,
+      215.85000000000002
+     ]
+    ],
+    "y": [
+     [
+      0,
+      587,
+      "mantener"
+     ],
+     [
+      9600,
+      587,
+      "suave"
+     ],
+     [
+      10500,
+      702.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Globo de deuda (plano)",
+   "nombre": "deuda_pan2_globo",
+   "en": [
+    606,
+    662.5
+   ],
+   "escala": 1.25,
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      4500,
+      0,
+      "suave"
+     ],
+     [
+      4800,
+      1
+     ],
+     [
+      9800,
+      1,
+      "suave"
+     ],
+     [
+      10700,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      606,
+      "mantener"
+     ],
+     [
+      9800,
+      606,
+      "suave"
+     ],
+     [
+      10700,
+      215.85000000000002
+     ]
+    ],
+    "y": [
+     [
+      0,
+      662.5,
+      "mantener"
+     ],
+     [
+      9800,
+      662.5,
+      "suave"
+     ],
+     [
+      10700,
+      702.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pan (plano)",
+   "nombre": "deuda_pan2_icono",
+   "en": [
+    576,
+    587
+   ],
+   "escala": 0.9,
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      4500,
+      0,
+      "suave"
+     ],
+     [
+      4800,
+      1
+     ],
+     [
+      9800,
+      1,
+      "suave"
+     ],
+     [
+      10700,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      576,
+      "mantener"
+     ],
+     [
+      9800,
+      576,
+      "suave"
+     ],
+     [
+      10700,
+      215.85000000000002
+     ]
+    ],
+    "y": [
+     [
+      0,
+      587,
+      "mantener"
+     ],
+     [
+      9800,
+      587,
+      "suave"
+     ],
+     [
+      10700,
+      702.4
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Billete detallado (plano)",
+   "nombre": "billete_pan",
+   "en": [
+    235.85000000000002,
+    788.4
+   ],
+   "escala": 0.3,
+   "plano": 6,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      10700,
+      0,
+      "suave"
+     ],
+     [
+      11100,
+      1,
+      "mantener"
+     ],
+     [
+      14300,
+      1,
+      "suave"
+     ],
+     [
+      14800,
+      0,
+      "mantener"
+     ],
+     [
+      16900,
+      0,
+      "suave"
+     ],
+     [
+      17400,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla (plano)",
+   "nombre": "tablilla_pan",
+   "en": [
+    235.85000000000002,
+    798.4
+   ],
+   "escala": 0.9,
+   "plano": 6,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      14300,
+      0,
+      "suave"
+     ],
+     [
+      14800,
+      1,
+      "mantener"
+     ],
+     [
+      16900,
+      1,
+      "suave"
+     ],
+     [
+      17400,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Y aquí viene lo más loco.",
+   "desde": 300,
+   "hasta": 2200,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Piénsalo así: cuando trabajas, le das algo a los demás: tu tiempo, tu esfuerzo.",
+   "desde": 2400,
+   "hasta": 7400,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "A cambio te pagan con billetes.",
+   "desde": 7600,
+   "hasta": 11700,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Trabajas → la sociedad te debe",
+   "desde": 2600,
+   "hasta": 14100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Ese billete es como la tablilla de Mesopotamia: anota que la sociedad te debe algo.",
+   "desde": 11900,
+   "hasta": 17100,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "te debemos",
+   "desde": 14800,
+   "hasta": 16900,
+   "estilo": "texto",
+   "en": [
+    199.85000000000002,
+    702.4
+   ],
+   "tamano": 22,
+   "color": "#5a3a20",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 200
+  },
+  {
+   "texto": "Tu dinero = lo que el mundo te debe",
+   "desde": 17500,
+   "hasta": 20700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2a3a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "El dinero que tienes… es lo que el resto del mundo te debe a ti.",
+   "desde": 17300,
+   "hasta": 20500,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "nino": {
+   "motor": "elevenlabs",
+   "voz": "AMBVcbDUrtlxvHXHb36e"
+  },
+  "papa": {
+   "motor": "elevenlabs",
+   "voz": "1PMzENuZ9EgltcPvPcD7"
+  }
+ }
+}

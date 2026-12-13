@@ -1,0 +1,281 @@
+{
+ "tipo": "asset",
+ "nombre": "Gallina (plano)",
+ "partes": [
+  {
+   "nombre": "gallina_todo",
+   "partes": [
+    {
+     "nombre": "ga_cuerpo",
+     "en": [
+      0,
+      -22
+     ],
+     "elipse": [
+      20,
+      14
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -14
+      ],
+      "a": [
+       0,
+       14
+      ],
+      "colores": [
+       [
+        0,
+        "#d98252"
+       ],
+       [
+        1,
+        "#be6230"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ga_cola",
+     "color": "#a85228",
+     "poligono": [
+      [
+       -16,
+       -26
+      ],
+      [
+       -30,
+       -42
+      ],
+      [
+       -26,
+       -22
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "ga_cabeza",
+     "en": [
+      16,
+      -38
+     ],
+     "circulo": {
+      "r": 7,
+      "lados": 12
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#d98252"
+       ],
+       [
+        1,
+        "#be6230"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ga_cresta",
+     "poligono": [
+      [
+       12,
+       -44
+      ],
+      [
+       15,
+       -50
+      ],
+      [
+       18,
+       -45
+      ],
+      [
+       21,
+       -49
+      ],
+      [
+       22,
+       -43
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -50
+      ],
+      "a": [
+       0,
+       -43
+      ],
+      "colores": [
+       [
+        0,
+        "#fe5844"
+       ],
+       [
+        1,
+        "#e43722"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ga_pico",
+     "color": "#ffce36",
+     "poligono": [
+      [
+       22,
+       -39
+      ],
+      [
+       28,
+       -37
+      ],
+      [
+       22,
+       -35
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "ga_ojo",
+     "en": [
+      18,
+      -39
+     ],
+     "circulo": {
+      "r": 1.3,
+      "lados": 6
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1.3
+      ],
+      "a": [
+       0,
+       1.3
+      ],
+      "colores": [
+       [
+        0,
+        "#50463d"
+       ],
+       [
+        1,
+        "#2e241b"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ga_pata1",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -4,
+       -9
+      ],
+      [
+       -2,
+       -9
+      ],
+      [
+       -2,
+       0
+      ],
+      [
+       -4,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -9
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#ffcb53"
+       ],
+       [
+        1,
+        "#e6b032"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ga_pata2",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       4,
+       -9
+      ],
+      [
+       6,
+       -9
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -9
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#ffcb53"
+       ],
+       [
+        1,
+        "#e6b032"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

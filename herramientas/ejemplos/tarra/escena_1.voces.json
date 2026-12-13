@@ -1,0 +1,527 @@
+{
+ "tipo": "escena",
+ "nombre": "1. El gancho",
+ "duracion": 7200,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     470,
+     "suave"
+    ],
+    [
+     3600,
+     470,
+     "suave"
+    ],
+    [
+     7200,
+     380
+    ]
+   ],
+   "y": [
+    [
+     0,
+     930,
+     "suave"
+    ],
+    [
+     3600,
+     930,
+     "suave"
+    ],
+    [
+     7200,
+     800
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     2.6,
+     "suave"
+    ],
+    [
+     3600,
+     2.4,
+     "suave"
+    ],
+    [
+     7200,
+     1.15
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo prado (papel)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Tarra (papel) (sombra)",
+   "nombre": "tarra_sombra",
+   "en": [
+    242,
+    1006
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     0,
+     "Bajar la pata",
+     false
+    ],
+    [
+     2600,
+     "Rascar"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Tarra (papel)",
+   "nombre": "tarra",
+   "en": [
+    230,
+    1000
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     0,
+     "Bajar la pata",
+     false
+    ],
+    [
+     2600,
+     "Rascar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Bella (papel) (sombra)",
+   "nombre": "bella_sombra",
+   "en": [
+    416,
+    1004
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Panza arriba"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Bella (papel)",
+   "nombre": "bella",
+   "en": [
+    410,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Panza arriba"
+    ]
+   ]
+  },
+  {
+   "nombre": "cor1_0",
+   "en": [
+    412,
+    900
+   ],
+   "plano": 4,
+   "color": "#f6a8b8",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     0,
+     8
+    ],
+    [
+     -10,
+     -2
+    ],
+    [
+     -10,
+     -8
+    ],
+    [
+     -5,
+     -12
+    ],
+    [
+     0,
+     -8
+    ],
+    [
+     5,
+     -12
+    ],
+    [
+     10,
+     -8
+    ],
+    [
+     10,
+     -2
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      900
+     ],
+     [
+      3000,
+      900,
+      "suave"
+     ],
+     [
+      4600,
+      760
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      3000,
+      0,
+      "suave"
+     ],
+     [
+      3300,
+      1
+     ],
+     [
+      4200,
+      1,
+      "suave"
+     ],
+     [
+      4600,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      1.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cor1_1",
+   "en": [
+    456,
+    900
+   ],
+   "plano": 4,
+   "color": "#f28aa0",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     0,
+     8
+    ],
+    [
+     -10,
+     -2
+    ],
+    [
+     -10,
+     -8
+    ],
+    [
+     -5,
+     -12
+    ],
+    [
+     0,
+     -8
+    ],
+    [
+     5,
+     -12
+    ],
+    [
+     10,
+     -8
+    ],
+    [
+     10,
+     -2
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      900
+     ],
+     [
+      3450,
+      900,
+      "suave"
+     ],
+     [
+      5050,
+      760
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      3450,
+      0,
+      "suave"
+     ],
+     [
+      3750,
+      1
+     ],
+     [
+      4650,
+      1,
+      "suave"
+     ],
+     [
+      5050,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      1.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cor1_2",
+   "en": [
+    396,
+    900
+   ],
+   "plano": 4,
+   "color": "#f6a8b8",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     0,
+     8
+    ],
+    [
+     -10,
+     -2
+    ],
+    [
+     -10,
+     -8
+    ],
+    [
+     -5,
+     -12
+    ],
+    [
+     0,
+     -8
+    ],
+    [
+     5,
+     -12
+    ],
+    [
+     10,
+     -8
+    ],
+    [
+     10,
+     -2
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      900
+     ],
+     [
+      3900,
+      900,
+      "suave"
+     ],
+     [
+      5500,
+      760
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      3900,
+      0,
+      "suave"
+     ],
+     [
+      4200,
+      1
+     ],
+     [
+      5100,
+      1,
+      "suave"
+     ],
+     [
+      5500,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      1.4
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1.4
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Una elefanta gigante… y su mejor amiga: una perrita callejera.",
+   "desde": 300,
+   "hasta": 7000,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "TARRA Y BELLA",
+   "desde": 4200,
+   "hasta": 7200,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 50,
+   "color": "#6a4a30",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador b5749c36",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "Pájaros del prado",
+   "t": 0,
+   "volumen": 0.22,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 600,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Pájaros del prado",
+   "t": 5200,
+   "volumen": 0.22,
+   "recorte": [
+    0,
+    2000
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 300
+   }
+  },
+  {
+   "sonido": "Perrita feliz",
+   "t": 900,
+   "volumen": 0.45
+  },
+  {
+   "sonido": "Música: Heartwarming",
+   "t": 0,
+   "volumen": 0.35,
+   "recorte": [
+    0,
+    7200
+   ],
+   "fundido": {
+    "entrada": 600,
+    "salida": 60
+   }
+  }
+ ]
+}

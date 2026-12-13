@@ -1,0 +1,657 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo ladera de noche (lejos)",
+ "partes": [
+  {
+   "nombre": "fondo_ladera_de_noche_lejos_",
+   "partes": [
+    {
+     "nombre": "fl_cielo",
+     "poligono": [
+      [
+       -140,
+       -80
+      ],
+      [
+       860,
+       -80
+      ],
+      [
+       860,
+       1100
+      ],
+      [
+       -140,
+       1100
+      ]
+     ],
+     "color": "#2c3445",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       0
+      ],
+      "a": [
+       0,
+       950
+      ],
+      "colores": [
+       [
+        0,
+        "#24272f"
+       ],
+       [
+        0.7,
+        "#2c3445"
+       ],
+       [
+        1,
+        "#3e4c67"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "fl_estrella_0",
+     "en": [
+      53,
+      111
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_1",
+     "en": [
+      210,
+      322
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_2",
+     "en": [
+      367,
+      533
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_3",
+     "en": [
+      524,
+      744
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_4",
+     "en": [
+      681,
+      195
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_5",
+     "en": [
+      838,
+      406
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_6",
+     "en": [
+      15,
+      617
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_7",
+     "en": [
+      172,
+      68
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_8",
+     "en": [
+      329,
+      279
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_9",
+     "en": [
+      486,
+      490
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_10",
+     "en": [
+      643,
+      701
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_11",
+     "en": [
+      800,
+      152
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_12",
+     "en": [
+      -23,
+      363
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_13",
+     "en": [
+      134,
+      574
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_14",
+     "en": [
+      291,
+      25
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_15",
+     "en": [
+      448,
+      236
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_16",
+     "en": [
+      605,
+      447
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_17",
+     "en": [
+      762,
+      658
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_18",
+     "en": [
+      -61,
+      109
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_19",
+     "en": [
+      96,
+      320
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_20",
+     "en": [
+      253,
+      531
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_21",
+     "en": [
+      410,
+      742
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_22",
+     "en": [
+      567,
+      193
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_23",
+     "en": [
+      724,
+      404
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_24",
+     "en": [
+      -99,
+      615
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_25",
+     "en": [
+      58,
+      66
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_26",
+     "en": [
+      215,
+      277
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_27",
+     "en": [
+      372,
+      488
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_28",
+     "en": [
+      529,
+      699
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_29",
+     "en": [
+      686,
+      150
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_30",
+     "en": [
+      843,
+      361
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_31",
+     "en": [
+      20,
+      572
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_32",
+     "en": [
+      177,
+      23
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_33",
+     "en": [
+      334,
+      234
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_34",
+     "en": [
+      491,
+      445
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_35",
+     "en": [
+      648,
+      656
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_36",
+     "en": [
+      805,
+      107
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_37",
+     "en": [
+      -18,
+      318
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_38",
+     "en": [
+      139,
+      529
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_39",
+     "en": [
+      296,
+      740
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_40",
+     "en": [
+      453,
+      191
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_41",
+     "en": [
+      610,
+      402
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_42",
+     "en": [
+      767,
+      613
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_43",
+     "en": [
+      -56,
+      64
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_44",
+     "en": [
+      101,
+      275
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fl_estrella_45",
+     "en": [
+      258,
+      486
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

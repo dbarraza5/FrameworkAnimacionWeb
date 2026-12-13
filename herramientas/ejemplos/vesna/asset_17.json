@@ -1,0 +1,2159 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo ladera nevada",
+ "partes": [
+  {
+   "nombre": "fondo_ladera_nevada",
+   "partes": [
+    {
+     "nombre": "ln_cielo",
+     "rect": [
+      -460,
+      -1500,
+      460,
+      0
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#8a98a8"
+       ],
+       [
+        1,
+        "#d0d8e0"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ln_montes",
+     "color": "#aab8c6",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -460,
+       -260
+      ],
+      [
+       -300,
+       -420
+      ],
+      [
+       -120,
+       -330
+      ],
+      [
+       60,
+       -470
+      ],
+      [
+       240,
+       -340
+      ],
+      [
+       460,
+       -400
+      ],
+      [
+       460,
+       0
+      ],
+      [
+       -460,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "ln_pino_lejos0",
+     "partes": [
+      {
+       "nombre": "ln_pino_lejos0_tronco",
+       "color": "#4a3a2e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -402.4,
+         -259.6
+        ],
+        [
+         -397.6,
+         -259.6
+        ],
+        [
+         -397.6,
+         -250
+        ],
+        [
+         -402.4,
+         -250
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos0_t0",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -422.8,
+         -258.4
+        ],
+        [
+         -400,
+         -292
+        ],
+        [
+         -377.2,
+         -258.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos0_t1",
+       "color": "#22362d",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -417.4,
+         -276.4
+        ],
+        [
+         -400,
+         -310
+        ],
+        [
+         -382.6,
+         -276.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos0_t2",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -412,
+         -294.4
+        ],
+        [
+         -400,
+         -328
+        ],
+        [
+         -388,
+         -294.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos0_nieve",
+       "color": "#eef3f6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -406,
+         -320.8
+        ],
+        [
+         -400,
+         -328
+        ],
+        [
+         -394,
+         -320.8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ln_pino_lejos1",
+     "partes": [
+      {
+       "nombre": "ln_pino_lejos1_tronco",
+       "color": "#4a3a2e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -332.2,
+         -288.8
+        ],
+        [
+         -327.8,
+         -288.8
+        ],
+        [
+         -327.8,
+         -280
+        ],
+        [
+         -332.2,
+         -280
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos1_t0",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -350.9,
+         -287.7
+        ],
+        [
+         -330,
+         -318.5
+        ],
+        [
+         -309.1,
+         -287.7
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos1_t1",
+       "color": "#22362d",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -345.95,
+         -304.2
+        ],
+        [
+         -330,
+         -335
+        ],
+        [
+         -314.05,
+         -304.2
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos1_t2",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -341,
+         -320.7
+        ],
+        [
+         -330,
+         -351.5
+        ],
+        [
+         -319,
+         -320.7
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos1_nieve",
+       "color": "#eef3f6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -335.5,
+         -344.9
+        ],
+        [
+         -330,
+         -351.5
+        ],
+        [
+         -324.5,
+         -344.9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ln_pino_lejos2",
+     "partes": [
+      {
+       "nombre": "ln_pino_lejos2_tronco",
+       "color": "#4a3a2e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         297.6,
+         -329.6
+        ],
+        [
+         302.4,
+         -329.6
+        ],
+        [
+         302.4,
+         -320
+        ],
+        [
+         297.6,
+         -320
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos2_t0",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         277.2,
+         -328.4
+        ],
+        [
+         300,
+         -362
+        ],
+        [
+         322.8,
+         -328.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos2_t1",
+       "color": "#22362d",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         282.6,
+         -346.4
+        ],
+        [
+         300,
+         -380
+        ],
+        [
+         317.4,
+         -346.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos2_t2",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         288,
+         -364.4
+        ],
+        [
+         300,
+         -398
+        ],
+        [
+         312,
+         -364.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos2_nieve",
+       "color": "#eef3f6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         294,
+         -390.8
+        ],
+        [
+         300,
+         -398
+        ],
+        [
+         306,
+         -390.8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ln_pino_lejos3",
+     "partes": [
+      {
+       "nombre": "ln_pino_lejos3_tronco",
+       "color": "#4a3a2e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         377.8,
+         -308.8
+        ],
+        [
+         382.2,
+         -308.8
+        ],
+        [
+         382.2,
+         -300
+        ],
+        [
+         377.8,
+         -300
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos3_t0",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         359.1,
+         -307.7
+        ],
+        [
+         380,
+         -338.5
+        ],
+        [
+         400.9,
+         -307.7
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos3_t1",
+       "color": "#22362d",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         364.05,
+         -324.2
+        ],
+        [
+         380,
+         -355
+        ],
+        [
+         395.95,
+         -324.2
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos3_t2",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         369,
+         -340.7
+        ],
+        [
+         380,
+         -371.5
+        ],
+        [
+         391,
+         -340.7
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino_lejos3_nieve",
+       "color": "#eef3f6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         374.5,
+         -364.9
+        ],
+        [
+         380,
+         -371.5
+        ],
+        [
+         385.5,
+         -364.9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ln_ladera",
+     "color": "#eef3f6",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -460,
+       -120
+      ],
+      [
+       -100,
+       -40
+      ],
+      [
+       460,
+       80
+      ],
+      [
+       460,
+       1100
+      ],
+      [
+       -460,
+       1100
+      ]
+     ]
+    },
+    {
+     "nombre": "ln_ladera_sombra",
+     "color": "#bccbd8",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -460,
+       300
+      ],
+      [
+       460,
+       600
+      ],
+      [
+       460,
+       1100
+      ],
+      [
+       -460,
+       1100
+      ]
+     ]
+    },
+    {
+     "nombre": "ln_pino0",
+     "partes": [
+      {
+       "nombre": "ln_pino0_tronco",
+       "color": "#4a3a2e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -384.4,
+         -107.6
+        ],
+        [
+         -375.6,
+         -107.6
+        ],
+        [
+         -375.6,
+         -90
+        ],
+        [
+         -384.4,
+         -90
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino0_t0",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -421.8,
+         -105.4
+        ],
+        [
+         -380,
+         -167
+        ],
+        [
+         -338.2,
+         -105.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino0_t1",
+       "color": "#22362d",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -411.9,
+         -138.4
+        ],
+        [
+         -380,
+         -200
+        ],
+        [
+         -348.1,
+         -138.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino0_t2",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -402,
+         -171.4
+        ],
+        [
+         -380,
+         -233
+        ],
+        [
+         -358,
+         -171.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino0_nieve",
+       "color": "#eef3f6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -391,
+         -219.8
+        ],
+        [
+         -380,
+         -233
+        ],
+        [
+         -369,
+         -219.8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ln_pino1",
+     "partes": [
+      {
+       "nombre": "ln_pino1_tronco",
+       "color": "#4a3a2e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -255.2,
+         -70.8
+        ],
+        [
+         -244.8,
+         -70.8
+        ],
+        [
+         -244.8,
+         -50
+        ],
+        [
+         -255.2,
+         -50
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino1_t0",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -299.4,
+         -68.2
+        ],
+        [
+         -250,
+         -141
+        ],
+        [
+         -200.6,
+         -68.2
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino1_t1",
+       "color": "#22362d",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -287.7,
+         -107.2
+        ],
+        [
+         -250,
+         -180
+        ],
+        [
+         -212.3,
+         -107.2
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino1_t2",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -276,
+         -146.2
+        ],
+        [
+         -250,
+         -219
+        ],
+        [
+         -224,
+         -146.2
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino1_nieve",
+       "color": "#eef3f6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -263,
+         -203.4
+        ],
+        [
+         -250,
+         -219
+        ],
+        [
+         -237,
+         -203.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ln_pino2",
+     "partes": [
+      {
+       "nombre": "ln_pino2_tronco",
+       "color": "#4a3a2e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         255.2,
+         20.8
+        ],
+        [
+         264.8,
+         20.8
+        ],
+        [
+         264.8,
+         40
+        ],
+        [
+         255.2,
+         40
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino2_t0",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         214.4,
+         23.2
+        ],
+        [
+         260,
+         -44
+        ],
+        [
+         305.6,
+         23.2
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino2_t1",
+       "color": "#22362d",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         225.2,
+         -12.8
+        ],
+        [
+         260,
+         -80
+        ],
+        [
+         294.8,
+         -12.8
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino2_t2",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         236,
+         -48.8
+        ],
+        [
+         260,
+         -116
+        ],
+        [
+         284,
+         -48.8
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino2_nieve",
+       "color": "#eef3f6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         248,
+         -101.6
+        ],
+        [
+         260,
+         -116
+        ],
+        [
+         272,
+         -101.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ln_pino3",
+     "partes": [
+      {
+       "nombre": "ln_pino3_tronco",
+       "color": "#4a3a2e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         384.4,
+         47.6
+        ],
+        [
+         395.6,
+         47.6
+        ],
+        [
+         395.6,
+         70
+        ],
+        [
+         384.4,
+         70
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino3_t0",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         336.8,
+         50.4
+        ],
+        [
+         390,
+         -28
+        ],
+        [
+         443.2,
+         50.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino3_t1",
+       "color": "#22362d",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         349.4,
+         8.4
+        ],
+        [
+         390,
+         -70
+        ],
+        [
+         430.6,
+         8.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino3_t2",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         362,
+         -33.6
+        ],
+        [
+         390,
+         -112
+        ],
+        [
+         418,
+         -33.6
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino3_nieve",
+       "color": "#eef3f6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         376,
+         -95.2
+        ],
+        [
+         390,
+         -112
+        ],
+        [
+         404,
+         -95.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ln_pino4",
+     "partes": [
+      {
+       "nombre": "ln_pino4_tronco",
+       "color": "#4a3a2e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -426.4,
+         174.4
+        ],
+        [
+         -413.6,
+         174.4
+        ],
+        [
+         -413.6,
+         200
+        ],
+        [
+         -426.4,
+         200
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino4_t0",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -480.8,
+         177.6
+        ],
+        [
+         -420,
+         88
+        ],
+        [
+         -359.2,
+         177.6
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino4_t1",
+       "color": "#22362d",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -466.4,
+         129.6
+        ],
+        [
+         -420,
+         40
+        ],
+        [
+         -373.6,
+         129.6
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino4_t2",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -452,
+         81.6
+        ],
+        [
+         -420,
+         -8
+        ],
+        [
+         -388,
+         81.6
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino4_nieve",
+       "color": "#eef3f6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -436,
+         11.2
+        ],
+        [
+         -420,
+         -8
+        ],
+        [
+         -404,
+         11.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ln_pino5",
+     "partes": [
+      {
+       "nombre": "ln_pino5_tronco",
+       "color": "#4a3a2e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         413.2,
+         272.8
+        ],
+        [
+         426.8,
+         272.8
+        ],
+        [
+         426.8,
+         300
+        ],
+        [
+         413.2,
+         300
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino5_t0",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         355.4,
+         276.2
+        ],
+        [
+         420,
+         181
+        ],
+        [
+         484.6,
+         276.2
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino5_t1",
+       "color": "#22362d",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         370.7,
+         225.2
+        ],
+        [
+         420,
+         130
+        ],
+        [
+         469.3,
+         225.2
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino5_t2",
+       "color": "#2f4a3e",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         386,
+         174.2
+        ],
+        [
+         420,
+         79
+        ],
+        [
+         454,
+         174.2
+        ]
+       ]
+      },
+      {
+       "nombre": "ln_pino5_nieve",
+       "color": "#eef3f6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         403,
+         99.4
+        ],
+        [
+         420,
+         79
+        ],
+        [
+         437,
+         99.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ln_copos",
+     "partes": [
+      {
+       "nombre": "ln_copos_0",
+       "en": [
+        -460,
+        0
+       ],
+       "circulo": {
+        "r": 2,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -1200,
+          "lineal"
+         ],
+         [
+          3999,
+          600,
+          "lineal"
+         ],
+         [
+          4000,
+          -1200,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_1",
+       "en": [
+        -323,
+        0
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -751,
+          "lineal"
+         ],
+         [
+          3002,
+          600,
+          "lineal"
+         ],
+         [
+          3003,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -751,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_2",
+       "en": [
+        -186,
+        0
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -303,
+          "lineal"
+         ],
+         [
+          2005,
+          600,
+          "lineal"
+         ],
+         [
+          2006,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -303,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_3",
+       "en": [
+        -49,
+        0
+       ],
+       "circulo": {
+        "r": 2,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          146,
+          "lineal"
+         ],
+         [
+          1008,
+          600,
+          "lineal"
+         ],
+         [
+          1009,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          146,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_4",
+       "en": [
+        88,
+        0
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          595,
+          "lineal"
+         ],
+         [
+          11,
+          600,
+          "lineal"
+         ],
+         [
+          12,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          595,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_5",
+       "en": [
+        225,
+        0
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -757,
+          "lineal"
+         ],
+         [
+          3014,
+          600,
+          "lineal"
+         ],
+         [
+          3015,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -757,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_6",
+       "en": [
+        362,
+        0
+       ],
+       "circulo": {
+        "r": 2,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -308,
+          "lineal"
+         ],
+         [
+          2017,
+          600,
+          "lineal"
+         ],
+         [
+          2018,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -308,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_7",
+       "en": [
+        -421,
+        0
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          141,
+          "lineal"
+         ],
+         [
+          1020,
+          600,
+          "lineal"
+         ],
+         [
+          1021,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          141,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_8",
+       "en": [
+        -284,
+        0
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          589,
+          "lineal"
+         ],
+         [
+          23,
+          600,
+          "lineal"
+         ],
+         [
+          24,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          589,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_9",
+       "en": [
+        -147,
+        0
+       ],
+       "circulo": {
+        "r": 2,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -762,
+          "lineal"
+         ],
+         [
+          3026,
+          600,
+          "lineal"
+         ],
+         [
+          3027,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -762,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_10",
+       "en": [
+        -10,
+        0
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -313,
+          "lineal"
+         ],
+         [
+          2029,
+          600,
+          "lineal"
+         ],
+         [
+          2030,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -313,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_11",
+       "en": [
+        127,
+        0
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          135,
+          "lineal"
+         ],
+         [
+          1032,
+          600,
+          "lineal"
+         ],
+         [
+          1033,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          135,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_12",
+       "en": [
+        264,
+        0
+       ],
+       "circulo": {
+        "r": 2,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          584,
+          "lineal"
+         ],
+         [
+          35,
+          600,
+          "lineal"
+         ],
+         [
+          36,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          584,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_13",
+       "en": [
+        401,
+        0
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -768,
+          "lineal"
+         ],
+         [
+          3038,
+          600,
+          "lineal"
+         ],
+         [
+          3039,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -768,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_14",
+       "en": [
+        -382,
+        0
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -319,
+          "lineal"
+         ],
+         [
+          2041,
+          600,
+          "lineal"
+         ],
+         [
+          2042,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -319,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_15",
+       "en": [
+        -245,
+        0
+       ],
+       "circulo": {
+        "r": 2,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          130,
+          "lineal"
+         ],
+         [
+          1044,
+          600,
+          "lineal"
+         ],
+         [
+          1045,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          130,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_16",
+       "en": [
+        -108,
+        0
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          578,
+          "lineal"
+         ],
+         [
+          47,
+          600,
+          "lineal"
+         ],
+         [
+          48,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          578,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_17",
+       "en": [
+        29,
+        0
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -773,
+          "lineal"
+         ],
+         [
+          3050,
+          600,
+          "lineal"
+         ],
+         [
+          3051,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -773,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_18",
+       "en": [
+        166,
+        0
+       ],
+       "circulo": {
+        "r": 2,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -324,
+          "lineal"
+         ],
+         [
+          2053,
+          600,
+          "lineal"
+         ],
+         [
+          2054,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -324,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_19",
+       "en": [
+        303,
+        0
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          124,
+          "lineal"
+         ],
+         [
+          1056,
+          600,
+          "lineal"
+         ],
+         [
+          1057,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          124,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_20",
+       "en": [
+        440,
+        0
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          573,
+          "lineal"
+         ],
+         [
+          59,
+          600,
+          "lineal"
+         ],
+         [
+          60,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          573,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_21",
+       "en": [
+        -343,
+        0
+       ],
+       "circulo": {
+        "r": 2,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -778,
+          "lineal"
+         ],
+         [
+          3062,
+          600,
+          "lineal"
+         ],
+         [
+          3063,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -778,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_22",
+       "en": [
+        -206,
+        0
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -330,
+          "lineal"
+         ],
+         [
+          2065,
+          600,
+          "lineal"
+         ],
+         [
+          2066,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -330,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_23",
+       "en": [
+        -69,
+        0
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          119,
+          "lineal"
+         ],
+         [
+          1068,
+          600,
+          "lineal"
+         ],
+         [
+          1069,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          119,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_24",
+       "en": [
+        68,
+        0
+       ],
+       "circulo": {
+        "r": 2,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          568,
+          "lineal"
+         ],
+         [
+          71,
+          600,
+          "lineal"
+         ],
+         [
+          72,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          568,
+          "lineal"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ln_copos_25",
+       "en": [
+        205,
+        0
+       ],
+       "circulo": {
+        "r": 3,
+        "lados": 6
+       },
+       "color": "rgba(255,255,255,0.85)",
+       "borde": "rgba(0,0,0,0)",
+       "bucle": "repetir",
+       "claves": {
+        "y": [
+         [
+          0,
+          -784,
+          "lineal"
+         ],
+         [
+          3074,
+          600,
+          "lineal"
+         ],
+         [
+          3075,
+          -1200,
+          "lineal"
+         ],
+         [
+          4000,
+          -784,
+          "lineal"
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

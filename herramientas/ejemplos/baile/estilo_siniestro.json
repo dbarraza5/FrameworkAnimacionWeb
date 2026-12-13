@@ -1,0 +1,627 @@
+{
+ "tipo": "escena",
+ "nombre": "Prueba de estilo: Papel recortado siniestro",
+ "duracion": 6000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     6000,
+     360
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760,
+     "suave"
+    ],
+    [
+     6000,
+     800
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     6000,
+     1.18
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo plaza (siniestro)",
+   "nombre": "fondo",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Vecino viejo (sombra siniestra)",
+   "nombre": "viejo_sombra",
+   "en": [
+    122,
+    1006
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Vecino viejo (siniestro)",
+   "nombre": "viejo",
+   "en": [
+    110,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecina (sombra siniestra)",
+   "nombre": "vecina_sombra",
+   "en": [
+    -68,
+    1006
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     1800,
+     "Bailar"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      -68,
+      null
+     ],
+     [
+      1800,
+      212,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina (siniestro)",
+   "nombre": "vecina",
+   "en": [
+    -80,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     1800,
+     "Bailar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      -80
+     ],
+     [
+      1800,
+      200
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Frau Troffea (sombra siniestra)",
+   "nombre": "troffea_sombra",
+   "en": [
+    392,
+    1006
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Bailar"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Frau Troffea (siniestro)",
+   "nombre": "troffea",
+   "en": [
+    380,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Bailar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecino (sombra siniestra)",
+   "nombre": "vecino_sombra",
+   "en": [
+    832,
+    1006
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     2600,
+     "Bailar frenético"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      832,
+      null
+     ],
+     [
+      2600,
+      582,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecino (siniestro)",
+   "nombre": "vecino",
+   "en": [
+    820,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     2600,
+     "Bailar frenético"
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      820
+     ],
+     [
+      2600,
+      570
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Zapatos rojos",
+   "nombre": "zapatos",
+   "en": [
+    300,
+    1060
+   ],
+   "escala": 1.8,
+   "plano": 6
+  },
+  {
+   "nombre": "luna",
+   "en": [
+    560,
+    300
+   ],
+   "plano": -9,
+   "circulo": {
+    "r": 46,
+    "lados": 28
+   },
+   "color": "#c8c48e",
+   "borde": "rgba(0,0,0,0)",
+   "partes": [
+    {
+     "nombre": "luna_mancha",
+     "en": [
+      12,
+      -8
+     ],
+     "circulo": {
+      "r": 14,
+      "lados": 14
+     },
+     "color": "#aaa676",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "luna_halo",
+     "circulo": {
+      "r": 110,
+      "lados": 28
+     },
+     "color": "rgba(200,196,142,0.08)",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  },
+  {
+   "nombre": "cara1",
+   "en": [
+    95,
+    902
+   ],
+   "plano": -4,
+   "partes": [
+    {
+     "nombre": "cara1_cara",
+     "elipse": [
+      7,
+      9
+     ],
+     "color": "#b9b4a4",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cara1_ojo1",
+     "en": [
+      -2.6,
+      -1.5
+     ],
+     "elipse": [
+      1.6,
+      2
+     ],
+     "color": "#050404",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cara1_ojo2",
+     "en": [
+      2.6,
+      -1.5
+     ],
+     "elipse": [
+      1.6,
+      2
+     ],
+     "color": "#050404",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      1500,
+      0,
+      "suave"
+     ],
+     [
+      2500,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cara2",
+   "en": [
+    637,
+    892
+   ],
+   "plano": -4,
+   "partes": [
+    {
+     "nombre": "cara2_cara",
+     "elipse": [
+      7,
+      9
+     ],
+     "color": "#b9b4a4",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cara2_ojo1",
+     "en": [
+      -2.6,
+      -1.5
+     ],
+     "elipse": [
+      1.6,
+      2
+     ],
+     "color": "#050404",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cara2_ojo2",
+     "en": [
+      2.6,
+      -1.5
+     ],
+     "elipse": [
+      1.6,
+      2
+     ],
+     "color": "#050404",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      1500,
+      0,
+      "suave"
+     ],
+     [
+      2500,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "niebla_atras",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -2,
+   "color": "rgba(150,156,140,0.22)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -500,
+     990
+    ],
+    [
+     -300,
+     948
+    ],
+    [
+     -60,
+     920
+    ],
+    [
+     200,
+     955
+    ],
+    [
+     460,
+     927
+    ],
+    [
+     760,
+     962
+    ],
+    [
+     1300,
+     934
+    ],
+    [
+     1300,
+     1050
+    ],
+    [
+     -500,
+     1050
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      6000,
+      160
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "niebla_frente",
+   "en": [
+    0,
+    0
+   ],
+   "plano": 4,
+   "color": "rgba(170,176,160,0.28)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -500,
+     1040
+    ],
+    [
+     -300,
+     986
+    ],
+    [
+     -60,
+     950
+    ],
+    [
+     200,
+     995
+    ],
+    [
+     460,
+     959
+    ],
+    [
+     760,
+     1004
+    ],
+    [
+     1300,
+     968
+    ],
+    [
+     1300,
+     1100
+    ],
+    [
+     -500,
+     1100
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      6000,
+      -220
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -700,
+    -900,
+    700,
+    900
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 820,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.1)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.82)"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Papel recortado siniestro",
+   "desde": 0,
+   "hasta": 6000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#c9c4b0",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0
+  },
+  {
+   "texto": "1518 · BAILARON HASTA MORIR",
+   "desde": 400,
+   "hasta": 6000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     60
+    ]
+   },
+   "tamano": 26,
+   "color": "#9a1a22",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ]
+}

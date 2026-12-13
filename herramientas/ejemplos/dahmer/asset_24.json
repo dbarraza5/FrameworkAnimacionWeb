@@ -1,0 +1,150 @@
+{
+ "tipo": "asset",
+ "nombre": "Estrado",
+ "partes": [
+  {
+   "nombre": "estrado",
+   "partes": [
+    {
+     "nombre": "estrado_frente",
+     "color": "#2e2118",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -200,
+       -300
+      ],
+      [
+       200,
+       -300
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       -200,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "estrado_tapa",
+     "color": "#4e3828",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -216,
+       -318
+      ],
+      [
+       216,
+       -318
+      ],
+      [
+       216,
+       -296
+      ],
+      [
+       -216,
+       -296
+      ]
+     ]
+    },
+    {
+     "nombre": "estrado_panel0",
+     "color": "#271b13",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -180,
+       -250
+      ],
+      [
+       -100,
+       -250
+      ],
+      [
+       -100,
+       -40
+      ],
+      [
+       -180,
+       -40
+      ]
+     ]
+    },
+    {
+     "nombre": "estrado_panel1",
+     "color": "#271b13",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       100,
+       -250
+      ],
+      [
+       180,
+       -250
+      ],
+      [
+       180,
+       -40
+      ],
+      [
+       100,
+       -40
+      ]
+     ]
+    },
+    {
+     "nombre": "estrado_sello",
+     "en": [
+      0,
+      -170
+     ],
+     "circulo": {
+      "r": 52,
+      "lados": 24
+     },
+     "color": "#6a5634",
+     "borde": "rgba(0,0,0,0)",
+     "partes": [
+      {
+       "nombre": "estrado_sello2",
+       "circulo": {
+        "r": 38,
+        "lados": 20
+       },
+       "color": "#4e3e24",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ]
+    },
+    {
+     "nombre": "estrado_placa",
+     "color": "#8a7a52",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -64,
+       -290
+      ],
+      [
+       64,
+       -290
+      ],
+      [
+       64,
+       -266
+      ],
+      [
+       -64,
+       -266
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

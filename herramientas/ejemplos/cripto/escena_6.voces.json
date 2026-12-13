@@ -1,0 +1,1310 @@
+{
+ "tipo": "escena",
+ "nombre": "6. Del tamaño del mundo",
+ "duracion": 22594,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     2749,
+     360,
+     "mantener"
+    ],
+    [
+     2750,
+     4360,
+     "suave"
+    ],
+    [
+     5810,
+     4360,
+     "mantener"
+    ],
+    [
+     5811,
+     360,
+     "suave"
+    ],
+    [
+     8710,
+     360,
+     "mantener"
+    ],
+    [
+     8711,
+     4360,
+     "suave"
+    ],
+    [
+     11940,
+     4360,
+     "mantener"
+    ],
+    [
+     11941,
+     8360,
+     "suave"
+    ],
+    [
+     16878,
+     8360,
+     "mantener"
+    ],
+    [
+     16879,
+     360,
+     "suave"
+    ],
+    [
+     22594,
+     360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     860,
+     "suave"
+    ],
+    [
+     2749,
+     800,
+     "mantener"
+    ],
+    [
+     2750,
+     560,
+     "suave"
+    ],
+    [
+     5810,
+     560,
+     "mantener"
+    ],
+    [
+     5811,
+     880,
+     "suave"
+    ],
+    [
+     8710,
+     880,
+     "mantener"
+    ],
+    [
+     8711,
+     560,
+     "suave"
+    ],
+    [
+     11940,
+     560,
+     "mantener"
+    ],
+    [
+     11941,
+     660,
+     "suave"
+    ],
+    [
+     16878,
+     660,
+     "mantener"
+    ],
+    [
+     16879,
+     880,
+     "suave"
+    ],
+    [
+     22594,
+     880,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.8,
+     "suave"
+    ],
+    [
+     2749,
+     0.6,
+     "mantener"
+    ],
+    [
+     2750,
+     0.9,
+     "suave"
+    ],
+    [
+     5810,
+     0.72,
+     "mantener"
+    ],
+    [
+     5811,
+     0.74,
+     "suave"
+    ],
+    [
+     8710,
+     0.78,
+     "mantener"
+    ],
+    [
+     8711,
+     0.75,
+     "suave"
+    ],
+    [
+     11940,
+     0.8,
+     "mantener"
+    ],
+    [
+     11941,
+     0.8,
+     "suave"
+    ],
+    [
+     16878,
+     0.84,
+     "mantener"
+    ],
+    [
+     16879,
+     0.86,
+     "suave"
+    ],
+    [
+     22594,
+     0.92,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo puerta de Belén (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Banco de piedra (plano)",
+   "nombre": "banco",
+   "en": [
+    358,
+    962
+   ],
+   "escala": 1.25,
+   "plano": 1
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc0",
+   "en": [
+    -18,
+    950
+   ],
+   "escala": 1.15,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     7811,
+     "Anotar",
+     false
+    ],
+    [
+     18079,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc1",
+   "en": [
+    66,
+    950
+   ],
+   "escala": 1.15,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     7851,
+     "Anotar",
+     false
+    ],
+    [
+     18139,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc2",
+   "en": [
+    150,
+    950
+   ],
+   "escala": 1.15,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     7891,
+     "Anotar",
+     false
+    ],
+    [
+     18199,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc3",
+   "en": [
+    234,
+    950
+   ],
+   "escala": 1.15,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     7931,
+     "Anotar",
+     false
+    ],
+    [
+     18259,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc4",
+   "en": [
+    318,
+    950
+   ],
+   "escala": 1.15,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     7971,
+     "Anotar",
+     false
+    ],
+    [
+     18319,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc5",
+   "en": [
+    402,
+    950
+   ],
+   "escala": 1.15,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8011,
+     "Anotar",
+     false
+    ],
+    [
+     18379,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc6",
+   "en": [
+    486,
+    950
+   ],
+   "escala": 1.15,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8051,
+     "Anotar",
+     false
+    ],
+    [
+     17479,
+     "Rechazar",
+     false
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc7",
+   "en": [
+    570,
+    950
+   ],
+   "escala": 1.15,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8091,
+     "Anotar",
+     false
+    ],
+    [
+     18499,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc8",
+   "en": [
+    654,
+    950
+   ],
+   "escala": 1.15,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8131,
+     "Anotar",
+     false
+    ],
+    [
+     18559,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc9",
+   "en": [
+    738,
+    950
+   ],
+   "escala": 1.15,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8171,
+     "Anotar",
+     false
+    ],
+    [
+     18619,
+     "Mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Cliente 1 (plano)",
+   "nombre": "paga",
+   "en": [
+    210,
+    1150
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     6111,
+     "Dar"
+    ],
+    [
+     7511,
+     "Quieto"
+    ]
+   ],
+   "plano": 4
+  },
+  {
+   "instancia": "Cliente 2 (plano)",
+   "nombre": "cobra",
+   "en": [
+    510,
+    1150
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     6711,
+     "Dar"
+    ],
+    [
+     7711,
+     "Quieto"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true
+  },
+  {
+   "instancia": "Moneda bitcoin (plano)",
+   "nombre": "moneda",
+   "en": [
+    305.85,
+    942.4
+   ],
+   "escala": 0.8,
+   "acciones": [
+    [
+     0,
+     "Girar"
+    ]
+   ],
+   "plano": 5,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6311,
+      0,
+      "suave"
+     ],
+     [
+      6461,
+      1
+     ],
+     [
+      7811,
+      1,
+      "suave"
+     ],
+     [
+      7961,
+      0
+     ]
+    ],
+    "x": [
+     [
+      0,
+      305.85,
+      "mantener"
+     ],
+     [
+      6611,
+      305.85,
+      "suave"
+     ],
+     [
+      7411,
+      414.15
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo espacio (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Anillo de testigos (plano)",
+   "nombre": "anillo",
+   "en": [
+    4360,
+    560
+   ],
+   "escala": 1,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     9011,
+     "Anotar",
+     false
+    ]
+   ],
+   "plano": 1,
+   "claves": {
+    "rotacion": [
+     [
+      0,
+      0
+     ],
+     [
+      22594,
+      40
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Bloque con candado (plano)",
+   "nombre": "bloque0",
+   "en": [
+    8075,
+    720
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Abierto"
+    ],
+    [
+     12441,
+     "Sellar",
+     false
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      12041,
+      0.01,
+      "suave"
+     ],
+     [
+      12261,
+      1.4560000000000002,
+      "suave"
+     ],
+     [
+      12401,
+      1.3
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      12041,
+      0.01,
+      "suave"
+     ],
+     [
+      12261,
+      1.4560000000000002,
+      "suave"
+     ],
+     [
+      12401,
+      1.3
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      12041,
+      0,
+      "suave"
+     ],
+     [
+      12141,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Bloque con candado (plano)",
+   "nombre": "bloque1",
+   "en": [
+    8265,
+    720
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Abierto"
+    ],
+    [
+     13041,
+     "Sellar",
+     false
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      12641,
+      0.01,
+      "suave"
+     ],
+     [
+      12861,
+      1.4560000000000002,
+      "suave"
+     ],
+     [
+      13001,
+      1.3
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      12641,
+      0.01,
+      "suave"
+     ],
+     [
+      12861,
+      1.4560000000000002,
+      "suave"
+     ],
+     [
+      13001,
+      1.3
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      12641,
+      0,
+      "suave"
+     ],
+     [
+      12741,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Bloque con candado (plano)",
+   "nombre": "bloque2",
+   "en": [
+    8455,
+    720
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Abierto"
+    ],
+    [
+     13641,
+     "Sellar",
+     false
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      13241,
+      0.01,
+      "suave"
+     ],
+     [
+      13461,
+      1.4560000000000002,
+      "suave"
+     ],
+     [
+      13601,
+      1.3
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      13241,
+      0.01,
+      "suave"
+     ],
+     [
+      13461,
+      1.4560000000000002,
+      "suave"
+     ],
+     [
+      13601,
+      1.3
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      13241,
+      0,
+      "suave"
+     ],
+     [
+      13341,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Bloque con candado (plano)",
+   "nombre": "bloque3",
+   "en": [
+    8645,
+    720
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Abierto"
+    ],
+    [
+     14241,
+     "Sellar",
+     false
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      13841,
+      0.01,
+      "suave"
+     ],
+     [
+      14061,
+      1.4560000000000002,
+      "suave"
+     ],
+     [
+      14201,
+      1.3
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      13841,
+      0.01,
+      "suave"
+     ],
+     [
+      14061,
+      1.4560000000000002,
+      "suave"
+     ],
+     [
+      14201,
+      1.3
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      13841,
+      0,
+      "suave"
+     ],
+     [
+      13941,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "eslabon0",
+   "en": [
+    8170,
+    650
+   ],
+   "plano": 2,
+   "partes": [
+    {
+     "nombre": "eslabon0_a",
+     "en": [
+      -14,
+      0
+     ],
+     "elipse": [
+      20,
+      10
+     ],
+     "color": "#8a8f99",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "eslabon0_b",
+     "en": [
+      14,
+      0
+     ],
+     "elipse": [
+      20,
+      10
+     ],
+     "color": "#a8adb6",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      12441,
+      0,
+      "suave"
+     ],
+     [
+      12641,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "eslabon1",
+   "en": [
+    8360,
+    650
+   ],
+   "plano": 2,
+   "partes": [
+    {
+     "nombre": "eslabon1_a",
+     "en": [
+      -14,
+      0
+     ],
+     "elipse": [
+      20,
+      10
+     ],
+     "color": "#8a8f99",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "eslabon1_b",
+     "en": [
+      14,
+      0
+     ],
+     "elipse": [
+      20,
+      10
+     ],
+     "color": "#a8adb6",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      13041,
+      0,
+      "suave"
+     ],
+     [
+      13241,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "eslabon2",
+   "en": [
+    8550,
+    650
+   ],
+   "plano": 2,
+   "partes": [
+    {
+     "nombre": "eslabon2_a",
+     "en": [
+      -14,
+      0
+     ],
+     "elipse": [
+      20,
+      10
+     ],
+     "color": "#8a8f99",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "eslabon2_b",
+     "en": [
+      14,
+      0
+     ],
+     "elipse": [
+      20,
+      10
+     ],
+     "color": "#a8adb6",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      13641,
+      0,
+      "suave"
+     ],
+     [
+      13841,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Su idea: volver a la puerta de la ciudad, pero del tamaño del mundo.",
+   "desde": 150,
+   "hasta": 5711,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "Cada compra se anuncia, y miles de computadores la anotan en el mismo libro,",
+   "desde": 5811,
+   "hasta": 11841,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "con páginas selladas una tras otra: eso es el blockchain.",
+   "desde": 11941,
+   "hasta": 16779,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "texto": "Para mentir, tendrías que convencer a la mayoría de los testigos.",
+   "desde": 16879,
+   "hasta": 22094,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 18
+  },
+  {
+   "texto": "De uno solo → de vuelta a muchos",
+   "desde": 2950,
+   "hasta": 5587,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Todos anotan lo mismo",
+   "desde": 7811,
+   "hasta": 8661,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Todos anotan lo mismo",
+   "desde": 8711,
+   "hasta": 11841,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Blockchain = cadena de bloques",
+   "desde": 12341,
+   "hasta": 16563,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Para mentir: convencer a la mayoría",
+   "desde": 17779,
+   "hasta": 22494,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 30,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador b8d01ce4",
+   "t": 150,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador e6c212f5",
+   "t": 5811,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 25b0223f",
+   "t": 11941,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador d3c925ed",
+   "t": 16879,
+   "volumen": 1
+  },
+  {
+   "sonido": "Monedas",
+   "t": 6761,
+   "volumen": 0.3
+  },
+  {
+   "sonido": "Pluma escribiendo",
+   "t": 7811,
+   "volumen": 0.35
+  },
+  {
+   "sonido": "Pluma escribiendo",
+   "t": 9011,
+   "volumen": 0.25
+  },
+  {
+   "sonido": "Sellar candado",
+   "t": 12441,
+   "volumen": 0.4
+  },
+  {
+   "sonido": "Sellar candado",
+   "t": 13041,
+   "volumen": 0.4
+  },
+  {
+   "sonido": "Sellar candado",
+   "t": 13641,
+   "volumen": 0.4
+  },
+  {
+   "sonido": "Sellar candado",
+   "t": 14241,
+   "volumen": 0.4
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.18,
+   "recorte": [
+    88732,
+    111326
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

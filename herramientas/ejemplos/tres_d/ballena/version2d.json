@@ -1,0 +1,789 @@
+{
+ "1. El gancho": {
+  "duracion": 8998,
+  "dialogos": [
+   {
+    "texto": "En 1970, en Oregón, intentaron deshacerse de una ballena muerta… con media tonelada de dinamita.",
+    "desde": 150,
+    "hasta": 8848,
+    "estilo": "narrador",
+    "velocidad": 13,
+    "posicion": "abajo"
+   },
+   {
+    "texto": "1970 · Florence, Oregón",
+    "desde": 1000,
+    "hasta": 3800,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": {
+     "cuadro": "arriba-centro"
+    },
+    "tamano": 40,
+    "color": "#2a2a3a",
+    "fuente": "sans",
+    "entrada": 500
+   },
+   {
+    "texto": "PAUSA",
+    "desde": 1780,
+    "hasta": 8000,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     27,
+     360
+    ],
+    "tamano": 44,
+    "color": "#f4f4f0",
+    "fuente": "sans"
+   },
+   {
+    "texto": "½ TONELADA DE DINAMITA",
+    "desde": 4600,
+    "hasta": 7900,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": {
+     "cuadro": "arriba-centro"
+    },
+    "tamano": 46,
+    "color": "#b8302a",
+    "fuente": "sans",
+    "entrada": 500
+   }
+  ],
+  "sonidos": [
+   {
+    "id": "s1",
+    "sonido": "6b0f45c6927e77ce2b5f7134",
+    "t": 150,
+    "volumen": 1
+   },
+   {
+    "id": "s2",
+    "sonido": "6b0f4a01d4990afa62a84f71",
+    "t": 0,
+    "volumen": 0.15,
+    "recorte": [
+     0,
+     5200
+    ],
+    "fundido": {
+     "entrada": 300,
+     "salida": 0
+    }
+   },
+   {
+    "id": "s3",
+    "sonido": "6b0f4a01d4990afa62a84f71",
+    "t": 5200,
+    "volumen": 0.15,
+    "recorte": [
+     0,
+     3798
+    ],
+    "fundido": {
+     "entrada": 0,
+     "salida": 300
+    }
+   },
+   {
+    "id": "s4",
+    "sonido": "6b0f4a1f4d91ea550366ad9d",
+    "t": 960,
+    "volumen": 0.5
+   },
+   {
+    "id": "s5",
+    "sonido": "6b0f4a7c2f223f3db41d326c",
+    "t": 1780,
+    "volumen": 0.4
+   },
+   {
+    "id": "s6",
+    "sonido": "6b0f4aa00aabc0e26be30f4e",
+    "t": 0,
+    "volumen": 0.18,
+    "recorte": [
+     0,
+     8998
+    ],
+    "fundido": {
+     "entrada": 600,
+     "salida": 60
+    }
+   }
+  ],
+  "zona_segura": {
+   "arriba": 0.1,
+   "abajo": 0.22,
+   "izquierda": 0.05,
+   "derecha": 0.14
+  }
+ },
+ "2. El problema": {
+  "duracion": 17034,
+  "dialogos": [
+   {
+    "texto": "3 DÍAS ANTES",
+    "desde": 100,
+    "hasta": 1500,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": {
+     "cuadro": "arriba-centro"
+    },
+    "tamano": 40,
+    "color": "#f4f4f0",
+    "fuente": "sans",
+    "entrada": 0
+   },
+   {
+    "texto": "Un cachalote de 14 metros llegó muerto a la playa de Florence, y cada día olía peor.",
+    "desde": 1650,
+    "hasta": 8730,
+    "estilo": "narrador",
+    "velocidad": 15,
+    "posicion": "abajo"
+   },
+   {
+    "texto": "14 METROS",
+    "desde": 2600,
+    "hasta": 5200,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     166,
+     470
+    ],
+    "tamano": 48,
+    "color": "#2a2a3a",
+    "fuente": "sans"
+   },
+   {
+    "texto": "DÍA 1",
+    "desde": 5000,
+    "hasta": 5800,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     -60,
+     330
+    ],
+    "tamano": 54,
+    "color": "#3a6a2a",
+    "fuente": "sans"
+   },
+   {
+    "texto": "DÍA 2",
+    "desde": 5800,
+    "hasta": 6600,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     -60,
+     330
+    ],
+    "tamano": 54,
+    "color": "#3a6a2a",
+    "fuente": "sans"
+   },
+   {
+    "texto": "DÍA 3",
+    "desde": 6600,
+    "hasta": 8000,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     -60,
+     330
+    ],
+    "tamano": 54,
+    "color": "#3a6a2a",
+    "fuente": "sans"
+   },
+   {
+    "texto": "¿Y quién debía sacarlo? La Oficina de Carreteras… porque en Oregón, la playa es legalmente una carretera.",
+    "desde": 9030,
+    "hasta": 16884,
+    "estilo": "narrador",
+    "velocidad": 16,
+    "posicion": "abajo"
+   },
+   {
+    "texto": "OFICINA DE CARRETERAS",
+    "desde": 10480,
+    "hasta": 12680,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": {
+     "cuadro": "arriba-centro"
+    },
+    "tamano": 40,
+    "color": "#2a2a3a",
+    "fuente": "sans",
+    "entrada": 500
+   },
+   {
+    "texto": "PLAYA = CARRETERA",
+    "desde": 13130,
+    "hasta": 15880,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     628,
+     704
+    ],
+    "tamano": 26,
+    "color": "#f4f4f0",
+    "fuente": "sans"
+   }
+  ],
+  "sonidos": [
+   {
+    "id": "s1",
+    "sonido": "6b0f45c7927e77ce2b5f713d",
+    "t": 1650,
+    "volumen": 1
+   },
+   {
+    "id": "s2",
+    "sonido": "6b0f45c7927e77ce2b5f7143",
+    "t": 9030,
+    "volumen": 1
+   },
+   {
+    "id": "s3",
+    "sonido": "6b0f4a643d848609fd56eab6",
+    "t": 0,
+    "volumen": 0.4
+   },
+   {
+    "id": "s4",
+    "sonido": "6b0f4a01d4990afa62a84f71",
+    "t": 200,
+    "volumen": 0.15,
+    "recorte": [
+     0,
+     5200
+    ],
+    "fundido": {
+     "entrada": 600,
+     "salida": 0
+    }
+   },
+   {
+    "id": "s5",
+    "sonido": "6b0f4a01d4990afa62a84f71",
+    "t": 5400,
+    "volumen": 0.15,
+    "recorte": [
+     0,
+     5200
+    ],
+    "fundido": {
+     "entrada": 0,
+     "salida": 0
+    }
+   },
+   {
+    "id": "s6",
+    "sonido": "6b0f4a01d4990afa62a84f71",
+    "t": 10600,
+    "volumen": 0.15,
+    "recorte": [
+     0,
+     5200
+    ],
+    "fundido": {
+     "entrada": 0,
+     "salida": 0
+    }
+   },
+   {
+    "id": "s7",
+    "sonido": "6b0f4a01d4990afa62a84f71",
+    "t": 15800,
+    "volumen": 0.15,
+    "recorte": [
+     0,
+     1234
+    ],
+    "fundido": {
+     "entrada": 0,
+     "salida": 400
+    }
+   },
+   {
+    "id": "s8",
+    "sonido": "6b0f4aa00aabc0e26be30f4e",
+    "t": 0,
+    "volumen": 0.18,
+    "recorte": [
+     8998,
+     26032
+    ],
+    "fundido": {
+     "entrada": 60,
+     "salida": 60
+    }
+   }
+  ],
+  "zona_segura": {
+   "arriba": 0.1,
+   "abajo": 0.22,
+   "izquierda": 0.05,
+   "derecha": 0.14
+  }
+ },
+ "3. El plan": {
+  "duracion": 6800,
+  "dialogos": [
+   {
+    "texto": "EL PLAN",
+    "desde": 200,
+    "hasta": 5200,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": {
+     "cuadro": "arriba-centro"
+    },
+    "tamano": 40,
+    "color": "#2a2a3a",
+    "fuente": "sans",
+    "entrada": 500
+   },
+   {
+    "texto": "El plan: volarla en pedacitos tan chicos que las gaviotas se encargaran del resto.",
+    "desde": 150,
+    "hasta": 6650,
+    "estilo": "narrador",
+    "velocidad": 17,
+    "posicion": "abajo"
+   },
+   {
+    "texto": "¡BUM!",
+    "desde": 1790,
+    "hasta": 5200,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     230,
+     280
+    ],
+    "tamano": 40,
+    "color": "#f2d86a",
+    "fuente": "serif",
+    "entrada": 150
+   }
+  ],
+  "sonidos": [
+   {
+    "id": "s1",
+    "sonido": "6b0f45c9927e77ce2b5f714c",
+    "t": 150,
+    "volumen": 1
+   },
+   {
+    "id": "s2",
+    "sonido": "6b0f4aa00aabc0e26be30f4e",
+    "t": 0,
+    "volumen": 0.18,
+    "recorte": [
+     26032,
+     32832
+    ],
+    "fundido": {
+     "entrada": 60,
+     "salida": 60
+    }
+   }
+  ],
+  "zona_segura": {
+   "arriba": 0.1,
+   "abajo": 0.22,
+   "izquierda": 0.05,
+   "derecha": 0.14
+  }
+ },
+ "4. La explosión": {
+  "duracion": 16219,
+  "dialogos": [
+   {
+    "texto": "El público miraba desde lejos, seguro. Hasta que… empezó a llover ballena.",
+    "desde": 150,
+    "hasta": 6981,
+    "estilo": "narrador",
+    "velocidad": 13,
+    "posicion": "abajo"
+   },
+   {
+    "texto": "A 400 METROS… «SEGUROS»",
+    "desde": 300,
+    "hasta": 2600,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": {
+     "cuadro": "arriba-centro"
+    },
+    "tamano": 40,
+    "color": "#2a2a3a",
+    "fuente": "sans",
+    "entrada": 500
+   },
+   {
+    "texto": "¡BUM!",
+    "desde": 2600,
+    "hasta": 3600,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     330,
+     520
+    ],
+    "tamano": 64,
+    "color": "#d8402e",
+    "fuente": "serif",
+    "entrada": 100
+   },
+   {
+    "texto": "Un trozo enorme aplastó un auto recién comprado… en una promoción llamada “una oferta del tamaño de una ballena”.",
+    "desde": 7281,
+    "hasta": 16069,
+    "estilo": "narrador",
+    "velocidad": 16,
+    "posicion": "abajo"
+   },
+   {
+    "texto": "¡OFERTA",
+    "desde": 7131,
+    "hasta": 8731,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     4268,
+     828
+    ],
+    "tamano": 15,
+    "color": "#b8302a",
+    "fuente": "sans"
+   },
+   {
+    "texto": "BALLENA!",
+    "desde": 7131,
+    "hasta": 8731,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     4268,
+     848
+    ],
+    "tamano": 15,
+    "color": "#b8302a",
+    "fuente": "sans"
+   },
+   {
+    "texto": "¡UNA OFERTA",
+    "desde": 12011,
+    "hasta": 15931,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     4301,
+     630
+    ],
+    "tamano": 26,
+    "color": "#b8302a",
+    "fuente": "serif"
+   },
+   {
+    "texto": "DEL TAMAÑO DE",
+    "desde": 12011,
+    "hasta": 15931,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     4286,
+     670
+    ],
+    "tamano": 26,
+    "color": "#b8302a",
+    "fuente": "serif"
+   },
+   {
+    "texto": "UNA BALLENA!",
+    "desde": 12011,
+    "hasta": 15931,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     4294,
+     710
+    ],
+    "tamano": 26,
+    "color": "#b8302a",
+    "fuente": "serif"
+   }
+  ],
+  "sonidos": [
+   {
+    "id": "s1",
+    "sonido": "6b0f45cb927e77ce2b5f7155",
+    "t": 150,
+    "volumen": 1
+   },
+   {
+    "id": "s2",
+    "sonido": "6b0f45cb927e77ce2b5f715b",
+    "t": 7281,
+    "volumen": 1
+   },
+   {
+    "id": "s3",
+    "sonido": "6b0f4a32c11ab7436bcd45bb",
+    "t": 2560,
+    "volumen": 0.45
+   },
+   {
+    "id": "s4",
+    "sonido": "6b0f4a41308166a89d8575c3",
+    "t": 5190,
+    "volumen": 0.4
+   },
+   {
+    "id": "s5",
+    "sonido": "6b0f4a41308166a89d8575c3",
+    "t": 7550,
+    "volumen": 0.3,
+    "recorte": [
+     0,
+     300
+    ],
+    "fundido": {
+     "entrada": 0,
+     "salida": 300
+    }
+   },
+   {
+    "id": "s6",
+    "sonido": "6b0f4a41308166a89d8575c3",
+    "t": 7921,
+    "volumen": 0.225
+   },
+   {
+    "id": "s7",
+    "sonido": "6b0f4a5717e9f25f9b91e729",
+    "t": 8701,
+    "volumen": 0.5
+   },
+   {
+    "id": "s8",
+    "sonido": "6b0f4aa00aabc0e26be30f4e",
+    "t": 0,
+    "volumen": 0.18,
+    "recorte": [
+     32832,
+     49051
+    ],
+    "fundido": {
+     "entrada": 60,
+     "salida": 60
+    }
+   }
+  ],
+  "zona_segura": {
+   "arriba": 0.1,
+   "abajo": 0.22,
+   "izquierda": 0.05,
+   "derecha": 0.14
+  }
+ },
+ "5. El final": {
+  "duracion": 14953,
+  "dialogos": [
+   {
+    "texto": "Las gaviotas huyeron espantadas, y casi toda la ballena seguía ahí. Al final… la enterraron igual.",
+    "desde": 150,
+    "hasta": 8403,
+    "estilo": "narrador",
+    "velocidad": 14,
+    "posicion": "abajo"
+   },
+   {
+    "texto": "PLAN: FALLIDO",
+    "desde": 3000,
+    "hasta": 5000,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": {
+     "cuadro": "arriba-centro"
+    },
+    "tamano": 40,
+    "color": "#b8302a",
+    "fuente": "sans",
+    "entrada": 500
+   },
+   {
+    "texto": "TODAVÍA CASI 14 METROS",
+    "desde": 3500,
+    "hasta": 5600,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     -4,
+     470
+    ],
+    "tamano": 48,
+    "color": "#2a2a3a",
+    "fuente": "sans"
+   },
+   {
+    "texto": "Hoy, Florence tiene un parque en su honor: el Parque Memorial de la Ballena Explosiva.",
+    "desde": 8703,
+    "hasta": 14803,
+    "estilo": "narrador",
+    "velocidad": 18,
+    "posicion": "abajo"
+   },
+   {
+    "texto": "HOY",
+    "desde": 8653,
+    "hasta": 10953,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": {
+     "cuadro": "arriba-centro"
+    },
+    "tamano": 40,
+    "color": "#2a2a3a",
+    "fuente": "sans",
+    "entrada": 500
+   },
+   {
+    "texto": "PARQUE MEMORIAL DE LA",
+    "desde": 8553,
+    "hasta": 14953,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     4100,
+     540
+    ],
+    "tamano": 22,
+    "color": "#fff4dc",
+    "fuente": "serif"
+   },
+   {
+    "texto": "BALLENA EXPLOSIVA",
+    "desde": 8553,
+    "hasta": 14953,
+    "estilo": "texto",
+    "velocidad": 0,
+    "en": [
+     4100,
+     574
+    ],
+    "tamano": 26,
+    "color": "#fff4dc",
+    "fuente": "serif"
+   }
+  ],
+  "sonidos": [
+   {
+    "id": "s1",
+    "sonido": "6b0f45cc927e77ce2b5f7164",
+    "t": 150,
+    "volumen": 1
+   },
+   {
+    "id": "s2",
+    "sonido": "6b0f45cc927e77ce2b5f716a",
+    "t": 8703,
+    "volumen": 1
+   },
+   {
+    "id": "s3",
+    "sonido": "6b0f4a01d4990afa62a84f71",
+    "t": 0,
+    "volumen": 0.15,
+    "recorte": [
+     0,
+     5200
+    ],
+    "fundido": {
+     "entrada": 300,
+     "salida": 0
+    }
+   },
+   {
+    "id": "s4",
+    "sonido": "6b0f4a01d4990afa62a84f71",
+    "t": 5200,
+    "volumen": 0.15,
+    "recorte": [
+     0,
+     3353
+    ],
+    "fundido": {
+     "entrada": 0,
+     "salida": 500
+    }
+   },
+   {
+    "id": "s5",
+    "sonido": "6b0f4a10bd716726e6905099",
+    "t": 1300,
+    "volumen": 0.45
+   },
+   {
+    "id": "s6",
+    "sonido": "6b0f4a8bee07fc82a8147ab5",
+    "t": 5800,
+    "volumen": 0.35,
+    "recorte": [
+     0,
+     2250
+    ],
+    "fundido": {
+     "entrada": 200,
+     "salida": 0
+    }
+   },
+   {
+    "id": "s7",
+    "sonido": "6b0f4a8bee07fc82a8147ab5",
+    "t": 8050,
+    "volumen": 0.35,
+    "recorte": [
+     0,
+     503
+    ],
+    "fundido": {
+     "entrada": 0,
+     "salida": 400
+    }
+   },
+   {
+    "id": "s8",
+    "sonido": "6b0f4aa00aabc0e26be30f4e",
+    "t": 0,
+    "volumen": 0.18,
+    "recorte": [
+     49051,
+     64004
+    ],
+    "fundido": {
+     "entrada": 60,
+     "salida": 2500
+    }
+   }
+  ],
+  "zona_segura": {
+   "arriba": 0.1,
+   "abajo": 0.22,
+   "izquierda": 0.05,
+   "derecha": 0.14
+  }
+ }
+}

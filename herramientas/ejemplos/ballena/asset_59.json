@@ -1,0 +1,183 @@
+{
+ "tipo": "asset",
+ "nombre": "Cartel de carretera (plano)",
+ "partes": [
+  {
+   "nombre": "cartel_carretera",
+   "partes": [
+    {
+     "nombre": "cc_poste1",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -110,
+       -300
+      ],
+      [
+       -96,
+       -300
+      ],
+      [
+       -96,
+       0
+      ],
+      [
+       -110,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -300
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#acb2b9"
+       ],
+       [
+        1,
+        "#8e959c"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cc_poste2",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       96,
+       -300
+      ],
+      [
+       110,
+       -300
+      ],
+      [
+       110,
+       0
+      ],
+      [
+       96,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -300
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#acb2b9"
+       ],
+       [
+        1,
+        "#8e959c"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cc_borde",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -190,
+       -420
+      ],
+      [
+       190,
+       -420
+      ],
+      [
+       190,
+       -250
+      ],
+      [
+       -190,
+       -250
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -420
+      ],
+      "a": [
+       0,
+       -250
+      ],
+      "colores": [
+       [
+        0,
+        "#f6f6f2"
+       ],
+       [
+        1,
+        "#ddddd8"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cc_panel",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -182,
+       -412
+      ],
+      [
+       182,
+       -412
+      ],
+      [
+       182,
+       -258
+      ],
+      [
+       -182,
+       -258
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -412
+      ],
+      "a": [
+       0,
+       -258
+      ],
+      "colores": [
+       [
+        0,
+        "#4c9f6f"
+       ],
+       [
+        1,
+        "#2a814f"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

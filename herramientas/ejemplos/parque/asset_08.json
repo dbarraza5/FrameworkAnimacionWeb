@@ -1,0 +1,121 @@
+{
+ "tipo": "asset",
+ "nombre": "Globo amarillo",
+ "duracion": 2000,
+ "partes": [
+  {
+   "nombre": "globo",
+   "partes": [
+    {
+     "nombre": "hilo",
+     "en": [
+      0,
+      -40
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "rect": [
+      -0.6,
+      0,
+      0.6,
+      40
+     ],
+     "color": "#eeeeee",
+     "borde": "rgba(0,0,0,0)",
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -6,
+        "suave"
+       ],
+       [
+        1000,
+        6,
+        "suave"
+       ],
+       [
+        2000,
+        -6
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "bolsa",
+     "en": [
+      0,
+      -62
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        4,
+        "suave"
+       ],
+       [
+        1000,
+        -4,
+        "suave"
+       ],
+       [
+        2000,
+        4
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "tela",
+       "elipse": [
+        16,
+        21
+       ],
+       "color": "#ffd166",
+       "borde": "#00000033"
+      },
+      {
+       "nombre": "brillo",
+       "en": [
+        -6,
+        -8
+       ],
+       "elipse": [
+        4,
+        6
+       ],
+       "color": "rgba(255,255,255,0.55)",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "nudo",
+       "en": [
+        0,
+        21
+       ],
+       "poligono": [
+        [
+         -3,
+         3
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       "color": "#ffd166",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

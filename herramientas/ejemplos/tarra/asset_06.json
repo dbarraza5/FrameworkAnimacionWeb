@@ -1,0 +1,2993 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo prado (papel)",
+ "partes": [
+  {
+   "nombre": "prado_papel",
+   "partes": [
+    {
+     "nombre": "pr_cielo",
+     "rect": [
+      -460,
+      -1500,
+      460,
+      0
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#abdaee"
+       ],
+       [
+        1,
+        "#ebf6f8"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_sol",
+     "en": [
+      260,
+      -820
+     ],
+     "circulo": {
+      "r": 60,
+      "lados": 28
+     },
+     "color": "#ffe9a8",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_nube0",
+     "partes": [
+      {
+       "nombre": "pr_nube0_0",
+       "en": [
+        -320,
+        -900
+       ],
+       "circulo": {
+        "r": 30,
+        "lados": 18
+       },
+       "color": "#fffefb",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_nube0_1",
+       "en": [
+        -280,
+        -916
+       ],
+       "circulo": {
+        "r": 38,
+        "lados": 18
+       },
+       "color": "#fffefb",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_nube0_2",
+       "en": [
+        -238,
+        -900
+       ],
+       "circulo": {
+        "r": 28,
+        "lados": 18
+       },
+       "color": "#fffefb",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_nube1",
+     "partes": [
+      {
+       "nombre": "pr_nube1_0",
+       "en": [
+        88,
+        -1040
+       ],
+       "circulo": {
+        "r": 24,
+        "lados": 18
+       },
+       "color": "#fffefb",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_nube1_1",
+       "en": [
+        120,
+        -1052.8
+       ],
+       "circulo": {
+        "r": 30.400000000000002,
+        "lados": 18
+       },
+       "color": "#fffefb",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_nube1_2",
+       "en": [
+        153.6,
+        -1040
+       ],
+       "circulo": {
+        "r": 22.400000000000002,
+        "lados": 18
+       },
+       "color": "#fffefb",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_nube2",
+     "partes": [
+      {
+       "nombre": "pr_nube2_0",
+       "en": [
+        302,
+        -700
+       ],
+       "circulo": {
+        "r": 21,
+        "lados": 18
+       },
+       "color": "#fffefb",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_nube2_1",
+       "en": [
+        330,
+        -711.2
+       ],
+       "circulo": {
+        "r": 26.599999999999998,
+        "lados": 18
+       },
+       "color": "#fffefb",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_nube2_2",
+       "en": [
+        359.4,
+        -700
+       ],
+       "circulo": {
+        "r": 19.599999999999998,
+        "lados": 18
+       },
+       "color": "#fffefb",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_pajaro0",
+     "color": "#7c8994",
+     "poligono": [
+      [
+       -10,
+       -4
+      ],
+      [
+       -4,
+       0
+      ],
+      [
+       0,
+       -2
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       10,
+       -4
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       -4,
+       2
+      ]
+     ],
+     "en": [
+      -500,
+      -980
+     ],
+     "claves": {
+      "x": [
+       [
+        0,
+        -500
+       ],
+       [
+        9600,
+        500
+       ]
+      ],
+      "y": [
+       [
+        0,
+        -980
+       ],
+       [
+        4800,
+        -1010,
+        "suave"
+       ],
+       [
+        9600,
+        -980
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_pajaro1",
+     "color": "#7c8994",
+     "poligono": [
+      [
+       -10,
+       -4
+      ],
+      [
+       -4,
+       0
+      ],
+      [
+       0,
+       -2
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       10,
+       -4
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       -4,
+       2
+      ]
+     ],
+     "en": [
+      -500,
+      -940
+     ],
+     "claves": {
+      "x": [
+       [
+        0,
+        -240
+       ],
+       [
+        9600,
+        760
+       ]
+      ],
+      "y": [
+       [
+        0,
+        -940
+       ],
+       [
+        4800,
+        -970,
+        "suave"
+       ],
+       [
+        9600,
+        -940
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_pajaro2",
+     "color": "#7c8994",
+     "poligono": [
+      [
+       -10,
+       -4
+      ],
+      [
+       -4,
+       0
+      ],
+      [
+       0,
+       -2
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       10,
+       -4
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       -4,
+       2
+      ]
+     ],
+     "en": [
+      -500,
+      -900
+     ],
+     "claves": {
+      "x": [
+       [
+        0,
+        20
+       ],
+       [
+        9600,
+        1020
+       ]
+      ],
+      "y": [
+       [
+        0,
+        -900
+       ],
+       [
+        4800,
+        -930,
+        "suave"
+       ],
+       [
+        9600,
+        -900
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_colina_fondo",
+     "color": "#cbe4ad",
+     "poligono": [
+      [
+       -460,
+       -300
+      ],
+      [
+       -300,
+       -400
+      ],
+      [
+       -80,
+       -340
+      ],
+      [
+       140,
+       -430
+      ],
+      [
+       360,
+       -350
+      ],
+      [
+       460,
+       -380
+      ],
+      [
+       460,
+       0
+      ],
+      [
+       -460,
+       0
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_arbol_lejos0",
+     "partes": [
+      {
+       "nombre": "pr_arbol_lejos0_t",
+       "color": "#987455",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -332.4,
+         -378
+        ],
+        [
+         -327.6,
+         -378
+        ],
+        [
+         -327.6,
+         -360
+        ],
+        [
+         -332.4,
+         -360
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_arbol_lejos0_c",
+       "en": [
+        -330,
+        -385.2
+       ],
+       "circulo": {
+        "r": 13.2,
+        "lados": 16
+       },
+       "color": "#8abc86",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_arbol_lejos1",
+     "partes": [
+      {
+       "nombre": "pr_arbol_lejos1_t",
+       "color": "#987455",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -262,
+         -365
+        ],
+        [
+         -258,
+         -365
+        ],
+        [
+         -258,
+         -350
+        ],
+        [
+         -262,
+         -350
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_arbol_lejos1_c",
+       "en": [
+        -260,
+        -371
+       ],
+       "circulo": {
+        "r": 11,
+        "lados": 16
+       },
+       "color": "#8abc86",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_arbol_lejos2",
+     "partes": [
+      {
+       "nombre": "pr_arbol_lejos2_t",
+       "color": "#987455",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         57.8,
+         -376.5
+        ],
+        [
+         62.2,
+         -376.5
+        ],
+        [
+         62.2,
+         -360
+        ],
+        [
+         57.8,
+         -360
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_arbol_lejos2_c",
+       "en": [
+        60,
+        -383.1
+       ],
+       "circulo": {
+        "r": 12.100000000000001,
+        "lados": 16
+       },
+       "color": "#8abc86",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_arbol_lejos3",
+     "partes": [
+      {
+       "nombre": "pr_arbol_lejos3_t",
+       "color": "#987455",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         197.6,
+         -408
+        ],
+        [
+         202.4,
+         -408
+        ],
+        [
+         202.4,
+         -390
+        ],
+        [
+         197.6,
+         -390
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_arbol_lejos3_c",
+       "en": [
+        200,
+        -415.2
+       ],
+       "circulo": {
+        "r": 13.2,
+        "lados": 16
+       },
+       "color": "#8abc86",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_arbol_lejos4",
+     "partes": [
+      {
+       "nombre": "pr_arbol_lejos4_t",
+       "color": "#987455",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         398,
+         -375
+        ],
+        [
+         402,
+         -375
+        ],
+        [
+         402,
+         -360
+        ],
+        [
+         398,
+         -360
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_arbol_lejos4_c",
+       "en": [
+        400,
+        -381
+       ],
+       "circulo": {
+        "r": 11,
+        "lados": 16
+       },
+       "color": "#8abc86",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_colina_lejos",
+     "color": "#b3d894",
+     "poligono": [
+      [
+       -460,
+       -220
+      ],
+      [
+       -260,
+       -330
+      ],
+      [
+       -40,
+       -260
+      ],
+      [
+       180,
+       -360
+      ],
+      [
+       460,
+       -250
+      ],
+      [
+       460,
+       0
+      ],
+      [
+       -460,
+       0
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_granero",
+     "partes": [
+      {
+       "nombre": "pr_granero_pared",
+       "color": "#cb775c",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -380,
+         -330
+        ],
+        [
+         -250,
+         -330
+        ],
+        [
+         -250,
+         -240
+        ],
+        [
+         -380,
+         -240
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_granero_techo",
+       "color": "#985040",
+       "poligono": [
+        [
+         -392,
+         -330
+        ],
+        [
+         -315,
+         -390
+        ],
+        [
+         -238,
+         -330
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_granero_puerta",
+       "color": "#f5e8cb",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -330,
+         -290
+        ],
+        [
+         -300,
+         -290
+        ],
+        [
+         -300,
+         -240
+        ],
+        [
+         -330,
+         -240
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_granero_cruz1",
+       "color": "#cb775c",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -331.29,
+         -289.23
+        ],
+        [
+         -301.29,
+         -239.23
+        ],
+        [
+         -298.71,
+         -240.77
+        ],
+        [
+         -328.71,
+         -290.77
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_granero_cruz2",
+       "color": "#cb775c",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -301.29,
+         -290.77
+        ],
+        [
+         -331.29,
+         -240.77
+        ],
+        [
+         -328.71,
+         -239.23
+        ],
+        [
+         -298.71,
+         -289.23
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_granero_ventana",
+       "color": "#f5e8cb",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -330,
+         -355
+        ],
+        [
+         -300,
+         -355
+        ],
+        [
+         -300,
+         -338
+        ],
+        [
+         -330,
+         -338
+        ]
+       ]
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_fardo0",
+     "en": [
+      -220,
+      -238
+     ],
+     "elipse": [
+      20,
+      14
+     ],
+     "color": "#e5cc78",
+     "partes": [
+      {
+       "nombre": "pr_fardo0_aro",
+       "en": [
+        0,
+        0
+       ],
+       "elipse": [
+        11,
+        14
+       ],
+       "color": "#d5b660",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_fardo1",
+     "en": [
+      -180,
+      -238
+     ],
+     "elipse": [
+      20,
+      14
+     ],
+     "color": "#e5cc78",
+     "partes": [
+      {
+       "nombre": "pr_fardo1_aro",
+       "en": [
+        0,
+        0
+       ],
+       "elipse": [
+        11,
+        14
+       ],
+       "color": "#d5b660",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_arbol",
+     "partes": [
+      {
+       "nombre": "pr_arbol_tronco",
+       "color": "#987455",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         300,
+         -420
+        ],
+        [
+         324,
+         -420
+        ],
+        [
+         324,
+         -200
+        ],
+        [
+         300,
+         -200
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_copa0",
+       "en": [
+        312,
+        -470
+       ],
+       "circulo": {
+        "r": 80,
+        "lados": 22
+       },
+       "color": "#63a56a",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_copa1",
+       "en": [
+        258,
+        -430
+       ],
+       "circulo": {
+        "r": 56,
+        "lados": 22
+       },
+       "color": "#63a56a",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_copa2",
+       "en": [
+        366,
+        -430
+       ],
+       "circulo": {
+        "r": 56,
+        "lados": 22
+       },
+       "color": "#63a56a",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_estanque",
+     "en": [
+      -200,
+      -150
+     ],
+     "elipse": [
+      170,
+      30
+     ],
+     "color": "#9cd4e7",
+     "partes": [
+      {
+       "nombre": "pr_estanque_brillo",
+       "en": [
+        -40,
+        -6
+       ],
+       "elipse": [
+        60,
+        6
+       ],
+       "color": "rgba(255,254,251,0.4)",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_junco0",
+       "color": "#6e975c",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -148.51,
+         -7.85
+        ],
+        [
+         -144.51,
+         -47.85
+        ],
+        [
+         -147.49,
+         -48.15
+        ],
+        [
+         -151.49,
+         -8.15
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_junco1",
+       "color": "#6e975c",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -128.51,
+         -13.85
+        ],
+        [
+         -124.51,
+         -53.85
+        ],
+        [
+         -127.49,
+         -54.15
+        ],
+        [
+         -131.49,
+         -14.15
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_junco2",
+       "color": "#6e975c",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         141.49,
+         -9.85
+        ],
+        [
+         145.49,
+         -49.85
+        ],
+        [
+         142.51,
+         -50.15
+        ],
+        [
+         138.51,
+         -10.15
+        ]
+       ]
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_pasto",
+     "rect": [
+      -460,
+      -130,
+      460,
+      1100
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -130
+      ],
+      "a": [
+       0,
+       600
+      ],
+      "colores": [
+       [
+        0,
+        "#95cb7a"
+       ],
+       [
+        1,
+        "#7cb267"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_cerca_poste0",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -450,
+       -150
+      ],
+      [
+       -442,
+       -150
+      ],
+      [
+       -442,
+       -96
+      ],
+      [
+       -450,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste1",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -370,
+       -150
+      ],
+      [
+       -362,
+       -150
+      ],
+      [
+       -362,
+       -96
+      ],
+      [
+       -370,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste2",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -290,
+       -150
+      ],
+      [
+       -282,
+       -150
+      ],
+      [
+       -282,
+       -96
+      ],
+      [
+       -290,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste3",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -210,
+       -150
+      ],
+      [
+       -202,
+       -150
+      ],
+      [
+       -202,
+       -96
+      ],
+      [
+       -210,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste4",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -130,
+       -150
+      ],
+      [
+       -122,
+       -150
+      ],
+      [
+       -122,
+       -96
+      ],
+      [
+       -130,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste5",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -50,
+       -150
+      ],
+      [
+       -42,
+       -150
+      ],
+      [
+       -42,
+       -96
+      ],
+      [
+       -50,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste6",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       30,
+       -150
+      ],
+      [
+       38,
+       -150
+      ],
+      [
+       38,
+       -96
+      ],
+      [
+       30,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste7",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       110,
+       -150
+      ],
+      [
+       118,
+       -150
+      ],
+      [
+       118,
+       -96
+      ],
+      [
+       110,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste8",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       190,
+       -150
+      ],
+      [
+       198,
+       -150
+      ],
+      [
+       198,
+       -96
+      ],
+      [
+       190,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste9",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       270,
+       -150
+      ],
+      [
+       278,
+       -150
+      ],
+      [
+       278,
+       -96
+      ],
+      [
+       270,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste10",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       350,
+       -150
+      ],
+      [
+       358,
+       -150
+      ],
+      [
+       358,
+       -96
+      ],
+      [
+       350,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_poste11",
+     "color": "#b99771",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       430,
+       -150
+      ],
+      [
+       438,
+       -150
+      ],
+      [
+       438,
+       -96
+      ],
+      [
+       430,
+       -96
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_trav1",
+     "color": "#cba57a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -460,
+       -142
+      ],
+      [
+       460,
+       -142
+      ],
+      [
+       460,
+       -136
+      ],
+      [
+       -460,
+       -136
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_cerca_trav2",
+     "color": "#cba57a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -460,
+       -118
+      ],
+      [
+       460,
+       -118
+      ],
+      [
+       460,
+       -112
+      ],
+      [
+       -460,
+       -112
+      ]
+     ]
+    },
+    {
+     "nombre": "pr_camino",
+     "color": "#e5cda2",
+     "poligono": [
+      [
+       40,
+       -100
+      ],
+      [
+       90,
+       -100
+      ],
+      [
+       170,
+       60
+      ],
+      [
+       280,
+       400
+      ],
+      [
+       80,
+       400
+      ],
+      [
+       40,
+       60
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_cartel",
+     "partes": [
+      {
+       "nombre": "pr_cartel_palo",
+       "color": "#a67b57",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -2,
+         -170
+        ],
+        [
+         6,
+         -170
+        ],
+        [
+         6,
+         -60
+        ],
+        [
+         -2,
+         -60
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_cartel_tabla",
+       "color": "#cba57a",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -46,
+         -200
+        ],
+        [
+         50,
+         -200
+        ],
+        [
+         50,
+         -160
+        ],
+        [
+         -46,
+         -160
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_cartel_l1",
+       "color": "#8a6449",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -36,
+         -184.5
+        ],
+        [
+         40,
+         -184.5
+        ],
+        [
+         40,
+         -187.5
+        ],
+        [
+         -36,
+         -187.5
+        ]
+       ]
+      },
+      {
+       "nombre": "pr_cartel_l2",
+       "color": "#8a6449",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -30,
+         -172.5
+        ],
+        [
+         30,
+         -172.5
+        ],
+        [
+         30,
+         -175.5
+        ],
+        [
+         -30,
+         -175.5
+        ]
+       ]
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_arbusto0",
+     "partes": [
+      {
+       "nombre": "pr_arbusto0_0",
+       "en": [
+        -450,
+        -110
+       ],
+       "circulo": {
+        "r": 20,
+        "lados": 14
+       },
+       "color": "#7cba78",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_arbusto0_1",
+       "en": [
+        -430,
+        -122
+       ],
+       "circulo": {
+        "r": 24,
+        "lados": 14
+       },
+       "color": "#6eac6e",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_arbusto0_2",
+       "en": [
+        -408,
+        -110
+       ],
+       "circulo": {
+        "r": 18,
+        "lados": 14
+       },
+       "color": "#7cba78",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_arbusto1",
+     "partes": [
+      {
+       "nombre": "pr_arbusto1_0",
+       "en": [
+        408,
+        -100
+       ],
+       "circulo": {
+        "r": 22,
+        "lados": 14
+       },
+       "color": "#7cba78",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_arbusto1_1",
+       "en": [
+        430,
+        -113.2
+       ],
+       "circulo": {
+        "r": 26.400000000000002,
+        "lados": 14
+       },
+       "color": "#6eac6e",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_arbusto1_2",
+       "en": [
+        454.2,
+        -100
+       ],
+       "circulo": {
+        "r": 19.8,
+        "lados": 14
+       },
+       "color": "#7cba78",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_arbusto2",
+     "partes": [
+      {
+       "nombre": "pr_arbusto2_0",
+       "en": [
+        -164,
+        -110
+       ],
+       "circulo": {
+        "r": 14,
+        "lados": 14
+       },
+       "color": "#7cba78",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_arbusto2_1",
+       "en": [
+        -150,
+        -118.4
+       ],
+       "circulo": {
+        "r": 16.799999999999997,
+        "lados": 14
+       },
+       "color": "#6eac6e",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_arbusto2_2",
+       "en": [
+        -134.6,
+        -110
+       ],
+       "circulo": {
+        "r": 12.6,
+        "lados": 14
+       },
+       "color": "#7cba78",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor0",
+     "en": [
+      -440,
+      -80
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#fffefb",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor1",
+     "en": [
+      -267,
+      17
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#f7d65c",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor2",
+     "en": [
+      -94,
+      114
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 8
+     },
+     "color": "#f4a5b6",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor3",
+     "en": [
+      79,
+      211
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#c1aae7",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor4",
+     "en": [
+      252,
+      308
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#fffefb",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor5",
+     "en": [
+      425,
+      405
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 8
+     },
+     "color": "#f7d65c",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor6",
+     "en": [
+      -302,
+      -18
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#f4a5b6",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor7",
+     "en": [
+      -129,
+      79
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#c1aae7",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor8",
+     "en": [
+      44,
+      176
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 8
+     },
+     "color": "#fffefb",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor9",
+     "en": [
+      217,
+      273
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#f7d65c",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor10",
+     "en": [
+      390,
+      370
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#f4a5b6",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor11",
+     "en": [
+      -337,
+      -53
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 8
+     },
+     "color": "#c1aae7",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor12",
+     "en": [
+      -164,
+      44
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#fffefb",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor13",
+     "en": [
+      9,
+      141
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#f7d65c",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor14",
+     "en": [
+      182,
+      238
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 8
+     },
+     "color": "#f4a5b6",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor15",
+     "en": [
+      355,
+      335
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#c1aae7",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor16",
+     "en": [
+      -372,
+      432
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#fffefb",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor17",
+     "en": [
+      -199,
+      9
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 8
+     },
+     "color": "#f7d65c",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor18",
+     "en": [
+      -26,
+      106
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#f4a5b6",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor19",
+     "en": [
+      147,
+      203
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#c1aae7",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor20",
+     "en": [
+      320,
+      300
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 8
+     },
+     "color": "#fffefb",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor21",
+     "en": [
+      -407,
+      397
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#f7d65c",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor22",
+     "en": [
+      -234,
+      -26
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#f4a5b6",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor23",
+     "en": [
+      -61,
+      71
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 8
+     },
+     "color": "#c1aae7",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor24",
+     "en": [
+      112,
+      168
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#fffefb",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor25",
+     "en": [
+      285,
+      265
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#f7d65c",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor26",
+     "en": [
+      458,
+      362
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 8
+     },
+     "color": "#f4a5b6",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor27",
+     "en": [
+      -269,
+      -61
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#c1aae7",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor28",
+     "en": [
+      -96,
+      36
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "color": "#fffefb",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_flor29",
+     "en": [
+      77,
+      133
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 8
+     },
+     "color": "#f7d65c",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mata0",
+     "pivote": [
+      -430,
+      60
+     ],
+     "color": "#8cc36f",
+     "poligono": [
+      [
+       -444,
+       60
+      ],
+      [
+       -440,
+       34
+      ],
+      [
+       -434,
+       52
+      ],
+      [
+       -430,
+       26
+      ],
+      [
+       -426,
+       52
+      ],
+      [
+       -419,
+       36
+      ],
+      [
+       -416,
+       60
+      ]
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -4,
+        "suave"
+       ],
+       [
+        1200,
+        4,
+        "suave"
+       ],
+       [
+        2400,
+        -4
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mata1",
+     "pivote": [
+      -333,
+      191
+     ],
+     "color": "#7cb267",
+     "poligono": [
+      [
+       -351.2,
+       191
+      ],
+      [
+       -346,
+       157.2
+      ],
+      [
+       -338.2,
+       180.6
+      ],
+      [
+       -333,
+       146.8
+      ],
+      [
+       -327.8,
+       180.6
+      ],
+      [
+       -318.7,
+       159.8
+      ],
+      [
+       -314.8,
+       191
+      ]
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -3,
+        "suave"
+       ],
+       [
+        1200,
+        3,
+        "suave"
+       ],
+       [
+        2400,
+        -3
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mata2",
+     "pivote": [
+      -236,
+      322
+     ],
+     "color": "#8cc36f",
+     "poligono": [
+      [
+       -258.4,
+       322
+      ],
+      [
+       -252,
+       280.4
+      ],
+      [
+       -242.4,
+       309.2
+      ],
+      [
+       -236,
+       267.6
+      ],
+      [
+       -229.6,
+       309.2
+      ],
+      [
+       -218.4,
+       283.6
+      ],
+      [
+       -213.6,
+       322
+      ]
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -2,
+        "suave"
+       ],
+       [
+        1200,
+        2,
+        "suave"
+       ],
+       [
+        2400,
+        -2
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mata3",
+     "pivote": [
+      -139,
+      73
+     ],
+     "color": "#7cb267",
+     "poligono": [
+      [
+       -153,
+       73
+      ],
+      [
+       -149,
+       47
+      ],
+      [
+       -143,
+       65
+      ],
+      [
+       -139,
+       39
+      ],
+      [
+       -135,
+       65
+      ],
+      [
+       -128,
+       49
+      ],
+      [
+       -125,
+       73
+      ]
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -4,
+        "suave"
+       ],
+       [
+        1200,
+        4,
+        "suave"
+       ],
+       [
+        2400,
+        -4
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mata4",
+     "pivote": [
+      -42,
+      204
+     ],
+     "color": "#8cc36f",
+     "poligono": [
+      [
+       -60.2,
+       204
+      ],
+      [
+       -55,
+       170.2
+      ],
+      [
+       -47.2,
+       193.6
+      ],
+      [
+       -42,
+       159.8
+      ],
+      [
+       -36.8,
+       193.6
+      ],
+      [
+       -27.7,
+       172.8
+      ],
+      [
+       -23.8,
+       204
+      ]
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -3,
+        "suave"
+       ],
+       [
+        1200,
+        3,
+        "suave"
+       ],
+       [
+        2400,
+        -3
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mata5",
+     "pivote": [
+      55,
+      335
+     ],
+     "color": "#7cb267",
+     "poligono": [
+      [
+       32.6,
+       335
+      ],
+      [
+       39,
+       293.4
+      ],
+      [
+       48.6,
+       322.2
+      ],
+      [
+       55,
+       280.6
+      ],
+      [
+       61.4,
+       322.2
+      ],
+      [
+       72.6,
+       296.6
+      ],
+      [
+       77.4,
+       335
+      ]
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -2,
+        "suave"
+       ],
+       [
+        1200,
+        2,
+        "suave"
+       ],
+       [
+        2400,
+        -2
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mata6",
+     "pivote": [
+      152,
+      86
+     ],
+     "color": "#8cc36f",
+     "poligono": [
+      [
+       138,
+       86
+      ],
+      [
+       142,
+       60
+      ],
+      [
+       148,
+       78
+      ],
+      [
+       152,
+       52
+      ],
+      [
+       156,
+       78
+      ],
+      [
+       163,
+       62
+      ],
+      [
+       166,
+       86
+      ]
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -4,
+        "suave"
+       ],
+       [
+        1200,
+        4,
+        "suave"
+       ],
+       [
+        2400,
+        -4
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mata7",
+     "pivote": [
+      249,
+      217
+     ],
+     "color": "#7cb267",
+     "poligono": [
+      [
+       230.8,
+       217
+      ],
+      [
+       236,
+       183.2
+      ],
+      [
+       243.8,
+       206.6
+      ],
+      [
+       249,
+       172.8
+      ],
+      [
+       254.2,
+       206.6
+      ],
+      [
+       263.3,
+       185.8
+      ],
+      [
+       267.2,
+       217
+      ]
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -3,
+        "suave"
+       ],
+       [
+        1200,
+        3,
+        "suave"
+       ],
+       [
+        2400,
+        -3
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mata8",
+     "pivote": [
+      346,
+      348
+     ],
+     "color": "#8cc36f",
+     "poligono": [
+      [
+       323.6,
+       348
+      ],
+      [
+       330,
+       306.4
+      ],
+      [
+       339.6,
+       335.2
+      ],
+      [
+       346,
+       293.6
+      ],
+      [
+       352.4,
+       335.2
+      ],
+      [
+       363.6,
+       309.6
+      ],
+      [
+       368.4,
+       348
+      ]
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -2,
+        "suave"
+       ],
+       [
+        1200,
+        2,
+        "suave"
+       ],
+       [
+        2400,
+        -2
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mata9",
+     "pivote": [
+      443,
+      99
+     ],
+     "color": "#7cb267",
+     "poligono": [
+      [
+       429,
+       99
+      ],
+      [
+       433,
+       73
+      ],
+      [
+       439,
+       91
+      ],
+      [
+       443,
+       65
+      ],
+      [
+       447,
+       91
+      ],
+      [
+       454,
+       75
+      ],
+      [
+       457,
+       99
+      ]
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        -4,
+        "suave"
+       ],
+       [
+        1200,
+        4,
+        "suave"
+       ],
+       [
+        2400,
+        -4
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mariposa1",
+     "en": [
+      120,
+      -60
+     ],
+     "partes": [
+      {
+       "nombre": "pr_mariposa1_ala1",
+       "color": "#f7b1bd",
+       "poligono": [
+        [
+         0,
+         0
+        ],
+        [
+         -9,
+         -9
+        ],
+        [
+         -11,
+         2
+        ]
+       ],
+       "claves": {
+        "escala_y": [
+         [
+          0,
+          1
+         ],
+         [
+          150,
+          0.25
+         ],
+         [
+          300,
+          1
+         ]
+        ]
+       },
+       "bucle": "repetir",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_mariposa1_ala2",
+       "color": "#f7b1bd",
+       "poligono": [
+        [
+         0,
+         0
+        ],
+        [
+         9,
+         -9
+        ],
+        [
+         11,
+         2
+        ]
+       ],
+       "claves": {
+        "escala_y": [
+         [
+          0,
+          1
+         ],
+         [
+          150,
+          0.25
+         ],
+         [
+          300,
+          1
+         ]
+        ]
+       },
+       "bucle": "repetir",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "claves": {
+      "x": [
+       [
+        0,
+        120,
+        "suave"
+       ],
+       [
+        600,
+        162,
+        "suave"
+       ],
+       [
+        1200,
+        180,
+        "suave"
+       ],
+       [
+        1800,
+        162,
+        "suave"
+       ],
+       [
+        2400,
+        120,
+        "suave"
+       ],
+       [
+        3000,
+        78,
+        "suave"
+       ],
+       [
+        3600,
+        60,
+        "suave"
+       ],
+       [
+        4200,
+        78,
+        "suave"
+       ],
+       [
+        4800,
+        120,
+        "suave"
+       ]
+      ],
+      "y": [
+       [
+        0,
+        -60,
+        "suave"
+       ],
+       [
+        600,
+        -34,
+        "suave"
+       ],
+       [
+        1200,
+        -60,
+        "suave"
+       ],
+       [
+        1800,
+        -86,
+        "suave"
+       ],
+       [
+        2400,
+        -60,
+        "suave"
+       ],
+       [
+        3000,
+        -34,
+        "suave"
+       ],
+       [
+        3600,
+        -60,
+        "suave"
+       ],
+       [
+        4200,
+        -86,
+        "suave"
+       ],
+       [
+        4800,
+        -60,
+        "suave"
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pr_mariposa2",
+     "en": [
+      -280,
+      -40
+     ],
+     "partes": [
+      {
+       "nombre": "pr_mariposa2_ala1",
+       "color": "#f7d65c",
+       "poligono": [
+        [
+         0,
+         0
+        ],
+        [
+         -9,
+         -9
+        ],
+        [
+         -11,
+         2
+        ]
+       ],
+       "claves": {
+        "escala_y": [
+         [
+          0,
+          1
+         ],
+         [
+          150,
+          0.25
+         ],
+         [
+          300,
+          1
+         ]
+        ]
+       },
+       "bucle": "repetir",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "pr_mariposa2_ala2",
+       "color": "#f7d65c",
+       "poligono": [
+        [
+         0,
+         0
+        ],
+        [
+         9,
+         -9
+        ],
+        [
+         11,
+         2
+        ]
+       ],
+       "claves": {
+        "escala_y": [
+         [
+          0,
+          1
+         ],
+         [
+          150,
+          0.25
+         ],
+         [
+          300,
+          1
+         ]
+        ]
+       },
+       "bucle": "repetir",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "claves": {
+      "x": [
+       [
+        0,
+        -221,
+        "suave"
+       ],
+       [
+        600,
+        -243,
+        "suave"
+       ],
+       [
+        1200,
+        -288,
+        "suave"
+       ],
+       [
+        1800,
+        -328,
+        "suave"
+       ],
+       [
+        2400,
+        -339,
+        "suave"
+       ],
+       [
+        3000,
+        -317,
+        "suave"
+       ],
+       [
+        3600,
+        -272,
+        "suave"
+       ],
+       [
+        4200,
+        -232,
+        "suave"
+       ],
+       [
+        4800,
+        -221,
+        "suave"
+       ]
+      ],
+      "y": [
+       [
+        0,
+        -14,
+        "suave"
+       ],
+       [
+        600,
+        -43,
+        "suave"
+       ],
+       [
+        1200,
+        -66,
+        "suave"
+       ],
+       [
+        1800,
+        -37,
+        "suave"
+       ],
+       [
+        2400,
+        -14,
+        "suave"
+       ],
+       [
+        3000,
+        -43,
+        "suave"
+       ],
+       [
+        3600,
+        -66,
+        "suave"
+       ],
+       [
+        4200,
+        -37,
+        "suave"
+       ],
+       [
+        4800,
+        -14,
+        "suave"
+       ]
+      ]
+     },
+     "bucle": "repetir",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

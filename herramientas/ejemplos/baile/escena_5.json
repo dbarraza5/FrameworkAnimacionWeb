@@ -1,0 +1,924 @@
+{
+ "tipo": "escena",
+ "nombre": "5. El precio",
+ "duracion": 15000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "temblor": {
+   "desde": 2000,
+   "hasta": 4300,
+   "amplitud": 3,
+   "decae": false
+  },
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     5199,
+     360,
+     "mantener"
+    ],
+    [
+     5200,
+     4320,
+     "suave"
+    ],
+    [
+     8799,
+     4400,
+     "mantener"
+    ],
+    [
+     8800,
+     8360,
+     "suave"
+    ],
+    [
+     15000,
+     8360
+    ]
+   ],
+   "y": [
+    [
+     0,
+     720,
+     "suave"
+    ],
+    [
+     5199,
+     760,
+     "mantener"
+    ],
+    [
+     5200,
+     880,
+     "suave"
+    ],
+    [
+     8799,
+     880,
+     "mantener"
+    ],
+    [
+     8800,
+     760,
+     "suave"
+    ],
+    [
+     15000,
+     860
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     5199,
+     1.25,
+     "mantener"
+    ],
+    [
+     5200,
+     1,
+     "suave"
+    ],
+    [
+     8799,
+     1.05,
+     "mantener"
+    ],
+    [
+     8800,
+     1,
+     "suave"
+    ],
+    [
+     15000,
+     2
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo plaza (siniestro)",
+   "nombre": "fondo_plaza_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Escenario (siniestro)",
+   "nombre": "escenario",
+   "en": [
+    340,
+    1000
+   ],
+   "escala": 1.15
+  },
+  {
+   "instancia": "Tamborilero (siniestro)",
+   "nombre": "tambor",
+   "padre": "escenario",
+   "enganche": "tablado",
+   "en": [
+    -160,
+    0
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Tambor"
+    ],
+    [
+     4300,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Flautista (siniestro)",
+   "nombre": "flauta",
+   "padre": "escenario",
+   "enganche": "tablado",
+   "en": [
+    -95,
+    0
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Flauta"
+    ],
+    [
+     4300,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Frau Troffea (siniestro)",
+   "nombre": "frenesi0",
+   "padre": "escenario",
+   "enganche": "tablado",
+   "en": [
+    0,
+    0
+   ],
+   "escala": 0.95,
+   "acciones": [
+    [
+     0,
+     "Bailar frenético"
+    ],
+    [
+     3100,
+     "Caer",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecina (siniestro)",
+   "nombre": "frenesi1",
+   "padre": "escenario",
+   "enganche": "tablado",
+   "en": [
+    70,
+    0
+   ],
+   "escala": 0.95,
+   "acciones": [
+    [
+     0,
+     "Bailar giro"
+    ],
+    [
+     3700,
+     "Caer títere",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Mozo (siniestro)",
+   "nombre": "frenesi2",
+   "padre": "escenario",
+   "enganche": "tablado",
+   "en": [
+    140,
+    0
+   ],
+   "escala": 0.95,
+   "acciones": [
+    [
+     0,
+     "Bailar saltos"
+    ],
+    [
+     4600,
+     "Agotada"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecina joven (siniestro)",
+   "nombre": "frenesi3",
+   "padre": "escenario",
+   "enganche": "tablado",
+   "en": [
+    200,
+    0
+   ],
+   "escala": 0.95,
+   "acciones": [
+    [
+     0,
+     "Bailar frenético"
+    ],
+    [
+     2600,
+     "Caer adelante",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecino (sombra siniestra)",
+   "nombre": "cae_abajo_sombra",
+   "en": [
+    672,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Bailar frenético"
+    ],
+    [
+     2300,
+     "Caer títere",
+     false
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Vecino (siniestro)",
+   "nombre": "cae_abajo",
+   "en": [
+    660,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Bailar frenético"
+    ],
+    [
+     2300,
+     "Caer títere",
+     false
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Anciana (sombra siniestra)",
+   "nombre": "mira_abajo_sombra",
+   "en": [
+    52,
+    1006
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Anciana (siniestro)",
+   "nombre": "mira_abajo",
+   "en": [
+    40,
+    1000
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ]
+   ]
+  },
+  {
+   "nombre": "niebla_atras_360",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -2,
+   "color": "rgba(150,156,140,0.22)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -500,
+     990
+    ],
+    [
+     -300,
+     948
+    ],
+    [
+     -60,
+     920
+    ],
+    [
+     200,
+     955
+    ],
+    [
+     460,
+     927
+    ],
+    [
+     760,
+     962
+    ],
+    [
+     1300,
+     934
+    ],
+    [
+     1300,
+     1070
+    ],
+    [
+     -500,
+     1070
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      15000,
+      160
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "niebla_frente_360",
+   "en": [
+    0,
+    0
+   ],
+   "plano": 4,
+   "color": "rgba(170,176,160,0.26)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -500,
+     1040
+    ],
+    [
+     -300,
+     986
+    ],
+    [
+     -60,
+     950
+    ],
+    [
+     200,
+     995
+    ],
+    [
+     460,
+     959
+    ],
+    [
+     760,
+     1004
+    ],
+    [
+     1300,
+     968
+    ],
+    [
+     1300,
+     1120
+    ],
+    [
+     -500,
+     1120
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      15000,
+      -220
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    720
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo camino (siniestro)",
+   "nombre": "fondo_camino_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Carreta (siniestro)",
+   "nombre": "carreta0",
+   "en": [
+    4030,
+    1000
+   ],
+   "escala": 1.15,
+   "plano": 0,
+   "evento": "Andar",
+   "claves": {
+    "x": [
+     [
+      0,
+      4030
+     ],
+     [
+      5200,
+      4030,
+      "suave"
+     ],
+     [
+      9400,
+      4590
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Anciana (siniestro)",
+   "nombre": "va0",
+   "padre": "carreta0",
+   "enganche": "carga",
+   "en": [
+    0,
+    40
+   ],
+   "escala": 0.9,
+   "evento": "Sentado"
+  },
+  {
+   "instancia": "Vecina (siniestro)",
+   "nombre": "va0b",
+   "padre": "carreta0",
+   "enganche": "carga",
+   "en": [
+    60,
+    40
+   ],
+   "escala": 0.85,
+   "evento": "Sentado"
+  },
+  {
+   "instancia": "Carreta (siniestro)",
+   "nombre": "carreta1",
+   "en": [
+    3740,
+    970
+   ],
+   "escala": 1,
+   "plano": -1,
+   "evento": "Andar",
+   "claves": {
+    "x": [
+     [
+      0,
+      3740
+     ],
+     [
+      5800,
+      3740,
+      "suave"
+     ],
+     [
+      9400,
+      4300
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vecina joven (siniestro)",
+   "nombre": "va1",
+   "padre": "carreta1",
+   "enganche": "carga",
+   "en": [
+    0,
+    40
+   ],
+   "escala": 0.9,
+   "evento": "Sentado"
+  },
+  {
+   "instancia": "Vecino viejo (siniestro)",
+   "nombre": "va1b",
+   "padre": "carreta1",
+   "enganche": "carga",
+   "en": [
+    60,
+    40
+   ],
+   "escala": 0.85,
+   "evento": "Sentado"
+  },
+  {
+   "nombre": "niebla_atras_4360",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": -2,
+   "color": "rgba(150,156,140,0.22)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -500,
+     990
+    ],
+    [
+     -300,
+     948
+    ],
+    [
+     -60,
+     920
+    ],
+    [
+     200,
+     955
+    ],
+    [
+     460,
+     927
+    ],
+    [
+     760,
+     962
+    ],
+    [
+     1300,
+     934
+    ],
+    [
+     1300,
+     1070
+    ],
+    [
+     -500,
+     1070
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      4000,
+      "lineal"
+     ],
+     [
+      15000,
+      4160
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "niebla_frente_4360",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": 4,
+   "color": "rgba(170,176,160,0.26)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -500,
+     1040
+    ],
+    [
+     -300,
+     986
+    ],
+    [
+     -60,
+     950
+    ],
+    [
+     200,
+     995
+    ],
+    [
+     460,
+     959
+    ],
+    [
+     760,
+     1004
+    ],
+    [
+     1300,
+     968
+    ],
+    [
+     1300,
+     1120
+    ],
+    [
+     -500,
+     1120
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      4000,
+      "lineal"
+     ],
+     [
+      15000,
+      3780
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_4360",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo gruta (siniestro)",
+   "nombre": "fondo_gruta_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Figura de San Vito (siniestro)",
+   "nombre": "santo",
+   "en": [
+    8360,
+    940
+   ],
+   "escala": 1.4
+  },
+  {
+   "instancia": "Vela (siniestro)",
+   "nombre": "vela1",
+   "en": [
+    8290,
+    940
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Vela (siniestro)",
+   "nombre": "vela2",
+   "en": [
+    8430,
+    940
+   ],
+   "escala": 1.3
+  },
+  {
+   "instancia": "Vela (siniestro)",
+   "nombre": "vela3",
+   "en": [
+    8230,
+    1000
+   ],
+   "escala": 1.1
+  },
+  {
+   "instancia": "Zapatos rojos",
+   "nombre": "zapatos",
+   "en": [
+    8360,
+    942
+   ],
+   "escala": 1.6,
+   "plano": 6,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11000,
+      0,
+      "suave"
+     ],
+     [
+      11800,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_8360",
+   "en": [
+    8360,
+    840
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Fue peor. Los cuerpos ya no aguantaban, y empezaron a caer.",
+   "desde": 300,
+   "hasta": 5100,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  },
+  {
+   "texto": "Santuario de San Vito",
+   "desde": 9100,
+   "hasta": 14800,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#cfc9b4",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 600
+  },
+  {
+   "texto": "Al final los llevaron al santuario de San Vito, en las montañas, y les dieron zapatos rojos. Nadie sabe por qué rojos.",
+   "desde": 5500,
+   "hasta": 14800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 16
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "tipo": "asset",
+ "nombre": "Llave dorada (plano)",
+ "partes": [
+  {
+   "nombre": "llave_dorada_todo",
+   "partes": [
+    {
+     "nombre": "ll_aro",
+     "en": [
+      -30,
+      0
+     ],
+     "circulo": {
+      "r": 16,
+      "lados": 16
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -16
+      ],
+      "a": [
+       0,
+       16
+      ],
+      "colores": [
+       [
+        0,
+        "#ffd738"
+       ],
+       [
+        1,
+        "#f2bc15"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ll_hueco",
+     "en": [
+      -30,
+      0
+     ],
+     "circulo": {
+      "r": 7,
+      "lados": 12
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#525259"
+       ],
+       [
+        1,
+        "#313138"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ll_cana",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -16,
+       -4
+      ],
+      [
+       40,
+       -4
+      ],
+      [
+       40,
+       4
+      ],
+      [
+       -16,
+       4
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -4
+      ],
+      "a": [
+       0,
+       4
+      ],
+      "colores": [
+       [
+        0,
+        "#ffd738"
+       ],
+       [
+        1,
+        "#f2bc15"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ll_diente1",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       26,
+       4
+      ],
+      [
+       32,
+       4
+      ],
+      [
+       32,
+       14
+      ],
+      [
+       26,
+       14
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       4
+      ],
+      "a": [
+       0,
+       14
+      ],
+      "colores": [
+       [
+        0,
+        "#ffd738"
+       ],
+       [
+        1,
+        "#f2bc15"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ll_diente2",
+     "color": "#ffd017",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       34,
+       4
+      ],
+      [
+       40,
+       4
+      ],
+      [
+       40,
+       10
+      ],
+      [
+       34,
+       10
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

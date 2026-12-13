@@ -1,0 +1,196 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo hospital",
+ "partes": [
+  {
+   "nombre": "fondo_hospital",
+   "partes": [
+    {
+     "nombre": "ho_pared",
+     "rect": [
+      -460,
+      -1500,
+      460,
+      0
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#b8d0c4"
+       ],
+       [
+        1,
+        "#d8e6dc"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ho_ventana",
+     "color": "#e8f0f6",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -360,
+       -560
+      ],
+      [
+       -120,
+       -560
+      ],
+      [
+       -120,
+       -300
+      ],
+      [
+       -360,
+       -300
+      ]
+     ]
+    },
+    {
+     "nombre": "ho_ventana_cruz1",
+     "color": "#9aa8a0",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -243,
+       -560
+      ],
+      [
+       -243,
+       -300
+      ],
+      [
+       -237,
+       -300
+      ],
+      [
+       -237,
+       -560
+      ]
+     ]
+    },
+    {
+     "nombre": "ho_ventana_cruz2",
+     "color": "#9aa8a0",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -360,
+       -427
+      ],
+      [
+       -120,
+       -427
+      ],
+      [
+       -120,
+       -433
+      ],
+      [
+       -360,
+       -433
+      ]
+     ]
+    },
+    {
+     "nombre": "ho_luz",
+     "en": [
+      -240,
+      -430
+     ],
+     "circulo": {
+      "r": 300,
+      "lados": 24
+     },
+     "mezcla": "suma",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 300,
+      "colores": [
+       [
+        0,
+        "rgba(255,255,255,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,255,255,0)"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ho_zocalo",
+     "color": "#8aa496",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -460,
+       -30
+      ],
+      [
+       460,
+       -30
+      ],
+      [
+       460,
+       0
+      ],
+      [
+       -460,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "ho_piso",
+     "rect": [
+      -460,
+      0,
+      460,
+      1100
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       0
+      ],
+      "a": [
+       0,
+       1100
+      ],
+      "colores": [
+       [
+        0,
+        "#c8ccc4"
+       ],
+       [
+        1,
+        "#9aa098"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería de personajes",
+ "duracion": 23400,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ]
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo cubierta",
+   "nombre": "fondo",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Marinero",
+   "nombre": "marinero",
+   "en": [
+    140,
+    1000
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Quieto",
+     true
+    ],
+    [
+     2900,
+     "Caminar",
+     true
+    ],
+    [
+     5800,
+     "Sacar",
+     false
+    ],
+    [
+     8700,
+     "Señalar",
+     false
+    ],
+    [
+     11600,
+     "Sorpresa",
+     false
+    ],
+    [
+     14500,
+     "Suspirar",
+     false
+    ],
+    [
+     17400,
+     "Sentado",
+     true
+    ],
+    [
+     20300,
+     "Remar",
+     true
+    ]
+   ]
+  },
+  {
+   "instancia": "Marinero viejo",
+   "nombre": "viejo",
+   "en": [
+    590,
+    1000
+   ],
+   "escala": 1.5,
+   "espejo": true,
+   "acciones": [
+    [
+     400,
+     "Quieto",
+     true
+    ],
+    [
+     3300,
+     "Caminar",
+     true
+    ],
+    [
+     6200,
+     "Sacar",
+     false
+    ],
+    [
+     9100,
+     "Señalar",
+     false
+    ],
+    [
+     12000,
+     "Sorpresa",
+     false
+    ],
+    [
+     14900,
+     "Suspirar",
+     false
+    ],
+    [
+     17800,
+     "Sentado",
+     true
+    ],
+    [
+     20700,
+     "Remar",
+     true
+    ]
+   ]
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam",
+   "en": [
+    360,
+    1120
+   ],
+   "escala": 3.2,
+   "acciones": [
+    [
+     0,
+     "Sentado",
+     true
+    ],
+    [
+     2600,
+     "Parpadear",
+     true
+    ],
+    [
+     5200,
+     "Mojado",
+     true
+    ],
+    [
+     7800,
+     "Sacudirse",
+     false
+    ],
+    [
+     10400,
+     "Mirar",
+     false
+    ],
+    [
+     13000,
+     "Caminar",
+     true
+    ],
+    [
+     15600,
+     "Comer",
+     true
+    ],
+    [
+     18200,
+     "Dormir",
+     true
+    ],
+    [
+     20800,
+     "Abrir ojo",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Pescado",
+   "nombre": "pescado",
+   "en": [
+    520,
+    1130
+   ],
+   "escala": 2
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Sam: Sentado",
+   "desde": 100,
+   "hasta": 2500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Sam: Parpadear",
+   "desde": 2700,
+   "hasta": 5100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Sam: Mojado",
+   "desde": 5300,
+   "hasta": 7700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Sam: Sacudirse",
+   "desde": 7900,
+   "hasta": 10300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Sam: Mirar",
+   "desde": 10500,
+   "hasta": 12900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Sam: Caminar",
+   "desde": 13100,
+   "hasta": 15500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Sam: Comer",
+   "desde": 15700,
+   "hasta": 18100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Sam: Dormir",
+   "desde": 18300,
+   "hasta": 20700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Sam: Abrir ojo",
+   "desde": 20900,
+   "hasta": 23300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "tipo": "escena",
+ "nombre": "3. El error",
+ "duracion": 9400,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     4799,
+     360,
+     "mantener"
+    ],
+    [
+     4800,
+     4420,
+     "suave"
+    ],
+    [
+     9400,
+     4480,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     470,
+     "suave"
+    ],
+    [
+     4799,
+     470,
+     "mantener"
+    ],
+    [
+     4800,
+     860,
+     "suave"
+    ],
+    [
+     9400,
+     860,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     4799,
+     1.05,
+     "mantener"
+    ],
+    [
+     4800,
+     1.4,
+     "suave"
+    ],
+    [
+     9400,
+     1.3,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Esquema del corte (papel)",
+   "nombre": "esquema",
+   "en": [
+    360,
+    1000
+   ],
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     400,
+     "Corte",
+     false
+    ]
+   ],
+   "plano": -5
+  },
+  {
+   "nombre": "desde_negro",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 20,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#000000",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1,
+      "suave"
+     ],
+     [
+      450,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo granja atardecer (papel)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Olsen (papel) (sombra)",
+   "nombre": "olsen_sombra",
+   "en": [
+    4246,
+    1004
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Hachazo",
+     false
+    ],
+    [
+     6500,
+     "Espanto"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Olsen (papel)",
+   "nombre": "olsen",
+   "en": [
+    4240,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Hachazo",
+     false
+    ],
+    [
+     6500,
+     "Espanto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Hacha en el suelo (papel)",
+   "nombre": "hacha_suelo",
+   "en": [
+    4300,
+    1030
+   ],
+   "escala": 1.6,
+   "plano": 1,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6500,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      960,
+      "mantener"
+     ],
+     [
+      6500,
+      960
+     ],
+     [
+      6720,
+      1030
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mike (papel) (sombra)",
+   "nombre": "mike_sombra",
+   "en": [
+    4436,
+    1004
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     5100,
+     "Sacudirse"
+    ],
+    [
+     6300,
+     "Caminar"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      4436,
+      "mantener"
+     ],
+     [
+      6300,
+      4436
+     ],
+     [
+      9400,
+      4696
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Mike (papel)",
+   "nombre": "mike",
+   "en": [
+    4430,
+    1000
+   ],
+   "escala": 2.3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     5100,
+     "Sacudirse"
+    ],
+    [
+     6300,
+     "Caminar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      4430,
+      "mantener"
+     ],
+     [
+      6300,
+      4430
+     ],
+     [
+      9400,
+      4690
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Pero el hacha dejó intacta parte del tronco encefálico… y una oreja.",
+   "desde": 300,
+   "hasta": 4600,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "tronco encefálico",
+   "desde": 2350,
+   "hasta": 4700,
+   "estilo": "texto",
+   "en": [
+    430,
+    580
+   ],
+   "tamano": 28,
+   "color": "#3a2c22",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 250
+  },
+  {
+   "texto": "oreja",
+   "desde": 2550,
+   "hasta": 4700,
+   "estilo": "texto",
+   "en": [
+    100,
+    560
+   ],
+   "tamano": 28,
+   "color": "#3a2c22",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 250
+  },
+  {
+   "texto": "Y Mike… se levantó y siguió caminando.",
+   "desde": 5000,
+   "hasta": 9200,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

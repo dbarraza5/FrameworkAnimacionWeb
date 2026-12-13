@@ -1,0 +1,183 @@
+{
+ "tipo": "asset",
+ "nombre": "Calendario (plano)",
+ "partes": [
+  {
+   "nombre": "calendario_todo",
+   "partes": [
+    {
+     "nombre": "cal_base",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -40,
+       -90
+      ],
+      [
+       40,
+       -90
+      ],
+      [
+       40,
+       0
+      ],
+      [
+       -40,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -90
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cal_franja",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -40,
+       -90
+      ],
+      [
+       40,
+       -90
+      ],
+      [
+       40,
+       -70
+      ],
+      [
+       -40,
+       -70
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -90
+      ],
+      "a": [
+       0,
+       -70
+      ],
+      "colores": [
+       [
+        0,
+        "#fe5249"
+       ],
+       [
+        1,
+        "#e43027"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cal_aro1",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -24,
+       -96
+      ],
+      [
+       -18,
+       -96
+      ],
+      [
+       -18,
+       -84
+      ],
+      [
+       -24,
+       -84
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -96
+      ],
+      "a": [
+       0,
+       -84
+      ],
+      "colores": [
+       [
+        0,
+        "#7a7a7a"
+       ],
+       [
+        1,
+        "#5a5a5a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cal_aro2",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       18,
+       -96
+      ],
+      [
+       24,
+       -96
+      ],
+      [
+       24,
+       -84
+      ],
+      [
+       18,
+       -84
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -96
+      ],
+      "a": [
+       0,
+       -84
+      ],
+      "colores": [
+       [
+        0,
+        "#7a7a7a"
+       ],
+       [
+        1,
+        "#5a5a5a"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

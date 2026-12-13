@@ -1,0 +1,175 @@
+{
+ "tipo": "asset",
+ "nombre": "Carrito",
+ "partes": [
+  {
+   "nombre": "carrito",
+   "partes": [
+    {
+     "nombre": "carrito_caja",
+     "color": "#b9bec6",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -26,
+       -96
+      ],
+      [
+       26,
+       -96
+      ],
+      [
+       26,
+       -8
+      ],
+      [
+       -26,
+       -8
+      ]
+     ]
+    },
+    {
+     "nombre": "carrito_tapa",
+     "color": "#8a9098",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -28,
+       -100
+      ],
+      [
+       28,
+       -100
+      ],
+      [
+       28,
+       -94
+      ],
+      [
+       -28,
+       -94
+      ]
+     ]
+    },
+    {
+     "nombre": "carrito_manija",
+     "color": "#5a5e66",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -28,
+       -96
+      ],
+      [
+       -24,
+       -96
+      ],
+      [
+       -24,
+       -80
+      ],
+      [
+       -28,
+       -80
+      ]
+     ]
+    },
+    {
+     "nombre": "carrito_cajon0",
+     "color": "#a5abb4",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -22,
+       -88
+      ],
+      [
+       22,
+       -88
+      ],
+      [
+       22,
+       -68
+      ],
+      [
+       -22,
+       -68
+      ]
+     ]
+    },
+    {
+     "nombre": "carrito_cajon1",
+     "color": "#a5abb4",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -22,
+       -62
+      ],
+      [
+       22,
+       -62
+      ],
+      [
+       22,
+       -42
+      ],
+      [
+       -22,
+       -42
+      ]
+     ]
+    },
+    {
+     "nombre": "carrito_cajon2",
+     "color": "#a5abb4",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -22,
+       -36
+      ],
+      [
+       22,
+       -36
+      ],
+      [
+       22,
+       -16
+      ],
+      [
+       -22,
+       -16
+      ]
+     ]
+    },
+    {
+     "nombre": "carrito_rueda0",
+     "en": [
+      -18,
+      -4
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#2a2a30",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "carrito_rueda1",
+     "en": [
+      18,
+      -4
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "color": "#2a2a30",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

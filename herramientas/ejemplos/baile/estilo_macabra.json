@@ -1,0 +1,205 @@
+{
+ "tipo": "escena",
+ "nombre": "Prueba de estilo: Danza macabra",
+ "duracion": 6000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     6000,
+     360
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760,
+     "suave"
+    ],
+    [
+     6000,
+     800
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     6000,
+     1.18
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo plaza (macabra)",
+   "nombre": "fondo",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Vecino viejo (macabra)",
+   "nombre": "viejo",
+   "en": [
+    110,
+    1000
+   ],
+   "escala": 1.7,
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecina (macabra)",
+   "nombre": "vecina",
+   "en": [
+    -80,
+    1000
+   ],
+   "escala": 1.7,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     1800,
+     "Bailar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      -80
+     ],
+     [
+      1800,
+      200
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Frau Troffea (macabra)",
+   "nombre": "troffea",
+   "en": [
+    380,
+    1000
+   ],
+   "escala": 1.7,
+   "acciones": [
+    [
+     0,
+     "Bailar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecino (macabra)",
+   "nombre": "vecino",
+   "en": [
+    820,
+    1000
+   ],
+   "escala": 1.7,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     2600,
+     "Bailar frenético"
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      820
+     ],
+     [
+      2600,
+      570
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Zapatos rojos",
+   "nombre": "zapatos",
+   "en": [
+    300,
+    1060
+   ],
+   "escala": 1.8,
+   "plano": 6
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Danza macabra",
+   "desde": 0,
+   "hasta": 6000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#2a1c12",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0
+  },
+  {
+   "texto": "1518 · BAILARON HASTA MORIR",
+   "desde": 400,
+   "hasta": 6000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     60
+    ]
+   },
+   "tamano": 26,
+   "color": "#7e0e1a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ]
+}

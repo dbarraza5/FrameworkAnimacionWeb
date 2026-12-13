@@ -1,0 +1,1009 @@
+{
+ "tipo": "escena",
+ "nombre": "4. El cuarto de al lado",
+ "duracion": 19000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     400,
+     "suave"
+    ],
+    [
+     4999,
+     420,
+     "mantener"
+    ],
+    [
+     5000,
+     560,
+     "suave"
+    ],
+    [
+     10499,
+     730,
+     "mantener"
+    ],
+    [
+     10500,
+     4360,
+     "suave"
+    ],
+    [
+     19000,
+     4360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     940,
+     "suave"
+    ],
+    [
+     4999,
+     930,
+     "mantener"
+    ],
+    [
+     5000,
+     880,
+     "suave"
+    ],
+    [
+     10499,
+     740,
+     "mantener"
+    ],
+    [
+     10500,
+     900,
+     "suave"
+    ],
+    [
+     19000,
+     900,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     4999,
+     1.08,
+     "mantener"
+    ],
+    [
+     5000,
+     1.25,
+     "suave"
+    ],
+    [
+     10499,
+     4.4,
+     "mantener"
+    ],
+    [
+     10500,
+     1,
+     "suave"
+    ],
+    [
+     19000,
+     1.06,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo sala 213",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Moscas",
+   "nombre": "moscas1",
+   "en": [
+    640,
+    560
+   ],
+   "plano": 3,
+   "escala": 1.2
+  },
+  {
+   "instancia": "Moscas",
+   "nombre": "moscas2",
+   "en": [
+    720,
+    690
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Moscas",
+   "nombre": "moscas3",
+   "en": [
+    670,
+    820
+   ],
+   "plano": 3,
+   "escala": 0.8
+  },
+  {
+   "instancia": "Konerak (sombra)",
+   "nombre": "konerak_sombra",
+   "en": [
+    102,
+    1006
+   ],
+   "escala": 1.22,
+   "acciones": [
+    [
+     0,
+     "Tambalearse"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Konerak",
+   "nombre": "konerak",
+   "en": [
+    90,
+    1000
+   ],
+   "escala": 1.22,
+   "acciones": [
+    [
+     0,
+     "Tambalearse"
+    ]
+   ]
+  },
+  {
+   "instancia": "Dahmer (sombra)",
+   "nombre": "dahmer_sombra",
+   "en": [
+    192,
+    1006
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Explicar"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Dahmer",
+   "nombre": "dahmer",
+   "en": [
+    180,
+    1000
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Explicar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Policía 1 (sombra)",
+   "nombre": "poli1_sombra",
+   "en": [
+    342,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Mirar alrededor"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Policía 1",
+   "nombre": "poli1",
+   "en": [
+    330,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Mirar alrededor"
+    ]
+   ]
+  },
+  {
+   "instancia": "Policía 2 (sombra)",
+   "nombre": "poli2_sombra",
+   "en": [
+    492,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Mirar alrededor"
+    ],
+    [
+     1800,
+     "Espanto"
+    ],
+    [
+     3600,
+     "Quieto"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Policía 2",
+   "nombre": "poli2",
+   "en": [
+    480,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Mirar alrededor"
+    ],
+    [
+     1800,
+     "Espanto"
+    ],
+    [
+     3600,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "nombre": "parpadeo",
+   "en": [
+    732,
+    748
+   ],
+   "plano": -5,
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -14,
+     -4
+    ],
+    [
+     -8,
+     -17
+    ],
+    [
+     3,
+     -12
+    ],
+    [
+     9,
+     -19
+    ],
+    [
+     15,
+     -6
+    ],
+    [
+     10,
+     6
+    ],
+    [
+     14,
+     15
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     -6,
+     16
+    ],
+    [
+     -16,
+     8
+    ]
+   ],
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 18,
+    "colores": [
+     [
+      0,
+      "rgba(140,132,118,0.75)"
+     ],
+     [
+      1,
+      "rgba(140,132,118,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      9600,
+      0,
+      "mantener"
+     ],
+     [
+      9601,
+      1,
+      "mantener"
+     ],
+     [
+      9680,
+      1,
+      "mantener"
+     ],
+     [
+      9681,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_400",
+   "en": [
+    400,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "negro_fondo_4360",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": -10,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#030304",
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta1",
+   "en": [
+    4056,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      10699,
+      0,
+      "mantener"
+     ],
+     [
+      10700,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta2",
+   "en": [
+    4094,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      10809,
+      0,
+      "mantener"
+     ],
+     [
+      10810,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta3",
+   "en": [
+    4132,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      10919,
+      0,
+      "mantener"
+     ],
+     [
+      10920,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta4",
+   "en": [
+    4170,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11029,
+      0,
+      "mantener"
+     ],
+     [
+      11030,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta5",
+   "en": [
+    4208,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11139,
+      0,
+      "mantener"
+     ],
+     [
+      11140,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta6",
+   "en": [
+    4246,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11249,
+      0,
+      "mantener"
+     ],
+     [
+      11250,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta7",
+   "en": [
+    4284,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11359,
+      0,
+      "mantener"
+     ],
+     [
+      11360,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta8",
+   "en": [
+    4322,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11469,
+      0,
+      "mantener"
+     ],
+     [
+      11470,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta9",
+   "en": [
+    4360,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11579,
+      0,
+      "mantener"
+     ],
+     [
+      11580,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta10",
+   "en": [
+    4398,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11689,
+      0,
+      "mantener"
+     ],
+     [
+      11690,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta11",
+   "en": [
+    4436,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11799,
+      0,
+      "mantener"
+     ],
+     [
+      11800,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta12",
+   "en": [
+    4474,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11909,
+      0,
+      "mantener"
+     ],
+     [
+      11910,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta13",
+   "en": [
+    4512,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      12199,
+      0,
+      "mantener"
+     ],
+     [
+      12200,
+      1
+     ],
+     [
+      14400,
+      1,
+      "suave"
+     ],
+     [
+      15000,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta14",
+   "en": [
+    4550,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      15899,
+      0,
+      "mantener"
+     ],
+     [
+      15900,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta15",
+   "en": [
+    4588,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      16199,
+      0,
+      "mantener"
+     ],
+     [
+      16200,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta16",
+   "en": [
+    4626,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      16499,
+      0,
+      "mantener"
+     ],
+     [
+      16500,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Silueta",
+   "nombre": "silueta17",
+   "en": [
+    4664,
+    880
+   ],
+   "escala": 0.72,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      16799,
+      0,
+      "mantener"
+     ],
+     [
+      16800,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_4360",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Los agentes entraron al departamento. Uno notó el olor.",
+   "desde": 300,
+   "hasta": 4800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "En el cuarto de al lado había un cuerpo. No miraron.",
+   "desde": 5600,
+   "hasta": 10200,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Dahmer estaba en libertad condicional… por abusar del hermano mayor de Konerak.",
+   "desde": 10800,
+   "hasta": 14600,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Ya había matado a doce jóvenes. Iba a matar a cuatro más.",
+   "desde": 14900,
+   "hasta": 18800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Konerak, 14",
+   "desde": 12400,
+   "hasta": 15000,
+   "estilo": "texto",
+   "en": [
+    4512,
+    925
+   ],
+   "tamano": 18,
+   "color": "#d8d2bc",
+   "fuente": "serif",
+   "velocidad": 0,
+   "alinear": "centro",
+   "entrada": 300
+  },
+  {
+   "texto": "17",
+   "desde": 16900,
+   "hasta": 19000,
+   "estilo": "texto",
+   "en": [
+    4360,
+    560
+   ],
+   "tamano": 120,
+   "color": "#b3121e",
+   "fuente": "serif",
+   "velocidad": 0,
+   "alinear": "centro",
+   "entrada": 400
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

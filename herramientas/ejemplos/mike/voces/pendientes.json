@@ -1,0 +1,34 @@
+[
+ {
+  "i": 1,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "En 1947, en un motel de Phoenix, Mike se atragantó.",
+  "archivo": "elevenlabs_b05d49c0.wav"
+ },
+ {
+  "i": 2,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Olsen buscó la jeringa para destaparle la garganta… pero la había dejado en la feria.",
+  "archivo": "elevenlabs_40229af5.wav"
+ },
+ {
+  "i": 3,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Esa noche, Mike murió.",
+  "archivo": "elevenlabs_120fc36f.wav"
+ },
+ {
+  "i": 5,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Hoy, Fruita le hace una fiesta cada año. Al pollo que se negó a morir.",
+  "archivo": "elevenlabs_e020ae6f.wav"
+ }
+]

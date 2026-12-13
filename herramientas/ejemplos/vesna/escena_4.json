@@ -1,0 +1,776 @@
+{
+ "tipo": "escena",
+ "nombre": "4. El rescate",
+ "duracion": 10400,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     7399,
+     400,
+     "mantener"
+    ],
+    [
+     7400,
+     4400,
+     "suave"
+    ],
+    [
+     10400,
+     4400,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     860,
+     "suave"
+    ],
+    [
+     7399,
+     880,
+     "mantener"
+    ],
+    [
+     7400,
+     820,
+     "suave"
+    ],
+    [
+     10400,
+     830,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.05,
+     "suave"
+    ],
+    [
+     7399,
+     1.25,
+     "mantener"
+    ],
+    [
+     7400,
+     1.25,
+     "suave"
+    ],
+    [
+     10400,
+     1.35,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo ladera nevada",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Trozo de fuselaje",
+   "nombre": "trozo",
+   "en": [
+    370,
+    960
+   ],
+   "escala": 1.4,
+   "rotacion": -22,
+   "evento": "Quieto",
+   "plano": 1
+  },
+  {
+   "nombre": "mano_vesna",
+   "en": [
+    470,
+    905
+   ],
+   "plano": 2,
+   "partes": [
+    {
+     "nombre": "mano_manga",
+     "color": "#3a6ea5",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -10,
+       -6
+      ],
+      [
+       14,
+       -12
+      ],
+      [
+       18,
+       0
+      ],
+      [
+       -6,
+       6
+      ]
+     ]
+    },
+    {
+     "nombre": "mano_piel",
+     "en": [
+      22,
+      -6
+     ],
+     "circulo": {
+      "r": 7,
+      "lados": 10
+     },
+     "color": "#f0d2bc",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      3600,
+      0,
+      "suave"
+     ],
+     [
+      4400,
+      1
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0
+     ],
+     [
+      4400,
+      0,
+      "suave"
+     ],
+     [
+      5200,
+      -10,
+      "suave"
+     ],
+     [
+      6000,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Bruno Honke (sombra)",
+   "nombre": "honke_sombra",
+   "en": [
+    528,
+    1045
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     3000,
+     "Arrodillarse",
+     false
+    ]
+   ],
+   "plano": -1,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      828,
+      null
+     ],
+     [
+      3000,
+      548,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Bruno Honke",
+   "nombre": "honke",
+   "en": [
+    520,
+    1040
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ],
+    [
+     3000,
+     "Arrodillarse",
+     false
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      820
+     ],
+     [
+      3000,
+      540
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.06)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.3)"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo hospital",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Cama de hospital",
+   "nombre": "cama",
+   "en": [
+    4340,
+    1000
+   ],
+   "escala": 1.35
+  },
+  {
+   "nombre": "calendario",
+   "en": [
+    4520,
+    560
+   ],
+   "plano": 1,
+   "partes": [
+    {
+     "nombre": "cal_hoja",
+     "rect": [
+      -50,
+      -60,
+      50,
+      60
+     ],
+     "color": "#f8f4ec",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cal_cabeza",
+     "rect": [
+      -50,
+      -60,
+      50,
+      -36
+     ],
+     "color": "#c4302b",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  },
+  {
+   "nombre": "vineta_4360",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.06)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.25)"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Un aldeano la oyó gritar entre la nieve.",
+   "desde": 300,
+   "hasta": 3100,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Había sido médico en la guerra… y la mantuvo con vida.",
+   "desde": 3300,
+   "hasta": 7200,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Despertó días después.",
+   "desde": 7700,
+   "hasta": 10200,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "27 ENE",
+   "desde": 7600,
+   "hasta": 7709,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "28 ENE",
+   "desde": 7710,
+   "hasta": 7819,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "30 ENE",
+   "desde": 7820,
+   "hasta": 7929,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "31 ENE",
+   "desde": 7930,
+   "hasta": 8039,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "2 FEB",
+   "desde": 8040,
+   "hasta": 8149,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "3 FEB",
+   "desde": 8150,
+   "hasta": 8259,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "5 FEB",
+   "desde": 8260,
+   "hasta": 8369,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "6 FEB",
+   "desde": 8370,
+   "hasta": 8479,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "7 FEB",
+   "desde": 8480,
+   "hasta": 8589,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "9 FEB",
+   "desde": 8590,
+   "hasta": 8699,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "10 FEB",
+   "desde": 8700,
+   "hasta": 8809,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "12 FEB",
+   "desde": 8810,
+   "hasta": 8919,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "13 FEB",
+   "desde": 8920,
+   "hasta": 9029,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "14 FEB",
+   "desde": 9030,
+   "hasta": 9139,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "16 FEB",
+   "desde": 9140,
+   "hasta": 9249,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "17 FEB",
+   "desde": 9250,
+   "hasta": 9359,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "19 FEB",
+   "desde": 9360,
+   "hasta": 9469,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "20 FEB",
+   "desde": 9470,
+   "hasta": 9579,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "22 FEB",
+   "desde": 9580,
+   "hasta": 9689,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": [
+    4520,
+    578
+   ],
+   "tamano": 24,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "alinear": "centro",
+   "texto": "23 FEB",
+   "desde": 9690,
+   "hasta": 9800,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "texto": "1972",
+   "desde": 7600,
+   "hasta": 10400,
+   "estilo": "texto",
+   "en": [
+    4520,
+    512
+   ],
+   "tamano": 14,
+   "color": "#ffffff",
+   "fuente": "serif",
+   "velocidad": 0,
+   "alinear": "centro"
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

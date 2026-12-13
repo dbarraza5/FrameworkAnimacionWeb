@@ -1,0 +1,506 @@
+{
+ "tipo": "asset",
+ "nombre": "Libro gigante (plano)",
+ "duracion": 2100,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 2100,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Quieto",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Anotar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 1900,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "li_tapa",
+   "poligono": [
+    [
+     -150,
+     0
+    ],
+    [
+     -156,
+     -12
+    ],
+    [
+     -6,
+     -16
+    ],
+    [
+     0,
+     -10
+    ],
+    [
+     6,
+     -16
+    ],
+    [
+     156,
+     -12
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -16
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#a15b4a"
+     ],
+     [
+      1,
+      "#833a28"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "li_hoja1",
+   "poligono": [
+    [
+     -146,
+     -12
+    ],
+    [
+     -140,
+     -110
+    ],
+    [
+     -4,
+     -118
+    ],
+    [
+     0,
+     -14
+    ]
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -118
+    ],
+    "a": [
+     0,
+     -12
+    ],
+    "colores": [
+     [
+      0,
+      "#faf1db"
+     ],
+     [
+      1,
+      "#e0d7c0"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "li_hoja2",
+   "poligono": [
+    [
+     146,
+     -12
+    ],
+    [
+     140,
+     -110
+    ],
+    [
+     4,
+     -118
+    ],
+    [
+     0,
+     -14
+    ]
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -118
+    ],
+    "a": [
+     0,
+     -12
+    ],
+    "colores": [
+     [
+      0,
+      "#faf1db"
+     ],
+     [
+      1,
+      "#e0d7c0"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "li_r0",
+   "color": "#96826e",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -127.97,
+     -95.25
+    ],
+    [
+     -15.97,
+     -99.25
+    ],
+    [
+     -16.03,
+     -100.75
+    ],
+    [
+     -128.03,
+     -96.75
+    ]
+   ]
+  },
+  {
+   "nombre": "li_r1",
+   "color": "#96826e",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -127.97,
+     -82.25
+    ],
+    [
+     -15.97,
+     -86.25
+    ],
+    [
+     -16.03,
+     -87.75
+    ],
+    [
+     -128.03,
+     -83.75
+    ]
+   ]
+  },
+  {
+   "nombre": "li_r2",
+   "color": "#96826e",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -127.97,
+     -69.25
+    ],
+    [
+     -15.97,
+     -73.25
+    ],
+    [
+     -16.03,
+     -74.75
+    ],
+    [
+     -128.03,
+     -70.75
+    ]
+   ]
+  },
+  {
+   "nombre": "li_r3",
+   "color": "#96826e",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -127.97,
+     -56.25
+    ],
+    [
+     -15.97,
+     -60.25
+    ],
+    [
+     -16.03,
+     -61.75
+    ],
+    [
+     -128.03,
+     -57.75
+    ]
+   ]
+  },
+  {
+   "nombre": "li_r4",
+   "color": "#96826e",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -127.97,
+     -43.25
+    ],
+    [
+     -15.97,
+     -47.25
+    ],
+    [
+     -16.03,
+     -48.75
+    ],
+    [
+     -128.03,
+     -44.75
+    ]
+   ]
+  },
+  {
+   "nombre": "li_r5",
+   "color": "#96826e",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -127.97,
+     -30.25
+    ],
+    [
+     -15.97,
+     -34.25
+    ],
+    [
+     -16.03,
+     -35.75
+    ],
+    [
+     -128.03,
+     -31.75
+    ]
+   ]
+  },
+  {
+   "nombre": "li_s0",
+   "color": "#96826e",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     15.97,
+     -99.25
+    ],
+    [
+     125.97,
+     -95.25
+    ],
+    [
+     126.03,
+     -96.75
+    ],
+    [
+     16.03,
+     -100.75
+    ]
+   ]
+  },
+  {
+   "nombre": "li_s1",
+   "color": "#96826e",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     15.97,
+     -86.25
+    ],
+    [
+     125.97,
+     -82.25
+    ],
+    [
+     126.03,
+     -83.75
+    ],
+    [
+     16.03,
+     -87.75
+    ]
+   ]
+  },
+  {
+   "nombre": "li_s2",
+   "color": "#96826e",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     15.97,
+     -73.25
+    ],
+    [
+     125.97,
+     -69.25
+    ],
+    [
+     126.03,
+     -70.75
+    ],
+    [
+     16.03,
+     -74.75
+    ]
+   ]
+  },
+  {
+   "nombre": "li_s3",
+   "color": "#96826e",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     15.97,
+     -60.25
+    ],
+    [
+     125.97,
+     -56.25
+    ],
+    [
+     126.03,
+     -57.75
+    ],
+    [
+     16.03,
+     -61.75
+    ]
+   ]
+  },
+  {
+   "nombre": "li_nuevo",
+   "partes": [
+    {
+     "nombre": "li_nuevo_l",
+     "color": "#2562b3",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       15.97,
+       -47
+      ],
+      [
+       109.97,
+       -44
+      ],
+      [
+       110.03,
+       -46
+      ],
+      [
+       16.03,
+       -49
+      ]
+     ]
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      0.2,
+      "lineal"
+     ],
+     [
+      1300,
+      0.4,
+      "lineal"
+     ],
+     [
+      1350,
+      0.6,
+      "lineal"
+     ],
+     [
+      1400,
+      0.8,
+      "lineal"
+     ],
+     [
+      1450,
+      1,
+      "lineal"
+     ],
+     [
+      1900,
+      1,
+      "lineal"
+     ]
+    ]
+   }
+  }
+ ]
+}

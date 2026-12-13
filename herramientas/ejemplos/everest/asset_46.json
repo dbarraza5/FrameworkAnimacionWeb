@@ -1,0 +1,794 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo cumbre sur de noche (lejos)",
+ "partes": [
+  {
+   "nombre": "fondo_cumbre_sur_de_noche_lejos_",
+   "partes": [
+    {
+     "nombre": "fsn_cielo",
+     "poligono": [
+      [
+       -140,
+       -80
+      ],
+      [
+       860,
+       -80
+      ],
+      [
+       860,
+       1100
+      ],
+      [
+       -140,
+       1100
+      ]
+     ],
+     "color": "#2e3648",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       0
+      ],
+      "a": [
+       0,
+       950
+      ],
+      "colores": [
+       [
+        0,
+        "#24272f"
+       ],
+       [
+        0.7,
+        "#2e3648"
+       ],
+       [
+        1,
+        "#3d485f"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "fsn_estrella_0",
+     "en": [
+      541,
+      407
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_1",
+     "en": [
+      698,
+      618
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_2",
+     "en": [
+      -125,
+      69
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_3",
+     "en": [
+      32,
+      280
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_4",
+     "en": [
+      189,
+      491
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_5",
+     "en": [
+      346,
+      702
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_6",
+     "en": [
+      503,
+      153
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_7",
+     "en": [
+      660,
+      364
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_8",
+     "en": [
+      817,
+      575
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_9",
+     "en": [
+      -6,
+      26
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_10",
+     "en": [
+      151,
+      237
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_11",
+     "en": [
+      308,
+      448
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_12",
+     "en": [
+      465,
+      659
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_13",
+     "en": [
+      622,
+      110
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_14",
+     "en": [
+      779,
+      321
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_15",
+     "en": [
+      -44,
+      532
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_16",
+     "en": [
+      113,
+      743
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_17",
+     "en": [
+      270,
+      194
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_18",
+     "en": [
+      427,
+      405
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_19",
+     "en": [
+      584,
+      616
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_20",
+     "en": [
+      741,
+      67
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_21",
+     "en": [
+      -82,
+      278
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_22",
+     "en": [
+      75,
+      489
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_23",
+     "en": [
+      232,
+      700
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_24",
+     "en": [
+      389,
+      151
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_25",
+     "en": [
+      546,
+      362
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_26",
+     "en": [
+      703,
+      573
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_27",
+     "en": [
+      -120,
+      24
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_28",
+     "en": [
+      37,
+      235
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_29",
+     "en": [
+      194,
+      446
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_30",
+     "en": [
+      351,
+      657
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_31",
+     "en": [
+      508,
+      108
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_32",
+     "en": [
+      665,
+      319
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_33",
+     "en": [
+      822,
+      530
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_34",
+     "en": [
+      -1,
+      741
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_35",
+     "en": [
+      156,
+      192
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_36",
+     "en": [
+      313,
+      403
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_37",
+     "en": [
+      470,
+      614
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_38",
+     "en": [
+      627,
+      65
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_39",
+     "en": [
+      784,
+      276
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_40",
+     "en": [
+      -39,
+      487
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_41",
+     "en": [
+      118,
+      698
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_42",
+     "en": [
+      275,
+      149
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.69)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_43",
+     "en": [
+      432,
+      360
+     ],
+     "circulo": {
+      "r": 1.9,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.81)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_44",
+     "en": [
+      589,
+      571
+     ],
+     "circulo": {
+      "r": 2.5999999999999996,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.45)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_estrella_45",
+     "en": [
+      746,
+      22
+     ],
+     "circulo": {
+      "r": 1.2,
+      "lados": 10
+     },
+     "color": "rgba(237,242,251,0.57)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_nubes",
+     "poligono": [
+      [
+       -140,
+       881.69
+      ],
+      [
+       -68.57,
+       871.27
+      ],
+      [
+       2.86,
+       881.82
+      ],
+      [
+       74.29,
+       886.71
+      ],
+      [
+       145.71,
+       878.28
+      ],
+      [
+       217.14,
+       871.63
+      ],
+      [
+       288.57,
+       886.26
+      ],
+      [
+       360,
+       884.11
+      ],
+      [
+       431.43,
+       875.6
+      ],
+      [
+       502.86,
+       873.85
+      ],
+      [
+       574.29,
+       889.42
+      ],
+      [
+       645.71,
+       880.04
+      ],
+      [
+       717.14,
+       874.5
+      ],
+      [
+       788.57,
+       877.22
+      ],
+      [
+       860,
+       890.61
+      ],
+      [
+       860,
+       1000
+      ],
+      [
+       -140,
+       1000
+      ]
+     ],
+     "color": "#444d61",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_lejos_sombra_papel",
+     "poligono": [
+      [
+       -135,
+       887
+      ],
+      [
+       65,
+       843
+      ],
+      [
+       165,
+       867
+      ],
+      [
+       305,
+       827
+      ],
+      [
+       435,
+       877
+      ],
+      [
+       865,
+       887
+      ]
+     ],
+     "color": "rgba(38,43,57,0.26)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "fsn_lejos",
+     "poligono": [
+      [
+       -140,
+       880
+      ],
+      [
+       60,
+       836
+      ],
+      [
+       160,
+       860
+      ],
+      [
+       300,
+       820
+      ],
+      [
+       430,
+       870
+      ],
+      [
+       860,
+       880
+      ]
+     ],
+     "color": "#384053",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

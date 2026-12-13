@@ -1,0 +1,42 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo oscuro (papel)",
+ "partes": [
+  {
+   "nombre": "fondo_oscuro_todo",
+   "partes": [
+    {
+     "nombre": "os_fondo",
+     "rect": [
+      -1100,
+      -1500,
+      1100,
+      1100
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       1100
+      ],
+      "colores": [
+       [
+        0,
+        "#44464e"
+       ],
+       [
+        1,
+        "#303135"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

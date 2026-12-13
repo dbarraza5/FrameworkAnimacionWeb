@@ -1,0 +1,120 @@
+{
+ "tipo": "asset",
+ "nombre": "Cartel MÍA (plano)",
+ "partes": [
+  {
+   "nombre": "cartel_mi_a_todo",
+   "partes": [
+    {
+     "nombre": "cm_estaca",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -5,
+       -200
+      ],
+      [
+       5,
+       -200
+      ],
+      [
+       5,
+       20
+      ],
+      [
+       -5,
+       20
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -200
+      ],
+      "a": [
+       0,
+       20
+      ],
+      "colores": [
+       [
+        0,
+        "#9e724f"
+       ],
+       [
+        1,
+        "#80522e"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cm_tabla",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -70,
+       -210
+      ],
+      [
+       70,
+       -210
+      ],
+      [
+       70,
+       -140
+      ],
+      [
+       -70,
+       -140
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -210
+      ],
+      "a": [
+       0,
+       -140
+      ],
+      "colores": [
+       [
+        0,
+        "#e8cda4"
+       ],
+       [
+        1,
+        "#cdb286"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cm_tabla_borde",
+     "color": "#b99156",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -70,
+       -214
+      ],
+      [
+       70,
+       -214
+      ],
+      [
+       70,
+       -208
+      ],
+      [
+       -70,
+       -208
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

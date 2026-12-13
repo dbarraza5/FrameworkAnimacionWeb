@@ -1,0 +1,781 @@
+{
+ "tipo": "asset",
+ "nombre": "Cajón con Polaroid",
+ "partes": [
+  {
+   "nombre": "cajon",
+   "partes": [
+    {
+     "nombre": "cajon_borde",
+     "color": "#3a3028",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -170,
+       -250
+      ],
+      [
+       170,
+       -250
+      ],
+      [
+       170,
+       0
+      ],
+      [
+       -170,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "cajon_fondo",
+     "color": "#16120e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -156,
+       -238
+      ],
+      [
+       156,
+       -238
+      ],
+      [
+       156,
+       -14
+      ],
+      [
+       -156,
+       -14
+      ]
+     ]
+    },
+    {
+     "nombre": "polaroid0",
+     "en": [
+      -100,
+      -180
+     ],
+     "rotacion": -12,
+     "partes": [
+      {
+       "nombre": "polaroid0_sombra",
+       "color": "rgba(0,0,0,0.45)",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -24,
+         -26
+        ],
+        [
+         28,
+         -26
+        ],
+        [
+         28,
+         32
+        ],
+        [
+         -24,
+         32
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid0_dorso",
+       "color": "#dcdad0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         -30
+        ],
+        [
+         26,
+         -30
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid0_franja",
+       "color": "#c6c4ba",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         20
+        ],
+        [
+         26,
+         20
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "polaroid1",
+     "en": [
+      -30,
+      -196
+     ],
+     "rotacion": 8,
+     "partes": [
+      {
+       "nombre": "polaroid1_sombra",
+       "color": "rgba(0,0,0,0.45)",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -24,
+         -26
+        ],
+        [
+         28,
+         -26
+        ],
+        [
+         28,
+         32
+        ],
+        [
+         -24,
+         32
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid1_dorso",
+       "color": "#dcdad0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         -30
+        ],
+        [
+         26,
+         -30
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid1_franja",
+       "color": "#c6c4ba",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         20
+        ],
+        [
+         26,
+         20
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "polaroid2",
+     "en": [
+      50,
+      -170
+     ],
+     "rotacion": -5,
+     "partes": [
+      {
+       "nombre": "polaroid2_sombra",
+       "color": "rgba(0,0,0,0.45)",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -24,
+         -26
+        ],
+        [
+         28,
+         -26
+        ],
+        [
+         28,
+         32
+        ],
+        [
+         -24,
+         32
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid2_dorso",
+       "color": "#dcdad0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         -30
+        ],
+        [
+         26,
+         -30
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid2_franja",
+       "color": "#c6c4ba",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         20
+        ],
+        [
+         26,
+         20
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "polaroid3",
+     "en": [
+      112,
+      -190
+     ],
+     "rotacion": 14,
+     "partes": [
+      {
+       "nombre": "polaroid3_sombra",
+       "color": "rgba(0,0,0,0.45)",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -24,
+         -26
+        ],
+        [
+         28,
+         -26
+        ],
+        [
+         28,
+         32
+        ],
+        [
+         -24,
+         32
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid3_dorso",
+       "color": "#dcdad0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         -30
+        ],
+        [
+         26,
+         -30
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid3_franja",
+       "color": "#c6c4ba",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         20
+        ],
+        [
+         26,
+         20
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "polaroid4",
+     "en": [
+      -110,
+      -90
+     ],
+     "rotacion": 6,
+     "partes": [
+      {
+       "nombre": "polaroid4_sombra",
+       "color": "rgba(0,0,0,0.45)",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -24,
+         -26
+        ],
+        [
+         28,
+         -26
+        ],
+        [
+         28,
+         32
+        ],
+        [
+         -24,
+         32
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid4_dorso",
+       "color": "#dcdad0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         -30
+        ],
+        [
+         26,
+         -30
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid4_franja",
+       "color": "#c6c4ba",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         20
+        ],
+        [
+         26,
+         20
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "polaroid5",
+     "en": [
+      -36,
+      -110
+     ],
+     "rotacion": -16,
+     "partes": [
+      {
+       "nombre": "polaroid5_sombra",
+       "color": "rgba(0,0,0,0.45)",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -24,
+         -26
+        ],
+        [
+         28,
+         -26
+        ],
+        [
+         28,
+         32
+        ],
+        [
+         -24,
+         32
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid5_dorso",
+       "color": "#dcdad0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         -30
+        ],
+        [
+         26,
+         -30
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid5_franja",
+       "color": "#c6c4ba",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         20
+        ],
+        [
+         26,
+         20
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "polaroid6",
+     "en": [
+      40,
+      -84
+     ],
+     "rotacion": 10,
+     "partes": [
+      {
+       "nombre": "polaroid6_sombra",
+       "color": "rgba(0,0,0,0.45)",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -24,
+         -26
+        ],
+        [
+         28,
+         -26
+        ],
+        [
+         28,
+         32
+        ],
+        [
+         -24,
+         32
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid6_dorso",
+       "color": "#dcdad0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         -30
+        ],
+        [
+         26,
+         -30
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid6_franja",
+       "color": "#c6c4ba",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         20
+        ],
+        [
+         26,
+         20
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "polaroid7",
+     "en": [
+      110,
+      -100
+     ],
+     "rotacion": -8,
+     "partes": [
+      {
+       "nombre": "polaroid7_sombra",
+       "color": "rgba(0,0,0,0.45)",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -24,
+         -26
+        ],
+        [
+         28,
+         -26
+        ],
+        [
+         28,
+         32
+        ],
+        [
+         -24,
+         32
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid7_dorso",
+       "color": "#dcdad0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         -30
+        ],
+        [
+         26,
+         -30
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid7_franja",
+       "color": "#c6c4ba",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         20
+        ],
+        [
+         26,
+         20
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "polaroid8",
+     "en": [
+      0,
+      -150
+     ],
+     "rotacion": 22,
+     "partes": [
+      {
+       "nombre": "polaroid8_sombra",
+       "color": "rgba(0,0,0,0.45)",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -24,
+         -26
+        ],
+        [
+         28,
+         -26
+        ],
+        [
+         28,
+         32
+        ],
+        [
+         -24,
+         32
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid8_dorso",
+       "color": "#dcdad0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         -30
+        ],
+        [
+         26,
+         -30
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      },
+      {
+       "nombre": "polaroid8_franja",
+       "color": "#c6c4ba",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -26,
+         20
+        ],
+        [
+         26,
+         20
+        ],
+        [
+         26,
+         30
+        ],
+        [
+         -26,
+         30
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "cajon_tirador",
+     "en": [
+      0,
+      -8
+     ],
+     "elipse": [
+      22,
+      5
+     ],
+     "color": "#6a5a40",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

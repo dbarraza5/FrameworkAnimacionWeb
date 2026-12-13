@@ -1,0 +1,765 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo parque (plano)",
+ "partes": [
+  {
+   "nombre": "parque_plano",
+   "partes": [
+    {
+     "nombre": "pq_cielo",
+     "rect": [
+      -1000,
+      -1500,
+      1000,
+      -200
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       -200
+      ],
+      "colores": [
+       [
+        0,
+        "#9ccbe4"
+       ],
+       [
+        1,
+        "#e9eef0"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pq_mar",
+     "rect": [
+      -1000,
+      -260,
+      1000,
+      -200
+     ],
+     "color": "#4899c3",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pq_pasto",
+     "rect": [
+      -1000,
+      -200,
+      1000,
+      1100
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -200
+      ],
+      "a": [
+       0,
+       600
+      ],
+      "colores": [
+       [
+        0,
+        "#9cbf6a"
+       ],
+       [
+        1,
+        "#7ea456"
+       ]
+      ]
+     },
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pq_camino",
+     "poligono": [
+      [
+       -120,
+       -200
+      ],
+      [
+       -60,
+       -200
+      ],
+      [
+       260,
+       1100
+      ],
+      [
+       -40,
+       1100
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -200
+      ],
+      "a": [
+       0,
+       1100
+      ],
+      "colores": [
+       [
+        0,
+        "#e7d1a4"
+       ],
+       [
+        1,
+        "#cdb686"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pq_arbol0",
+     "partes": [
+      {
+       "nombre": "pq_tronco0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -714,
+         -360
+        ],
+        [
+         -686,
+         -360
+        ],
+        [
+         -686,
+         -200
+        ],
+        [
+         -714,
+         -200
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -360
+        ],
+        "a": [
+         0,
+         -200
+        ],
+        "colores": [
+         [
+          0,
+          "#9e724f"
+         ],
+         [
+          1,
+          "#80522e"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_copa0",
+       "en": [
+        -700,
+        -420
+       ],
+       "circulo": {
+        "r": 110,
+        "lados": 20
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -110
+        ],
+        "a": [
+         0,
+         110
+        ],
+        "colores": [
+         [
+          0,
+          "#6cac66"
+         ],
+         [
+          1,
+          "#4b8f46"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_copa0b",
+       "en": [
+        -750,
+        -370
+       ],
+       "circulo": {
+        "r": 70,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -70
+        ],
+        "a": [
+         0,
+         70
+        ],
+        "colores": [
+         [
+          0,
+          "#78b96f"
+         ],
+         [
+          1,
+          "#589d4f"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pq_arbol1",
+     "partes": [
+      {
+       "nombre": "pq_tronco1",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -431.2,
+         -358
+        ],
+        [
+         -408.8,
+         -358
+        ],
+        [
+         -408.8,
+         -230
+        ],
+        [
+         -431.2,
+         -230
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -358
+        ],
+        "a": [
+         0,
+         -230
+        ],
+        "colores": [
+         [
+          0,
+          "#9e724f"
+         ],
+         [
+          1,
+          "#80522e"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_copa1",
+       "en": [
+        -420,
+        -406
+       ],
+       "circulo": {
+        "r": 88,
+        "lados": 20
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -88
+        ],
+        "a": [
+         0,
+         88
+        ],
+        "colores": [
+         [
+          0,
+          "#6cac66"
+         ],
+         [
+          1,
+          "#4b8f46"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_copa1b",
+       "en": [
+        -460,
+        -366
+       ],
+       "circulo": {
+        "r": 56,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -56
+        ],
+        "a": [
+         0,
+         56
+        ],
+        "colores": [
+         [
+          0,
+          "#78b96f"
+         ],
+         [
+          1,
+          "#589d4f"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pq_arbol2",
+     "partes": [
+      {
+       "nombre": "pq_tronco2",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         504.6,
+         -386
+        ],
+        [
+         535.4,
+         -386
+        ],
+        [
+         535.4,
+         -210
+        ],
+        [
+         504.6,
+         -210
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -386
+        ],
+        "a": [
+         0,
+         -210
+        ],
+        "colores": [
+         [
+          0,
+          "#9e724f"
+         ],
+         [
+          1,
+          "#80522e"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_copa2",
+       "en": [
+        520,
+        -452
+       ],
+       "circulo": {
+        "r": 121.00000000000001,
+        "lados": 20
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -121.00000000000001
+        ],
+        "a": [
+         0,
+         121.00000000000001
+        ],
+        "colores": [
+         [
+          0,
+          "#6cac66"
+         ],
+         [
+          1,
+          "#4b8f46"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_copa2b",
+       "en": [
+        465,
+        -397
+       ],
+       "circulo": {
+        "r": 77,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -77
+        ],
+        "a": [
+         0,
+         77
+        ],
+        "colores": [
+         [
+          0,
+          "#78b96f"
+         ],
+         [
+          1,
+          "#589d4f"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pq_arbol3",
+     "partes": [
+      {
+       "nombre": "pq_tronco3",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         787.4,
+         -334
+        ],
+        [
+         812.6,
+         -334
+        ],
+        [
+         812.6,
+         -190
+        ],
+        [
+         787.4,
+         -190
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -334
+        ],
+        "a": [
+         0,
+         -190
+        ],
+        "colores": [
+         [
+          0,
+          "#9e724f"
+         ],
+         [
+          1,
+          "#80522e"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_copa3",
+       "en": [
+        800,
+        -388
+       ],
+       "circulo": {
+        "r": 99,
+        "lados": 20
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -99
+        ],
+        "a": [
+         0,
+         99
+        ],
+        "colores": [
+         [
+          0,
+          "#6cac66"
+         ],
+         [
+          1,
+          "#4b8f46"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_copa3b",
+       "en": [
+        755,
+        -343
+       ],
+       "circulo": {
+        "r": 63,
+        "lados": 16
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -63
+        ],
+        "a": [
+         0,
+         63
+        ],
+        "colores": [
+         [
+          0,
+          "#78b96f"
+         ],
+         [
+          1,
+          "#589d4f"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "pq_banco",
+     "partes": [
+      {
+       "nombre": "pq_banco_asiento",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         300,
+         -80
+        ],
+        [
+         480,
+         -80
+        ],
+        [
+         480,
+         -66
+        ],
+        [
+         300,
+         -66
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -80
+        ],
+        "a": [
+         0,
+         -66
+        ],
+        "colores": [
+         [
+          0,
+          "#ba865c"
+         ],
+         [
+          1,
+          "#9d663b"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_banco_respaldo",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         300,
+         -130
+        ],
+        [
+         480,
+         -130
+        ],
+        [
+         480,
+         -116
+        ],
+        [
+         300,
+         -116
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -130
+        ],
+        "a": [
+         0,
+         -116
+        ],
+        "colores": [
+         [
+          0,
+          "#ba865c"
+         ],
+         [
+          1,
+          "#9d663b"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_banco_pata1",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         310,
+         -66
+        ],
+        [
+         320,
+         -66
+        ],
+        [
+         320,
+         0
+        ],
+        [
+         310,
+         0
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -66
+        ],
+        "a": [
+         0,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#6d6d6d"
+         ],
+         [
+          1,
+          "#4c4c4c"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "pq_banco_pata2",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         460,
+         -66
+        ],
+        [
+         470,
+         -66
+        ],
+        [
+         470,
+         0
+        ],
+        [
+         460,
+         0
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -66
+        ],
+        "a": [
+         0,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#6d6d6d"
+         ],
+         [
+          1,
+          "#4c4c4c"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

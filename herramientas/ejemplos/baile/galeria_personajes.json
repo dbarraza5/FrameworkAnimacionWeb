@@ -1,0 +1,501 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería de personajes",
+ "duracion": 26000,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ]
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo plaza",
+   "nombre": "fondo",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Frau Troffea",
+   "nombre": "p0",
+   "en": [
+    110,
+    1000
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Quieto",
+     true
+    ],
+    [
+     2600,
+     "Caminar",
+     true
+    ],
+    [
+     5200,
+     "Bailar",
+     true
+    ],
+    [
+     7800,
+     "Bailar frenético",
+     true
+    ],
+    [
+     10400,
+     "Agotada",
+     true
+    ],
+    [
+     13000,
+     "Caer",
+     false
+    ],
+    [
+     15600,
+     "Espanto",
+     true
+    ],
+    [
+     18200,
+     "Señalar",
+     false
+    ],
+    [
+     20800,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecina",
+   "nombre": "p1",
+   "en": [
+    275,
+    1000
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     120,
+     "Quieto",
+     true
+    ],
+    [
+     2720,
+     "Caminar",
+     true
+    ],
+    [
+     5320,
+     "Bailar",
+     true
+    ],
+    [
+     7920,
+     "Bailar frenético",
+     true
+    ],
+    [
+     10520,
+     "Agotada",
+     true
+    ],
+    [
+     13120,
+     "Caer",
+     false
+    ],
+    [
+     15720,
+     "Espanto",
+     true
+    ],
+    [
+     18320,
+     "Señalar",
+     false
+    ],
+    [
+     20800,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecino",
+   "nombre": "p2",
+   "en": [
+    440,
+    1000
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     240,
+     "Quieto",
+     true
+    ],
+    [
+     2840,
+     "Caminar",
+     true
+    ],
+    [
+     5440,
+     "Bailar",
+     true
+    ],
+    [
+     8040,
+     "Bailar frenético",
+     true
+    ],
+    [
+     10640,
+     "Agotada",
+     true
+    ],
+    [
+     13240,
+     "Caer",
+     false
+    ],
+    [
+     15840,
+     "Espanto",
+     true
+    ],
+    [
+     18440,
+     "Señalar",
+     false
+    ],
+    [
+     20800,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Vecino viejo",
+   "nombre": "p3",
+   "en": [
+    605,
+    1000
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     360,
+     "Quieto",
+     true
+    ],
+    [
+     2960,
+     "Caminar",
+     true
+    ],
+    [
+     5560,
+     "Bailar",
+     true
+    ],
+    [
+     8160,
+     "Bailar frenético",
+     true
+    ],
+    [
+     10760,
+     "Agotada",
+     true
+    ],
+    [
+     13360,
+     "Caer",
+     false
+    ],
+    [
+     15960,
+     "Espanto",
+     true
+    ],
+    [
+     18560,
+     "Señalar",
+     false
+    ],
+    [
+     20800,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Médico",
+   "nombre": "o0",
+   "en": [
+    80,
+    1000
+   ],
+   "escala": 1.15,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      20799,
+      0,
+      "mantener"
+     ],
+     [
+      20800,
+      1
+     ]
+    ]
+   },
+   "evento": "Discutir"
+  },
+  {
+   "instancia": "Médico joven",
+   "nombre": "o1",
+   "en": [
+    220,
+    1000
+   ],
+   "escala": 1.15,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      20799,
+      0,
+      "mantener"
+     ],
+     [
+      20800,
+      1
+     ]
+    ]
+   },
+   "evento": "Discutir"
+  },
+  {
+   "instancia": "Tamborilero",
+   "nombre": "o2",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1.15,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      20799,
+      0,
+      "mantener"
+     ],
+     [
+      20800,
+      1
+     ]
+    ]
+   },
+   "evento": "Tambor"
+  },
+  {
+   "instancia": "Flautista",
+   "nombre": "o3",
+   "en": [
+    500,
+    1000
+   ],
+   "escala": 1.15,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      20799,
+      0,
+      "mantener"
+     ],
+     [
+      20800,
+      1
+     ]
+    ]
+   },
+   "evento": "Flauta"
+  },
+  {
+   "instancia": "Carpintero",
+   "nombre": "o4",
+   "en": [
+    640,
+    1000
+   ],
+   "escala": 1.15,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      20799,
+      0,
+      "mantener"
+     ],
+     [
+      20800,
+      1
+     ]
+    ]
+   },
+   "evento": "Martillar"
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Quieto",
+   "desde": 100,
+   "hasta": 2500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Caminar",
+   "desde": 2700,
+   "hasta": 5100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Bailar",
+   "desde": 5300,
+   "hasta": 7700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Bailar frenético",
+   "desde": 7900,
+   "hasta": 10300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Agotada",
+   "desde": 10500,
+   "hasta": 12900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Caer",
+   "desde": 13100,
+   "hasta": 15500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Espanto",
+   "desde": 15700,
+   "hasta": 18100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Señalar",
+   "desde": 18300,
+   "hasta": 20700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "Médicos, músicos y carpintero",
+   "desde": 20900,
+   "hasta": 25900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 32,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0
+  }
+ ]
+}

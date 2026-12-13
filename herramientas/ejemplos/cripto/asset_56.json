@@ -1,0 +1,167 @@
+{
+ "tipo": "asset",
+ "nombre": "Carrito (plano)",
+ "partes": [
+  {
+   "nombre": "carrito_todo",
+   "partes": [
+    {
+     "nombre": "ca_cuerpo",
+     "poligono": [
+      [
+       -60,
+       -14
+      ],
+      [
+       -66,
+       -64
+      ],
+      [
+       -40,
+       -70
+      ],
+      [
+       56,
+       -60
+      ],
+      [
+       64,
+       -14
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -70
+      ],
+      "a": [
+       0,
+       -14
+      ],
+      "colores": [
+       [
+        0,
+        "#fe5249"
+       ],
+       [
+        1,
+        "#e43027"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ca_franja",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -62,
+       -44
+      ],
+      [
+       62,
+       -44
+      ],
+      [
+       62,
+       -36
+      ],
+      [
+       -62,
+       -36
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -44
+      ],
+      "a": [
+       0,
+       -36
+      ],
+      "colores": [
+       [
+        0,
+        "#ffd738"
+       ],
+       [
+        1,
+        "#f2bc15"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ca_rueda0",
+     "en": [
+      -36,
+      -8
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 12
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#525259"
+       ],
+       [
+        1,
+        "#313138"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ca_rueda1",
+     "en": [
+      36,
+      -8
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 12
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#525259"
+       ],
+       [
+        1,
+        "#313138"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

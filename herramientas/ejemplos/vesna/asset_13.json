@@ -1,0 +1,126 @@
+{
+ "tipo": "asset",
+ "nombre": "Maleta",
+ "partes": [
+  {
+   "nombre": "maleta",
+   "partes": [
+    {
+     "nombre": "maleta_cuerpo",
+     "color": "#6a4a2e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -60,
+       -90
+      ],
+      [
+       60,
+       -90
+      ],
+      [
+       60,
+       0
+      ],
+      [
+       -60,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "maleta_franja",
+     "color": "#4a321e",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -60,
+       -50
+      ],
+      [
+       60,
+       -50
+      ],
+      [
+       60,
+       -42
+      ],
+      [
+       -60,
+       -42
+      ]
+     ]
+    },
+    {
+     "nombre": "maleta_asa",
+     "color": "#3a2818",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -16,
+       -104
+      ],
+      [
+       16,
+       -104
+      ],
+      [
+       16,
+       -94
+      ],
+      [
+       -16,
+       -94
+      ]
+     ]
+    },
+    {
+     "nombre": "maleta_cierre0",
+     "color": "#c8b06a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -46,
+       -94
+      ],
+      [
+       -34,
+       -94
+      ],
+      [
+       -34,
+       -84
+      ],
+      [
+       -46,
+       -84
+      ]
+     ]
+    },
+    {
+     "nombre": "maleta_cierre1",
+     "color": "#c8b06a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       34,
+       -94
+      ],
+      [
+       46,
+       -94
+      ],
+      [
+       46,
+       -84
+      ],
+      [
+       34,
+       -84
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

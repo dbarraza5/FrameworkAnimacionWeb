@@ -1,0 +1,565 @@
+{
+ "tipo": "asset",
+ "nombre": "Piedras con plata (plano)",
+ "partes": [
+  {
+   "nombre": "piedras_con_plata_todo",
+   "partes": [
+    {
+     "nombre": "pd0",
+     "en": [
+      -44,
+      -9
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#a1a19c"
+       ],
+       [
+        1,
+        "#83837e"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd1",
+     "en": [
+      -27,
+      -9
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#94948f"
+       ],
+       [
+        1,
+        "#757571"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd2",
+     "en": [
+      -10,
+      -9
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#aeaea7"
+       ],
+       [
+        1,
+        "#91918a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd3",
+     "en": [
+      7,
+      -9
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#a1a19c"
+       ],
+       [
+        1,
+        "#83837e"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd4",
+     "en": [
+      24,
+      -9
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#94948f"
+       ],
+       [
+        1,
+        "#757571"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd5",
+     "en": [
+      41,
+      -9
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#aeaea7"
+       ],
+       [
+        1,
+        "#91918a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd6",
+     "en": [
+      -36,
+      -22
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#a1a19c"
+       ],
+       [
+        1,
+        "#83837e"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd7",
+     "en": [
+      -19,
+      -22
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#94948f"
+       ],
+       [
+        1,
+        "#757571"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd8",
+     "en": [
+      -2,
+      -22
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#aeaea7"
+       ],
+       [
+        1,
+        "#91918a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd9",
+     "en": [
+      15,
+      -22
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#a1a19c"
+       ],
+       [
+        1,
+        "#83837e"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd10",
+     "en": [
+      32,
+      -22
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#94948f"
+       ],
+       [
+        1,
+        "#757571"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd11",
+     "en": [
+      49,
+      -22
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#aeaea7"
+       ],
+       [
+        1,
+        "#91918a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd12",
+     "en": [
+      -44,
+      -35
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#a1a19c"
+       ],
+       [
+        1,
+        "#83837e"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd13",
+     "en": [
+      -27,
+      -35
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 9
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#94948f"
+       ],
+       [
+        1,
+        "#757571"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd_plata",
+     "en": [
+      6,
+      -40
+     ],
+     "circulo": {
+      "r": 5,
+      "lados": 8
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -5
+      ],
+      "a": [
+       0,
+       5
+      ],
+      "colores": [
+       [
+        0,
+        "#ebf1fa"
+       ],
+       [
+        1,
+        "#d0d7e0"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pd_brillo",
+     "poligono": [
+      [
+       6,
+       -52
+      ],
+      [
+       8,
+       -43
+      ],
+      [
+       17,
+       -40
+      ],
+      [
+       8,
+       -37
+      ],
+      [
+       6,
+       -28
+      ],
+      [
+       4,
+       -37
+      ],
+      [
+       -5,
+       -40
+      ],
+      [
+       4,
+       -43
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -52
+      ],
+      "a": [
+       0,
+       -28
+      ],
+      "colores": [
+       [
+        0,
+        "#ffffff"
+       ],
+       [
+        1,
+        "#e6e6e6"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

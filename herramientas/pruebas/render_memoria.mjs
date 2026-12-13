@@ -9,7 +9,7 @@
 import fs from "fs";
 import path from "path";
 import {createCanvas} from "canvas";
-import gifenc from "gifenc";
+import {escribirGif} from "../lib/gif.mjs";
 import {cargarMotor} from "../lib/motor.mjs";
 import {cargarCarpeta} from "../lib/memoria.mjs";
 import {cuadro, leerZona, proporcion, textoLista} from "../lib/vista.mjs";
@@ -30,24 +30,20 @@ const zona = leerZona(opt("zona"), Render);
 const ayudas = {zona, cajas: bandera("cajas"), rejilla: opt("rejilla"), lista: !!bandera("lista")};
 const w = ancho, h = Math.round(ancho * proporcion(m, zona));
 if (opt("gif")) {
-    const {GIFEncoder, quantize, applyPalette} = gifenc;
     const fps = parseFloat(opt("fps", "12"));
-    const gif = GIFEncoder(), c = createCanvas(w, h), cx = c.getContext("2d");
-    let n = 0;
+    const c = createCanvas(w, h), cx = c.getContext("2d");
+    // lista de cuadros [motor, t]; una sola escena: --desde/--hasta; varias: cada una completa
+    const lista = [];
     for (const [i, archivo] of escenas.entries()) {
         const me = i === 0 ? m : await prepararMotor(archivo);
-        // una sola escena: --desde/--hasta; varias: cada una completa
         const desde = escenas.length > 1 ? 0 : parseFloat(opt("desde", "0"));
         const hasta = escenas.length > 1 ? me._duracion : parseFloat(opt("hasta", "3000"));
-        for (let t = desde; t < hasta; t += 1000 / fps, n++) {
-            await cuadro(me, cx, w, h, t, {...ayudas, lista: false});
-            const data = cx.getImageData(0, 0, w, h).data, paleta = quantize(data, 256);
-            gif.writeFrame(applyPalette(data, paleta), w, h, {palette: paleta, delay: Math.round(1000 / fps)});
-        }
+        for (let t = desde; t < hasta; t += 1000 / fps) lista.push([me, t]);
     }
-    gif.finish();
+    const n = lista.length;
+    const bytes = await escribirGif({n, w, h, fps, ctx: cx, dibujar: (i) => cuadro(lista[i][0], cx, w, h, lista[i][1], {...ayudas, lista: false})});
     fs.mkdirSync(path.dirname(opt("gif")), {recursive: true});
-    fs.writeFileSync(opt("gif"), gif.bytes());
+    fs.writeFileSync(opt("gif"), bytes);
     process.stderr.write(`GIF ${n} cuadros -> ${opt("gif")}\n`);
     process.exit(0);
 }

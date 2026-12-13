@@ -1,0 +1,18 @@
+[
+ {
+  "i": 1,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "La Marina decidió que lo más seguro para todos… era la tierra firme. Vivió en un hogar para marineros hasta 1955.",
+  "archivo": "elevenlabs_6a9a6e2f.wav"
+ },
+ {
+  "i": 2,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "¿Pasó de verdad? Los historiadores todavía lo dudan. A Sam… nunca le importó.",
+  "archivo": "elevenlabs_c9a1719c.wav"
+ }
+]

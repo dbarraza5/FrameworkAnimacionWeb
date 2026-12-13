@@ -1,5 +1,6 @@
 import {getCoorPunto, getCoorRecta, numPos} from "./GestionAnimacion";
 import {aplicarEnCanvas, cadenaTransformaciones, mapaGrupos, transformarPunto} from "./TransformacionInstancia";
+import {ContextoProyectado} from "../Tres/ContextoProyectado";
 
 // Un grupo se dibuja solo si el y todos sus ancestros estan visibles.
 function visibleEfectivo(grupo, mapa) {
@@ -73,6 +74,27 @@ function esDescendiente(g, raiz, mapa) {
         vistos.add(x.nombre);
     }
     return false;
+}
+
+// caja de una lista de puntos y si dos cajas se tocan (3D, orden de caras paralelas)
+function cajaPuntos(pts) {
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const p of pts) { x0 = Math.min(x0, p.x); y0 = Math.min(y0, p.y); x1 = Math.max(x1, p.x); y1 = Math.max(y1, p.y); }
+    return {x0, y0, x1, y1};
+}
+const seTocan = (a, b) => a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1;
+
+// objeto de primer nivel que contiene a g
+function raizDeGrupo(g, mapa) {
+    const vistos = new Set();
+    let x = g;
+    while (x && x.nodo_padre && x.nodo_padre !== "root" && !vistos.has(x.nombre)) {
+        vistos.add(x.nombre);
+        const p = mapa.get(x.nodo_padre);
+        if (!p) break;
+        x = p;
+    }
+    return x.nombre;
 }
 
 function origenVisto(g, mapa, ax = 0, ay = 0) {
@@ -158,6 +180,9 @@ class ImprimirAnimacion{
         const mapa = mapaGrupos(lista_grupo_root);
         const ox = !this.seccion_pintar ? this.configuracion_lienzo.x_delta_original : 0;
         const oy = !this.seccion_pintar ? this.configuracion_lienzo.y_delta_original : 0;
+        // 3D proyectado: la proyeccion del cuadro (la pone el motor de la escena; null en 2D)
+        const proy = pintado && this.proyeccion ? this.proyeccion : null;
+        const solidos_hechos = new Set();              // objetos cuyos solidos ya se dibujaron
 
         // fase 4 de capacidades: objetos que proyectan sombra (se dibujan antes que su plano)
         // Cada sombra va justo despues del ultimo objeto de un plano mas atras (el piso, el fondo),
@@ -176,11 +201,35 @@ class ImprimirAnimacion{
                 turno_sombras.get(pos).push(c);
             });
         }
+        // 3D, fase 4: sombras sobre el piso (tres_d.sombra). Todas juntas, justo despues del ultimo
+        // objeto que hace de piso (y de sus partes); si no hay piso, antes del primer objeto con sombra
+        let turno_sombras3d = -1, con_sombra3d = [];
+        if(proy){
+            con_sombra3d = lista_grupo_root.filter((g) => raiz(g) && g.tres_d && g.tres_d.sombra);
+            if(con_sombra3d.length){
+                let pos = -1;
+                lista_grupo_root.forEach((g, i) => { if(proy.esPiso(g)) pos = i; });
+                if(pos >= 0){
+                    pos++;
+                    while(pos < lista_grupo_root.length && !raiz(lista_grupo_root[pos])) pos++;
+                } else pos = Math.min(...con_sombra3d.map((g) => lista_grupo_root.indexOf(g)));
+                turno_sombras3d = pos;
+            }
+        }
+        const sombras3d = () => { for(const c of con_sombra3d) this.dibujarSombra3d(c, lista_grupo_root, mapa, ox, oy, proy); };
 
         for (let i = 0; i < lista_grupo_root.length; i++) {
             const grupo = lista_grupo_root[i]
+            if(i === turno_sombras3d) sombras3d();
             if(turno_sombras.has(i)){
-                for(const c of turno_sombras.get(i)) this.dibujarSombras(c, lista_grupo_root, mapa, ox, oy);
+                for(const c of turno_sombras.get(i)){
+                    // 3D proyectado: la sombra va con la proyeccion de su objeto
+                    if(proy){
+                        this.ctx.save();
+                        if(proy.aplicarEnCanvas(this.ctx, c, ox, oy)) this.dibujarSombras(c, lista_grupo_root, mapa, ox, oy);
+                        this.ctx.restore();
+                    } else this.dibujarSombras(c, lista_grupo_root, mapa, ox, oy);
+                }
             }
             // visibilidad heredada: un grupo oculto oculta tambien a sus descendientes
             if(!visibleEfectivo(grupo, mapa)){
@@ -201,10 +250,38 @@ class ImprimirAnimacion{
             const mezcla = heredado(grupo, mapa, "mezcla");
             const modo = mezcla && mezcla !== "normal" && MODOS_MEZCLA[mezcla] ? MODOS_MEZCLA[mezcla] : null;
             const desenfoque = Math.max(0, Number(heredado(grupo, mapa, "desenfoque")) || 0);
-            const con_estado = cadena.length > 0 || alfa < 1 || !!modo || desenfoque > 0;
+            // 3D proyectado (Tres/Proyeccion.js): lo que queda detras de la camara no se dibuja
+            if(proy && proy.oculto(grupo)){
+                continue;
+            }
+            // 3D, fase 3: solidos. Las caras de todos los solidos de un mismo objeto se juntan y se
+            // ordenan entre si (por ejemplo, la carroceria y las ruedas de un auto)
+            if(proy && proy.esSolido(grupo)){
+                const r = raizDeGrupo(grupo, mapa);
+                if(!solidos_hechos.has(r)){
+                    solidos_hechos.add(r);
+                    this.dibujarSolidos(r, lista_grupo_root, mapa, ox, oy, proy);
+                }
+                continue;
+            }
+            const con_estado = cadena.length > 0 || alfa < 1 || !!modo || desenfoque > 0 || !!proy;
+            // 3D, fase 2: girado en X o Y -> cada punto pasa por la proyeccion (contexto proyectado)
+            const por_puntos = !!(proy && proy.porPuntos(grupo));
+            const ctx_real = this.ctx;
             if(con_estado){
                 this.ctx.save();
-                if(cadena.length) aplicarEnCanvas(this.ctx, cadena, ox, oy);
+                if(por_puntos){
+                    // la cadena 2D y la proyeccion se aplican a cada punto (no al canvas)
+                    this.ctx = new ContextoProyectado(ctx_real, (x, y) => {
+                        const q = cadena.length ? transformarPunto(cadena, {x: x - ox, y: y - oy}) : {x: x - ox, y: y - oy};
+                        const r = proy.transformarPunto(grupo, q);
+                        return r ? {x: r.x + ox, y: r.y + oy} : null;
+                    }, proy.escala(grupo));
+                } else {
+                    // la proyeccion va por fuera de todo (es la camara)
+                    if(proy) proy.aplicarEnCanvas(this.ctx, grupo, ox, oy);
+                    if(cadena.length) aplicarEnCanvas(this.ctx, cadena, ox, oy);
+                }
                 if(alfa < 1) this.ctx.globalAlpha = alfa;
                 if(modo) this.ctx.globalCompositeOperation = modo;
             }
@@ -243,11 +320,89 @@ class ImprimirAnimacion{
 
             }
 
+            // 3D (tres_d.luz.cartones): el carton se oscurece segun la luz, repintando su silueta en
+            // negro con la transparencia que falta (no a lo que brilla: mezcla suma / pantalla)
+            if(proy && pintado && desenfoque <= 0 && modo !== "lighter" && modo !== "screen"){
+                const k = proy.luzCarton(grupo);
+                if(k !== null && k < 0.995){
+                    const silueta_antes = this._silueta;
+                    this._silueta = `rgba(0,0,0,${(1 - k).toFixed(3)})`;
+                    try {
+                        for(const pintura of grupo.lista_pintado) if(pintura.visible !== false) this.pintarGrupoAnimacion(grupo, pintura, true);
+                    } finally { this._silueta = silueta_antes; }
+                }
+            }
+
             this._desenfoque = 0;
+            this.ctx = ctx_real;
             if(con_estado){
                 this.ctx.restore();
             }
         }
+        // (el ultimo piso era lo ultimo de la lista)
+        if(turno_sombras3d >= lista_grupo_root.length) sombras3d();
+    }
+
+    // 3D, fase 4: sombra de un objeto sobre el piso, segun la luz de la escena (Tres/Proyeccion.js
+    // aSuelo, carasEnSuelo). Como las sombras 2D: la silueta (todas sus partes, y todas las caras
+    // de sus solidos) se arma en un lienzo aparte y se pega con su opacidad y desenfoque.
+    dibujarSombra3d(objeto, lista, mapa, ox, oy, proy){
+        const ctx = this.ctx;
+        if(!ctx || typeof ctx.getTransform !== "function" || !visibleEfectivo(objeto, mapa)) return;
+        const s = objeto.tres_d.sombra || {};
+        const opacidad = Math.max(0, Math.min(1, numS(s.opacidad, 0.35))) * opacidadEfectiva(objeto, mapa);
+        if(opacidad <= 0.002) return;
+        const base = ctx.getTransform();
+        if(!base || !Number.isFinite(base.a)) return;          // (contextos de prueba, como el del reporte)
+        const o = lienzoAparte(ctx);
+        if(!o) return;
+        const octx = o.getContext("2d");
+        octx.setTransform(base.a, base.b, base.c, base.d, base.e, base.f);
+        const color = s.color || "#000000", piso = proy.pisoDe(objeto);
+        const partes = lista.filter((g) => esDescendiente(g, objeto.nombre, mapa) && visibleEfectivo(g, mapa));
+        for(const g of partes){
+            if(proy.esSolido(g)){
+                octx.fillStyle = color; octx.strokeStyle = color; octx.lineWidth = 1;
+                for(const pts of proy.carasEnSuelo(g, piso)){
+                    octx.beginPath();
+                    pts.forEach((p, k) => (k ? octx.lineTo(p.x + ox, p.y + oy) : octx.moveTo(p.x + ox, p.y + oy)));
+                    octx.closePath();
+                    octx.fill();
+                    octx.stroke();
+                }
+                continue;
+            }
+            if(!(g.lista_pintado || []).length) continue;
+            const cad = cadenaTransformaciones(g, mapa);
+            const ctx_antes = this.ctx, silueta_antes = this._silueta;
+            this.ctx = new ContextoProyectado(octx, (x, y) => {
+                const q = cad.length ? transformarPunto(cad, {x: x - ox, y: y - oy}) : {x: x - ox, y: y - oy};
+                const r = proy.aSuelo(g, q, piso);
+                return r ? {x: r.x + ox, y: r.y + oy} : null;
+            }, 1);
+            this._silueta = color;
+            try {
+                for(const pintura of g.lista_pintado) if(pintura.visible !== false) this.pintarGrupoAnimacion(g, pintura, true);
+            } finally {
+                this.ctx = ctx_antes;
+                this._silueta = silueta_antes;
+            }
+        }
+        const blur = Math.max(0, numS(s.desenfoque, 3));
+        const esc_vista = Math.sqrt(Math.abs(base.a * base.d - base.b * base.c)) || 1;
+        ctx.save();
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.globalAlpha = opacidad;
+        if(blur > 0.2){
+            const LEJOS = 20000;
+            ctx.shadowColor = color;
+            ctx.shadowBlur = 2 * blur * esc_vista;
+            ctx.shadowOffsetX = LEJOS;
+            ctx.drawImage(o, -LEJOS, 0);
+        } else {
+            ctx.drawImage(o, 0, 0);
+        }
+        ctx.restore();
     }
 
     imprimir_recta(figura, grupo, color_, p1_recta, p2_recta, p_centro,
@@ -320,6 +475,48 @@ class ImprimirAnimacion{
             //this.actualizarPuntoCentro(figura, grupo)
             dibujar_rectangulo(this.ctx, color_seleccion, xpc_, ypc_,
                 p_centro.w, p_centro.h)
+        }
+    }
+
+    // 3D, fase 3: caras de los solidos del objeto `raiz` (el y sus partes), de lejos a cerca, cada
+    // una con su luz (Tres/Proyeccion.js carasDe). Respeta visibilidad, opacidad y mezcla.
+    dibujarSolidos(raiz, lista, mapa, ox, oy, proy){
+        const ctx = this.ctx, caras = [];
+        for(const g of lista){
+            if(!proy.esSolido(g) || !esDescendiente(g, raiz, mapa) || !visibleEfectivo(g, mapa)) continue;
+            const atenuado = !!(this.atenuados && this.atenuados.has(g.nombre));
+            const alfa = opacidadEfectiva(g, mapa) * (atenuado ? 0.25 : 1);
+            if(alfa <= 0.001) continue;
+            const mezcla = heredado(g, mapa, "mezcla");
+            const modo = mezcla && mezcla !== "normal" && MODOS_MEZCLA[mezcla] ? MODOS_MEZCLA[mezcla] : null;
+            for(const c of proy.carasDe(g).caras) caras.push({c, alfa, modo, caja: cajaPuntos(c.pts)});
+        }
+        // de lejos a cerca por el centro de cada cara; pero dos caras paralelas que se tapan (una hoja
+        // sobre una pagina, una ventana sobre una pared) van por su altura sobre ese plano: la que esta
+        // mas afuera (hacia donde mira su normal, que es hacia la camara) se dibuja despues. Comparar
+        // solo los centros hacia saltar el orden al mover la camara (parpadeo).
+        caras.sort((a, b) => {
+            const A = a.c, B = b.c;
+            if(A.n && B.n && A.n[0] * B.n[0] + A.n[1] * B.n[1] + A.n[2] * B.n[2] > 0.995 && seTocan(a.caja, b.caja)){
+                const db = A.n[0] * B.m.x + A.n[1] * B.m.y + A.n[2] * B.m.z;
+                if(Math.abs(db - A.plano) > 0.01) return A.plano - db;
+            }
+            return B.prof - A.prof;
+        });
+        for(const {c, alfa, modo} of caras){
+            ctx.save();
+            if(alfa < 1) ctx.globalAlpha = alfa;
+            if(modo) ctx.globalCompositeOperation = modo;
+            ctx.beginPath();
+            c.pts.forEach((p, k) => (k ? ctx.lineTo(p.x + ox, p.y + oy) : ctx.moveTo(p.x + ox, p.y + oy)));
+            ctx.closePath();
+            ctx.fillStyle = c.color;
+            ctx.fill();
+            // borde del mismo color: tapa las rendijas entre caras vecinas
+            ctx.strokeStyle = c.color;
+            ctx.lineWidth = 1;
+            ctx.stroke();
+            ctx.restore();
         }
     }
 

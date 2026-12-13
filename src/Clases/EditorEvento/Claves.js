@@ -22,7 +22,18 @@ export const PROPIEDADES = {
     opacidad: {etiqueta: "Opacidad",   base: (g) => num(g.opacidad, 1)},
     // 8A: solo la camara
     zoom:     {etiqueta: "Zoom",       base: (g) => num(g.camara?.zoom, 1)},
+    // 3D proyectado (planeacion_3d.md): solo cuentan si la escena tiene escena.tres_d.
+    // z: profundidad de cualquier objeto; giro_* y fov: solo la camara. Se guardan en grupo.tres_d
+    z:        {etiqueta: "Profundidad Z", base: (g) => num(g.tres_d?.z, 0), tres_d: true},
+    // fase 2: giro 3D de un objeto (sobre su ancla)
+    rot_x:    {etiqueta: "Giro 3D en X", base: (g) => num(g.tres_d?.rot_x, 0), tres_d: true},
+    rot_y:    {etiqueta: "Giro 3D en Y", base: (g) => num(g.tres_d?.rot_y, 0), tres_d: true},
+    giro_x:   {etiqueta: "Giro X (cámara 3D)", base: (g) => num(g.tres_d?.giro_x, 0), tres_d: true},
+    giro_y:   {etiqueta: "Giro Y (cámara 3D)", base: (g) => num(g.tres_d?.giro_y, 0), tres_d: true},
+    giro_z:   {etiqueta: "Giro Z (cámara 3D)", base: (g) => num(g.tres_d?.giro_z, 0), tres_d: true},
+    fov:      {etiqueta: "Campo de visión (cámara 3D)", base: (g) => num(g.tres_d?.fov, 45), tres_d: true},
 };
+export const PROPIEDADES_3D = Object.keys(PROPIEDADES).filter((p) => PROPIEDADES[p].tres_d);
 
 export const INTERPOLACIONES = {
     lineal:   {etiqueta: "Lineal",   f: (u) => u},

@@ -1,0 +1,587 @@
+{
+ "tipo": "escena",
+ "nombre": "2. Los equipos",
+ "duracion": 15500,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "sonido": "no_lleva",
+ "estilo": {
+  "papel": {
+   "intensidad": 0.12,
+   "fibras": 0.6,
+   "escala": 1
+  }
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     290,
+     "suave"
+    ],
+    [
+     2199,
+     430,
+     "mantener"
+    ],
+    [
+     2200,
+     170,
+     "suave"
+    ],
+    [
+     4599,
+     180,
+     "mantener"
+    ],
+    [
+     4600,
+     490,
+     "suave"
+    ],
+    [
+     6999,
+     480,
+     "mantener"
+    ],
+    [
+     7000,
+     190,
+     "suave"
+    ],
+    [
+     10199,
+     190,
+     "mantener"
+    ],
+    [
+     10200,
+     155,
+     "suave"
+    ],
+    [
+     15500,
+     145,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     700,
+     "suave"
+    ],
+    [
+     2199,
+     720,
+     "mantener"
+    ],
+    [
+     2200,
+     890,
+     "suave"
+    ],
+    [
+     4599,
+     890,
+     "mantener"
+    ],
+    [
+     4600,
+     890,
+     "suave"
+    ],
+    [
+     6999,
+     890,
+     "mantener"
+    ],
+    [
+     7000,
+     860,
+     "suave"
+    ],
+    [
+     10199,
+     870,
+     "mantener"
+    ],
+    [
+     10200,
+     890,
+     "suave"
+    ],
+    [
+     15500,
+     890,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     2199,
+     1.06,
+     "mantener"
+    ],
+    [
+     2200,
+     1.6,
+     "suave"
+    ],
+    [
+     4599,
+     1.65,
+     "mantener"
+    ],
+    [
+     4600,
+     1.6,
+     "suave"
+    ],
+    [
+     6999,
+     1.65,
+     "mantener"
+    ],
+    [
+     7000,
+     1.3,
+     "suave"
+    ],
+    [
+     10199,
+     1.4,
+     "mantener"
+    ],
+    [
+     10200,
+     1.9,
+     "suave"
+    ],
+    [
+     15500,
+     2,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo campamento base (lejos)",
+   "nombre": "fondo_0_lejos",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo campamento base",
+   "nombre": "fondo_0",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Carpa amarilla",
+   "nombre": "carpa_1",
+   "en": [
+    20,
+    992
+   ],
+   "escala": 0.8
+  },
+  {
+   "instancia": "Carpa naranja",
+   "nombre": "carpa_2",
+   "en": [
+    380,
+    994
+   ],
+   "escala": 0.9
+  },
+  {
+   "instancia": "Carpa azul",
+   "nombre": "carpa_3",
+   "en": [
+    660,
+    1000
+   ],
+   "escala": 0.8
+  },
+  {
+   "instancia": "Alpinista Namba (campamento)",
+   "nombre": "namba",
+   "en": [
+    50,
+    996
+   ],
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "escala": 0.8
+  },
+  {
+   "instancia": "Alpinista Hall (campamento)",
+   "nombre": "hall",
+   "en": [
+    130,
+    994
+   ],
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     10200,
+     "Hablar"
+    ]
+   ],
+   "escala": 0.85
+  },
+  {
+   "instancia": "Alpinista Hansen (campamento)",
+   "nombre": "hansen",
+   "en": [
+    215,
+    992
+   ],
+   "acciones": [
+    [
+     300,
+     "Quieto"
+    ]
+   ],
+   "espejo": true,
+   "escala": 0.85
+  },
+  {
+   "instancia": "Alpinista Weathers (campamento)",
+   "nombre": "weathers",
+   "en": [
+    295,
+    990
+   ],
+   "acciones": [
+    [
+     700,
+     "Quieto"
+    ]
+   ],
+   "espejo": true,
+   "escala": 0.85
+  },
+  {
+   "instancia": "Alpinista Boukreev (campamento)",
+   "nombre": "boukreev",
+   "en": [
+    410,
+    993
+   ],
+   "acciones": [
+    [
+     200,
+     "Quieto"
+    ]
+   ],
+   "escala": 0.85
+  },
+  {
+   "instancia": "Alpinista Fischer (campamento)",
+   "nombre": "fischer",
+   "en": [
+    490,
+    995
+   ],
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "escala": 0.85
+  },
+  {
+   "instancia": "Alpinista Sherpa 2 (campamento)",
+   "nombre": "sherpa_2",
+   "en": [
+    570,
+    997
+   ],
+   "acciones": [
+    [
+     500,
+     "Quieto"
+    ]
+   ],
+   "espejo": true,
+   "escala": 0.8
+  }
+ ],
+ "efectos": [],
+ "dialogos": [
+  {
+   "estilo": "texto",
+   "texto": "CAMPAMENTO BASE · 5.364 m",
+   "desde": 200,
+   "hasta": 2200,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.3
+    ]
+   },
+   "tamano": 28,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "texto": "Dos de los mejores guías del mundo, Rob Hall y Scott Fischer, llevan clientes a la cima.",
+   "desde": 300,
+   "hasta": 6900,
+   "estilo": "narrador",
+   "posicion": "arriba",
+   "velocidad": 30
+  },
+  {
+   "estilo": "texto",
+   "texto": "ROB HALL · NUEVA ZELANDA",
+   "desde": 2300,
+   "hasta": 4600,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.3
+    ]
+   },
+   "tamano": 30,
+   "color": "#ff8a7a",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "quien": "namba",
+   "parte": "bota_cerca",
+   "en": [
+    0,
+    24
+   ],
+   "texto": "Yasuko Namba",
+   "desde": 2500,
+   "hasta": 4600,
+   "tamano": 14,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "vertical": "arriba",
+   "velocidad": 0,
+   "entrada": 250,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.95)",
+   "resplandor": 8
+  },
+  {
+   "estilo": "texto",
+   "quien": "hall",
+   "parte": "bota_cerca",
+   "en": [
+    0,
+    58
+   ],
+   "texto": "Rob Hall\nguía",
+   "desde": 2500,
+   "hasta": 4600,
+   "tamano": 14,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "vertical": "arriba",
+   "velocidad": 0,
+   "entrada": 250,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.95)",
+   "resplandor": 8
+  },
+  {
+   "estilo": "texto",
+   "quien": "hansen",
+   "parte": "bota_cerca",
+   "en": [
+    0,
+    24
+   ],
+   "texto": "Doug Hansen",
+   "desde": 2500,
+   "hasta": 4600,
+   "tamano": 14,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "vertical": "arriba",
+   "velocidad": 0,
+   "entrada": 250,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.95)",
+   "resplandor": 8
+  },
+  {
+   "estilo": "texto",
+   "quien": "weathers",
+   "parte": "bota_cerca",
+   "en": [
+    0,
+    58
+   ],
+   "texto": "Beck Weathers",
+   "desde": 2500,
+   "hasta": 4600,
+   "tamano": 14,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "vertical": "arriba",
+   "velocidad": 0,
+   "entrada": 250,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.95)",
+   "resplandor": 8
+  },
+  {
+   "estilo": "texto",
+   "texto": "SCOTT FISCHER · EE. UU.",
+   "desde": 4700,
+   "hasta": 7000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.3
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffd166",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "quien": "boukreev",
+   "parte": "bota_cerca",
+   "en": [
+    0,
+    58
+   ],
+   "texto": "Anatoli Boukreev\nguía",
+   "desde": 4900,
+   "hasta": 7000,
+   "tamano": 14,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "vertical": "arriba",
+   "velocidad": 0,
+   "entrada": 250,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.95)",
+   "resplandor": 8
+  },
+  {
+   "estilo": "texto",
+   "quien": "fischer",
+   "parte": "bota_cerca",
+   "en": [
+    0,
+    24
+   ],
+   "texto": "Scott Fischer\nguía",
+   "desde": 4900,
+   "hasta": 7000,
+   "tamano": 14,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "vertical": "arriba",
+   "velocidad": 0,
+   "entrada": 250,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.95)",
+   "resplandor": 8
+  },
+  {
+   "texto": "Algunos pagaron sesenta y cinco mil dólares.",
+   "desde": 7100,
+   "hasta": 10100,
+   "estilo": "narrador",
+   "posicion": "arriba",
+   "velocidad": 30
+  },
+  {
+   "estilo": "texto",
+   "texto": "HASTA USD 65.000 POR PERSONA",
+   "desde": 8300,
+   "hasta": 10200,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.3
+    ]
+   },
+   "tamano": 28,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "quien": "hall",
+   "parte": "cara",
+   "texto": "Con suficiente terquedad, cualquier tonto sube esta montaña. Lo difícil es bajar vivo.",
+   "desde": 10500,
+   "hasta": 15300,
+   "velocidad": 28
+  }
+ ]
+}

@@ -1,0 +1,988 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería (plano)",
+ "duracion": 21000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "mantener"
+    ],
+    [
+     3000,
+     4360,
+     "mantener"
+    ],
+    [
+     6000,
+     8360,
+     "mantener"
+    ],
+    [
+     9000,
+     12360,
+     "mantener"
+    ],
+    [
+     12000,
+     16360,
+     "mantener"
+    ],
+    [
+     15000,
+     20360,
+     "mantener"
+    ],
+    [
+     18000,
+     24360,
+     "mantener"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     900,
+     "mantener"
+    ],
+    [
+     3000,
+     900,
+     "mantener"
+    ],
+    [
+     6000,
+     600,
+     "mantener"
+    ],
+    [
+     9000,
+     880,
+     "mantener"
+    ],
+    [
+     12000,
+     880,
+     "mantener"
+    ],
+    [
+     15000,
+     900,
+     "mantener"
+    ],
+    [
+     18000,
+     880,
+     "mantener"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.68,
+     "mantener"
+    ],
+    [
+     3000,
+     0.68,
+     "mantener"
+    ],
+    [
+     6000,
+     0.66,
+     "mantener"
+    ],
+    [
+     9000,
+     0.8,
+     "mantener"
+    ],
+    [
+     12000,
+     0.8,
+     "mantener"
+    ],
+    [
+     15000,
+     0.68,
+     "mantener"
+    ],
+    [
+     18000,
+     0.8,
+     "mantener"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo playa (plano)",
+   "nombre": "fondo_0",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo playa (plano)",
+   "nombre": "fondo_1",
+   "en": [
+    4360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo dunas (plano)",
+   "nombre": "fondo_3",
+   "en": [
+    12360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo estacionamiento (plano)",
+   "nombre": "fondo_4",
+   "en": [
+    16360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo playa (plano)",
+   "nombre": "fondo_5",
+   "en": [
+    20360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo parque (plano)",
+   "nombre": "fondo_6",
+   "en": [
+    24360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Ballena (plano)",
+   "nombre": "ballena0",
+   "en": [
+    330,
+    960
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Oler"
+    ]
+   ]
+  },
+  {
+   "instancia": "Cartel de carretera (plano)",
+   "nombre": "cartel0",
+   "en": [
+    660,
+    1020
+   ],
+   "escala": 0.8,
+   "plano": 2
+  },
+  {
+   "instancia": "Curioso 1 (plano)",
+   "nombre": "cur0a",
+   "en": [
+    80,
+    1080
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Taparse la nariz"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Curioso 3 (plano)",
+   "nombre": "cur0b",
+   "en": [
+    200,
+    1090
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Taparse la nariz"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Camioneta de Carreteras (plano)",
+   "nombre": "camioneta0",
+   "en": [
+    960,
+    1100
+   ],
+   "escala": 0.7,
+   "acciones": [
+    [
+     0,
+     "Andar"
+    ],
+    [
+     1800,
+     "Quieta"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      1060
+     ],
+     [
+      1800,
+      560,
+      "suave"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Ballena (plano)",
+   "nombre": "ballena1",
+   "en": [
+    4330,
+    960
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ],
+    [
+     4500,
+     "Sacudida",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Detonador (plano)",
+   "nombre": "detonador1",
+   "en": [
+    4220,
+    1053
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Arriba"
+    ],
+    [
+     4350,
+     "Bajar",
+     false
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Trabajador (plano)",
+   "nombre": "trabajador1",
+   "en": [
+    4128,
+    1090
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     3850,
+     "Detonar",
+     false
+    ]
+   ],
+   "plano": 4
+  },
+  {
+   "instancia": "Explosión (plano)",
+   "nombre": "explosion1",
+   "en": [
+    4330,
+    960
+   ],
+   "escala": 1,
+   "acciones": [
+    [
+     0,
+     "Nada"
+    ],
+    [
+     4500,
+     "Estallar",
+     false
+    ]
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Pizarra del plan (plano)",
+   "nombre": "pizarra2",
+   "en": [
+    8360,
+    1000
+   ],
+   "escala": 1,
+   "acciones": [
+    [
+     0,
+     "Vacia"
+    ],
+    [
+     6100,
+     "Dibujar",
+     false
+    ]
+   ],
+   "plano": -5
+  },
+  {
+   "instancia": "Puntero (plano)",
+   "nombre": "puntero2",
+   "en": [
+    8050,
+    420
+   ],
+   "escala": 1,
+   "plano": 3,
+   "claves": {
+    "x": [
+     [
+      6250,
+      8050,
+      "suave"
+     ],
+     [
+      6580,
+      8190,
+      "suave"
+     ],
+     [
+      6910,
+      8300,
+      "suave"
+     ],
+     [
+      7240,
+      8425,
+      "suave"
+     ],
+     [
+      7570,
+      8535,
+      "suave"
+     ],
+     [
+      7900,
+      8615,
+      "suave"
+     ],
+     [
+      8230,
+      8730,
+      "suave"
+     ],
+     [
+      8560,
+      8285,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      6250,
+      420,
+      "suave"
+     ],
+     [
+      6580,
+      430,
+      "suave"
+     ],
+     [
+      6910,
+      430,
+      "suave"
+     ],
+     [
+      7240,
+      430,
+      "suave"
+     ],
+     [
+      7570,
+      410,
+      "suave"
+     ],
+     [
+      7900,
+      430,
+      "suave"
+     ],
+     [
+      8230,
+      410,
+      "suave"
+     ],
+     [
+      8560,
+      590,
+      "suave"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gaviota2",
+   "en": [
+    8660,
+    704
+   ],
+   "escala": 1.6,
+   "acciones": [
+    [
+     0,
+     "Comer con servilleta"
+    ]
+   ]
+  },
+  {
+   "instancia": "Ballena (plano)",
+   "nombre": "ballena3",
+   "en": [
+    12420,
+    750
+   ],
+   "escala": 0.12,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "plano": -9
+  },
+  {
+   "instancia": "Curioso 2 (plano)",
+   "nombre": "cur3a",
+   "en": [
+    12100,
+    1040
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Mirar arriba"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Reportero con cámara (plano)",
+   "nombre": "rep3",
+   "en": [
+    12280,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Foto"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Curioso 4 (plano)",
+   "nombre": "cur3b",
+   "en": [
+    12480,
+    1050
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Curioso 1 (plano)",
+   "nombre": "cur3c",
+   "en": [
+    12640,
+    1070
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Cubrirse"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Auto (plano)",
+   "nombre": "auto4",
+   "en": [
+    16380,
+    980
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     13000,
+     "Aplastarse",
+     false
+    ]
+   ],
+   "plano": 1
+  },
+  {
+   "instancia": "Trozo grande (plano)",
+   "nombre": "trozo4",
+   "en": [
+    16400,
+    844
+   ],
+   "escala": 0.9,
+   "plano": 3,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      12500,
+      -300,
+      "entrar"
+     ],
+     [
+      13000,
+      830
+     ],
+     [
+      13300,
+      844
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Restos de ballena (plano)",
+   "nombre": "restos5",
+   "en": [
+    20330,
+    960
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Oler"
+    ]
+   ]
+  },
+  {
+   "instancia": "Montículo de arena (plano)",
+   "nombre": "monticulo5",
+   "en": [
+    20640,
+    1060
+   ],
+   "escala": 0.8,
+   "plano": 2,
+   "claves": {
+    "escala_y": [
+     [
+      0,
+      0.3,
+      "mantener"
+     ],
+     [
+      15000,
+      0.3,
+      "suave"
+     ],
+     [
+      18000,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trabajador con pala (plano)",
+   "nombre": "pala5a",
+   "en": [
+    20100,
+    1090
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Palear"
+    ]
+   ],
+   "plano": 4
+  },
+  {
+   "instancia": "Trabajador con pala 2 (plano)",
+   "nombre": "pala5b",
+   "en": [
+    20420,
+    1100
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Palear"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gav5_0",
+   "en": [
+    20260,
+    500
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Volar"
+    ]
+   ],
+   "plano": 5,
+   "claves": {
+    "x": [
+     [
+      0,
+      20260
+     ],
+     [
+      18000,
+      20860
+     ]
+    ],
+    "y": [
+     [
+      0,
+      500
+     ],
+     [
+      18000,
+      200
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gav5_1",
+   "en": [
+    20380,
+    440
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Volar"
+    ]
+   ],
+   "plano": 5,
+   "claves": {
+    "x": [
+     [
+      0,
+      20380
+     ],
+     [
+      18000,
+      21020
+     ]
+    ],
+    "y": [
+     [
+      0,
+      440
+     ],
+     [
+      18000,
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Gaviota (plano)",
+   "nombre": "gav5_2",
+   "en": [
+    20500,
+    380
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Volar"
+    ]
+   ],
+   "plano": 5,
+   "claves": {
+    "x": [
+     [
+      0,
+      20500
+     ],
+     [
+      18000,
+      21180
+     ]
+    ],
+    "y": [
+     [
+      0,
+      380
+     ],
+     [
+      18000,
+      80
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Cartel del parque (plano)",
+   "nombre": "cartel6",
+   "en": [
+    24320,
+    960
+   ],
+   "escala": 1,
+   "plano": 1
+  },
+  {
+   "instancia": "Turista con cámara (plano)",
+   "nombre": "turista6",
+   "en": [
+    24660,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Foto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "La playa: olor, curiosos, cartel y camioneta",
+   "desde": 100,
+   "hasta": 2900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "El detonador y la explosión",
+   "desde": 3100,
+   "hasta": 5900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "La pizarra del plan, con puntero",
+   "desde": 6100,
+   "hasta": 8900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "El público y la prensa en las dunas",
+   "desde": 9100,
+   "hasta": 11900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "El auto aplastado",
+   "desde": 12100,
+   "hasta": 14900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "Los restos: gaviotas que huyen y palas",
+   "desde": 15100,
+   "hasta": 17900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "El parque de hoy",
+   "desde": 18100,
+   "hasta": 20900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "PLAYA = CARRETERA",
+   "desde": 100,
+   "hasta": 2900,
+   "estilo": "texto",
+   "en": [
+    528,
+    704
+   ],
+   "tamano": 26,
+   "color": "#f4f4f0",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "PARQUE MEMORIAL DE LA",
+   "desde": 18100,
+   "hasta": 20900,
+   "estilo": "texto",
+   "en": [
+    24100,
+    540
+   ],
+   "tamano": 22,
+   "color": "#fff4dc",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "BALLENA EXPLOSIVA",
+   "desde": 18100,
+   "hasta": 20900,
+   "estilo": "texto",
+   "en": [
+    24100,
+    574
+   ],
+   "tamano": 26,
+   "color": "#fff4dc",
+   "fuente": "serif",
+   "velocidad": 0
+  }
+ ]
+}

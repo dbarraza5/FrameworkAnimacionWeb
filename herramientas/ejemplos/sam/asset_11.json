@@ -1,0 +1,330 @@
+{
+ "tipo": "asset",
+ "nombre": "Torpedo",
+ "duracion": 500,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 500,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Andar",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 300,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "torpedo",
+   "partes": [
+    {
+     "nombre": "torpedo_burbujas",
+     "partes": [
+      {
+       "nombre": "burbuja0",
+       "en": [
+        -70,
+        5
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 10
+       },
+       "color": "rgba(230,245,255,0.7)"
+      },
+      {
+       "nombre": "burbuja1",
+       "en": [
+        -96,
+        -6
+       ],
+       "circulo": {
+        "r": 5.5,
+        "lados": 10
+       },
+       "color": "rgba(230,245,255,0.7)"
+      },
+      {
+       "nombre": "burbuja2",
+       "en": [
+        -122,
+        5
+       ],
+       "circulo": {
+        "r": 7,
+        "lados": 10
+       },
+       "color": "rgba(230,245,255,0.7)"
+      },
+      {
+       "nombre": "burbuja3",
+       "en": [
+        -148,
+        -6
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 10
+       },
+       "color": "rgba(230,245,255,0.7)"
+      },
+      {
+       "nombre": "burbuja4",
+       "en": [
+        -174,
+        5
+       ],
+       "circulo": {
+        "r": 5.5,
+        "lados": 10
+       },
+       "color": "rgba(230,245,255,0.7)"
+      },
+      {
+       "nombre": "burbuja5",
+       "en": [
+        -200,
+        -6
+       ],
+       "circulo": {
+        "r": 7,
+        "lados": 10
+       },
+       "color": "rgba(230,245,255,0.7)"
+      },
+      {
+       "nombre": "burbuja6",
+       "en": [
+        -226,
+        5
+       ],
+       "circulo": {
+        "r": 4,
+        "lados": 10
+       },
+       "color": "rgba(230,245,255,0.7)"
+      }
+     ],
+     "claves": {
+      "x": [
+       [
+        0,
+        0,
+        "lineal"
+       ],
+       [
+        50,
+        -1.67,
+        "lineal"
+       ],
+       [
+        100,
+        -3.33,
+        "lineal"
+       ],
+       [
+        150,
+        -5,
+        "lineal"
+       ],
+       [
+        200,
+        -6.67,
+        "lineal"
+       ],
+       [
+        250,
+        -8.33,
+        "lineal"
+       ],
+       [
+        300,
+        -10,
+        "lineal"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "torpedo_cuerpo",
+     "color": "#7d868e",
+     "borde": "#3a4046",
+     "poligono": [
+      [
+       -56,
+       -7
+      ],
+      [
+       40,
+       -7
+      ],
+      [
+       52,
+       -4
+      ],
+      [
+       56,
+       0
+      ],
+      [
+       52,
+       4
+      ],
+      [
+       40,
+       7
+      ],
+      [
+       -56,
+       7
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -7
+      ],
+      "a": [
+       0,
+       7
+      ],
+      "colores": [
+       [
+        0,
+        "#a9b2b9"
+       ],
+       [
+        1,
+        "#5f676e"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "torpedo_aleta",
+     "color": "#5f676e",
+     "poligono": [
+      [
+       -56,
+       -7
+      ],
+      [
+       -64,
+       -14
+      ],
+      [
+       -62,
+       0
+      ],
+      [
+       -64,
+       14
+      ],
+      [
+       -56,
+       7
+      ]
+     ]
+    },
+    {
+     "nombre": "helice",
+     "en": [
+      -66,
+      0
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "partes": [
+      {
+       "nombre": "helice_pala",
+       "color": "#b8902e",
+       "poligono": [
+        [
+         -2,
+         -10
+        ],
+        [
+         2,
+         -10
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         -2,
+         10
+        ]
+       ]
+      }
+     ],
+     "claves": {
+      "escala_y": [
+       [
+        0,
+        1,
+        "lineal"
+       ],
+       [
+        50,
+        0.5,
+        "lineal"
+       ],
+       [
+        100,
+        -0.5,
+        "lineal"
+       ],
+       [
+        150,
+        -1,
+        "lineal"
+       ],
+       [
+        200,
+        -0.5,
+        "lineal"
+       ],
+       [
+        250,
+        0.5,
+        "lineal"
+       ],
+       [
+        300,
+        1,
+        "lineal"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

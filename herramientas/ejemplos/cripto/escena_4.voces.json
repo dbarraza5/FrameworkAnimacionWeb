@@ -1,0 +1,1167 @@
+{
+ "tipo": "escena",
+ "nombre": "4. La entidad",
+ "duracion": 17358,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     5168,
+     360,
+     "mantener"
+    ],
+    [
+     5169,
+     4360,
+     "suave"
+    ],
+    [
+     11224,
+     4360,
+     "mantener"
+    ],
+    [
+     11225,
+     8360,
+     "suave"
+    ],
+    [
+     17358,
+     8360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     840,
+     "suave"
+    ],
+    [
+     5168,
+     800,
+     "mantener"
+    ],
+    [
+     5169,
+     820,
+     "suave"
+    ],
+    [
+     11224,
+     800,
+     "mantener"
+    ],
+    [
+     11225,
+     820,
+     "suave"
+    ],
+    [
+     17358,
+     820,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.78,
+     "suave"
+    ],
+    [
+     5168,
+     0.66,
+     "mantener"
+    ],
+    [
+     5169,
+     0.7,
+     "suave"
+    ],
+    [
+     11224,
+     0.74,
+     "mantener"
+    ],
+    [
+     11225,
+     0.8,
+     "suave"
+    ],
+    [
+     17358,
+     0.86,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo pueblo (plano)",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo ciudad (plano)",
+   "nombre": "ciudad_a",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -9,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      900,
+      0,
+      "suave"
+     ],
+     [
+      2700,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Taxista (plano)",
+   "nombre": "paseante0",
+   "en": [
+    -260,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "x": [
+     [
+      0,
+      -260,
+      "mantener"
+     ],
+     [
+      600,
+      -260
+     ],
+     [
+      4800,
+      980
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Enfermera (plano)",
+   "nombre": "paseante1",
+   "en": [
+    980,
+    1110
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      980,
+      "mantener"
+     ],
+     [
+      1020,
+      980
+     ],
+     [
+      5220,
+      -260
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Banquero (plano)",
+   "nombre": "paseante2",
+   "en": [
+    -260,
+    1160
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "plano": 5,
+   "espejo": false,
+   "claves": {
+    "x": [
+     [
+      0,
+      -260,
+      "mantener"
+     ],
+     [
+      1440,
+      -260
+     ],
+     [
+      5640,
+      980
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Panadera (plano)",
+   "nombre": "paseante3",
+   "en": [
+    980,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      980,
+      "mantener"
+     ],
+     [
+      1860,
+      980
+     ],
+     [
+      6060,
+      -260
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Niño (plano)",
+   "nombre": "paseante4",
+   "en": [
+    -260,
+    1110
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "plano": 4,
+   "espejo": false,
+   "claves": {
+    "x": [
+     [
+      0,
+      -260,
+      "mantener"
+     ],
+     [
+      2280,
+      -260
+     ],
+     [
+      6480,
+      980
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Pizzero (plano)",
+   "nombre": "paseante5",
+   "en": [
+    980,
+    1160
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "plano": 5,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      980,
+      "mantener"
+     ],
+     [
+      2700,
+      980
+     ],
+     [
+      6900,
+      -260
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Taxista (plano)",
+   "nombre": "paseante6",
+   "en": [
+    -260,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false,
+   "claves": {
+    "x": [
+     [
+      0,
+      -260,
+      "mantener"
+     ],
+     [
+      3120,
+      -260
+     ],
+     [
+      7320,
+      980
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Enfermera (plano)",
+   "nombre": "paseante7",
+   "en": [
+    980,
+    1110
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      980,
+      "mantener"
+     ],
+     [
+      3540,
+      980
+     ],
+     [
+      7740,
+      -260
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo ciudad (plano)",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Edificio de la memoria (plano)",
+   "nombre": "edificio",
+   "en": [
+    4360,
+    970
+   ],
+   "escala": 0.72,
+   "plano": 1
+  },
+  {
+   "instancia": "Taxista (plano)",
+   "nombre": "persona0",
+   "en": [
+    3940,
+    1120
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false
+  },
+  {
+   "instancia": "Enfermera (plano)",
+   "nombre": "persona1",
+   "en": [
+    4060,
+    1150
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false
+  },
+  {
+   "instancia": "Banquero (plano)",
+   "nombre": "persona2",
+   "en": [
+    4190,
+    1130
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": false
+  },
+  {
+   "instancia": "Panadera (plano)",
+   "nombre": "persona3",
+   "en": [
+    4530,
+    1140
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true
+  },
+  {
+   "instancia": "Niño (plano)",
+   "nombre": "persona4",
+   "en": [
+    4660,
+    1160
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true
+  },
+  {
+   "instancia": "Pizzero (plano)",
+   "nombre": "persona5",
+   "en": [
+    4790,
+    1120
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tablilla0",
+   "en": [
+    3940,
+    900
+   ],
+   "escala": 0.7,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      3940,
+      "mantener"
+     ],
+     [
+      5769,
+      3940,
+      "suave"
+     ],
+     [
+      6669,
+      4360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      900,
+      "mantener"
+     ],
+     [
+      5769,
+      900,
+      "suave"
+     ],
+     [
+      6669,
+      850
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5769,
+      1,
+      "mantener"
+     ],
+     [
+      6669,
+      1,
+      "suave"
+     ],
+     [
+      6869,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tablilla1",
+   "en": [
+    4060,
+    930
+   ],
+   "escala": 0.7,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      4060,
+      "mantener"
+     ],
+     [
+      6069,
+      4060,
+      "suave"
+     ],
+     [
+      6969,
+      4360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      930,
+      "mantener"
+     ],
+     [
+      6069,
+      930,
+      "suave"
+     ],
+     [
+      6969,
+      850
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6069,
+      1,
+      "mantener"
+     ],
+     [
+      6969,
+      1,
+      "suave"
+     ],
+     [
+      7169,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tablilla2",
+   "en": [
+    4190,
+    910
+   ],
+   "escala": 0.7,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      4190,
+      "mantener"
+     ],
+     [
+      6369,
+      4190,
+      "suave"
+     ],
+     [
+      7269,
+      4360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      910,
+      "mantener"
+     ],
+     [
+      6369,
+      910,
+      "suave"
+     ],
+     [
+      7269,
+      850
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6369,
+      1,
+      "mantener"
+     ],
+     [
+      7269,
+      1,
+      "suave"
+     ],
+     [
+      7469,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tablilla3",
+   "en": [
+    4530,
+    920
+   ],
+   "escala": 0.7,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      4530,
+      "mantener"
+     ],
+     [
+      6669,
+      4530,
+      "suave"
+     ],
+     [
+      7569,
+      4360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      920,
+      "mantener"
+     ],
+     [
+      6669,
+      920,
+      "suave"
+     ],
+     [
+      7569,
+      850
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6669,
+      1,
+      "mantener"
+     ],
+     [
+      7569,
+      1,
+      "suave"
+     ],
+     [
+      7769,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tablilla4",
+   "en": [
+    4660,
+    940
+   ],
+   "escala": 0.7,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      4660,
+      "mantener"
+     ],
+     [
+      6969,
+      4660,
+      "suave"
+     ],
+     [
+      7869,
+      4360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      940,
+      "mantener"
+     ],
+     [
+      6969,
+      940,
+      "suave"
+     ],
+     [
+      7869,
+      850
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6969,
+      1,
+      "mantener"
+     ],
+     [
+      7869,
+      1,
+      "suave"
+     ],
+     [
+      8069,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Tablilla de testigo (plano)",
+   "nombre": "tablilla5",
+   "en": [
+    4790,
+    900
+   ],
+   "escala": 0.7,
+   "plano": 4,
+   "claves": {
+    "x": [
+     [
+      0,
+      4790,
+      "mantener"
+     ],
+     [
+      7269,
+      4790,
+      "suave"
+     ],
+     [
+      8169,
+      4360
+     ]
+    ],
+    "y": [
+     [
+      0,
+      900,
+      "mantener"
+     ],
+     [
+      7269,
+      900,
+      "suave"
+     ],
+     [
+      8169,
+      850
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7269,
+      1,
+      "mantener"
+     ],
+     [
+      8169,
+      1,
+      "suave"
+     ],
+     [
+      8369,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo archivo (plano)",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Archivero (plano)",
+   "nombre": "archivero",
+   "en": [
+    8190,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Explicar"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Libro gigante (plano)",
+   "nombre": "libro",
+   "en": [
+    8450,
+    980
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     12625,
+     "Anotar",
+     false
+    ]
+   ],
+   "plano": 3
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Pero las ciudades crecieron y ya no podíamos conocer a todos.",
+   "desde": 150,
+   "hasta": 5069,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "Así que empezamos a confiar en una entidad que guarda la memoria por todos:",
+   "desde": 5169,
+   "hasta": 11125,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "el registro anota de quién es tu casa, y el banco, cuánto dinero tienes.",
+   "desde": 11225,
+   "hasta": 16958,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "Ya no podemos conocer a todos",
+   "desde": 500,
+   "hasta": 4969,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "De muchos testigos → a uno solo",
+   "desde": 5569,
+   "hasta": 11125,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 38,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "REGISTRO",
+   "desde": 5169,
+   "hasta": 11225,
+   "estilo": "texto",
+   "en": [
+    4172.8,
+    712.96
+   ],
+   "tamano": 17,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "NOTARÍA",
+   "desde": 5169,
+   "hasta": 11225,
+   "estilo": "texto",
+   "en": [
+    4322.2,
+    712.96
+   ],
+   "tamano": 17,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "BANCO",
+   "desde": 5169,
+   "hasta": 11225,
+   "estilo": "texto",
+   "en": [
+    4477,
+    712.96
+   ],
+   "tamano": 17,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 9d41ccf9",
+   "t": 150,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador c3f823f9",
+   "t": 5169,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador d7e58870",
+   "t": 11225,
+   "volumen": 1
+  },
+  {
+   "sonido": "Pueblo antiguo",
+   "t": 0,
+   "volumen": 0.175,
+   "recorte": [
+    0,
+    1600
+   ],
+   "fundido": {
+    "entrada": 200,
+    "salida": 900
+   }
+  },
+  {
+   "sonido": "Ciudad",
+   "t": 900,
+   "volumen": 0.2,
+   "recorte": [
+    0,
+    5200
+   ],
+   "fundido": {
+    "entrada": 900,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Ciudad",
+   "t": 6100,
+   "volumen": 0.2,
+   "recorte": [
+    0,
+    5125
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 400
+   }
+  },
+  {
+   "sonido": "Pluma escribiendo",
+   "t": 12625,
+   "volumen": 0.4
+  },
+  {
+   "sonido": "Música: Wallpaper",
+   "t": 0,
+   "volumen": 0.18,
+   "recorte": [
+    57616,
+    74974
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 60
+   }
+  }
+ ]
+}

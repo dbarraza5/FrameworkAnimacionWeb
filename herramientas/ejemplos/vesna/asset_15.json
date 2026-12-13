@@ -1,0 +1,533 @@
+{
+ "tipo": "asset",
+ "nombre": "Fondo cielo alto",
+ "partes": [
+  {
+   "nombre": "fondo_cielo_alto",
+   "partes": [
+    {
+     "nombre": "ca_cielo",
+     "rect": [
+      -460,
+      -1500,
+      460,
+      0
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -1500
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#173a6e"
+       ],
+       [
+        0.7,
+        "#4f86bf"
+       ],
+       [
+        1,
+        "#9cc8e4"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ca_sol",
+     "en": [
+      250,
+      -620
+     ],
+     "circulo": {
+      "r": 46,
+      "lados": 28
+     },
+     "color": "#fff6dc",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "ca_sol_halo",
+     "en": [
+      250,
+      -620
+     ],
+     "circulo": {
+      "r": 220,
+      "lados": 28
+     },
+     "mezcla": "suma",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 220,
+      "colores": [
+       [
+        0,
+        "rgba(255,240,200,0.45)"
+       ],
+       [
+        1,
+        "rgba(255,240,200,0)"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ca_mar_nubes",
+     "rect": [
+      -460,
+      -40,
+      460,
+      1100
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -40
+      ],
+      "a": [
+       0,
+       600
+      ],
+      "colores": [
+       [
+        0,
+        "#eef4f8"
+       ],
+       [
+        1,
+        "#c9d8e6"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ca_nube0",
+     "partes": [
+      {
+       "nombre": "ca_nube0_sombra",
+       "color": "#c9d8e6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -458,
+         -34.4
+        ],
+        [
+         -248,
+         -34.4
+        ],
+        [
+         -262,
+         -20.4
+        ],
+        [
+         -444,
+         -20.4
+        ]
+       ]
+      },
+      {
+       "nombre": "ca_nube0_c0",
+       "en": [
+        -424.4,
+        -40
+       ],
+       "circulo": {
+        "r": 36.4,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube0_c1",
+       "en": [
+        -379.6,
+        -59.599999999999994
+       ],
+       "circulo": {
+        "r": 44.8,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube0_c2",
+       "en": [
+        -326.4,
+        -51.2
+       ],
+       "circulo": {
+        "r": 39.199999999999996,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube0_c3",
+       "en": [
+        -287.2,
+        -37.2
+       ],
+       "circulo": {
+        "r": 28,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube0_base",
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -458,
+         -45.6
+        ],
+        [
+         -253.60000000000002,
+         -45.6
+        ],
+        [
+         -253.60000000000002,
+         -31.6
+        ],
+        [
+         -458,
+         -31.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ca_nube1",
+     "partes": [
+      {
+       "nombre": "ca_nube1_sombra",
+       "color": "#c9d8e6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -246,
+         -52.8
+        ],
+        [
+         24,
+         -52.8
+        ],
+        [
+         6,
+         -34.8
+        ],
+        [
+         -228,
+         -34.8
+        ]
+       ]
+      },
+      {
+       "nombre": "ca_nube1_c0",
+       "en": [
+        -202.8,
+        -60
+       ],
+       "circulo": {
+        "r": 46.800000000000004,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube1_c1",
+       "en": [
+        -145.2,
+        -85.2
+       ],
+       "circulo": {
+        "r": 57.6,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube1_c2",
+       "en": [
+        -76.8,
+        -74.4
+       ],
+       "circulo": {
+        "r": 50.4,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube1_c3",
+       "en": [
+        -26.39999999999999,
+        -56.4
+       ],
+       "circulo": {
+        "r": 36,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube1_base",
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -246,
+         -67.2
+        ],
+        [
+         16.80000000000001,
+         -67.2
+        ],
+        [
+         16.80000000000001,
+         -49.2
+        ],
+        [
+         -246,
+         -49.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ca_nube2",
+     "partes": [
+      {
+       "nombre": "ca_nube2_sombra",
+       "color": "#c9d8e6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         55,
+         -40
+        ],
+        [
+         280,
+         -40
+        ],
+        [
+         265,
+         -25
+        ],
+        [
+         70,
+         -25
+        ]
+       ]
+      },
+      {
+       "nombre": "ca_nube2_c0",
+       "en": [
+        91,
+        -46
+       ],
+       "circulo": {
+        "r": 39,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube2_c1",
+       "en": [
+        139,
+        -67
+       ],
+       "circulo": {
+        "r": 48,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube2_c2",
+       "en": [
+        196,
+        -58
+       ],
+       "circulo": {
+        "r": 42,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube2_c3",
+       "en": [
+        238,
+        -43
+       ],
+       "circulo": {
+        "r": 30,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube2_base",
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         55,
+         -52
+        ],
+        [
+         274,
+         -52
+        ],
+        [
+         274,
+         -37
+        ],
+        [
+         55,
+         -37
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ca_nube3",
+     "partes": [
+      {
+       "nombre": "ca_nube3_sombra",
+       "color": "#c9d8e6",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         268,
+         -47.6
+        ],
+        [
+         508,
+         -47.6
+        ],
+        [
+         492,
+         -31.6
+        ],
+        [
+         284,
+         -31.6
+        ]
+       ]
+      },
+      {
+       "nombre": "ca_nube3_c0",
+       "en": [
+        306.4,
+        -54
+       ],
+       "circulo": {
+        "r": 41.6,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube3_c1",
+       "en": [
+        357.6,
+        -76.4
+       ],
+       "circulo": {
+        "r": 51.2,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube3_c2",
+       "en": [
+        418.4,
+        -66.8
+       ],
+       "circulo": {
+        "r": 44.800000000000004,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube3_c3",
+       "en": [
+        463.2,
+        -50.8
+       ],
+       "circulo": {
+        "r": 32,
+        "lados": 18
+       },
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ca_nube3_base",
+       "color": "#eef4f8",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         268,
+         -60.4
+        ],
+        [
+         501.6,
+         -60.4
+        ],
+        [
+         501.6,
+         -44.4
+        ],
+        [
+         268,
+         -44.4
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

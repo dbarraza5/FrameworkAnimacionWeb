@@ -1,0 +1,400 @@
+{
+ "tipo": "asset",
+ "nombre": "Oveja (plano)",
+ "partes": [
+  {
+   "nombre": "oveja_todo",
+   "partes": [
+    {
+     "nombre": "oveja",
+     "partes": [
+      {
+       "nombre": "oveja_pata0",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -23,
+         -20
+        ],
+        [
+         -17,
+         -20
+        ],
+        [
+         -17,
+         0
+        ],
+        [
+         -23,
+         0
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -20
+        ],
+        "a": [
+         0,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#625757"
+         ],
+         [
+          1,
+          "#413535"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oveja_pata1",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         17,
+         -20
+        ],
+        [
+         23,
+         -20
+        ],
+        [
+         23,
+         0
+        ],
+        [
+         17,
+         0
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -20
+        ],
+        "a": [
+         0,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#625757"
+         ],
+         [
+          1,
+          "#413535"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oveja_lana0",
+       "en": [
+        -22,
+        -32
+       ],
+       "circulo": {
+        "r": 14,
+        "lados": 14
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -14
+        ],
+        "a": [
+         0,
+         14
+        ],
+        "colores": [
+         [
+          0,
+          "#f6f2e7"
+         ],
+         [
+          1,
+          "#dcd8cc"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oveja_lana1",
+       "en": [
+        -6,
+        -38
+       ],
+       "circulo": {
+        "r": 16,
+        "lados": 14
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         16
+        ],
+        "colores": [
+         [
+          0,
+          "#f6f2e7"
+         ],
+         [
+          1,
+          "#dcd8cc"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oveja_lana2",
+       "en": [
+        12,
+        -36
+       ],
+       "circulo": {
+        "r": 15,
+        "lados": 14
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -15
+        ],
+        "a": [
+         0,
+         15
+        ],
+        "colores": [
+         [
+          0,
+          "#f6f2e7"
+         ],
+         [
+          1,
+          "#dcd8cc"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oveja_lana3",
+       "en": [
+        24,
+        -28
+       ],
+       "circulo": {
+        "r": 12,
+        "lados": 14
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -12
+        ],
+        "a": [
+         0,
+         12
+        ],
+        "colores": [
+         [
+          0,
+          "#f6f2e7"
+         ],
+         [
+          1,
+          "#dcd8cc"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oveja_lana4",
+       "en": [
+        -14,
+        -22
+       ],
+       "circulo": {
+        "r": 13,
+        "lados": 14
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -13
+        ],
+        "a": [
+         0,
+         13
+        ],
+        "colores": [
+         [
+          0,
+          "#f6f2e7"
+         ],
+         [
+          1,
+          "#dcd8cc"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oveja_lana5",
+       "en": [
+        6,
+        -22
+       ],
+       "circulo": {
+        "r": 14,
+        "lados": 14
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -14
+        ],
+        "a": [
+         0,
+         14
+        ],
+        "colores": [
+         [
+          0,
+          "#f6f2e7"
+         ],
+         [
+          1,
+          "#dcd8cc"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oveja_cabeza",
+       "en": [
+        36,
+        -38
+       ],
+       "elipse": [
+        9,
+        12
+       ],
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -12
+        ],
+        "a": [
+         0,
+         12
+        ],
+        "colores": [
+         [
+          0,
+          "#625757"
+         ],
+         [
+          1,
+          "#413535"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oveja_oreja",
+       "en": [
+        32,
+        -46
+       ],
+       "elipse": [
+        5,
+        3
+       ],
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -3
+        ],
+        "a": [
+         0,
+         3
+        ],
+        "colores": [
+         [
+          0,
+          "#625757"
+         ],
+         [
+          1,
+          "#413535"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oveja_ojo",
+       "en": [
+        39,
+        -41
+       ],
+       "circulo": {
+        "r": 1.6,
+        "lados": 6
+       },
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -1.6
+        ],
+        "a": [
+         0,
+         1.6
+        ],
+        "colores": [
+         [
+          0,
+          "#ffffff"
+         ],
+         [
+          1,
+          "#e6e6e6"
+         ]
+        ]
+       }
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

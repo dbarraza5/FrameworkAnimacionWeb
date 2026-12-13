@@ -1,0 +1,629 @@
+{
+ "tipo": "asset",
+ "nombre": "Manzana y plata (plano)",
+ "duracion": 3000,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 3000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Quieta",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 1000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Pudrirse",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 1200,
+   "tiempo_final": 2800,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "mz_sana",
+   "partes": [
+    {
+     "nombre": "mz_sana_fruta",
+     "en": [
+      0,
+      -12
+     ],
+     "circulo": {
+      "r": 12,
+      "lados": 16
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -12
+      ],
+      "a": [
+       0,
+       12
+      ],
+      "colores": [
+       [
+        0,
+        "#fe5844"
+       ],
+       [
+        1,
+        "#e43722"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "mz_sana_rabo",
+     "color": "#7d552c",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -1,
+       -26.400000000000002
+      ],
+      [
+       1,
+       -26.400000000000002
+      ],
+      [
+       1,
+       -21.6
+      ],
+      [
+       -1,
+       -21.6
+      ]
+     ]
+    },
+    {
+     "nombre": "mz_sana_hoja",
+     "color": "#5fb04a",
+     "poligono": [
+      [
+       1,
+       -24
+      ],
+      [
+       9,
+       -27.599999999999998
+      ],
+      [
+       3,
+       -21.6
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1,
+      "lineal"
+     ],
+     [
+      1000,
+      1,
+      "lineal"
+     ],
+     [
+      1200,
+      1,
+      "lineal"
+     ],
+     [
+      1250,
+      0.96,
+      "lineal"
+     ],
+     [
+      1300,
+      0.93,
+      "lineal"
+     ],
+     [
+      1350,
+      0.89,
+      "lineal"
+     ],
+     [
+      1400,
+      0.86,
+      "lineal"
+     ],
+     [
+      1450,
+      0.82,
+      "lineal"
+     ],
+     [
+      1500,
+      0.79,
+      "lineal"
+     ],
+     [
+      1550,
+      0.75,
+      "lineal"
+     ],
+     [
+      1600,
+      0.71,
+      "lineal"
+     ],
+     [
+      1650,
+      0.68,
+      "lineal"
+     ],
+     [
+      1700,
+      0.64,
+      "lineal"
+     ],
+     [
+      1750,
+      0.61,
+      "lineal"
+     ],
+     [
+      1800,
+      0.57,
+      "lineal"
+     ],
+     [
+      1850,
+      0.54,
+      "lineal"
+     ],
+     [
+      1900,
+      0.5,
+      "lineal"
+     ],
+     [
+      1950,
+      0.46,
+      "lineal"
+     ],
+     [
+      2000,
+      0.43,
+      "lineal"
+     ],
+     [
+      2050,
+      0.39,
+      "lineal"
+     ],
+     [
+      2100,
+      0.36,
+      "lineal"
+     ],
+     [
+      2150,
+      0.32,
+      "lineal"
+     ],
+     [
+      2200,
+      0.29,
+      "lineal"
+     ],
+     [
+      2250,
+      0.25,
+      "lineal"
+     ],
+     [
+      2300,
+      0.21,
+      "lineal"
+     ],
+     [
+      2350,
+      0.18,
+      "lineal"
+     ],
+     [
+      2400,
+      0.14,
+      "lineal"
+     ],
+     [
+      2450,
+      0.11,
+      "lineal"
+     ],
+     [
+      2500,
+      0.07,
+      "lineal"
+     ],
+     [
+      2550,
+      0.04,
+      "lineal"
+     ],
+     [
+      2600,
+      0,
+      "lineal"
+     ],
+     [
+      2800,
+      0,
+      "lineal"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "mz_podrida",
+   "partes": [
+    {
+     "nombre": "mz_podrida_fruta",
+     "en": [
+      0,
+      -10
+     ],
+     "circulo": {
+      "r": 10,
+      "lados": 16
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -10
+      ],
+      "a": [
+       0,
+       10
+      ],
+      "colores": [
+       [
+        0,
+        "#9d7a4f"
+       ],
+       [
+        1,
+        "#7f5b2d"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "mz_podrida_rabo",
+     "color": "#7d552c",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -1,
+       -22
+      ],
+      [
+       1,
+       -22
+      ],
+      [
+       1,
+       -18
+      ],
+      [
+       -1,
+       -18
+      ]
+     ]
+    },
+    {
+     "nombre": "mz_podrida_hoja",
+     "color": "#7a663d",
+     "poligono": [
+      [
+       1,
+       -20
+      ],
+      [
+       9,
+       -23
+      ],
+      [
+       3,
+       -18
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      1000,
+      0,
+      "lineal"
+     ],
+     [
+      1200,
+      0,
+      "lineal"
+     ],
+     [
+      1250,
+      0.04,
+      "lineal"
+     ],
+     [
+      1300,
+      0.07,
+      "lineal"
+     ],
+     [
+      1350,
+      0.11,
+      "lineal"
+     ],
+     [
+      1400,
+      0.14,
+      "lineal"
+     ],
+     [
+      1450,
+      0.18,
+      "lineal"
+     ],
+     [
+      1500,
+      0.21,
+      "lineal"
+     ],
+     [
+      1550,
+      0.25,
+      "lineal"
+     ],
+     [
+      1600,
+      0.29,
+      "lineal"
+     ],
+     [
+      1650,
+      0.32,
+      "lineal"
+     ],
+     [
+      1700,
+      0.36,
+      "lineal"
+     ],
+     [
+      1750,
+      0.39,
+      "lineal"
+     ],
+     [
+      1800,
+      0.43,
+      "lineal"
+     ],
+     [
+      1850,
+      0.46,
+      "lineal"
+     ],
+     [
+      1900,
+      0.5,
+      "lineal"
+     ],
+     [
+      1950,
+      0.54,
+      "lineal"
+     ],
+     [
+      2000,
+      0.57,
+      "lineal"
+     ],
+     [
+      2050,
+      0.61,
+      "lineal"
+     ],
+     [
+      2100,
+      0.64,
+      "lineal"
+     ],
+     [
+      2150,
+      0.68,
+      "lineal"
+     ],
+     [
+      2200,
+      0.71,
+      "lineal"
+     ],
+     [
+      2250,
+      0.75,
+      "lineal"
+     ],
+     [
+      2300,
+      0.79,
+      "lineal"
+     ],
+     [
+      2350,
+      0.82,
+      "lineal"
+     ],
+     [
+      2400,
+      0.86,
+      "lineal"
+     ],
+     [
+      2450,
+      0.89,
+      "lineal"
+     ],
+     [
+      2500,
+      0.93,
+      "lineal"
+     ],
+     [
+      2550,
+      0.96,
+      "lineal"
+     ],
+     [
+      2600,
+      1,
+      "lineal"
+     ],
+     [
+      2800,
+      1,
+      "lineal"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "mz_plata",
+   "partes": [
+    {
+     "nombre": "mz_plata_trozo",
+     "partes": [
+      {
+       "nombre": "plata_trozo",
+       "poligono": [
+        [
+         -14,
+         0
+        ],
+        [
+         -16,
+         -8
+        ],
+        [
+         -8,
+         -16
+        ],
+        [
+         6,
+         -15
+        ],
+        [
+         15,
+         -8
+        ],
+        [
+         13,
+         0
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#d1d7e0"
+         ],
+         [
+          1,
+          "#b5bcc5"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "plata_brillo",
+       "color": "#f3f8fd",
+       "poligono": [
+        [
+         -6,
+         -12
+        ],
+        [
+         2,
+         -13
+        ],
+        [
+         -2,
+         -9
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "borde": "rgba(0,0,0,0)"
+  }
+ ]
+}

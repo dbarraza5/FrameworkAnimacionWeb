@@ -1,0 +1,134 @@
+{
+ "tipo": "asset",
+ "nombre": "Etiqueta de precio (plano)",
+ "partes": [
+  {
+   "nombre": "etiqueta_de_precio_todo",
+   "partes": [
+    {
+     "nombre": "et_tarjeta",
+     "poligono": [
+      [
+       -40,
+       -60
+      ],
+      [
+       30,
+       -60
+      ],
+      [
+       44,
+       -40
+      ],
+      [
+       30,
+       -20
+      ],
+      [
+       -40,
+       -20
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -60
+      ],
+      "a": [
+       0,
+       -20
+      ],
+      "colores": [
+       [
+        0,
+        "#fcf6e2"
+       ],
+       [
+        1,
+        "#e3dcc7"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "et_hoyo",
+     "en": [
+      32,
+      -40
+     ],
+     "circulo": {
+      "r": 4,
+      "lados": 8
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -4
+      ],
+      "a": [
+       0,
+       4
+      ],
+      "colores": [
+       [
+        0,
+        "#d9c7a0"
+       ],
+       [
+        1,
+        "#beab82"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "et_hilo",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       36.59,
+       -39.53
+      ],
+      [
+       60.59,
+       -69.53
+      ],
+      [
+       59.41,
+       -70.47
+      ],
+      [
+       35.41,
+       -40.47
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -70.47
+      ],
+      "a": [
+       0,
+       -39.53
+      ],
+      "colores": [
+       [
+        0,
+        "#a69572"
+       ],
+       [
+        1,
+        "#897752"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

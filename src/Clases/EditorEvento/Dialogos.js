@@ -15,7 +15,8 @@
 //   un holograma, palabras en el aire). Se escalan con la camara como cualquier dibujo:
 //   en: [x, y] (en el dibujo; con quien, desde el centro de su caja o de su parte), tamano (px del dibujo),
 //   color?, fuente?: sans|serif|mono, ancho? (corta lineas), alinear?: izquierda|centro|derecha,
-//   cursor?: true (un bloque que sigue a la ultima letra y parpadea al terminar), resplandor?: px.
+//   cursor?: true (un bloque que sigue a la ultima letra y parpadea al terminar), resplandor?: px,
+//   sombra?: color (sombra difusa detras de las letras, para leerlas sobre un fondo claro; ancho: resplandor o 6 px).
 //
 // El globo sigue a quien habla en cada cuadro (su caja en el dibujo), aparece con un rebote,
 // el texto se escribe letra por letra y se desvanece al final. El tamano es relativo a lo que
@@ -152,7 +153,8 @@ function dibujarTexto(ctx, d, e, ox, oy, cajaDe, pantalla) {
     x += ox; y += oy;
     const color = d.color || "#ffffff";
     ctx.fillStyle = color;
-    if (d.resplandor) { ctx.shadowColor = color; ctx.shadowBlur = d.resplandor * k; }
+    if (d.sombra) { ctx.shadowColor = d.sombra; ctx.shadowBlur = (d.resplandor || 6) * k; }
+    else if (d.resplandor) { ctx.shadowColor = color; ctx.shadowBlur = d.resplandor * k; }
     let quedan = e.letras, cx = x, cy = y;
     let bx0 = Infinity, bx1 = -Infinity;
     lineas.forEach((ln, i) => {

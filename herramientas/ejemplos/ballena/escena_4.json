@@ -1,0 +1,2433 @@
+{
+ "tipo": "escena",
+ "nombre": "4. La explosión",
+ "duracion": 15600,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     6799,
+     360,
+     "mantener"
+    ],
+    [
+     6800,
+     4360,
+     "suave"
+    ],
+    [
+     8400,
+     4360,
+     "lineal"
+    ],
+    [
+     8440,
+     4376.62,
+     "lineal"
+    ],
+    [
+     8480,
+     4344.77,
+     "lineal"
+    ],
+    [
+     8520,
+     4373.85,
+     "lineal"
+    ],
+    [
+     8560,
+     4347.54,
+     "lineal"
+    ],
+    [
+     8600,
+     4371.08,
+     "lineal"
+    ],
+    [
+     8640,
+     4350.31,
+     "lineal"
+    ],
+    [
+     8680,
+     4368.31,
+     "lineal"
+    ],
+    [
+     8720,
+     4353.08,
+     "lineal"
+    ],
+    [
+     8760,
+     4365.54,
+     "lineal"
+    ],
+    [
+     8800,
+     4355.85,
+     "lineal"
+    ],
+    [
+     8840,
+     4362.77,
+     "lineal"
+    ],
+    [
+     8880,
+     4358.62,
+     "lineal"
+    ],
+    [
+     8920,
+     4360,
+     "lineal"
+    ],
+    [
+     10999,
+     4360,
+     "mantener"
+    ],
+    [
+     11000,
+     4340,
+     "suave"
+    ],
+    [
+     15600,
+     4340,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     880,
+     "suave"
+    ],
+    [
+     6799,
+     870,
+     "mantener"
+    ],
+    [
+     6800,
+     880,
+     "suave"
+    ],
+    [
+     8400,
+     880,
+     "lineal"
+    ],
+    [
+     8440,
+     889.3,
+     "lineal"
+    ],
+    [
+     8480,
+     871.47,
+     "lineal"
+    ],
+    [
+     8520,
+     887.75,
+     "lineal"
+    ],
+    [
+     8560,
+     873.02,
+     "lineal"
+    ],
+    [
+     8600,
+     886.2,
+     "lineal"
+    ],
+    [
+     8640,
+     874.57,
+     "lineal"
+    ],
+    [
+     8680,
+     884.65,
+     "lineal"
+    ],
+    [
+     8720,
+     876.12,
+     "lineal"
+    ],
+    [
+     8760,
+     883.1,
+     "lineal"
+    ],
+    [
+     8800,
+     877.67,
+     "lineal"
+    ],
+    [
+     8840,
+     881.55,
+     "lineal"
+    ],
+    [
+     8880,
+     879.22,
+     "lineal"
+    ],
+    [
+     8920,
+     880,
+     "lineal"
+    ],
+    [
+     10999,
+     880,
+     "mantener"
+    ],
+    [
+     11000,
+     900,
+     "suave"
+    ],
+    [
+     15600,
+     900,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.8,
+     "suave"
+    ],
+    [
+     6799,
+     0.84,
+     "mantener"
+    ],
+    [
+     6800,
+     0.8,
+     "suave"
+    ],
+    [
+     10999,
+     0.84,
+     "mantener"
+    ],
+    [
+     11000,
+     1.35,
+     "suave"
+    ],
+    [
+     15600,
+     1.42,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo dunas (plano)",
+   "nombre": "fondo_dunas",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Ballena (plano)",
+   "nombre": "ballena_lejos",
+   "en": [
+    420,
+    750
+   ],
+   "escala": 0.12,
+   "acciones": [
+    [
+     0,
+     "Quieta"
+    ]
+   ],
+   "plano": -9
+  },
+  {
+   "instancia": "Explosión (plano)",
+   "nombre": "explosion_lejos",
+   "en": [
+    420,
+    750
+   ],
+   "escala": 0.45,
+   "acciones": [
+    [
+     0,
+     "Nada"
+    ],
+    [
+     2600,
+     "Estallar",
+     false
+    ]
+   ],
+   "plano": -8
+  },
+  {
+   "instancia": "Curioso 2 (plano)",
+   "nombre": "cur_a",
+   "en": [
+    100,
+    1040
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     2700,
+     "Espanto"
+    ],
+    [
+     3500,
+     "Mirar arriba"
+    ],
+    [
+     4900,
+     "Correr"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      100,
+      "mantener"
+     ],
+     [
+      4900,
+      100
+     ],
+     [
+      7100,
+      -540
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Reportero con cámara (plano)",
+   "nombre": "reportero",
+   "en": [
+    280,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Foto"
+    ],
+    [
+     5500,
+     "Cubrirse"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Curioso 4 (plano)",
+   "nombre": "cur_b",
+   "en": [
+    480,
+    1050
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     2750,
+     "Espanto"
+    ],
+    [
+     3500,
+     "Mirar arriba"
+    ],
+    [
+     4800,
+     "Cubrirse"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Curioso 1 (plano)",
+   "nombre": "cur_c",
+   "en": [
+    640,
+    1070
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     2650,
+     "Espanto"
+    ],
+    [
+     3500,
+     "Mirar arriba"
+    ],
+    [
+     5100,
+     "Correr"
+    ]
+   ],
+   "plano": 3,
+   "claves": {
+    "x": [
+     [
+      0,
+      640,
+      "mantener"
+     ],
+     [
+      5100,
+      640
+     ],
+     [
+      7300,
+      1260
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo grande (plano)",
+   "nombre": "lluvia0",
+   "en": [
+    -60,
+    -300
+   ],
+   "escala": 0.28,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      4600,
+      -300,
+      "entrar"
+     ],
+     [
+      5250,
+      1040
+     ],
+     [
+      5340,
+      1026,
+      "suave"
+     ],
+     [
+      5450,
+      1040
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      4600,
+      0
+     ],
+     [
+      5250,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluvia1",
+   "en": [
+    203,
+    -300
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      4770,
+      -300,
+      "entrar"
+     ],
+     [
+      5420,
+      1065
+     ],
+     [
+      5510,
+      1051,
+      "suave"
+     ],
+     [
+      5620,
+      1065
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      4770,
+      0
+     ],
+     [
+      5420,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluvia2",
+   "en": [
+    466,
+    -300
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      4940,
+      -300,
+      "entrar"
+     ],
+     [
+      5590,
+      1090
+     ],
+     [
+      5680,
+      1076,
+      "suave"
+     ],
+     [
+      5790,
+      1090
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      4940,
+      0
+     ],
+     [
+      5590,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluvia3",
+   "en": [
+    729,
+    -300
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      5110,
+      -300,
+      "entrar"
+     ],
+     [
+      5760,
+      1040
+     ],
+     [
+      5850,
+      1026,
+      "suave"
+     ],
+     [
+      5960,
+      1040
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5110,
+      0
+     ],
+     [
+      5760,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo grande (plano)",
+   "nombre": "lluvia4",
+   "en": [
+    152,
+    -300
+   ],
+   "escala": 0.28,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      5280,
+      -300,
+      "entrar"
+     ],
+     [
+      5930,
+      1065
+     ],
+     [
+      6020,
+      1051,
+      "suave"
+     ],
+     [
+      6130,
+      1065
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5280,
+      0
+     ],
+     [
+      5930,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluvia5",
+   "en": [
+    415,
+    -300
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      5450,
+      -300,
+      "entrar"
+     ],
+     [
+      6100,
+      1090
+     ],
+     [
+      6190,
+      1076,
+      "suave"
+     ],
+     [
+      6300,
+      1090
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5450,
+      0
+     ],
+     [
+      6100,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluvia6",
+   "en": [
+    678,
+    -300
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      5620,
+      -300,
+      "entrar"
+     ],
+     [
+      6270,
+      1040
+     ],
+     [
+      6360,
+      1026,
+      "suave"
+     ],
+     [
+      6470,
+      1040
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5620,
+      0
+     ],
+     [
+      6270,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluvia7",
+   "en": [
+    101,
+    -300
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      5790,
+      -300,
+      "entrar"
+     ],
+     [
+      6440,
+      1065
+     ],
+     [
+      6530,
+      1051,
+      "suave"
+     ],
+     [
+      6640,
+      1065
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5790,
+      0
+     ],
+     [
+      6440,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo grande (plano)",
+   "nombre": "lluvia8",
+   "en": [
+    364,
+    -300
+   ],
+   "escala": 0.28,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      5960,
+      -300,
+      "entrar"
+     ],
+     [
+      6610,
+      1090
+     ],
+     [
+      6700,
+      1076,
+      "suave"
+     ],
+     [
+      6810,
+      1090
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5960,
+      0
+     ],
+     [
+      6610,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluvia9",
+   "en": [
+    627,
+    -300
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      6130,
+      -300,
+      "entrar"
+     ],
+     [
+      6780,
+      1040
+     ],
+     [
+      6870,
+      1026,
+      "suave"
+     ],
+     [
+      6980,
+      1040
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6130,
+      0
+     ],
+     [
+      6780,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluvia10",
+   "en": [
+    50,
+    -300
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      6300,
+      -300,
+      "entrar"
+     ],
+     [
+      6950,
+      1065
+     ],
+     [
+      7040,
+      1051,
+      "suave"
+     ],
+     [
+      7150,
+      1065
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6300,
+      0
+     ],
+     [
+      6950,
+      -320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluvia11",
+   "en": [
+    313,
+    -300
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      6470,
+      -300,
+      "entrar"
+     ],
+     [
+      7120,
+      1090
+     ],
+     [
+      7210,
+      1076,
+      "suave"
+     ],
+     [
+      7320,
+      1090
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6470,
+      0
+     ],
+     [
+      7120,
+      -320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo grande (plano)",
+   "nombre": "lluvia12",
+   "en": [
+    576,
+    -300
+   ],
+   "escala": 0.28,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      4640,
+      -300,
+      "entrar"
+     ],
+     [
+      5290,
+      1040
+     ],
+     [
+      5380,
+      1026,
+      "suave"
+     ],
+     [
+      5490,
+      1040
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      4640,
+      0
+     ],
+     [
+      5290,
+      -320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluvia13",
+   "en": [
+    -1,
+    -300
+   ],
+   "escala": 1.2,
+   "plano": 6,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      4810,
+      -300,
+      "entrar"
+     ],
+     [
+      5460,
+      1065
+     ],
+     [
+      5550,
+      1051,
+      "suave"
+     ],
+     [
+      5660,
+      1065
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      4810,
+      0
+     ],
+     [
+      5460,
+      -320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo estacionamiento (plano)",
+   "nombre": "fondo_estac",
+   "en": [
+    4360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluviaB0",
+   "en": [
+    4000,
+    -300
+   ],
+   "escala": 1,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      6950,
+      -300,
+      "entrar"
+     ],
+     [
+      7650,
+      990
+     ],
+     [
+      7740,
+      976,
+      "suave"
+     ],
+     [
+      7850,
+      990
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      6950,
+      0
+     ],
+     [
+      7650,
+      -320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluviaB1",
+   "en": [
+    4140,
+    -300
+   ],
+   "escala": 1,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      7360,
+      -300,
+      "entrar"
+     ],
+     [
+      8060,
+      1030
+     ],
+     [
+      8150,
+      1016,
+      "suave"
+     ],
+     [
+      8260,
+      1030
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7360,
+      0
+     ],
+     [
+      8060,
+      -320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluviaB2",
+   "en": [
+    4280,
+    -300
+   ],
+   "escala": 1,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      7770,
+      -300,
+      "entrar"
+     ],
+     [
+      8470,
+      990
+     ],
+     [
+      8560,
+      976,
+      "suave"
+     ],
+     [
+      8670,
+      990
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7770,
+      0
+     ],
+     [
+      8470,
+      -320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluviaB3",
+   "en": [
+    4420,
+    -300
+   ],
+   "escala": 1,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      8180,
+      -300,
+      "entrar"
+     ],
+     [
+      8880,
+      1030
+     ],
+     [
+      8970,
+      1016,
+      "suave"
+     ],
+     [
+      9080,
+      1030
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8180,
+      0
+     ],
+     [
+      8880,
+      -320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluviaB4",
+   "en": [
+    4560,
+    -300
+   ],
+   "escala": 1,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      7190,
+      -300,
+      "entrar"
+     ],
+     [
+      7890,
+      990
+     ],
+     [
+      7980,
+      976,
+      "suave"
+     ],
+     [
+      8090,
+      990
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7190,
+      0
+     ],
+     [
+      7890,
+      -320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo chico (plano)",
+   "nombre": "lluviaB5",
+   "en": [
+    4700,
+    -300
+   ],
+   "escala": 1,
+   "plano": 2,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      7600,
+      -300,
+      "entrar"
+     ],
+     [
+      8300,
+      1030
+     ],
+     [
+      8390,
+      1016,
+      "suave"
+     ],
+     [
+      8500,
+      1030
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7600,
+      0
+     ],
+     [
+      8300,
+      -320
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Auto (plano)",
+   "nombre": "auto",
+   "en": [
+    4380,
+    980
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8400,
+     "Aplastarse",
+     false
+    ]
+   ],
+   "plano": 1
+  },
+  {
+   "nombre": "brillo0",
+   "en": [
+    4272,
+    827
+   ],
+   "plano": 2,
+   "poligono": [
+    [
+     0,
+     -16
+    ],
+    [
+     4,
+     -4
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     -4,
+     4
+    ],
+    [
+     -16,
+     0
+    ],
+    [
+     -4,
+     -4
+    ]
+   ],
+   "color": "#ffffff",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7000,
+      1
+     ],
+     [
+      7200,
+      0
+     ],
+     [
+      7400,
+      1
+     ],
+     [
+      7600,
+      0
+     ],
+     [
+      7800,
+      1
+     ],
+     [
+      8000,
+      0
+     ],
+     [
+      8200,
+      1
+     ],
+     [
+      8400,
+      0,
+      "mantener"
+     ]
+    ],
+    "rotacion": [
+     [
+      6800,
+      0
+     ],
+     [
+      8400,
+      180
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "brillo1",
+   "en": [
+    4515,
+    881
+   ],
+   "plano": 2,
+   "poligono": [
+    [
+     0,
+     -16
+    ],
+    [
+     4,
+     -4
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     -4,
+     4
+    ],
+    [
+     -16,
+     0
+    ],
+    [
+     -4,
+     -4
+    ]
+   ],
+   "color": "#ffffff",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7230,
+      1
+     ],
+     [
+      7430,
+      0
+     ],
+     [
+      7630,
+      1
+     ],
+     [
+      7830,
+      0
+     ],
+     [
+      8030,
+      1
+     ],
+     [
+      8230,
+      0
+     ],
+     [
+      8400,
+      0,
+      "mantener"
+     ]
+    ],
+    "rotacion": [
+     [
+      6800,
+      0
+     ],
+     [
+      8400,
+      180
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "brillo2",
+   "en": [
+    4614,
+    899
+   ],
+   "plano": 2,
+   "poligono": [
+    [
+     0,
+     -16
+    ],
+    [
+     4,
+     -4
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     -4,
+     4
+    ],
+    [
+     -16,
+     0
+    ],
+    [
+     -4,
+     -4
+    ]
+   ],
+   "color": "#ffffff",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      7460,
+      1
+     ],
+     [
+      7660,
+      0
+     ],
+     [
+      7860,
+      1
+     ],
+     [
+      8060,
+      0
+     ],
+     [
+      8260,
+      1
+     ],
+     [
+      8400,
+      0,
+      "mantener"
+     ]
+    ],
+    "rotacion": [
+     [
+      6800,
+      0
+     ],
+     [
+      8400,
+      180
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Trozo grande (plano)",
+   "nombre": "trozo_cae",
+   "en": [
+    4400,
+    -300
+   ],
+   "escala": 0.9,
+   "plano": 3,
+   "claves": {
+    "y": [
+     [
+      0,
+      -300,
+      "mantener"
+     ],
+     [
+      7900,
+      -300,
+      "entrar"
+     ],
+     [
+      8400,
+      830
+     ],
+     [
+      8520,
+      850,
+      "suave"
+     ],
+     [
+      8700,
+      844
+     ]
+    ],
+    "rotacion": [
+     [
+      7900,
+      -40
+     ],
+     [
+      8400,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Público 1 (plano)",
+   "nombre": "pub1",
+   "en": [
+    3960,
+    1040
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Mirar arriba"
+    ],
+    [
+     7300,
+     "Cubrirse"
+    ]
+   ],
+   "plano": 4
+  },
+  {
+   "instancia": "Público 2 (plano)",
+   "nombre": "pub2",
+   "en": [
+    4660,
+    1050
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Mirar arriba"
+    ],
+    [
+     7500,
+     "Correr"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      4660,
+      "mantener"
+     ],
+     [
+      7500,
+      4660
+     ],
+     [
+      9700,
+      5260
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Curioso 4 (plano)",
+   "nombre": "dueno",
+   "en": [
+    4130,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     8650,
+     "Espanto"
+    ]
+   ],
+   "plano": 4
+  },
+  {
+   "nombre": "calcomania",
+   "en": [
+    4384,
+    670
+   ],
+   "plano": 9,
+   "partes": [
+    {
+     "nombre": "calcomania_borde",
+     "color": "#b8302a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       191,
+       0
+      ],
+      [
+       157,
+       31
+      ],
+      [
+       176,
+       73
+      ],
+      [
+       133,
+       89
+      ],
+      [
+       135,
+       135
+      ],
+      [
+       89,
+       133
+      ],
+      [
+       73,
+       176
+      ],
+      [
+       31,
+       157
+      ],
+      [
+       0,
+       191
+      ],
+      [
+       -31,
+       157
+      ],
+      [
+       -73,
+       176
+      ],
+      [
+       -89,
+       133
+      ],
+      [
+       -135,
+       135
+      ],
+      [
+       -133,
+       89
+      ],
+      [
+       -176,
+       73
+      ],
+      [
+       -157,
+       31
+      ],
+      [
+       -191,
+       0
+      ],
+      [
+       -157,
+       -31
+      ],
+      [
+       -176,
+       -73
+      ],
+      [
+       -133,
+       -89
+      ],
+      [
+       -135,
+       -135
+      ],
+      [
+       -89,
+       -133
+      ],
+      [
+       -73,
+       -176
+      ],
+      [
+       -31,
+       -157
+      ],
+      [
+       0,
+       -191
+      ],
+      [
+       31,
+       -157
+      ],
+      [
+       73,
+       -176
+      ],
+      [
+       89,
+       -133
+      ],
+      [
+       135,
+       -135
+      ],
+      [
+       133,
+       -89
+      ],
+      [
+       176,
+       -73
+      ],
+      [
+       157,
+       -31
+      ]
+     ]
+    },
+    {
+     "nombre": "calcomania_fondo",
+     "color": "#f8e04a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       180,
+       0
+      ],
+      [
+       148,
+       29
+      ],
+      [
+       166,
+       69
+      ],
+      [
+       126,
+       84
+      ],
+      [
+       127,
+       127
+      ],
+      [
+       84,
+       126
+      ],
+      [
+       69,
+       166
+      ],
+      [
+       29,
+       148
+      ],
+      [
+       0,
+       180
+      ],
+      [
+       -29,
+       148
+      ],
+      [
+       -69,
+       166
+      ],
+      [
+       -84,
+       126
+      ],
+      [
+       -127,
+       127
+      ],
+      [
+       -126,
+       84
+      ],
+      [
+       -166,
+       69
+      ],
+      [
+       -148,
+       29
+      ],
+      [
+       -180,
+       0
+      ],
+      [
+       -148,
+       -29
+      ],
+      [
+       -166,
+       -69
+      ],
+      [
+       -126,
+       -84
+      ],
+      [
+       -127,
+       -127
+      ],
+      [
+       -84,
+       -126
+      ],
+      [
+       -69,
+       -166
+      ],
+      [
+       -29,
+       -148
+      ],
+      [
+       0,
+       -180
+      ],
+      [
+       29,
+       -148
+      ],
+      [
+       69,
+       -166
+      ],
+      [
+       84,
+       -126
+      ],
+      [
+       127,
+       -127
+      ],
+      [
+       126,
+       -84
+      ],
+      [
+       166,
+       -69
+      ],
+      [
+       148,
+       -29
+      ]
+     ]
+    }
+   ],
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      11300,
+      0.01,
+      "suave"
+     ],
+     [
+      11520,
+      1.12,
+      "suave"
+     ],
+     [
+      11680,
+      1
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      11300,
+      0.01,
+      "suave"
+     ],
+     [
+      11520,
+      1.12,
+      "suave"
+     ],
+     [
+      11680,
+      1
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      -8,
+      "mantener"
+     ],
+     [
+      11680,
+      -8,
+      "suave"
+     ],
+     [
+      12700,
+      4,
+      "suave"
+     ],
+     [
+      13700,
+      -6,
+      "suave"
+     ],
+     [
+      15600,
+      2
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      11300,
+      1,
+      "mantener"
+     ],
+     [
+      15600,
+      0,
+      "mantener"
+     ]
+    ]
+   }
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "Arena del golpe",
+   "en": [
+    4400,
+    960
+   ],
+   "inicio": 8400,
+   "fin": 8550,
+   "tasa": 200,
+   "vida": 700,
+   "velocidad": 300,
+   "angulo": -90,
+   "dispersion": 80,
+   "gravedad": 600,
+   "tam_ini": 8,
+   "tam_fin": 4,
+   "color_ini": "#d9a6a0",
+   "color_fin": "#9aa0a6",
+   "sonido": "no_lleva"
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "El público miraba desde lejos, seguro. Hasta que… empezó a llover ballena.",
+   "desde": 150,
+   "hasta": 6650,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "A 400 METROS… «SEGUROS»",
+   "desde": 300,
+   "hasta": 2600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 40,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "¡BUM!",
+   "desde": 2600,
+   "hasta": 3600,
+   "estilo": "texto",
+   "en": [
+    330,
+    520
+   ],
+   "tamano": 64,
+   "color": "#d8402e",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 100
+  },
+  {
+   "texto": "Un trozo enorme aplastó un auto recién comprado… en una promoción llamada “una oferta del tamaño de una ballena”.",
+   "desde": 6950,
+   "hasta": 15450,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "¡OFERTA",
+   "desde": 6800,
+   "hasta": 8400,
+   "estilo": "texto",
+   "en": [
+    4268,
+    828
+   ],
+   "tamano": 15,
+   "color": "#b8302a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "BALLENA!",
+   "desde": 6800,
+   "hasta": 8400,
+   "estilo": "texto",
+   "en": [
+    4268,
+    848
+   ],
+   "tamano": 15,
+   "color": "#b8302a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "¡UNA OFERTA",
+   "desde": 11680,
+   "hasta": 15600,
+   "estilo": "texto",
+   "en": [
+    4301,
+    630
+   ],
+   "tamano": 26,
+   "color": "#b8302a",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "DEL TAMAÑO DE",
+   "desde": 11680,
+   "hasta": 15600,
+   "estilo": "texto",
+   "en": [
+    4286,
+    670
+   ],
+   "tamano": 26,
+   "color": "#b8302a",
+   "fuente": "serif",
+   "velocidad": 0
+  },
+  {
+   "texto": "UNA BALLENA!",
+   "desde": 11680,
+   "hasta": 15600,
+   "estilo": "texto",
+   "en": [
+    4294,
+    710
+   ],
+   "tamano": 26,
+   "color": "#b8302a",
+   "fuente": "serif",
+   "velocidad": 0
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

@@ -1,0 +1,1112 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería de personajes",
+ "duracion": 35000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "sonido": "no_lleva",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     3999,
+     360,
+     "mantener"
+    ],
+    [
+     4000,
+     4360,
+     "suave"
+    ],
+    [
+     25999,
+     4360,
+     "mantener"
+    ],
+    [
+     26000,
+     8360,
+     "suave"
+    ],
+    [
+     30999,
+     8360,
+     "mantener"
+    ],
+    [
+     31000,
+     12360,
+     "suave"
+    ],
+    [
+     35000,
+     12360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760,
+     "suave"
+    ],
+    [
+     3999,
+     760,
+     "mantener"
+    ],
+    [
+     4000,
+     760,
+     "suave"
+    ],
+    [
+     25999,
+     760,
+     "mantener"
+    ],
+    [
+     26000,
+     760,
+     "suave"
+    ],
+    [
+     30999,
+     760,
+     "mantener"
+    ],
+    [
+     31000,
+     640,
+     "suave"
+    ],
+    [
+     35000,
+     640,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     3999,
+     1,
+     "mantener"
+    ],
+    [
+     4000,
+     1,
+     "suave"
+    ],
+    [
+     25999,
+     1,
+     "mantener"
+    ],
+    [
+     26000,
+     1,
+     "suave"
+    ],
+    [
+     30999,
+     1,
+     "mantener"
+    ],
+    [
+     31000,
+     1,
+     "suave"
+    ],
+    [
+     35000,
+     1,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo collado de día (lejos)",
+   "nombre": "fondo_0_lejos",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo collado de día",
+   "nombre": "fondo_0",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Alpinista Hall",
+   "nombre": "fila_0",
+   "en": [
+    50,
+    916.0294117647059
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Subir"
+    ]
+   ]
+  },
+  {
+   "instancia": "Alpinista Fischer",
+   "nombre": "fila_1",
+   "en": [
+    118,
+    911.0294117647059
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Alpinista Hansen",
+   "nombre": "fila_2",
+   "en": [
+    186,
+    906.0294117647059
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Subir"
+    ]
+   ]
+  },
+  {
+   "instancia": "Alpinista Harris",
+   "nombre": "fila_3",
+   "en": [
+    254,
+    901.3181818181819
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Alpinista Boukreev",
+   "nombre": "fila_4",
+   "en": [
+    322,
+    896.6818181818181
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Subir"
+    ]
+   ]
+  },
+  {
+   "instancia": "Alpinista Weathers",
+   "nombre": "fila_5",
+   "en": [
+    390,
+    892.0454545454545
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Alpinista Namba",
+   "nombre": "fila_6",
+   "en": [
+    458,
+    888.1
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Subir"
+    ]
+   ]
+  },
+  {
+   "instancia": "Alpinista Sherpa 1",
+   "nombre": "fila_7",
+   "en": [
+    526,
+    884.7
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Alpinista Sherpa 2",
+   "nombre": "fila_8",
+   "en": [
+    594,
+    881.3
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Subir"
+    ]
+   ]
+  },
+  {
+   "instancia": "Operador de radio",
+   "nombre": "operador",
+   "en": [
+    662,
+    878.6
+   ],
+   "escala": 0.62,
+   "acciones": [
+    [
+     0,
+     "Radio"
+    ]
+   ]
+  },
+  {
+   "instancia": "Fondo collado de día (lejos)",
+   "nombre": "fondo_1_lejos",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     4360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo collado de día",
+   "nombre": "fondo_1",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Alpinista Hall",
+   "nombre": "hall_demo",
+   "en": [
+    4300,
+    898.1818181818181
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     4000,
+     "Quieto"
+    ],
+    [
+     6200,
+     "Caminar"
+    ],
+    [
+     8400,
+     "Subir"
+    ],
+    [
+     10600,
+     "Cuerda"
+    ],
+    [
+     12800,
+     "Caer",
+     false
+    ],
+    [
+     15000,
+     "Tendido"
+    ],
+    [
+     17200,
+     "Levantarse",
+     false
+    ],
+    [
+     19400,
+     "Tambalearse"
+    ],
+    [
+     21600,
+     "Sentado"
+    ],
+    [
+     23800,
+     "Radio sentado"
+    ]
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      898.1818181818181,
+      "mantener"
+     ],
+     [
+      4000,
+      898,
+      "mantener"
+     ],
+     [
+      6200,
+      898,
+      "mantener"
+     ],
+     [
+      8400,
+      898,
+      "mantener"
+     ],
+     [
+      10600,
+      898,
+      "mantener"
+     ],
+     [
+      12800,
+      898,
+      "mantener"
+     ],
+     [
+      15000,
+      898,
+      "mantener"
+     ],
+     [
+      17200,
+      898,
+      "mantener"
+     ],
+     [
+      19400,
+      898,
+      "mantener"
+     ],
+     [
+      21600,
+      1018,
+      "mantener"
+     ],
+     [
+      23800,
+      1018,
+      "mantener"
+     ]
+    ]
+   },
+   "claves_partes": {
+    "haz": {
+     "opacidad": [
+      [
+       0,
+       0
+      ],
+      [
+       15000,
+       0,
+       "mantener"
+      ],
+      [
+       17200,
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "instancia": "Fondo valle (lejos)",
+   "nombre": "fondo_2_lejos",
+   "en": [
+    8000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     8360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo valle",
+   "nombre": "fondo_2",
+   "en": [
+    8000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Carpa amarilla",
+   "nombre": "carpa_1",
+   "en": [
+    8100,
+    1010
+   ],
+   "escala": 1
+  },
+  {
+   "instancia": "Carpa naranja",
+   "nombre": "carpa_2",
+   "en": [
+    8320,
+    1004
+   ]
+  },
+  {
+   "instancia": "Carpa azul",
+   "nombre": "carpa_3",
+   "en": [
+    8540,
+    1000
+   ],
+   "escala": 0.9
+  },
+  {
+   "instancia": "Carpa con luz",
+   "nombre": "carpa_4",
+   "en": [
+    8420,
+    1130
+   ],
+   "escala": 1.2
+  },
+  {
+   "instancia": "Botella de oxígeno",
+   "nombre": "botella",
+   "en": [
+    8160,
+    1150
+   ]
+  },
+  {
+   "instancia": "Radio en la nieve",
+   "nombre": "radio",
+   "en": [
+    8240,
+    1210
+   ],
+   "escala": 0.6,
+   "acciones": [
+    [
+     0,
+     "Encendida"
+    ],
+    [
+     28500,
+     "Apagarse",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Helicóptero",
+   "nombre": "heli",
+   "en": [
+    7860,
+    560
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Volar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      7860,
+      "mantener"
+     ],
+     [
+      26000,
+      7860,
+      "suave"
+     ],
+     [
+      31000,
+      8480
+     ]
+    ],
+    "y": [
+     [
+      26000,
+      560,
+      "suave"
+     ],
+     [
+      31000,
+      640
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Nubes de tormenta",
+   "nombre": "nubes",
+   "en": [
+    8000,
+    1400
+   ],
+   "claves": {
+    "y": [
+     [
+      0,
+      1400,
+      "mantener"
+     ],
+     [
+      26000,
+      1400,
+      "suave"
+     ],
+     [
+      31000,
+      1250
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "fondo_reloj",
+   "en": [
+    12360,
+    640
+   ],
+   "rect": [
+    -500,
+    -800,
+    500,
+    800
+   ],
+   "color": "#1b2236",
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "instancia": "Reloj",
+   "nombre": "reloj",
+   "en": [
+    12420,
+    660
+   ],
+   "escala": 1.6,
+   "claves_partes": {
+    "aguja_hora": {
+     "rotacion": [
+      [
+       31000,
+       60
+      ],
+      [
+       35000,
+       120
+      ]
+     ]
+    },
+    "aguja_min": {
+     "rotacion": [
+      [
+       31000,
+       0
+      ],
+      [
+       35000,
+       720
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "efectos": [],
+ "dialogos": [
+  {
+   "estilo": "texto",
+   "texto": "PERSONAJES",
+   "desde": 0,
+   "hasta": 4000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall",
+   "desde": 0,
+   "hasta": 4000,
+   "en": [
+    50,
+    741.0294117647059
+   ],
+   "tamano": 13,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Fischer",
+   "desde": 0,
+   "hasta": 4000,
+   "en": [
+    118,
+    736.0294117647059
+   ],
+   "tamano": 13,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hansen",
+   "desde": 0,
+   "hasta": 4000,
+   "en": [
+    186,
+    731.0294117647059
+   ],
+   "tamano": 13,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Harris",
+   "desde": 0,
+   "hasta": 4000,
+   "en": [
+    254,
+    726.3181818181819
+   ],
+   "tamano": 13,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Boukreev",
+   "desde": 0,
+   "hasta": 4000,
+   "en": [
+    322,
+    721.6818181818181
+   ],
+   "tamano": 13,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Weathers",
+   "desde": 0,
+   "hasta": 4000,
+   "en": [
+    390,
+    717.0454545454545
+   ],
+   "tamano": 13,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Namba",
+   "desde": 0,
+   "hasta": 4000,
+   "en": [
+    458,
+    713.1
+   ],
+   "tamano": 13,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Sh. 1",
+   "desde": 0,
+   "hasta": 4000,
+   "en": [
+    526,
+    709.7
+   ],
+   "tamano": 13,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Sh. 2",
+   "desde": 0,
+   "hasta": 4000,
+   "en": [
+    594,
+    706.3
+   ],
+   "tamano": 13,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Radio",
+   "desde": 0,
+   "hasta": 4000,
+   "en": [
+    662,
+    703.6
+   ],
+   "tamano": 13,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall: Quieto",
+   "desde": 4000,
+   "hasta": 6200,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall: Caminar",
+   "desde": 6200,
+   "hasta": 8400,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall: Subir",
+   "desde": 8400,
+   "hasta": 10600,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall: Cuerda",
+   "desde": 10600,
+   "hasta": 12800,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall: Caer",
+   "desde": 12800,
+   "hasta": 15000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall: Tendido",
+   "desde": 15000,
+   "hasta": 17200,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall: Levantarse",
+   "desde": 17200,
+   "hasta": 19400,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall: Tambalearse",
+   "desde": 19400,
+   "hasta": 21600,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall: Sentado",
+   "desde": 21600,
+   "hasta": 23800,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "Hall: Radio sentado",
+   "desde": 23800,
+   "hasta": 26000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.13
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "OBJETOS",
+   "desde": 26000,
+   "hasta": 31000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  },
+  {
+   "estilo": "texto",
+   "texto": "RELOJ · 14:00 → 16:00",
+   "desde": 31000,
+   "hasta": 35000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "fuente": "sans"
+  }
+ ]
+}

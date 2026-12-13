@@ -1,0 +1,120 @@
+{
+ "tipo": "asset",
+ "nombre": "Puntero (plano)",
+ "partes": [
+  {
+   "nombre": "puntero",
+   "partes": [
+    {
+     "nombre": "pu_vara",
+     "poligono": [
+      [
+       0,
+       -3
+      ],
+      [
+       360,
+       190
+      ],
+      [
+       366,
+       178
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -3
+      ],
+      "a": [
+       0,
+       190
+      ],
+      "colores": [
+       [
+        0,
+        "#e1af69"
+       ],
+       [
+        1,
+        "#c69249"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pu_punta",
+     "en": [
+      2,
+      0
+     ],
+     "circulo": {
+      "r": 6,
+      "lados": 10
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -6
+      ],
+      "a": [
+       0,
+       6
+      ],
+      "colores": [
+       [
+        0,
+        "#f7f5ec"
+       ],
+       [
+        1,
+        "#dddbd2"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pu_mano",
+     "en": [
+      380,
+      196
+     ],
+     "circulo": {
+      "r": 26,
+      "lados": 14
+     },
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -26
+      ],
+      "a": [
+       0,
+       26
+      ],
+      "colores": [
+       [
+        0,
+        "#f8cea8"
+       ],
+       [
+        1,
+        "#deb28a"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

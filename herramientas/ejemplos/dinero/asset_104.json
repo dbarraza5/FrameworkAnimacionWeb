@@ -1,0 +1,143 @@
+{
+ "tipo": "asset",
+ "nombre": "Pantallita (plano)",
+ "partes": [
+  {
+   "nombre": "pantallita_todo",
+   "partes": [
+    {
+     "nombre": "pt_marco",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -18,
+       -30
+      ],
+      [
+       18,
+       -30
+      ],
+      [
+       18,
+       -6
+      ],
+      [
+       -18,
+       -6
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -30
+      ],
+      "a": [
+       0,
+       -6
+      ],
+      "colores": [
+       [
+        0,
+        "#5f5f66"
+       ],
+       [
+        1,
+        "#3e3e45"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pt_pantalla",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -15,
+       -27
+      ],
+      [
+       15,
+       -27
+      ],
+      [
+       15,
+       -9
+      ],
+      [
+       -15,
+       -9
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -27
+      ],
+      "a": [
+       0,
+       -9
+      ],
+      "colores": [
+       [
+        0,
+        "#72d8fb"
+       ],
+       [
+        1,
+        "#52bde2"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pt_pie",
+     "color": "#45454d",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -3,
+       -6
+      ],
+      [
+       3,
+       -6
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       -3,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "pt_base",
+     "color": "#45454d",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -10,
+       -2
+      ],
+      [
+       10,
+       -2
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       -10,
+       0
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

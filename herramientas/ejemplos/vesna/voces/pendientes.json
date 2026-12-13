@@ -1,0 +1,34 @@
+[
+ {
+  "i": 0,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "La versión oficial: una bomba, a diez mil metros.",
+  "archivo": "elevenlabs_13c1a5a6.wav"
+ },
+ {
+  "i": 1,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Pero en 2009, unos periodistas aseguraron que fue derribado por error… a solo 800 metros.",
+  "archivo": "elevenlabs_b03a90f1.wav"
+ },
+ {
+  "i": 2,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Las autoridades lo negaron y Guinness mantuvo el récord.",
+  "archivo": "elevenlabs_e288a3f3.wav"
+ },
+ {
+  "i": 3,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Y la única testigo no podía aclararlo: Vesna nunca recordó la caída.",
+  "archivo": "elevenlabs_0432d112.wav"
+ }
+]

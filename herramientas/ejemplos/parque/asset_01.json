@@ -1,0 +1,2858 @@
+{
+ "tipo": "asset",
+ "nombre": "Rueda de la fortuna",
+ "duracion": 16000,
+ "partes": [
+  {
+   "nombre": "rueda_fortuna",
+   "partes": [
+    {
+     "nombre": "pata_izq",
+     "poligono": [
+      [
+       -150,
+       0
+      ],
+      [
+       -130,
+       0
+      ],
+      [
+       4,
+       -300
+      ],
+      [
+       -8,
+       -300
+      ]
+     ],
+     "color": "#8f8676",
+     "borde": "#5b5347"
+    },
+    {
+     "nombre": "rueda",
+     "en": [
+      0,
+      -300
+     ],
+     "giro": {
+      "desde": 0,
+      "hasta": 360,
+      "ms": 16000,
+      "interp": "lineal"
+     },
+     "partes": [
+      {
+       "nombre": "radio_0",
+       "rotacion": 0,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_1",
+       "rotacion": 30,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_2",
+       "rotacion": 60,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_3",
+       "rotacion": 90,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_4",
+       "rotacion": 120,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_5",
+       "rotacion": 150,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_6",
+       "rotacion": 180,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_7",
+       "rotacion": 210,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_8",
+       "rotacion": 240,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_9",
+       "rotacion": 270,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_10",
+       "rotacion": 300,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "radio_11",
+       "rotacion": 330,
+       "rect": [
+        -2,
+        0,
+        2,
+        210
+       ],
+       "color": "#e8e2d4",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "aro_0",
+       "rotacion": 0,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_1",
+       "rotacion": 10,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_2",
+       "rotacion": 20,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_3",
+       "rotacion": 30,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_4",
+       "rotacion": 40,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_5",
+       "rotacion": 50,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_6",
+       "rotacion": 60,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_7",
+       "rotacion": 70,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_8",
+       "rotacion": 80,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_9",
+       "rotacion": 90,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_10",
+       "rotacion": 100,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_11",
+       "rotacion": 110,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_12",
+       "rotacion": 120,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_13",
+       "rotacion": 130,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_14",
+       "rotacion": 140,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_15",
+       "rotacion": 150,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_16",
+       "rotacion": 160,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_17",
+       "rotacion": 170,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_18",
+       "rotacion": 180,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_19",
+       "rotacion": 190,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_20",
+       "rotacion": 200,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_21",
+       "rotacion": 210,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_22",
+       "rotacion": 220,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_23",
+       "rotacion": 230,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_24",
+       "rotacion": 240,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_25",
+       "rotacion": 250,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_26",
+       "rotacion": 260,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_27",
+       "rotacion": 270,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_28",
+       "rotacion": 280,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_29",
+       "rotacion": 290,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_30",
+       "rotacion": 300,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_31",
+       "rotacion": 310,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_32",
+       "rotacion": 320,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_33",
+       "rotacion": 330,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_34",
+       "rotacion": 340,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "aro_35",
+       "rotacion": 350,
+       "poligono": [
+        [
+         -19,
+         206
+        ],
+        [
+         19,
+         206
+        ],
+        [
+         19,
+         214
+        ],
+        [
+         -19,
+         214
+        ]
+       ],
+       "color": "#e8e2d4",
+       "borde": "#8f8676"
+      },
+      {
+       "nombre": "luz_0",
+       "rotacion": 0,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_0_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#e63946",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_1",
+       "rotacion": 15,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_1_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ffd166",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_2",
+       "rotacion": 30,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_2_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#4cc9f0",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_3",
+       "rotacion": 45,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_3_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#06d6a0",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_4",
+       "rotacion": 60,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_4_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ff70a6",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_5",
+       "rotacion": 75,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_5_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ff9f1c",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_6",
+       "rotacion": 90,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_6_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#e63946",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_7",
+       "rotacion": 105,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_7_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ffd166",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_8",
+       "rotacion": 120,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_8_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#4cc9f0",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_9",
+       "rotacion": 135,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_9_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#06d6a0",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_10",
+       "rotacion": 150,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_10_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ff70a6",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_11",
+       "rotacion": 165,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_11_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ff9f1c",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_12",
+       "rotacion": 180,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_12_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#e63946",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_13",
+       "rotacion": 195,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_13_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ffd166",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_14",
+       "rotacion": 210,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_14_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#4cc9f0",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_15",
+       "rotacion": 225,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_15_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#06d6a0",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_16",
+       "rotacion": 240,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_16_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ff70a6",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_17",
+       "rotacion": 255,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_17_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ff9f1c",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_18",
+       "rotacion": 270,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_18_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#e63946",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_19",
+       "rotacion": 285,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_19_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ffd166",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_20",
+       "rotacion": 300,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_20_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#4cc9f0",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_21",
+       "rotacion": 315,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_21_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#06d6a0",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_22",
+       "rotacion": 330,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_22_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ff70a6",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            0.25
+           ],
+           [
+            400,
+            1
+           ],
+           [
+            800,
+            0.25
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "luz_23",
+       "rotacion": 345,
+       "en": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "luz_23_b",
+         "en": [
+          0,
+          210
+         ],
+         "circulo": {
+          "r": 4,
+          "lados": 8
+         },
+         "color": "#ff9f1c",
+         "borde": "rgba(0,0,0,0)",
+         "claves": {
+          "opacidad": [
+           [
+            0,
+            1
+           ],
+           [
+            400,
+            0.25
+           ],
+           [
+            800,
+            1
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "nombre": "eje",
+       "circulo": 18,
+       "color": "#e63946",
+       "borde": "#9d0208"
+      },
+      {
+       "nombre": "cabina_0",
+       "en": [
+        210,
+        0
+       ],
+       "capa": 50,
+       "giro": {
+        "desde": 0,
+        "hasta": -360,
+        "ms": 16000,
+        "interp": "lineal"
+       },
+       "partes": [
+        {
+         "nombre": "cesta_0",
+         "claves": {
+          "rotacion": [
+           [
+            0,
+            -7,
+            "suave"
+           ],
+           [
+            1600,
+            7,
+            "suave"
+           ],
+           [
+            3200,
+            -7
+           ]
+          ]
+         },
+         "partes": [
+          {
+           "nombre": "colgador_0",
+           "rect": [
+            -2,
+            0,
+            2,
+            18
+           ],
+           "color": "#8f8676",
+           "borde": "rgba(0,0,0,0)"
+          },
+          {
+           "nombre": "techo_0",
+           "poligono": [
+            [
+             -26,
+             22
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             26,
+             22
+            ]
+           ],
+           "color": "#e63946",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "caja_0",
+           "poligono": [
+            [
+             -24,
+             22
+            ],
+            [
+             24,
+             22
+            ],
+            [
+             20,
+             56
+            ],
+            [
+             -20,
+             56
+            ]
+           ],
+           "color": "#06d6a0",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "ventana_0",
+           "rect": [
+            -16,
+            27,
+            16,
+            40
+           ],
+           "color": "#fff3c4",
+           "borde": "rgba(0,0,0,0)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "cabina_1",
+       "en": [
+        148.49,
+        148.49
+       ],
+       "capa": 50,
+       "giro": {
+        "desde": 0,
+        "hasta": -360,
+        "ms": 16000,
+        "interp": "lineal"
+       },
+       "partes": [
+        {
+         "nombre": "cesta_1",
+         "claves": {
+          "rotacion": [
+           [
+            0,
+            -7,
+            "suave"
+           ],
+           [
+            1600,
+            7,
+            "suave"
+           ],
+           [
+            3200,
+            -7
+           ]
+          ]
+         },
+         "partes": [
+          {
+           "nombre": "colgador_1",
+           "rect": [
+            -2,
+            0,
+            2,
+            18
+           ],
+           "color": "#8f8676",
+           "borde": "rgba(0,0,0,0)"
+          },
+          {
+           "nombre": "techo_1",
+           "poligono": [
+            [
+             -26,
+             22
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             26,
+             22
+            ]
+           ],
+           "color": "#ffd166",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "caja_1",
+           "poligono": [
+            [
+             -24,
+             22
+            ],
+            [
+             24,
+             22
+            ],
+            [
+             20,
+             56
+            ],
+            [
+             -20,
+             56
+            ]
+           ],
+           "color": "#ff70a6",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "ventana_1",
+           "rect": [
+            -16,
+            27,
+            16,
+            40
+           ],
+           "color": "#fff3c4",
+           "borde": "rgba(0,0,0,0)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "cabina_2",
+       "en": [
+        0,
+        210
+       ],
+       "capa": 50,
+       "giro": {
+        "desde": 0,
+        "hasta": -360,
+        "ms": 16000,
+        "interp": "lineal"
+       },
+       "partes": [
+        {
+         "nombre": "cesta_2",
+         "claves": {
+          "rotacion": [
+           [
+            0,
+            -7,
+            "suave"
+           ],
+           [
+            1600,
+            7,
+            "suave"
+           ],
+           [
+            3200,
+            -7
+           ]
+          ]
+         },
+         "partes": [
+          {
+           "nombre": "colgador_2",
+           "rect": [
+            -2,
+            0,
+            2,
+            18
+           ],
+           "color": "#8f8676",
+           "borde": "rgba(0,0,0,0)"
+          },
+          {
+           "nombre": "techo_2",
+           "poligono": [
+            [
+             -26,
+             22
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             26,
+             22
+            ]
+           ],
+           "color": "#4cc9f0",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "caja_2",
+           "poligono": [
+            [
+             -24,
+             22
+            ],
+            [
+             24,
+             22
+            ],
+            [
+             20,
+             56
+            ],
+            [
+             -20,
+             56
+            ]
+           ],
+           "color": "#ff9f1c",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "ventana_2",
+           "rect": [
+            -16,
+            27,
+            16,
+            40
+           ],
+           "color": "#fff3c4",
+           "borde": "rgba(0,0,0,0)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "cabina_3",
+       "en": [
+        -148.49,
+        148.49
+       ],
+       "capa": 50,
+       "giro": {
+        "desde": 0,
+        "hasta": -360,
+        "ms": 16000,
+        "interp": "lineal"
+       },
+       "partes": [
+        {
+         "nombre": "cesta_3",
+         "claves": {
+          "rotacion": [
+           [
+            0,
+            -7,
+            "suave"
+           ],
+           [
+            1600,
+            7,
+            "suave"
+           ],
+           [
+            3200,
+            -7
+           ]
+          ]
+         },
+         "partes": [
+          {
+           "nombre": "colgador_3",
+           "rect": [
+            -2,
+            0,
+            2,
+            18
+           ],
+           "color": "#8f8676",
+           "borde": "rgba(0,0,0,0)"
+          },
+          {
+           "nombre": "techo_3",
+           "poligono": [
+            [
+             -26,
+             22
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             26,
+             22
+            ]
+           ],
+           "color": "#06d6a0",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "caja_3",
+           "poligono": [
+            [
+             -24,
+             22
+            ],
+            [
+             24,
+             22
+            ],
+            [
+             20,
+             56
+            ],
+            [
+             -20,
+             56
+            ]
+           ],
+           "color": "#e63946",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "ventana_3",
+           "rect": [
+            -16,
+            27,
+            16,
+            40
+           ],
+           "color": "#fff3c4",
+           "borde": "rgba(0,0,0,0)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "cabina_4",
+       "en": [
+        -210,
+        0
+       ],
+       "capa": 50,
+       "giro": {
+        "desde": 0,
+        "hasta": -360,
+        "ms": 16000,
+        "interp": "lineal"
+       },
+       "partes": [
+        {
+         "nombre": "cesta_4",
+         "claves": {
+          "rotacion": [
+           [
+            0,
+            -7,
+            "suave"
+           ],
+           [
+            1600,
+            7,
+            "suave"
+           ],
+           [
+            3200,
+            -7
+           ]
+          ]
+         },
+         "partes": [
+          {
+           "nombre": "colgador_4",
+           "rect": [
+            -2,
+            0,
+            2,
+            18
+           ],
+           "color": "#8f8676",
+           "borde": "rgba(0,0,0,0)"
+          },
+          {
+           "nombre": "techo_4",
+           "poligono": [
+            [
+             -26,
+             22
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             26,
+             22
+            ]
+           ],
+           "color": "#ff70a6",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "caja_4",
+           "poligono": [
+            [
+             -24,
+             22
+            ],
+            [
+             24,
+             22
+            ],
+            [
+             20,
+             56
+            ],
+            [
+             -20,
+             56
+            ]
+           ],
+           "color": "#ffd166",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "ventana_4",
+           "rect": [
+            -16,
+            27,
+            16,
+            40
+           ],
+           "color": "#fff3c4",
+           "borde": "rgba(0,0,0,0)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "cabina_5",
+       "en": [
+        -148.49,
+        -148.49
+       ],
+       "capa": 50,
+       "giro": {
+        "desde": 0,
+        "hasta": -360,
+        "ms": 16000,
+        "interp": "lineal"
+       },
+       "partes": [
+        {
+         "nombre": "cesta_5",
+         "claves": {
+          "rotacion": [
+           [
+            0,
+            -7,
+            "suave"
+           ],
+           [
+            1600,
+            7,
+            "suave"
+           ],
+           [
+            3200,
+            -7
+           ]
+          ]
+         },
+         "partes": [
+          {
+           "nombre": "colgador_5",
+           "rect": [
+            -2,
+            0,
+            2,
+            18
+           ],
+           "color": "#8f8676",
+           "borde": "rgba(0,0,0,0)"
+          },
+          {
+           "nombre": "techo_5",
+           "poligono": [
+            [
+             -26,
+             22
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             26,
+             22
+            ]
+           ],
+           "color": "#ff9f1c",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "caja_5",
+           "poligono": [
+            [
+             -24,
+             22
+            ],
+            [
+             24,
+             22
+            ],
+            [
+             20,
+             56
+            ],
+            [
+             -20,
+             56
+            ]
+           ],
+           "color": "#4cc9f0",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "ventana_5",
+           "rect": [
+            -16,
+            27,
+            16,
+            40
+           ],
+           "color": "#fff3c4",
+           "borde": "rgba(0,0,0,0)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "cabina_6",
+       "en": [
+        0,
+        -210
+       ],
+       "capa": 50,
+       "giro": {
+        "desde": 0,
+        "hasta": -360,
+        "ms": 16000,
+        "interp": "lineal"
+       },
+       "partes": [
+        {
+         "nombre": "cesta_6",
+         "claves": {
+          "rotacion": [
+           [
+            0,
+            -7,
+            "suave"
+           ],
+           [
+            1600,
+            7,
+            "suave"
+           ],
+           [
+            3200,
+            -7
+           ]
+          ]
+         },
+         "partes": [
+          {
+           "nombre": "colgador_6",
+           "rect": [
+            -2,
+            0,
+            2,
+            18
+           ],
+           "color": "#8f8676",
+           "borde": "rgba(0,0,0,0)"
+          },
+          {
+           "nombre": "techo_6",
+           "poligono": [
+            [
+             -26,
+             22
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             26,
+             22
+            ]
+           ],
+           "color": "#e63946",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "caja_6",
+           "poligono": [
+            [
+             -24,
+             22
+            ],
+            [
+             24,
+             22
+            ],
+            [
+             20,
+             56
+            ],
+            [
+             -20,
+             56
+            ]
+           ],
+           "color": "#06d6a0",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "ventana_6",
+           "rect": [
+            -16,
+            27,
+            16,
+            40
+           ],
+           "color": "#fff3c4",
+           "borde": "rgba(0,0,0,0)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "cabina_7",
+       "en": [
+        148.49,
+        -148.49
+       ],
+       "capa": 50,
+       "giro": {
+        "desde": 0,
+        "hasta": -360,
+        "ms": 16000,
+        "interp": "lineal"
+       },
+       "partes": [
+        {
+         "nombre": "cesta_7",
+         "claves": {
+          "rotacion": [
+           [
+            0,
+            -7,
+            "suave"
+           ],
+           [
+            1600,
+            7,
+            "suave"
+           ],
+           [
+            3200,
+            -7
+           ]
+          ]
+         },
+         "partes": [
+          {
+           "nombre": "colgador_7",
+           "rect": [
+            -2,
+            0,
+            2,
+            18
+           ],
+           "color": "#8f8676",
+           "borde": "rgba(0,0,0,0)"
+          },
+          {
+           "nombre": "techo_7",
+           "poligono": [
+            [
+             -26,
+             22
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             26,
+             22
+            ]
+           ],
+           "color": "#ffd166",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "caja_7",
+           "poligono": [
+            [
+             -24,
+             22
+            ],
+            [
+             24,
+             22
+            ],
+            [
+             20,
+             56
+            ],
+            [
+             -20,
+             56
+            ]
+           ],
+           "color": "#ff70a6",
+           "borde": "#00000055"
+          },
+          {
+           "nombre": "ventana_7",
+           "rect": [
+            -16,
+            27,
+            16,
+            40
+           ],
+           "color": "#fff3c4",
+           "borde": "rgba(0,0,0,0)"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "pata_der",
+     "poligono": [
+      [
+       130,
+       0
+      ],
+      [
+       150,
+       0
+      ],
+      [
+       8,
+       -300
+      ],
+      [
+       -4,
+       -300
+      ]
+     ],
+     "color": "#8f8676",
+     "borde": "#5b5347"
+    },
+    {
+     "nombre": "base",
+     "rect": [
+      -170,
+      -14,
+      170,
+      0
+     ],
+     "color": "#5b5347",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}

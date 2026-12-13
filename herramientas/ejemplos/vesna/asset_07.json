@@ -1,0 +1,842 @@
+{
+ "tipo": "asset",
+ "nombre": "Trozo de fuselaje",
+ "duracion": 5400,
+ "eventos": [
+  {
+   "nombre": "EventoGeneral",
+   "nodo_padre": "Nodo_Default",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 5400,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Caer",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 0,
+   "tiempo_final": 4000,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  },
+  {
+   "nombre": "Quieto",
+   "nodo_padre": "EventoGeneral",
+   "visible": true,
+   "bucle": false,
+   "tiempo_bucle": 0,
+   "tiempo_inicio": 4200,
+   "tiempo_final": 5200,
+   "x": 0,
+   "y": 0,
+   "reposicionar": true,
+   "tiempo_relativo": 0,
+   "objetos": [],
+   "macros": [],
+   "script": null
+  }
+ ],
+ "partes": [
+  {
+   "nombre": "trozo",
+   "pivote": [
+    0,
+    0
+   ],
+   "partes": [
+    {
+     "nombre": "trozo_cuerpo",
+     "color": "#f4f2ec",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -120,
+       -36
+      ],
+      [
+       -96,
+       -42
+      ],
+      [
+       -70,
+       -34
+      ],
+      [
+       -40,
+       -44
+      ],
+      [
+       10,
+       -38
+      ],
+      [
+       60,
+       -44
+      ],
+      [
+       96,
+       -32
+      ],
+      [
+       118,
+       -40
+      ],
+      [
+       124,
+       30
+      ],
+      [
+       96,
+       40
+      ],
+      [
+       60,
+       32
+      ],
+      [
+       20,
+       42
+      ],
+      [
+       -30,
+       34
+      ],
+      [
+       -80,
+       42
+      ],
+      [
+       -116,
+       34
+      ]
+     ]
+    },
+    {
+     "nombre": "trozo_panza",
+     "color": "#d6d3ca",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -118,
+       18
+      ],
+      [
+       122,
+       18
+      ],
+      [
+       122,
+       34
+      ],
+      [
+       -118,
+       34
+      ]
+     ]
+    },
+    {
+     "nombre": "trozo_franja",
+     "color": "#1f3f8a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -118,
+       0
+      ],
+      [
+       122,
+       0
+      ],
+      [
+       122,
+       7
+      ],
+      [
+       -118,
+       7
+      ]
+     ]
+    },
+    {
+     "nombre": "trozo_franja2",
+     "color": "#c4302b",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -118,
+       7
+      ],
+      [
+       122,
+       7
+      ],
+      [
+       122,
+       10
+      ],
+      [
+       -118,
+       10
+      ]
+     ]
+    },
+    {
+     "nombre": "trozo_v0",
+     "en": [
+      -99,
+      -16
+     ],
+     "elipse": [
+      5,
+      6.5
+     ],
+     "color": "#2a3446",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_v1",
+     "en": [
+      -77,
+      -16
+     ],
+     "elipse": [
+      5,
+      6.5
+     ],
+     "color": "#2a3446",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_v2",
+     "en": [
+      -55,
+      -16
+     ],
+     "elipse": [
+      5,
+      6.5
+     ],
+     "color": "#2a3446",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_v3",
+     "en": [
+      -33,
+      -16
+     ],
+     "elipse": [
+      5,
+      6.5
+     ],
+     "color": "#2a3446",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_v4",
+     "en": [
+      -11,
+      -16
+     ],
+     "elipse": [
+      5,
+      6.5
+     ],
+     "color": "#2a3446",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_v5",
+     "en": [
+      11,
+      -16
+     ],
+     "elipse": [
+      5,
+      6.5
+     ],
+     "color": "#2a3446",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_v6",
+     "en": [
+      33,
+      -16
+     ],
+     "elipse": [
+      5,
+      6.5
+     ],
+     "color": "#2a3446",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_v7",
+     "en": [
+      55,
+      -16
+     ],
+     "elipse": [
+      5,
+      6.5
+     ],
+     "color": "#2a3446",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_v8",
+     "en": [
+      77,
+      -16
+     ],
+     "elipse": [
+      5,
+      6.5
+     ],
+     "color": "#2a3446",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_v9",
+     "en": [
+      99,
+      -16
+     ],
+     "elipse": [
+      5,
+      6.5
+     ],
+     "color": "#2a3446",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_silueta",
+     "en": [
+      11,
+      -18
+     ],
+     "elipse": [
+      4,
+      5
+     ],
+     "color": "#0e1218",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "trozo_rotura1",
+     "color": "#3a3a40",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -121.43,
+       -35.56
+      ],
+      [
+       -113.49,
+       -10.14
+      ],
+      [
+       -125.49,
+       5.86
+      ],
+      [
+       -117.44,
+       34.41
+      ],
+      [
+       -114.56,
+       33.59
+      ],
+      [
+       -122.51,
+       6.14
+      ],
+      [
+       -110.51,
+       -9.86
+      ],
+      [
+       -118.57,
+       -36.44
+      ]
+     ]
+    },
+    {
+     "nombre": "trozo_rotura2",
+     "color": "#3a3a40",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       116.56,
+       -39.59
+      ],
+      [
+       124.5,
+       -12.06
+      ],
+      [
+       114.5,
+       7.93
+      ],
+      [
+       122.59,
+       30.51
+      ],
+      [
+       125.41,
+       29.49
+      ],
+      [
+       117.5,
+       8.07
+      ],
+      [
+       127.5,
+       -11.94
+      ],
+      [
+       119.44,
+       -40.41
+      ]
+     ]
+    }
+   ],
+   "claves": {
+    "rotacion": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      50,
+      4.5,
+      "lineal"
+     ],
+     [
+      100,
+      9,
+      "lineal"
+     ],
+     [
+      150,
+      13.5,
+      "lineal"
+     ],
+     [
+      200,
+      18,
+      "lineal"
+     ],
+     [
+      250,
+      22.5,
+      "lineal"
+     ],
+     [
+      300,
+      27,
+      "lineal"
+     ],
+     [
+      350,
+      31.5,
+      "lineal"
+     ],
+     [
+      400,
+      36,
+      "lineal"
+     ],
+     [
+      450,
+      40.5,
+      "lineal"
+     ],
+     [
+      500,
+      45,
+      "lineal"
+     ],
+     [
+      550,
+      49.5,
+      "lineal"
+     ],
+     [
+      600,
+      54,
+      "lineal"
+     ],
+     [
+      650,
+      58.5,
+      "lineal"
+     ],
+     [
+      700,
+      63,
+      "lineal"
+     ],
+     [
+      750,
+      67.5,
+      "lineal"
+     ],
+     [
+      800,
+      72,
+      "lineal"
+     ],
+     [
+      850,
+      76.5,
+      "lineal"
+     ],
+     [
+      900,
+      81,
+      "lineal"
+     ],
+     [
+      950,
+      85.5,
+      "lineal"
+     ],
+     [
+      1000,
+      90,
+      "lineal"
+     ],
+     [
+      1050,
+      94.5,
+      "lineal"
+     ],
+     [
+      1100,
+      99,
+      "lineal"
+     ],
+     [
+      1150,
+      103.5,
+      "lineal"
+     ],
+     [
+      1200,
+      108,
+      "lineal"
+     ],
+     [
+      1250,
+      112.5,
+      "lineal"
+     ],
+     [
+      1300,
+      117,
+      "lineal"
+     ],
+     [
+      1350,
+      121.5,
+      "lineal"
+     ],
+     [
+      1400,
+      126,
+      "lineal"
+     ],
+     [
+      1450,
+      130.5,
+      "lineal"
+     ],
+     [
+      1500,
+      135,
+      "lineal"
+     ],
+     [
+      1550,
+      139.5,
+      "lineal"
+     ],
+     [
+      1600,
+      144,
+      "lineal"
+     ],
+     [
+      1650,
+      148.5,
+      "lineal"
+     ],
+     [
+      1700,
+      153,
+      "lineal"
+     ],
+     [
+      1750,
+      157.5,
+      "lineal"
+     ],
+     [
+      1800,
+      162,
+      "lineal"
+     ],
+     [
+      1850,
+      166.5,
+      "lineal"
+     ],
+     [
+      1900,
+      171,
+      "lineal"
+     ],
+     [
+      1950,
+      175.5,
+      "lineal"
+     ],
+     [
+      2000,
+      180,
+      "lineal"
+     ],
+     [
+      2050,
+      184.5,
+      "lineal"
+     ],
+     [
+      2100,
+      189,
+      "lineal"
+     ],
+     [
+      2150,
+      193.5,
+      "lineal"
+     ],
+     [
+      2200,
+      198,
+      "lineal"
+     ],
+     [
+      2250,
+      202.5,
+      "lineal"
+     ],
+     [
+      2300,
+      207,
+      "lineal"
+     ],
+     [
+      2350,
+      211.5,
+      "lineal"
+     ],
+     [
+      2400,
+      216,
+      "lineal"
+     ],
+     [
+      2450,
+      220.5,
+      "lineal"
+     ],
+     [
+      2500,
+      225,
+      "lineal"
+     ],
+     [
+      2550,
+      229.5,
+      "lineal"
+     ],
+     [
+      2600,
+      234,
+      "lineal"
+     ],
+     [
+      2650,
+      238.5,
+      "lineal"
+     ],
+     [
+      2700,
+      243,
+      "lineal"
+     ],
+     [
+      2750,
+      247.5,
+      "lineal"
+     ],
+     [
+      2800,
+      252,
+      "lineal"
+     ],
+     [
+      2850,
+      256.5,
+      "lineal"
+     ],
+     [
+      2900,
+      261,
+      "lineal"
+     ],
+     [
+      2950,
+      265.5,
+      "lineal"
+     ],
+     [
+      3000,
+      270,
+      "lineal"
+     ],
+     [
+      3050,
+      274.5,
+      "lineal"
+     ],
+     [
+      3100,
+      279,
+      "lineal"
+     ],
+     [
+      3150,
+      283.5,
+      "lineal"
+     ],
+     [
+      3200,
+      288,
+      "lineal"
+     ],
+     [
+      3250,
+      292.5,
+      "lineal"
+     ],
+     [
+      3300,
+      297,
+      "lineal"
+     ],
+     [
+      3350,
+      301.5,
+      "lineal"
+     ],
+     [
+      3400,
+      306,
+      "lineal"
+     ],
+     [
+      3450,
+      310.5,
+      "lineal"
+     ],
+     [
+      3500,
+      315,
+      "lineal"
+     ],
+     [
+      3550,
+      319.5,
+      "lineal"
+     ],
+     [
+      3600,
+      324,
+      "lineal"
+     ],
+     [
+      3650,
+      328.5,
+      "lineal"
+     ],
+     [
+      3700,
+      333,
+      "lineal"
+     ],
+     [
+      3750,
+      337.5,
+      "lineal"
+     ],
+     [
+      3800,
+      342,
+      "lineal"
+     ],
+     [
+      3850,
+      346.5,
+      "lineal"
+     ],
+     [
+      3900,
+      351,
+      "lineal"
+     ],
+     [
+      3950,
+      355.5,
+      "lineal"
+     ],
+     [
+      4000,
+      360,
+      "lineal"
+     ],
+     [
+      4200,
+      0,
+      "lineal"
+     ],
+     [
+      5200,
+      0,
+      "lineal"
+     ]
+    ]
+   }
+  }
+ ]
+}

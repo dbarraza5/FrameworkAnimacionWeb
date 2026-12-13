@@ -1,0 +1,741 @@
+{
+ "tipo": "escena",
+ "nombre": "6. El giro",
+ "duracion": 26146,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     18010,
+     360,
+     "mantener"
+    ],
+    [
+     18011,
+     4320,
+     "suave"
+    ],
+    [
+     26146,
+     4340,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     720,
+     "suave"
+    ],
+    [
+     18010,
+     720,
+     "mantener"
+    ],
+    [
+     18011,
+     820,
+     "suave"
+    ],
+    [
+     26146,
+     780,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     18010,
+     1.04,
+     "mantener"
+    ],
+    [
+     18011,
+     1.2,
+     "suave"
+    ],
+    [
+     26146,
+     1.05,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo papel",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "nombre": "cartel_a",
+   "en": [
+    190,
+    620
+   ],
+   "plano": 1,
+   "partes": [
+    {
+     "nombre": "cartel_a_sombra",
+     "rect": [
+      -152,
+      -232,
+      160,
+      240
+     ],
+     "color": "rgba(60,40,20,0.25)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cartel_a_papel",
+     "rect": [
+      -160,
+      -240,
+      152,
+      232
+     ],
+     "color": "#fbf6ea",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cartel_a_franja",
+     "rect": [
+      -160,
+      -240,
+      152,
+      -184
+     ],
+     "color": "#1f3f8a",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      300,
+      0,
+      "suave"
+     ],
+     [
+      700,
+      1
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      -3
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cartel_b",
+   "en": [
+    530,
+    620
+   ],
+   "plano": 1,
+   "partes": [
+    {
+     "nombre": "cartel_b_sombra",
+     "rect": [
+      -152,
+      -232,
+      160,
+      240
+     ],
+     "color": "rgba(60,40,20,0.25)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cartel_b_papel",
+     "rect": [
+      -160,
+      -240,
+      152,
+      232
+     ],
+     "color": "#fbf6ea",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cartel_b_franja",
+     "rect": [
+      -160,
+      -240,
+      152,
+      -184
+     ],
+     "color": "#a8282a",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      4985,
+      0,
+      "suave"
+     ],
+     [
+      5385,
+      1
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Maleta",
+   "nombre": "maleta",
+   "en": [
+    190,
+    700
+   ],
+   "escala": 1.3,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      700,
+      0,
+      "suave"
+     ],
+     [
+      1100,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Avión de combate",
+   "nombre": "caza",
+   "en": [
+    530,
+    640
+   ],
+   "escala": 1.1,
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      5385,
+      0,
+      "suave"
+     ],
+     [
+      5785,
+      1
+     ]
+    ],
+    "x": [
+     [
+      0,
+      480
+     ],
+     [
+      5385,
+      480,
+      "suave"
+     ],
+     [
+      6385,
+      535
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "sello",
+   "en": [
+    190,
+    800
+   ],
+   "plano": 3,
+   "partes": [
+    {
+     "nombre": "sello_aro",
+     "circulo": {
+      "r": 64,
+      "lados": 28
+     },
+     "color": "#d9b44a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "sello_centro",
+     "circulo": {
+      "r": 50,
+      "lados": 24
+     },
+     "color": "#b8932e",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      13661,
+      0,
+      "mantener"
+     ],
+     [
+      13662,
+      1
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      2.2
+     ],
+     [
+      13661,
+      2.2,
+      "suave"
+     ],
+     [
+      13961,
+      1
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      2.2
+     ],
+     [
+      13661,
+      2.2,
+      "suave"
+     ],
+     [
+      13961,
+      1
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      -12
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo ladera nevada",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Vesna mayor (sombra)",
+   "nombre": "vesna_mayor_sombra",
+   "en": [
+    4268,
+    975
+   ],
+   "escala": 1.6,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     18911,
+     "Mirar arriba"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Vesna mayor",
+   "nombre": "vesna_mayor",
+   "en": [
+    4260,
+    970
+   ],
+   "escala": 1.6,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     18911,
+     "Mirar arriba"
+    ]
+   ]
+  },
+  {
+   "nombre": "vineta_4360",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.06)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.35)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "blanco6",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#ffffff",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      25246,
+      0,
+      "suave"
+     ],
+     [
+      26146,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "La versión oficial: una bomba, a diez mil metros.",
+   "desde": 300,
+   "hasta": 4785,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "Pero en 2009, unos periodistas aseguraron que fue derribado por error… a solo 800 metros.",
+   "desde": 4985,
+   "hasta": 13161,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 13
+  },
+  {
+   "texto": "Las autoridades lo negaron y Guinness mantuvo el récord.",
+   "desde": 13361,
+   "hasta": 17811,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 17
+  },
+  {
+   "texto": "Y la única testigo no podía aclararlo: Vesna nunca recordó la caída.",
+   "desde": 18211,
+   "hasta": 24346,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  },
+  {
+   "texto": "VERSIÓN OFICIAL",
+   "desde": 300,
+   "hasta": 16300,
+   "estilo": "texto",
+   "en": [
+    185,
+    410
+   ],
+   "tamano": 20,
+   "color": "#ffffff",
+   "fuente": "serif",
+   "velocidad": 0,
+   "alinear": "centro",
+   "entrada": 300
+  },
+  {
+   "texto": "UNA BOMBA",
+   "desde": 700,
+   "hasta": 16300,
+   "estilo": "texto",
+   "en": [
+    190,
+    520
+   ],
+   "tamano": 26,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0,
+   "alinear": "centro",
+   "entrada": 300
+  },
+  {
+   "texto": "10.160 m",
+   "desde": 900,
+   "hasta": 16300,
+   "estilo": "texto",
+   "en": [
+    190,
+    800
+   ],
+   "tamano": 40,
+   "color": "#1f3f8a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "alinear": "centro",
+   "entrada": 300
+  },
+  {
+   "texto": "2009",
+   "desde": 4985,
+   "hasta": 16885,
+   "estilo": "texto",
+   "en": [
+    525,
+    410
+   ],
+   "tamano": 20,
+   "color": "#ffffff",
+   "fuente": "serif",
+   "velocidad": 0,
+   "alinear": "centro",
+   "entrada": 300
+  },
+  {
+   "texto": "¿DERRIBADO?",
+   "desde": 5485,
+   "hasta": 16885,
+   "estilo": "texto",
+   "en": [
+    530,
+    520
+   ],
+   "tamano": 26,
+   "color": "#2a2018",
+   "fuente": "serif",
+   "velocidad": 0,
+   "alinear": "centro",
+   "entrada": 300
+  },
+  {
+   "texto": "800 m",
+   "desde": 6485,
+   "hasta": 16885,
+   "estilo": "texto",
+   "en": [
+    530,
+    800
+   ],
+   "tamano": 40,
+   "color": "#a8282a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "alinear": "centro",
+   "entrada": 300
+  },
+  {
+   "texto": "RÉCORD VIGENTE",
+   "desde": 13961,
+   "hasta": 17461,
+   "estilo": "texto",
+   "en": [
+    190,
+    900
+   ],
+   "tamano": 20,
+   "color": "#6a4a10",
+   "fuente": "mono",
+   "velocidad": 0,
+   "alinear": "centro"
+  },
+  {
+   "texto": "Vesna Vulović",
+   "desde": 24346,
+   "hasta": 26146,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "centro",
+    "desplazar": [
+     0,
+     -300
+    ]
+   },
+   "tamano": 44,
+   "color": "#1a2a40",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "1950 – 2016",
+   "desde": 24646,
+   "hasta": 26146,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "centro",
+    "desplazar": [
+     0,
+     -250
+    ]
+   },
+   "tamano": 24,
+   "color": "#3a4a60",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 4ec805a1",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 7225be6b",
+   "t": 4985,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 735f0e15",
+   "t": 13361,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador d89f8975",
+   "t": 18211,
+   "volumen": 1
+  },
+  {
+   "sonido": "Libro se abre",
+   "t": 200,
+   "volumen": 0.3
+  },
+  {
+   "sonido": "Viento de montaña",
+   "t": 18011,
+   "volumen": 0.35,
+   "recorte": [
+    0,
+    8135
+   ],
+   "fundido": {
+    "entrada": 900,
+    "salida": 1200
+   }
+  },
+  {
+   "sonido": "Música: Ice Flow",
+   "t": 0,
+   "volumen": 0.22,
+   "recorte": [
+    59282,
+    85428
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 2200
+   }
+  }
+ ]
+}

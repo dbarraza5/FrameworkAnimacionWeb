@@ -1,0 +1,884 @@
+{
+ "tipo": "escena",
+ "nombre": "1. El gancho",
+ "duracion": 10402,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     380,
+     "suave"
+    ],
+    [
+     10402,
+     430
+    ]
+   ],
+   "y": [
+    [
+     0,
+     960,
+     "suave"
+    ],
+    [
+     10402,
+     950
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     10402,
+     1.15
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo esquina",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Patrulla",
+   "nombre": "patrulla",
+   "en": [
+    90,
+    1195
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     9230,
+     "Andar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      90
+     ],
+     [
+      9230,
+      90,
+      "suave"
+     ],
+     [
+      10402,
+      -380
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "barrido_380_0",
+   "en": [
+    140,
+    700
+   ],
+   "plano": 7,
+   "circulo": {
+    "r": 700,
+    "lados": 28
+   },
+   "mezcla": "suma",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 700,
+    "colores": [
+     [
+      0,
+      "rgba(255,42,50,0.10)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      300,
+      0,
+      "mantener"
+     ],
+     [
+      600,
+      1
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "nombre": "barrido_380_1",
+   "en": [
+    620,
+    700
+   ],
+   "plano": 7,
+   "circulo": {
+    "r": 700,
+    "lados": 28
+   },
+   "mezcla": "suma",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 700,
+    "colores": [
+     [
+      0,
+      "rgba(58,108,255,0.10)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      300,
+      1,
+      "mantener"
+     ],
+     [
+      600,
+      0
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "instancia": "Policía 1 (sombra)",
+   "nombre": "poli_sombra",
+   "en": [
+    182,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Guiar"
+    ],
+    [
+     3200,
+     "Quieto"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      182,
+      null
+     ],
+     [
+      3200,
+      342,
+      null
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      1
+     ],
+     [
+      5199,
+      1,
+      "mantener"
+     ],
+     [
+      6930,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Policía 1",
+   "nombre": "poli",
+   "en": [
+    170,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Guiar"
+    ],
+    [
+     3200,
+     "Quieto"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      170
+     ],
+     [
+      3200,
+      330
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      1
+     ],
+     [
+      5199,
+      1,
+      "mantener"
+     ],
+     [
+      6930,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Policía 1 (sombra)",
+   "nombre": "poli_vuelve_sombra",
+   "en": [
+    342,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      342,
+      null
+     ],
+     [
+      6930,
+      342,
+      null
+     ],
+     [
+      9030,
+      182,
+      null
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      5199,
+      0,
+      "mantener"
+     ],
+     [
+      6930,
+      1
+     ],
+     [
+      8830,
+      1,
+      "suave"
+     ],
+     [
+      9130,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Policía 1",
+   "nombre": "poli_vuelve",
+   "en": [
+    330,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Caminar"
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "x": [
+     [
+      0,
+      330
+     ],
+     [
+      6930,
+      330
+     ],
+     [
+      9030,
+      170
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      5199,
+      0,
+      "mantener"
+     ],
+     [
+      6930,
+      1
+     ],
+     [
+      8830,
+      1,
+      "suave"
+     ],
+     [
+      9130,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Konerak (sombra)",
+   "nombre": "konerak_sombra",
+   "en": [
+    262,
+    1006
+   ],
+   "escala": 1.22,
+   "acciones": [
+    [
+     0,
+     "Tambalearse"
+    ],
+    [
+     4600,
+     "Caminar"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      262,
+      null
+     ],
+     [
+      3200,
+      402,
+      "suave"
+     ],
+     [
+      4600,
+      412,
+      null
+     ],
+     [
+      10402,
+      652,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Konerak",
+   "nombre": "konerak",
+   "en": [
+    250,
+    1000
+   ],
+   "escala": 1.22,
+   "acciones": [
+    [
+     0,
+     "Tambalearse"
+    ],
+    [
+     4600,
+     "Caminar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      250
+     ],
+     [
+      3200,
+      390,
+      "suave"
+     ],
+     [
+      4600,
+      400
+     ],
+     [
+      10402,
+      640
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Dahmer (sombra)",
+   "nombre": "dahmer_espera_sombra",
+   "en": [
+    532,
+    1006
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     1600,
+     "Explicar"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1
+     ],
+     [
+      4599,
+      1,
+      "mantener"
+     ],
+     [
+      4600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Dahmer",
+   "nombre": "dahmer_espera",
+   "en": [
+    520,
+    1000
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     1600,
+     "Explicar"
+    ]
+   ],
+   "espejo": true,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1
+     ],
+     [
+      4599,
+      1,
+      "mantener"
+     ],
+     [
+      4600,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Dahmer (sombra)",
+   "nombre": "dahmer_sombra",
+   "en": [
+    532,
+    1006
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Mano en el hombro"
+    ],
+    [
+     4600,
+     "Guiar"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      482,
+      null
+     ],
+     [
+      4600,
+      482,
+      null
+     ],
+     [
+      10402,
+      732,
+      null
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      4599,
+      0,
+      "mantener"
+     ],
+     [
+      4600,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Dahmer",
+   "nombre": "dahmer",
+   "en": [
+    520,
+    1000
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Mano en el hombro"
+    ],
+    [
+     4600,
+     "Guiar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      470
+     ],
+     [
+      4600,
+      470
+     ],
+     [
+      10402,
+      720
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      4599,
+      0,
+      "mantener"
+     ],
+     [
+      4600,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_380",
+   "en": [
+    380,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "negro_380",
+   "en": [
+    380,
+    760
+   ],
+   "plano": 9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#000000",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      9830,
+      0,
+      "suave"
+     ],
+     [
+      10402,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "MILWAUKEE · 1991",
+   "desde": 0,
+   "hasta": 8600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 26,
+   "color": "#9aa0ac",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 0
+  },
+  {
+   "texto": "SE LO DEVOLVIERON",
+   "desde": 7330,
+   "hasta": 10330,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "centro",
+    "desplazar": [
+     0,
+     -300
+    ]
+   },
+   "tamano": 54,
+   "color": "#c8202a",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 300
+  },
+  {
+   "texto": "En 1991, la policía le entregó un chico de 14 años a Jeffrey Dahmer.",
+   "desde": 300,
+   "hasta": 6930,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 13
+  },
+  {
+   "texto": "Esa misma noche, lo mató.",
+   "desde": 7330,
+   "hasta": 10202,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 13
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador f842022e",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 44c76624",
+   "t": 7330,
+   "volumen": 1
+  },
+  {
+   "sonido": "Noche ciudad",
+   "t": 0,
+   "volumen": 0.35,
+   "recorte": [
+    0,
+    9200
+   ],
+   "fundido": {
+    "entrada": 400,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Noche ciudad",
+   "t": 9200,
+   "volumen": 0.35,
+   "recorte": [
+    0,
+    1202
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 600
+   }
+  },
+  {
+   "sonido": "Sirena lejana",
+   "t": 0,
+   "volumen": 0.12,
+   "recorte": [
+    0,
+    7200
+   ],
+   "fundido": {
+    "entrada": 1500,
+    "salida": 0
+   }
+  },
+  {
+   "sonido": "Sirena lejana",
+   "t": 7200,
+   "volumen": 0.12,
+   "recorte": [
+    0,
+    3202
+   ],
+   "fundido": {
+    "entrada": 0,
+    "salida": 600
+   }
+  },
+  {
+   "sonido": "Música: Darkest Child",
+   "t": 0,
+   "volumen": 0.42,
+   "recorte": [
+    0,
+    10402
+   ],
+   "fundido": {
+    "entrada": 400,
+    "salida": 60
+   }
+  }
+ ]
+}

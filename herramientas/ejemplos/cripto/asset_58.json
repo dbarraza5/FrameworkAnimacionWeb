@@ -1,0 +1,209 @@
+{
+ "tipo": "asset",
+ "nombre": "Cajas de pizza (plano)",
+ "partes": [
+  {
+   "nombre": "cajas_de_pizza_todo",
+   "partes": [
+    {
+     "nombre": "cp_caja0",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -90,
+       -28
+      ],
+      [
+       90,
+       -28
+      ],
+      [
+       90,
+       0
+      ],
+      [
+       -90,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -28
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#f1e4ca"
+       ],
+       [
+        1,
+        "#d7c9ae"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cp_borde0",
+     "color": "#dac69d",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -90,
+       -30
+      ],
+      [
+       90,
+       -30
+      ],
+      [
+       90,
+       -24
+      ],
+      [
+       -90,
+       -24
+      ]
+     ]
+    },
+    {
+     "nombre": "cp_dibujo0",
+     "en": [
+      0,
+      -14
+     ],
+     "elipse": [
+      22,
+      8
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -8
+      ],
+      "a": [
+       0,
+       8
+      ],
+      "colores": [
+       [
+        0,
+        "#fb674f"
+       ],
+       [
+        1,
+        "#e2462d"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cp_caja1",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -90,
+       -58
+      ],
+      [
+       90,
+       -58
+      ],
+      [
+       90,
+       -30
+      ],
+      [
+       -90,
+       -30
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -58
+      ],
+      "a": [
+       0,
+       -30
+      ],
+      "colores": [
+       [
+        0,
+        "#f1e4ca"
+       ],
+       [
+        1,
+        "#d7c9ae"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "cp_borde1",
+     "color": "#dac69d",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -90,
+       -60
+      ],
+      [
+       90,
+       -60
+      ],
+      [
+       90,
+       -54
+      ],
+      [
+       -90,
+       -54
+      ]
+     ]
+    },
+    {
+     "nombre": "cp_dibujo1",
+     "en": [
+      0,
+      -44
+     ],
+     "elipse": [
+      22,
+      8
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -8
+      ],
+      "a": [
+       0,
+       8
+      ],
+      "colores": [
+       [
+        0,
+        "#fb674f"
+       ],
+       [
+        1,
+        "#e2462d"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

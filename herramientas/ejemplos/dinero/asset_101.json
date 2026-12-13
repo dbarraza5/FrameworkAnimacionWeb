@@ -1,0 +1,120 @@
+{
+ "tipo": "asset",
+ "nombre": "Tarjeta (plano)",
+ "partes": [
+  {
+   "nombre": "tarjeta_todo",
+   "partes": [
+    {
+     "nombre": "tj_cuerpo",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -40,
+       -50
+      ],
+      [
+       40,
+       -50
+      ],
+      [
+       40,
+       0
+      ],
+      [
+       -40,
+       0
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -50
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#4f84d9"
+       ],
+       [
+        1,
+        "#2e64be"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "tj_chip",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -28,
+       -36
+      ],
+      [
+       -12,
+       -36
+      ],
+      [
+       -12,
+       -24
+      ],
+      [
+       -28,
+       -24
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -36
+      ],
+      "a": [
+       0,
+       -24
+      ],
+      "colores": [
+       [
+        0,
+        "#ffd353"
+       ],
+       [
+        1,
+        "#e6b831"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "tj_franja",
+     "color": "#2952a0",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -40,
+       -14
+      ],
+      [
+       40,
+       -14
+      ],
+      [
+       40,
+       -8
+      ],
+      [
+       -40,
+       -8
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

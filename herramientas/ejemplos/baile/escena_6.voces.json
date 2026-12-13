@@ -1,0 +1,619 @@
+{
+ "tipo": "escena",
+ "nombre": "6. Sin respuesta",
+ "duracion": 14000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     10600,
+     345,
+     "suave"
+    ],
+    [
+     11800,
+     420,
+     "suave"
+    ],
+    [
+     14000,
+     420
+    ]
+   ],
+   "y": [
+    [
+     0,
+     800,
+     "suave"
+    ],
+    [
+     10600,
+     880,
+     "suave"
+    ],
+    [
+     11800,
+     780,
+     "suave"
+    ],
+    [
+     14000,
+     780
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1,
+     "suave"
+    ],
+    [
+     10600,
+     1.5,
+     "suave"
+    ],
+    [
+     11800,
+     1.1,
+     "suave"
+    ],
+    [
+     14000,
+     1.1
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo calle de noche (siniestro)",
+   "nombre": "fondo_calle_de_noche_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Zapato rojo",
+   "nombre": "zapato",
+   "en": [
+    330,
+    992
+   ],
+   "escala": 2.4,
+   "plano": 6
+  },
+  {
+   "instancia": "Frau Troffea (sombra siniestra)",
+   "nombre": "sombra_pared",
+   "en": [
+    520,
+    960
+   ],
+   "escala": 2.3,
+   "plano": -8,
+   "acciones": [
+    [
+     0,
+     "Bailar"
+    ]
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11199,
+      0,
+      "mantener"
+     ],
+     [
+      11200,
+      0.6
+     ],
+     [
+      12700,
+      0.6,
+      "suave"
+     ],
+     [
+      12900,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "sombra_pared_hilo0",
+   "padre": "sombra_pared",
+   "enganche": "mano",
+   "en": [
+    0,
+    0
+   ],
+   "girar": false,
+   "capa": 5,
+   "partes": [
+    {
+     "nombre": "sombra_pared_hilo0_linea",
+     "rect": [
+      -0.6,
+      -1400,
+      0.6,
+      0
+     ],
+     "color": "rgba(4,4,6,0.6)",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  },
+  {
+   "nombre": "sombra_pared_hilo1",
+   "padre": "sombra_pared",
+   "enganche": "mano_tras",
+   "en": [
+    0,
+    0
+   ],
+   "girar": false,
+   "capa": 5,
+   "partes": [
+    {
+     "nombre": "sombra_pared_hilo1_linea",
+     "rect": [
+      -0.6,
+      -1400,
+      0.6,
+      0
+     ],
+     "color": "rgba(4,4,6,0.6)",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  },
+  {
+   "nombre": "sombra_pared_hilo2",
+   "padre": "sombra_pared",
+   "enganche": {
+    "parte": "cabeza"
+   },
+   "en": [
+    6,
+    -228
+   ],
+   "girar": false,
+   "capa": 5,
+   "partes": [
+    {
+     "nombre": "sombra_pared_hilo2_linea",
+     "rect": [
+      -0.6,
+      -1400,
+      0.6,
+      0
+     ],
+     "color": "rgba(4,4,6,0.6)",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  },
+  {
+   "nombre": "cara_6",
+   "en": [
+    207,
+    834
+   ],
+   "plano": -4,
+   "partes": [
+    {
+     "nombre": "cara_6_cara",
+     "elipse": [
+      7,
+      9
+     ],
+     "color": "#b9b4a4",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cara_6_ojo1",
+     "en": [
+      -2.6,
+      -1.5
+     ],
+     "elipse": [
+      1.6,
+      2
+     ],
+     "color": "#050404",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cara_6_ojo2",
+     "en": [
+      2.6,
+      -1.5
+     ],
+     "elipse": [
+      1.6,
+      2
+     ],
+     "color": "#050404",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      3000,
+      0,
+      "suave"
+     ],
+     [
+      4000,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "niebla_atras_360",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -2,
+   "color": "rgba(150,156,140,0.22)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -500,
+     990
+    ],
+    [
+     -300,
+     948
+    ],
+    [
+     -60,
+     920
+    ],
+    [
+     200,
+     955
+    ],
+    [
+     460,
+     927
+    ],
+    [
+     760,
+     962
+    ],
+    [
+     1300,
+     934
+    ],
+    [
+     1300,
+     1070
+    ],
+    [
+     -500,
+     1070
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      14000,
+      160
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "niebla_frente_360",
+   "en": [
+    0,
+    0
+   ],
+   "plano": 4,
+   "color": "rgba(170,176,160,0.26)",
+   "borde": "rgba(0,0,0,0)",
+   "poligono": [
+    [
+     -500,
+     1040
+    ],
+    [
+     -300,
+     986
+    ],
+    [
+     -60,
+     950
+    ],
+    [
+     200,
+     995
+    ],
+    [
+     460,
+     959
+    ],
+    [
+     760,
+     1004
+    ],
+    [
+     1300,
+     968
+    ],
+    [
+     1300,
+     1120
+    ],
+    [
+     -500,
+     1120
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      14000,
+      -220
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "fundido",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#000000",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      12900,
+      0,
+      "suave"
+     ],
+     [
+      13700,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "¿Histeria colectiva?",
+   "desde": 3800,
+   "hasta": 10600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     20
+    ]
+   },
+   "tamano": 38,
+   "color": "#cfc9b4",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 700
+  },
+  {
+   "texto": "¿Hambre y miedo?",
+   "desde": 5400,
+   "hasta": 10600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     82
+    ]
+   },
+   "tamano": 38,
+   "color": "#cfc9b4",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 700
+  },
+  {
+   "texto": "¿Una maldición?",
+   "desde": 7000,
+   "hasta": 10600,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     144
+    ]
+   },
+   "tamano": 38,
+   "color": "#cfc9b4",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 700
+  },
+  {
+   "texto": "Historia real · 1518",
+   "desde": 8600,
+   "hasta": 11200,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "centro",
+    "desplazar": [
+     0,
+     120
+    ]
+   },
+   "tamano": 30,
+   "color": "#b3121e",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 700
+  },
+  {
+   "texto": "Y el baile se detuvo. Quinientos años después… nadie sabe por qué empezó.",
+   "desde": 300,
+   "hasta": 10500,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 14
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 4659d4fd",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "Música: Darkest Child",
+   "t": 0,
+   "volumen": 0.6,
+   "recorte": [
+    223500,
+    237500
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 1500
+   }
+  },
+  {
+   "sonido": "Ambientación oscura",
+   "t": 0,
+   "volumen": 0.2,
+   "bucle": true,
+   "fundido": {
+    "entrada": 800,
+    "salida": 900
+   }
+  },
+  {
+   "sonido": "Viento nocturno",
+   "t": 0,
+   "volumen": 0.3,
+   "bucle": true,
+   "fundido": {
+    "entrada": 800,
+    "salida": 900
+   }
+  },
+  {
+   "sonido": "Pasos de baile",
+   "t": 11200,
+   "volumen": 0.55,
+   "recorte": [
+    0,
+    1700
+   ],
+   "fundido": {
+    "entrada": 150,
+    "salida": 500
+   }
+  }
+ ]
+}

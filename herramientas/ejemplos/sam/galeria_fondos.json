@@ -1,0 +1,201 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería de fondos",
+ "duracion": 11000,
+ "precision": "decimal",
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "mantener"
+    ],
+    [
+     2200,
+     1360,
+     "mantener"
+    ],
+    [
+     4400,
+     2360,
+     "mantener"
+    ],
+    [
+     6600,
+     3360,
+     "mantener"
+    ],
+    [
+     8800,
+     4360,
+     "mantener"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo mar gris",
+   "nombre": "fondo_0",
+   "en": [
+    360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo mar día",
+   "nombre": "fondo_1",
+   "en": [
+    1360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo mar noche",
+   "nombre": "fondo_2",
+   "en": [
+    2360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo cubierta",
+   "nombre": "fondo_3",
+   "en": [
+    3360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo Belfast",
+   "nombre": "fondo_4",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Olas gris",
+   "nombre": "olas0",
+   "en": [
+    360,
+    900
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Olas día",
+   "nombre": "olas1",
+   "en": [
+    1360,
+    900
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Olas noche",
+   "nombre": "olas2",
+   "en": [
+    2360,
+    900
+   ],
+   "plano": 5
+  },
+  {
+   "instancia": "Sam",
+   "nombre": "sam_bel",
+   "en": [
+    4360,
+    760
+   ],
+   "escala": 2.4,
+   "evento": "Dormir"
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Fondo mar gris",
+   "desde": 100,
+   "hasta": 2100,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Fondo mar día",
+   "desde": 2300,
+   "hasta": 4300,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Fondo mar noche",
+   "desde": 4500,
+   "hasta": 6500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Fondo cubierta",
+   "desde": 6700,
+   "hasta": 8700,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  },
+  {
+   "texto": "Fondo Belfast",
+   "desde": 8900,
+   "hasta": 10900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "resplandor": 6
+  }
+ ]
+}

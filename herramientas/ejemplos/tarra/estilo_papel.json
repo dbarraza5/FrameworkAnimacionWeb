@@ -1,0 +1,919 @@
+{
+ "tipo": "escena",
+ "nombre": "Prueba de estilo: Papel recortado luminoso",
+ "duracion": 6500,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     470,
+     "suave"
+    ],
+    [
+     3000,
+     470,
+     "suave"
+    ],
+    [
+     6500,
+     360
+    ]
+   ],
+   "y": [
+    [
+     0,
+     930,
+     "suave"
+    ],
+    [
+     3000,
+     930,
+     "suave"
+    ],
+    [
+     6500,
+     760
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     2.6,
+     "suave"
+    ],
+    [
+     3000,
+     2.4,
+     "suave"
+    ],
+    [
+     6500,
+     1.1
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo prado (papel)",
+   "nombre": "fondo",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Tarra (papel) (sombra)",
+   "nombre": "tarra_sombra",
+   "en": [
+    240,
+    1006
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Bajar la pata",
+     false
+    ],
+    [
+     2600,
+     "Rascar"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Tarra (papel)",
+   "nombre": "tarra",
+   "en": [
+    230,
+    1000
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Bajar la pata",
+     false
+    ],
+    [
+     2600,
+     "Rascar"
+    ]
+   ]
+  },
+  {
+   "instancia": "Bella (papel) (sombra)",
+   "nombre": "bella_sombra",
+   "en": [
+    530,
+    1006
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Panza arriba"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Bella (papel)",
+   "nombre": "bella",
+   "en": [
+    520,
+    1000
+   ],
+   "escala": 1.4,
+   "acciones": [
+    [
+     0,
+     "Panza arriba"
+    ]
+   ]
+  },
+  {
+   "nombre": "grano_papel",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "partes": [
+    {
+     "nombre": "grano_papel_0",
+     "en": [
+      -360,
+      -640
+     ],
+     "elipse": [
+      40,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_1",
+     "en": [
+      -209,
+      -377
+     ],
+     "elipse": [
+      52,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_2",
+     "en": [
+      -58,
+      -114
+     ],
+     "elipse": [
+      64,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_3",
+     "en": [
+      93,
+      149
+     ],
+     "elipse": [
+      76,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_4",
+     "en": [
+      244,
+      412
+     ],
+     "elipse": [
+      88,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_5",
+     "en": [
+      -325,
+      -605
+     ],
+     "elipse": [
+      40,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_6",
+     "en": [
+      -174,
+      -342
+     ],
+     "elipse": [
+      52,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_7",
+     "en": [
+      -23,
+      -79
+     ],
+     "elipse": [
+      64,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_8",
+     "en": [
+      128,
+      184
+     ],
+     "elipse": [
+      76,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_9",
+     "en": [
+      279,
+      447
+     ],
+     "elipse": [
+      88,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_10",
+     "en": [
+      -290,
+      -570
+     ],
+     "elipse": [
+      40,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_11",
+     "en": [
+      -139,
+      -307
+     ],
+     "elipse": [
+      52,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_12",
+     "en": [
+      12,
+      -44
+     ],
+     "elipse": [
+      64,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_13",
+     "en": [
+      163,
+      219
+     ],
+     "elipse": [
+      76,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_14",
+     "en": [
+      314,
+      482
+     ],
+     "elipse": [
+      88,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_15",
+     "en": [
+      -255,
+      -535
+     ],
+     "elipse": [
+      40,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_16",
+     "en": [
+      -104,
+      -272
+     ],
+     "elipse": [
+      52,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_17",
+     "en": [
+      47,
+      -9
+     ],
+     "elipse": [
+      64,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_18",
+     "en": [
+      198,
+      254
+     ],
+     "elipse": [
+      76,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_19",
+     "en": [
+      349,
+      517
+     ],
+     "elipse": [
+      88,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_20",
+     "en": [
+      -220,
+      -500
+     ],
+     "elipse": [
+      40,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_21",
+     "en": [
+      -69,
+      -237
+     ],
+     "elipse": [
+      52,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_22",
+     "en": [
+      82,
+      26
+     ],
+     "elipse": [
+      64,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_23",
+     "en": [
+      233,
+      289
+     ],
+     "elipse": [
+      76,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_24",
+     "en": [
+      -336,
+      552
+     ],
+     "elipse": [
+      88,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_25",
+     "en": [
+      -185,
+      -465
+     ],
+     "elipse": [
+      40,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_26",
+     "en": [
+      -34,
+      -202
+     ],
+     "elipse": [
+      52,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_27",
+     "en": [
+      117,
+      61
+     ],
+     "elipse": [
+      64,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_28",
+     "en": [
+      268,
+      324
+     ],
+     "elipse": [
+      76,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_29",
+     "en": [
+      -301,
+      587
+     ],
+     "elipse": [
+      88,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_30",
+     "en": [
+      -150,
+      -430
+     ],
+     "elipse": [
+      40,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_31",
+     "en": [
+      1,
+      -167
+     ],
+     "elipse": [
+      52,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_32",
+     "en": [
+      152,
+      96
+     ],
+     "elipse": [
+      64,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_33",
+     "en": [
+      303,
+      359
+     ],
+     "elipse": [
+      76,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_34",
+     "en": [
+      -266,
+      622
+     ],
+     "elipse": [
+      88,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_35",
+     "en": [
+      -115,
+      -395
+     ],
+     "elipse": [
+      40,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_36",
+     "en": [
+      36,
+      -132
+     ],
+     "elipse": [
+      52,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_37",
+     "en": [
+      187,
+      131
+     ],
+     "elipse": [
+      64,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_38",
+     "en": [
+      338,
+      394
+     ],
+     "elipse": [
+      76,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_39",
+     "en": [
+      -231,
+      -623
+     ],
+     "elipse": [
+      88,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_40",
+     "en": [
+      -80,
+      -360
+     ],
+     "elipse": [
+      40,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_41",
+     "en": [
+      71,
+      -97
+     ],
+     "elipse": [
+      52,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_42",
+     "en": [
+      222,
+      166
+     ],
+     "elipse": [
+      64,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_43",
+     "en": [
+      -347,
+      429
+     ],
+     "elipse": [
+      76,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_44",
+     "en": [
+      -196,
+      -588
+     ],
+     "elipse": [
+      88,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_45",
+     "en": [
+      -45,
+      -325
+     ],
+     "elipse": [
+      40,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_46",
+     "en": [
+      106,
+      -62
+     ],
+     "elipse": [
+      52,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_47",
+     "en": [
+      257,
+      201
+     ],
+     "elipse": [
+      64,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_48",
+     "en": [
+      -312,
+      464
+     ],
+     "elipse": [
+      76,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_49",
+     "en": [
+      -161,
+      -553
+     ],
+     "elipse": [
+      88,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_50",
+     "en": [
+      -10,
+      -290
+     ],
+     "elipse": [
+      40,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_51",
+     "en": [
+      141,
+      -27
+     ],
+     "elipse": [
+      52,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_52",
+     "en": [
+      292,
+      236
+     ],
+     "elipse": [
+      64,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_53",
+     "en": [
+      -277,
+      499
+     ],
+     "elipse": [
+      76,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_54",
+     "en": [
+      -126,
+      -518
+     ],
+     "elipse": [
+      88,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_55",
+     "en": [
+      25,
+      -255
+     ],
+     "elipse": [
+      40,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_56",
+     "en": [
+      176,
+      8
+     ],
+     "elipse": [
+      52,
+      18
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_57",
+     "en": [
+      327,
+      271
+     ],
+     "elipse": [
+      64,
+      24
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    },
+    {
+     "nombre": "grano_papel_58",
+     "en": [
+      -242,
+      534
+     ],
+     "elipse": [
+      76,
+      30
+     ],
+     "color": "rgba(140,110,80,0.025)"
+    },
+    {
+     "nombre": "grano_papel_59",
+     "en": [
+      -91,
+      -483
+     ],
+     "elipse": [
+      88,
+      36
+     ],
+     "color": "rgba(255,250,240,0.025)"
+    }
+   ]
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "TARRA Y BELLA",
+   "desde": 3400,
+   "hasta": 6500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 46,
+   "color": "#6a4a30",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  },
+  {
+   "texto": "Papel recortado luminoso",
+   "desde": 3800,
+   "hasta": 6500,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro",
+    "desplazar": [
+     0,
+     60
+    ]
+   },
+   "tamano": 22,
+   "color": "#7a5a40",
+   "fuente": "serif",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ]
+}

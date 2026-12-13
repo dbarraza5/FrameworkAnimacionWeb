@@ -1,0 +1,1749 @@
+{
+ "tipo": "escena",
+ "nombre": "3. La caída",
+ "duracion": 11200,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     380,
+     "suave"
+    ],
+    [
+     2899,
+     420,
+     "mantener"
+    ],
+    [
+     2900,
+     4360,
+     "suave"
+    ],
+    [
+     8799,
+     4360,
+     "mantener"
+    ],
+    [
+     8800,
+     8360,
+     "suave"
+    ],
+    [
+     11200,
+     8380,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     820,
+     "suave"
+    ],
+    [
+     2899,
+     820,
+     "mantener"
+    ],
+    [
+     2900,
+     640,
+     "suave"
+    ],
+    [
+     8799,
+     640,
+     "mantener"
+    ],
+    [
+     8800,
+     820,
+     "suave"
+    ],
+    [
+     11200,
+     860,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.2,
+     "suave"
+    ],
+    [
+     2899,
+     1.25,
+     "mantener"
+    ],
+    [
+     2900,
+     1.25,
+     "suave"
+    ],
+    [
+     8799,
+     1.5,
+     "mantener"
+    ],
+    [
+     8800,
+     1,
+     "suave"
+    ],
+    [
+     11200,
+     1.12,
+     "suave"
+    ]
+   ]
+  },
+  "temblor": [
+   {
+    "desde": 1500,
+    "hasta": 2900,
+    "amplitud": 18
+   },
+   {
+    "desde": 9600,
+    "hasta": 10200,
+    "amplitud": 22,
+    "decae": true
+   }
+  ]
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo cabina",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Carrito",
+   "nombre": "carrito",
+   "en": [
+    430,
+    1000
+   ],
+   "escala": 1.35,
+   "claves": {
+    "x": [
+     [
+      0,
+      380
+     ],
+     [
+      1500,
+      470,
+      "lineal"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vesna (sombra)",
+   "nombre": "vesna_sombra",
+   "en": [
+    308,
+    1005
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Empujar"
+    ],
+    [
+     1500,
+     "Espanto"
+    ]
+   ],
+   "plano": -1,
+   "claves": {
+    "x": [
+     [
+      0,
+      308,
+      null
+     ],
+     [
+      1500,
+      398,
+      "lineal"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Vesna",
+   "nombre": "vesna",
+   "en": [
+    300,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Empujar"
+    ],
+    [
+     1500,
+     "Espanto"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      300
+     ],
+     [
+      1500,
+      390,
+      "lineal"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.06)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.3)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "blanco3",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#ffffff",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      1499,
+      0,
+      "mantener"
+     ],
+     [
+      1500,
+      1
+     ],
+     [
+      2000,
+      0.2,
+      "suave"
+     ],
+     [
+      2899,
+      0.6
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo cielo caída",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Trozo de fuselaje",
+   "nombre": "trozo",
+   "en": [
+    4360,
+    600
+   ],
+   "escala": 1.8,
+   "evento": "Caer"
+  },
+  {
+   "nombre": "vineta_4360",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.06)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.45)"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo ladera nevada",
+   "nombre": "fondo_8360",
+   "en": [
+    8360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Trozo de fuselaje",
+   "nombre": "trozo_cae",
+   "en": [
+    8360,
+    980
+   ],
+   "escala": 1.4,
+   "evento": "Quieto",
+   "plano": 2,
+   "claves": {
+    "x": [
+     [
+      0,
+      8140
+     ],
+     [
+      8800,
+      8140,
+      "suave"
+     ],
+     [
+      9600,
+      8370
+     ]
+    ],
+    "y": [
+     [
+      0,
+      -400
+     ],
+     [
+      8800,
+      -400,
+      "suave"
+     ],
+     [
+      9600,
+      960
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      -70
+     ],
+     [
+      8800,
+      -70,
+      "suave"
+     ],
+     [
+      9600,
+      -22
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "rafaga",
+   "en": [
+    8370,
+    960
+   ],
+   "plano": 3,
+   "circulo": {
+    "r": 220,
+    "lados": 28
+   },
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 220,
+    "colores": [
+     [
+      0,
+      "rgba(255,255,255,0.95)"
+     ],
+     [
+      1,
+      "rgba(255,255,255,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      9599,
+      0,
+      "mantener"
+     ],
+     [
+      9600,
+      1
+     ],
+     [
+      11000,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      0.3
+     ],
+     [
+      9600,
+      0.3,
+      "suave"
+     ],
+     [
+      11000,
+      2.2
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.3
+     ],
+     [
+      9600,
+      0.3,
+      "suave"
+     ],
+     [
+      11000,
+      1.6
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_8360",
+   "en": [
+    8360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.55,
+      "rgba(0,0,0,0.06)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.3)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "blanco_fin",
+   "en": [
+    8360,
+    760
+   ],
+   "plano": 9,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "color": "#ffffff",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      10300,
+      0,
+      "suave"
+     ],
+     [
+      11200,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "El avión se partió en el aire.",
+   "desde": 300,
+   "hasta": 2700,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Vesna quedó atrapada en un trozo del fuselaje… y cayó diez kilómetros.",
+   "desde": 3100,
+   "hasta": 8600,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "7.400 m",
+   "desde": 2900,
+   "hasta": 3019,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "7.320 m",
+   "desde": 3020,
+   "hasta": 3138,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "7.237 m",
+   "desde": 3139,
+   "hasta": 3258,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "7.153 m",
+   "desde": 3259,
+   "hasta": 3378,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "7.067 m",
+   "desde": 3379,
+   "hasta": 3497,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "6.979 m",
+   "desde": 3498,
+   "hasta": 3617,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "6.889 m",
+   "desde": 3618,
+   "hasta": 3737,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "6.797 m",
+   "desde": 3738,
+   "hasta": 3856,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "6.703 m",
+   "desde": 3857,
+   "hasta": 3976,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "6.607 m",
+   "desde": 3977,
+   "hasta": 4095,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "6.510 m",
+   "desde": 4096,
+   "hasta": 4215,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "6.410 m",
+   "desde": 4216,
+   "hasta": 4335,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "6.308 m",
+   "desde": 4336,
+   "hasta": 4454,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "6.205 m",
+   "desde": 4455,
+   "hasta": 4574,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "6.099 m",
+   "desde": 4575,
+   "hasta": 4694,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "5.992 m",
+   "desde": 4695,
+   "hasta": 4813,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "5.883 m",
+   "desde": 4814,
+   "hasta": 4933,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "5.772 m",
+   "desde": 4934,
+   "hasta": 5053,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "5.659 m",
+   "desde": 5054,
+   "hasta": 5172,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "5.544 m",
+   "desde": 5173,
+   "hasta": 5292,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "5.427 m",
+   "desde": 5293,
+   "hasta": 5412,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "5.308 m",
+   "desde": 5413,
+   "hasta": 5531,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "5.187 m",
+   "desde": 5532,
+   "hasta": 5651,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "5.064 m",
+   "desde": 5652,
+   "hasta": 5770,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "4.939 m",
+   "desde": 5771,
+   "hasta": 5890,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "4.813 m",
+   "desde": 5891,
+   "hasta": 6010,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "4.684 m",
+   "desde": 6011,
+   "hasta": 6129,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "4.554 m",
+   "desde": 6130,
+   "hasta": 6249,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "4.422 m",
+   "desde": 6250,
+   "hasta": 6369,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "4.287 m",
+   "desde": 6370,
+   "hasta": 6488,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "4.151 m",
+   "desde": 6489,
+   "hasta": 6608,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "4.013 m",
+   "desde": 6609,
+   "hasta": 6728,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "3.873 m",
+   "desde": 6729,
+   "hasta": 6847,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "3.731 m",
+   "desde": 6848,
+   "hasta": 6967,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "3.587 m",
+   "desde": 6968,
+   "hasta": 7087,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "3.441 m",
+   "desde": 7088,
+   "hasta": 7206,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "3.293 m",
+   "desde": 7207,
+   "hasta": 7326,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "3.144 m",
+   "desde": 7327,
+   "hasta": 7445,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "2.992 m",
+   "desde": 7446,
+   "hasta": 7565,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "2.839 m",
+   "desde": 7566,
+   "hasta": 7685,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "2.683 m",
+   "desde": 7686,
+   "hasta": 7804,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "2.526 m",
+   "desde": 7805,
+   "hasta": 7924,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "2.366 m",
+   "desde": 7925,
+   "hasta": 8044,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "2.205 m",
+   "desde": 8045,
+   "hasta": 8163,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "2.042 m",
+   "desde": 8164,
+   "hasta": 8283,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "1.877 m",
+   "desde": 8284,
+   "hasta": 8403,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "1.710 m",
+   "desde": 8404,
+   "hasta": 8522,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "1.541 m",
+   "desde": 8523,
+   "hasta": 8642,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "1.370 m",
+   "desde": 8643,
+   "hasta": 8762,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "1.197 m",
+   "desde": 8763,
+   "hasta": 8881,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "1.022 m",
+   "desde": 8882,
+   "hasta": 9001,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "846 m",
+   "desde": 9002,
+   "hasta": 9120,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "667 m",
+   "desde": 9121,
+   "hasta": 9240,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "487 m",
+   "desde": 9241,
+   "hasta": 9360,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "304 m",
+   "desde": 9361,
+   "hasta": 9479,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "120 m",
+   "desde": 9480,
+   "hasta": 9600,
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0
+  },
+  {
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-derecha",
+    "desplazar": [
+     -30,
+     250
+    ]
+   },
+   "tamano": 34,
+   "color": "#0d1b33",
+   "fuente": "mono",
+   "alinear": "derecha",
+   "texto": "0 m",
+   "desde": 9601,
+   "hasta": 11200,
+   "velocidad": 0,
+   "entrada": 0
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

@@ -1,0 +1,1406 @@
+{
+ "tipo": "escena",
+ "nombre": "0. Galería (plano)",
+ "duracion": 27000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "mantener"
+    ],
+    [
+     3000,
+     4360,
+     "mantener"
+    ],
+    [
+     6000,
+     8360,
+     "mantener"
+    ],
+    [
+     9000,
+     12360,
+     "mantener"
+    ],
+    [
+     12000,
+     16360,
+     "mantener"
+    ],
+    [
+     15000,
+     20360,
+     "mantener"
+    ],
+    [
+     18000,
+     24360,
+     "mantener"
+    ],
+    [
+     21000,
+     28360,
+     "mantener"
+    ],
+    [
+     24000,
+     32360,
+     "mantener"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760,
+     "mantener"
+    ],
+    [
+     3000,
+     820,
+     "mantener"
+    ],
+    [
+     6000,
+     820,
+     "mantener"
+    ],
+    [
+     9000,
+     760,
+     "mantener"
+    ],
+    [
+     12000,
+     800,
+     "mantener"
+    ],
+    [
+     15000,
+     700,
+     "mantener"
+    ],
+    [
+     18000,
+     760,
+     "mantener"
+    ],
+    [
+     21000,
+     820,
+     "mantener"
+    ],
+    [
+     24000,
+     820,
+     "mantener"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     0.75,
+     "mantener"
+    ],
+    [
+     3000,
+     0.75,
+     "mantener"
+    ],
+    [
+     6000,
+     0.72,
+     "mantener"
+    ],
+    [
+     9000,
+     0.72,
+     "mantener"
+    ],
+    [
+     12000,
+     0.9,
+     "mantener"
+    ],
+    [
+     15000,
+     0.62,
+     "mantener"
+    ],
+    [
+     18000,
+     0.7,
+     "mantener"
+    ],
+    [
+     21000,
+     0.8,
+     "mantener"
+    ],
+    [
+     24000,
+     0.75,
+     "mantener"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo futurista (plano)",
+   "nombre": "fondo_0",
+   "en": [
+    360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo pueblo (plano)",
+   "nombre": "fondo_1",
+   "en": [
+    4360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo puerta de Belén (plano)",
+   "nombre": "fondo_2",
+   "en": [
+    8360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo archivo (plano)",
+   "nombre": "fondo_3",
+   "en": [
+    12360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_4",
+   "en": [
+    16360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo espacio (plano)",
+   "nombre": "fondo_5",
+   "en": [
+    20360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo oscuro (plano)",
+   "nombre": "fondo_6",
+   "en": [
+    24360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo casa de Florida (plano)",
+   "nombre": "fondo_7",
+   "en": [
+    28360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Fondo pizzería (plano)",
+   "nombre": "fondo_8",
+   "en": [
+    32360,
+    1000
+   ],
+   "escala": 1,
+   "plano": -10
+  },
+  {
+   "instancia": "Moneda bitcoin (plano)",
+   "nombre": "mon0",
+   "en": [
+    160,
+    500
+   ],
+   "escala": 2,
+   "acciones": [
+    [
+     0,
+     "Girar"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Moneda bitcoin (plano)",
+   "nombre": "mon1",
+   "en": [
+    420,
+    380
+   ],
+   "escala": 2,
+   "acciones": [
+    [
+     0,
+     "Girar"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Moneda bitcoin (plano)",
+   "nombre": "mon2",
+   "en": [
+    600,
+    560
+   ],
+   "escala": 2,
+   "acciones": [
+    [
+     0,
+     "Girar"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Niño del pueblo (plano)",
+   "nombre": "nino",
+   "en": [
+    4320,
+    1040
+   ],
+   "escala": 0.945,
+   "acciones": [
+    [
+     0,
+     "Saludar"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Padre joven (plano)",
+   "nombre": "padre",
+   "en": [
+    4180,
+    940
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Abuelo (plano)",
+   "nombre": "abuelo",
+   "en": [
+    4300,
+    920
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Bisabuelo (plano)",
+   "nombre": "bisabuelo",
+   "en": [
+    4420,
+    900
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 2,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Forastero (plano)",
+   "nombre": "forastero",
+   "en": [
+    4620,
+    1060
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Señalar"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true
+  },
+  {
+   "instancia": "Cartel MÍA (plano)",
+   "nombre": "cartel",
+   "en": [
+    4510,
+    1060
+   ],
+   "escala": 0.9,
+   "plano": 3
+  },
+  {
+   "instancia": "Vecino 1 (plano)",
+   "nombre": "vecino",
+   "en": [
+    4060,
+    1050
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Negar"
+    ]
+   ],
+   "plano": 4
+  },
+  {
+   "instancia": "Banco de piedra (plano)",
+   "nombre": "banco",
+   "en": [
+    8310,
+    1040
+   ],
+   "escala": 0.6,
+   "plano": 1
+  },
+  {
+   "instancia": "Anciano 1 (plano)",
+   "nombre": "anciano0",
+   "en": [
+    8160,
+    1040
+   ],
+   "escala": 1.1475,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     6800,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Anciano 2 (plano)",
+   "nombre": "anciano1",
+   "en": [
+    8260,
+    1040
+   ],
+   "escala": 1.1475,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     6950,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Anciano 3 (plano)",
+   "nombre": "anciano2",
+   "en": [
+    8360,
+    1040
+   ],
+   "escala": 1.1475,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     7100,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Anciano 4 (plano)",
+   "nombre": "anciano3",
+   "en": [
+    8460,
+    1040
+   ],
+   "escala": 1.1475,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ],
+    [
+     7250,
+     "Sentado mano arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja0",
+   "en": [
+    8170,
+    750
+   ],
+   "escala": 0.9,
+   "plano": 5,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      7200,
+      0.01,
+      "suave"
+     ],
+     [
+      7500,
+      1
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      7200,
+      0.01,
+      "suave"
+     ],
+     [
+      7500,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja1",
+   "en": [
+    8270,
+    750
+   ],
+   "escala": 0.9,
+   "plano": 5,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      7350,
+      0.01,
+      "suave"
+     ],
+     [
+      7650,
+      1
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      7350,
+      0.01,
+      "suave"
+     ],
+     [
+      7650,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja2",
+   "en": [
+    8370,
+    750
+   ],
+   "escala": 0.9,
+   "plano": 5,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      7500,
+      0.01,
+      "suave"
+     ],
+     [
+      7800,
+      1
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      7500,
+      0.01,
+      "suave"
+     ],
+     [
+      7800,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Burbuja de recuerdo (plano)",
+   "nombre": "burbuja3",
+   "en": [
+    8470,
+    750
+   ],
+   "escala": 0.9,
+   "plano": 5,
+   "claves": {
+    "escala_x": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      7650,
+      0.01,
+      "suave"
+     ],
+     [
+      7950,
+      1
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      0.01,
+      "mantener"
+     ],
+     [
+      7650,
+      0.01,
+      "suave"
+     ],
+     [
+      7950,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Booz (plano)",
+   "nombre": "booz",
+   "en": [
+    8080,
+    1120
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ]
+   ],
+   "plano": 4
+  },
+  {
+   "instancia": "Pariente (plano)",
+   "nombre": "pariente",
+   "en": [
+    8620,
+    1120
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Dar"
+    ]
+   ],
+   "plano": 4,
+   "espejo": true
+  },
+  {
+   "instancia": "Sandalia (plano)",
+   "nombre": "sandalia",
+   "en": [
+    8524.15,
+    882.4
+   ],
+   "escala": 1,
+   "plano": 5
+  },
+  {
+   "instancia": "Terreno (plano)",
+   "nombre": "terreno",
+   "en": [
+    8480,
+    1260
+   ],
+   "escala": 0.6,
+   "plano": 1
+  },
+  {
+   "instancia": "Edificio de la memoria (plano)",
+   "nombre": "edificio",
+   "en": [
+    12360,
+    700
+   ],
+   "escala": 0.7,
+   "plano": 1
+  },
+  {
+   "instancia": "Archivero (plano)",
+   "nombre": "archivero",
+   "en": [
+    12160,
+    1100
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Explicar"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Libro gigante (plano)",
+   "nombre": "libro",
+   "en": [
+    12440,
+    1040
+   ],
+   "escala": 1.2,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     10200,
+     "Anotar",
+     false
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Figura de Satoshi (plano)",
+   "nombre": "satoshi",
+   "en": [
+    16200,
+    1040
+   ],
+   "escala": 1.4850000000000003,
+   "acciones": [
+    [
+     0,
+     "Pensar"
+    ],
+    [
+     13200,
+     "Dibujar"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Documento de Satoshi (plano)",
+   "nombre": "documento",
+   "en": [
+    16490,
+    940
+   ],
+   "escala": 1.3,
+   "acciones": [
+    [
+     0,
+     "Vacio"
+    ],
+    [
+     12400,
+     "Dibujar",
+     false
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Anillo de testigos (plano)",
+   "nombre": "anillo",
+   "en": [
+    20360,
+    520
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     16200,
+     "Anotar",
+     false
+    ]
+   ],
+   "plano": 1,
+   "claves": {
+    "rotacion": [
+     [
+      15000,
+      0
+     ],
+     [
+      18000,
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc",
+   "en": [
+    20100,
+    1260
+   ],
+   "escala": 1.6,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     16000,
+     "Anotar",
+     false
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Computador testigo (plano)",
+   "nombre": "pc2",
+   "en": [
+    20280,
+    1260
+   ],
+   "escala": 1.6,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     16400,
+     "Rechazar",
+     false
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Bloque con candado (plano)",
+   "nombre": "bloque0",
+   "en": [
+    20480,
+    1260
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Abierto"
+    ],
+    [
+     15800,
+     "Sellar",
+     false
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Bloque con candado (plano)",
+   "nombre": "bloque1",
+   "en": [
+    20600,
+    1260
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Abierto"
+    ],
+    [
+     16300,
+     "Sellar",
+     false
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Bloque con candado (plano)",
+   "nombre": "bloque2",
+   "en": [
+    20720,
+    1260
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     0,
+     "Abierto"
+    ],
+    [
+     16800,
+     "Sellar",
+     false
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Imprenta (plano)",
+   "nombre": "imprenta",
+   "en": [
+    24120,
+    800
+   ],
+   "escala": 1.1,
+   "plano": 2
+  },
+  {
+   "instancia": "Cofre del límite (plano)",
+   "nombre": "cofre21",
+   "en": [
+    24480,
+    800
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     18800,
+     "Forcejear"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Riel del precio (plano)",
+   "nombre": "riel",
+   "en": [
+    24030,
+    1200
+   ],
+   "escala": 1,
+   "plano": 1
+  },
+  {
+   "instancia": "Carrito (plano)",
+   "nombre": "carrito",
+   "en": [
+    24200,
+    1020
+   ],
+   "escala": 1,
+   "plano": 3
+  },
+  {
+   "instancia": "Pasajero (plano)",
+   "nombre": "pasajero",
+   "en": [
+    24200,
+    1010
+   ],
+   "escala": 0.945,
+   "acciones": [
+    [
+     0,
+     "Brazos arriba"
+    ]
+   ],
+   "plano": 2
+  },
+  {
+   "instancia": "Repartidor (plano)",
+   "nombre": "repartidor",
+   "en": [
+    28560,
+    1080
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ]
+   ],
+   "plano": 3,
+   "espejo": true
+  },
+  {
+   "instancia": "Cajas de pizza (plano)",
+   "nombre": "cajas",
+   "en": [
+    28400,
+    930
+   ],
+   "escala": 1,
+   "plano": 4
+  },
+  {
+   "instancia": "Programador (plano)",
+   "nombre": "programador",
+   "en": [
+    28180,
+    1080
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Comer"
+    ]
+   ],
+   "plano": 3
+  },
+  {
+   "instancia": "Vitrina de monedas (plano)",
+   "nombre": "vitrina",
+   "en": [
+    32300,
+    700
+   ],
+   "escala": 0.9,
+   "plano": 1
+  },
+  {
+   "instancia": "Letrero (plano)",
+   "nombre": "letrero",
+   "en": [
+    32590,
+    840
+   ],
+   "escala": 0.9,
+   "plano": 2
+  },
+  {
+   "instancia": "Alcantarilla (plano)",
+   "nombre": "alcantarilla",
+   "en": [
+    32160,
+    1260
+   ],
+   "escala": 1,
+   "plano": 2
+  },
+  {
+   "instancia": "Llave dorada (plano)",
+   "nombre": "llave",
+   "en": [
+    32160,
+    1100
+   ],
+   "escala": 1.2,
+   "plano": 3,
+   "claves": {
+    "y": [
+     [
+      24600,
+      1060
+     ],
+     [
+      25400,
+      1270
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      25400,
+      0,
+      "mantener"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Cofre bitcoin (plano)",
+   "nombre": "cofreb",
+   "en": [
+    32520,
+    1260
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     0,
+     "Abierto"
+    ],
+    [
+     25500,
+     "Cerrar para siempre",
+     false
+    ]
+   ],
+   "plano": 3
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "1. La pantalla futurista",
+   "desde": 100,
+   "hasta": 2900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "2. El pueblo y la casa del abuelo",
+   "desde": 3100,
+   "hasta": 5900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "3. La puerta de Belén",
+   "desde": 6100,
+   "hasta": 8900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "4. El archivo y el edificio",
+   "desde": 9100,
+   "hasta": 11900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "5. Satoshi y su documento",
+   "desde": 12100,
+   "hasta": 14900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "6. Testigos y bloques",
+   "desde": 15100,
+   "hasta": 17900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "7. 21 millones y la montaña rusa",
+   "desde": 18100,
+   "hasta": 20900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "8. La pizza de 2010",
+   "desde": 21100,
+   "hasta": 23900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "9. Las preguntas del cierre",
+   "desde": 24100,
+   "hasta": 26900,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 22,
+   "color": "#2a2a3a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "MÍA",
+   "desde": 3100,
+   "hasta": 5900,
+   "estilo": "texto",
+   "en": [
+    4484,
+    902
+   ],
+   "tamano": 30,
+   "color": "#b8302a",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "REGISTRO",
+   "desde": 9100,
+   "hasta": 11900,
+   "estilo": "texto",
+   "en": [
+    12180,
+    450
+   ],
+   "tamano": 16,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "NOTARÍA",
+   "desde": 9100,
+   "hasta": 11900,
+   "estilo": "texto",
+   "en": [
+    12325,
+    450
+   ],
+   "tamano": 16,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "BANCO",
+   "desde": 9100,
+   "hasta": 11900,
+   "estilo": "texto",
+   "en": [
+    12475,
+    450
+   ],
+   "tamano": 16,
+   "color": "#f4f0e4",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "31/10/2008",
+   "desde": 12100,
+   "hasta": 14900,
+   "estilo": "texto",
+   "en": [
+    16460,
+    672
+   ],
+   "tamano": 14,
+   "color": "#5a6070",
+   "fuente": "mono",
+   "velocidad": 0
+  },
+  {
+   "texto": "21.000.000",
+   "desde": 18100,
+   "hasta": 20900,
+   "estilo": "texto",
+   "en": [
+    24422,
+    712
+   ],
+   "tamano": 22,
+   "color": "#2a3a5a",
+   "fuente": "mono",
+   "velocidad": 0
+  },
+  {
+   "texto": "SOLO EFECTIVO",
+   "desde": 24100,
+   "hasta": 26900,
+   "estilo": "texto",
+   "en": [
+    32510,
+    690
+   ],
+   "tamano": 18,
+   "color": "#2a2a30",
+   "fuente": "sans",
+   "velocidad": 0
+  },
+  {
+   "texto": "O TARJETA",
+   "desde": 24100,
+   "hasta": 26900,
+   "estilo": "texto",
+   "en": [
+    32534,
+    716
+   ],
+   "tamano": 18,
+   "color": "#2a2a30",
+   "fuente": "sans",
+   "velocidad": 0
+  }
+ ]
+}

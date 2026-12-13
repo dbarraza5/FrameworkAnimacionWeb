@@ -1,0 +1,729 @@
+{
+ "tipo": "escena",
+ "nombre": "3. Nadie las escuchó",
+ "duracion": 16000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     300,
+     "suave"
+    ],
+    [
+     7999,
+     330,
+     "mantener"
+    ],
+    [
+     8000,
+     4340
+    ],
+    [
+     16000,
+     4350
+    ]
+   ],
+   "y": [
+    [
+     0,
+     955,
+     "suave"
+    ],
+    [
+     7999,
+     945,
+     "mantener"
+    ],
+    [
+     8000,
+     660
+    ],
+    [
+     16000,
+     660
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.15,
+     "suave"
+    ],
+    [
+     7999,
+     1.3,
+     "mantener"
+    ],
+    [
+     8000,
+     1.05
+    ],
+    [
+     16000,
+     1.12
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo esquina",
+   "nombre": "fondo_360",
+   "en": [
+    360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Patrulla",
+   "nombre": "patrulla",
+   "en": [
+    80,
+    1195
+   ],
+   "escala": 1.8,
+   "plano": 2,
+   "evento": "Quieto"
+  },
+  {
+   "nombre": "barrido_360_0",
+   "en": [
+    120,
+    700
+   ],
+   "plano": 7,
+   "circulo": {
+    "r": 700,
+    "lados": 28
+   },
+   "mezcla": "suma",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 700,
+    "colores": [
+     [
+      0,
+      "rgba(255,42,50,0.10)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      300,
+      0,
+      "mantener"
+     ],
+     [
+      600,
+      1
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "nombre": "barrido_360_1",
+   "en": [
+    600,
+    700
+   ],
+   "plano": 7,
+   "circulo": {
+    "r": 700,
+    "lados": 28
+   },
+   "mezcla": "suma",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 700,
+    "colores": [
+     [
+      0,
+      "rgba(58,108,255,0.10)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0)"
+     ]
+    ]
+   },
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      300,
+      1,
+      "mantener"
+     ],
+     [
+      600,
+      0
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "instancia": "Joven 3 (sombra)",
+   "nombre": "joven3_sombra",
+   "en": [
+    72,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ],
+    [
+     2600,
+     "Insistir"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Joven 3",
+   "nombre": "joven3",
+   "en": [
+    60,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Espanto"
+    ],
+    [
+     2600,
+     "Insistir"
+    ]
+   ]
+  },
+  {
+   "instancia": "Joven 1 (sombra)",
+   "nombre": "joven1_sombra",
+   "en": [
+    142,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Insistir"
+    ],
+    [
+     3600,
+     "Espanto"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Joven 1",
+   "nombre": "joven1",
+   "en": [
+    130,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Insistir"
+    ],
+    [
+     3600,
+     "Espanto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Joven 2 (sombra)",
+   "nombre": "joven2_sombra",
+   "en": [
+    217,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Señalar"
+    ],
+    [
+     1200,
+     "Insistir"
+    ],
+    [
+     3800,
+     "Quieto"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Joven 2",
+   "nombre": "joven2",
+   "en": [
+    205,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Señalar"
+    ],
+    [
+     1200,
+     "Insistir"
+    ],
+    [
+     3800,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Policía 1 (sombra)",
+   "nombre": "poli1_sombra",
+   "en": [
+    342,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     2800,
+     "Callar"
+    ],
+    [
+     5200,
+     "Quieto"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Policía 1",
+   "nombre": "poli1",
+   "en": [
+    330,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     2800,
+     "Callar"
+    ],
+    [
+     5200,
+     "Quieto"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Policía 2 (sombra)",
+   "nombre": "poli2_sombra",
+   "en": [
+    452,
+    1006
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Mirar alrededor"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Policía 2",
+   "nombre": "poli2",
+   "en": [
+    440,
+    1000
+   ],
+   "escala": 1.35,
+   "acciones": [
+    [
+     0,
+     "Mirar alrededor"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Konerak (sombra)",
+   "nombre": "konerak_sombra",
+   "en": [
+    532,
+    1006
+   ],
+   "escala": 1.22,
+   "acciones": [
+    [
+     0,
+     "Tambalearse"
+    ]
+   ],
+   "plano": -1
+  },
+  {
+   "instancia": "Konerak",
+   "nombre": "konerak",
+   "en": [
+    520,
+    1000
+   ],
+   "escala": 1.22,
+   "acciones": [
+    [
+     0,
+     "Tambalearse"
+    ]
+   ]
+  },
+  {
+   "instancia": "Dahmer (sombra)",
+   "nombre": "dahmer_sombra",
+   "en": [
+    602,
+    1006
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Mano en el hombro"
+    ]
+   ],
+   "plano": -1,
+   "espejo": true
+  },
+  {
+   "instancia": "Dahmer",
+   "nombre": "dahmer",
+   "en": [
+    590,
+    1000
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Mano en el hombro"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "nombre": "vineta_360",
+   "en": [
+    360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo patrulla",
+   "nombre": "fondo_4360",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Policía 2 de espaldas",
+   "nombre": "poli2_auto",
+   "en": [
+    4120,
+    870
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     11200,
+     "Reír"
+    ]
+   ]
+  },
+  {
+   "instancia": "Policía 1 de espaldas",
+   "nombre": "poli1_auto",
+   "en": [
+    4600,
+    870
+   ],
+   "escala": 1.5,
+   "acciones": [
+    [
+     0,
+     "Quieto"
+    ],
+    [
+     9200,
+     "Radio",
+     false
+    ]
+   ]
+  },
+  {
+   "instancia": "Asientos patrulla",
+   "nombre": "asientos",
+   "en": [
+    4360,
+    1000
+   ],
+   "plano": 3
+  },
+  {
+   "nombre": "radio_luz",
+   "en": [
+    4300,
+    736
+   ],
+   "plano": 4,
+   "circulo": {
+    "r": 9,
+    "lados": 12
+   },
+   "color": "#ff3a2a",
+   "borde": "rgba(0,0,0,0)",
+   "mezcla": "suma",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      9200,
+      0,
+      "mantener"
+     ],
+     [
+      9201,
+      1
+     ],
+     [
+      15600,
+      1,
+      "mantener"
+     ],
+     [
+      15601,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "vineta_4360",
+   "en": [
+    4360,
+    760
+   ],
+   "plano": 8,
+   "rect": [
+    -900,
+    -1100,
+    900,
+    1100
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.5,
+      "rgba(0,0,0,0.12)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.85)"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Las jóvenes insistieron: era menor y necesitaba ayuda.",
+   "desde": 300,
+   "hasta": 3600,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Los policías las mandaron a callar.",
+   "desde": 3900,
+   "hasta": 7800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "Por radio, entre risas, un agente informó que el asiático desnudo e intoxicado había sido devuelto a su novio sobrio.",
+   "desde": 8300,
+   "hasta": 15800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 26
+  },
+  {
+   "texto": "«…el asiático desnudo e intoxicado fue devuelto a su novio sobrio.»",
+   "desde": 9400,
+   "hasta": 16000,
+   "estilo": "texto",
+   "en": [
+    4360,
+    340
+   ],
+   "ancho": 360,
+   "tamano": 22,
+   "color": "#9fe0a0",
+   "fuente": "mono",
+   "velocidad": 18,
+   "resplandor": 6,
+   "alinear": "centro"
+  },
+  {
+   "texto": "(risas)",
+   "desde": 11400,
+   "hasta": 16000,
+   "estilo": "texto",
+   "en": [
+    4360,
+    480
+   ],
+   "tamano": 20,
+   "color": "#d8d2bc",
+   "fuente": "mono",
+   "velocidad": 0,
+   "alinear": "centro"
+  },
+  {
+   "texto": "TRANSCRIPCIÓN DE LA RADIO POLICIAL",
+   "desde": 8300,
+   "hasta": 16000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "arriba-centro"
+   },
+   "tamano": 20,
+   "color": "#9aa0ac",
+   "fuente": "mono",
+   "velocidad": 0,
+   "entrada": 500
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  }
+ }
+}

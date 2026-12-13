@@ -9,10 +9,25 @@ import {aplicarEstilo, estiloEn} from "../EditorEvento/Estilo";
 // estado actual del motor. null si no tiene nada dibujado.
 export function cajaMundo(m, nombre, mapa = mapaGrupos(m.gestion_grupos.grupos_figuras)) {
     const g = mapa.get(nombre);
-    const lim = g ? m.limitesObjeto(nombre) : null;
-    if (!lim) return null;
-    const cad = cadenaTransformaciones(g, mapa);
-    const q = [[lim.x0, lim.y0], [lim.x1, lim.y0], [lim.x1, lim.y1], [lim.x0, lim.y1]].map(([x, y]) => transformarPunto(cad, {x, y}));
+    if (!g) return null;
+    const proy = m.proyeccion3d ? m.proyeccion3d() : null;
+    // 3D, fase 3: los solidos del objeto (el y sus partes) suman su caja proyectada
+    const solidos = proy ? m.subarbol(nombre, m.gestion_grupos.grupos_figuras).filter((x) => proy.esSolido(x)).map((x) => proy.cajaSolido(x)).filter(Boolean) : [];
+    const limPlano = m.limitesObjeto(nombre);
+    // (en 3D, un objeto hecho solo de solidos no tiene limites de figuras; en 2D, todo como siempre)
+    const lim = limPlano && (!proy || [limPlano.x0, limPlano.y0, limPlano.x1, limPlano.y1].every(Number.isFinite)) ? limPlano : null;
+    let q = [];
+    if (lim) {
+        const cad = cadenaTransformaciones(g, mapa);
+        q = [[lim.x0, lim.y0], [lim.x1, lim.y0], [lim.x1, lim.y1], [lim.x0, lim.y1]].map(([x, y]) => transformarPunto(cad, {x, y}));
+        // 3D proyectado: la caja como se ve (null si queda detras de la camara); la camara no se proyecta
+        if (proy && !(m.esCamara && m.esCamara(nombre))) {
+            q = q.map((p) => proy.transformarPunto(g, p));
+            if (q.some((p) => !p)) q = [];
+        }
+    }
+    for (const c of solidos) q.push({x: c.x0, y: c.y0}, {x: c.x1, y: c.y1});
+    if (!q.length) return null;
     const xs = q.map((p) => p.x), ys = q.map((p) => p.y);
     return {x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys)};
 }
@@ -62,11 +77,14 @@ export function dibujarCuadro(m, ctx, w, h, t, {todo = false, fondo = "#ffffff",
     const cfg = imp.configuracion_lienzo || m.configuracion_lienzo;
     const dx = cfg.x_delta_original, dy = cfg.y_delta_original;
     cfg.x_delta_original = 0; cfg.y_delta_original = 0;
-    const ctx_antes = imp.ctx, atenuados = imp.atenuados;
+    const ctx_antes = imp.ctx, atenuados = imp.atenuados, proy_antes = imp.proyeccion;
     imp.ctx = ctx;
     imp.atenuados = null;
+    // 3D proyectado (planeacion_3d.md): proyeccion de este cuadro, null en escenas 2D
+    const proy = m.proyeccion3d ? m.proyeccion3d(true) : null;
+    imp.proyeccion = proy;
     try {
-        imp.imprimirListaGrupos(m.ordenDibujo(), [], [], [], null, null, null, null, true);
+        imp.imprimirListaGrupos(m.ordenDibujo(proy), [], [], [], null, null, null, null, true);
         m.dibujarEfectos(ctx, 0, 0, 1 / esc, false);
         // estilo de imagen de la escena (duotono con tramado, etc.): sobre lo que ve la camara, antes de los globos
         const estilo = m.escena && m.escena.estilo;
@@ -75,6 +93,7 @@ export function dibujarCuadro(m, ctx, w, h, t, {todo = false, fondo = "#ffffff",
     } finally {
         imp.ctx = ctx_antes;
         imp.atenuados = atenuados;
+        imp.proyeccion = proy_antes;
         cfg.x_delta_original = dx; cfg.y_delta_original = dy;
         ctx.restore();
     }

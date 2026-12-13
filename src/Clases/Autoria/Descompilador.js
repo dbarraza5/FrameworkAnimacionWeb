@@ -16,7 +16,33 @@ import {efectoDefecto} from "../EditorEvento/Fisica";
 
 const CONOCIDOS = new Set(["sin_giro", "_id", "nombre", "nodo_padre", "visible", "color", "cx", "cy", "capa", "clases",
     "lista_figuras", "lista_pintado", "transformacion", "claves", "claves_bucle", "camara", "instancia",
-    "plano", "fisica", "efecto", "opacidad", "sonidos", "sonido_marca", "desenfoque", "mezcla", "forma_color", "ik", "inercia", "sombra"]);
+    "plano", "fisica", "efecto", "opacidad", "sonidos", "sonido_marca", "desenfoque", "mezcla", "forma_color", "ik", "inercia", "sombra", "tres_d", "paralaje"]);
+
+// 3D proyectado (planeacion_3d.md): campos de grupo.tres_d que pasan tal cual al formato simple
+const CAMPOS_CAMARA_3D = ["z", "giro_x", "giro_y", "giro_z", "fov", "mira"];
+function zDe(g, o) {
+    const t = g.tres_d;
+    if (!t) return;
+    for (const k of ["z", "rot_x", "rot_y"]) if (typeof t[k] === "number" && t[k] !== 0) o[k] = t[k];
+    for (const k of ["dorso", "cara"]) if (typeof t[k] === "string") o[k] = t[k];
+    // fase 4: piso y sombra sobre el piso
+    if (t.piso === true) o.piso = true;
+    if (t.pantalla === true) o.pantalla = true;
+    if (t.sombra && typeof t.sombra === "object") o.sombra3d = Object.keys(t.sombra).length ? {...t.sombra} : true;
+    // fase 3: solido (la definicion guardada, con su color aparte)
+    if (t.solido && typeof t.solido === "object") {
+        const {color, ...def} = JSON.parse(JSON.stringify(t.solido));
+        o.solido = def;
+        if (color && color !== "#888888") o.color = color;
+    }
+}
+// escena.tres_d -> formato simple (las claves de la luz vuelven a [t, valor, interp])
+function tresDSimple(t) {
+    if (!Object.keys(t).length) return true;
+    const r = JSON.parse(JSON.stringify(t));
+    if (r.luz && r.luz.claves) for (const k of Object.keys(r.luz.claves)) r.luz.claves[k] = r.luz.claves[k].map((c) => (c.interp && c.interp !== "lineal" ? [c.t, c.v, c.interp] : [c.t, c.v]));
+    return r;
+}
 
 // ---- sonido (planeacion_sonido.md): ids de sonido -> nombres del formato simple ----
 let NOMBRE_SONIDO = (id) => null;
@@ -104,6 +130,7 @@ function avisarDesconocidos(g, avisos) {
 function formaYComunes(g, p, avisos) {
     const pts = poligonoDe(g);
     const pintado = (g.lista_pintado || [])[0];
+    zDe(g, p);
     if (pts) {
         p.poligono = pts;
         p.color = pintado.color;
@@ -231,7 +258,8 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
     if (esc.estilo) def.estilo = JSON.parse(JSON.stringify(esc.estilo));
     if (esc.fps_animacion) def.fps_animacion = esc.fps_animacion;
     if (esc.zona_segura) def.zona_segura = {...esc.zona_segura};
-    const otros = Object.keys(esc).filter((k) => !["orden_profundidad", "fisica", "sonidos", "sonido_marca", "reacciones", "precision", "dialogos", "estilo", "fps_animacion", "zona_segura", "notas"].includes(k));   // (notas: correcciones del usuario, IA-6; no son parte del formato simple)
+    if (esc.tres_d) def.tres_d = tresDSimple(esc.tres_d);
+    const otros = Object.keys(esc).filter((k) => !["tres_d", "orden_profundidad","fisica", "sonidos", "sonido_marca", "reacciones", "precision", "dialogos", "estilo", "fps_animacion", "zona_segura", "notas"].includes(k));   // (notas: correcciones del usuario, IA-6; no son parte del formato simple)
     if (otros.length) avisos.push(`escena: campos que el formato simple no guarda: ${otros.join(", ")}`);
 
     const esHijo = (g) => (g.clases || []).includes("objeto_hijo");
@@ -247,6 +275,7 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
             const cam = g.camara || {};
             if (cam.zoom !== undefined && cam.zoom !== 1) c.zoom = cam.zoom;
             if ((cam.ancho ?? 1280) !== 1280 || (cam.alto ?? 720) !== 720) c.tamano = [cam.ancho, cam.alto];
+            for (const k of CAMPOS_CAMARA_3D) if (g.tres_d && g.tres_d[k] !== undefined) c[k] = Array.isArray(g.tres_d[k]) ? [...g.tres_d[k]] : g.tres_d[k];
             const cl = clavesSimple(g.claves);
             if (cl) c.claves = cl;
             if (g.claves_bucle) c.bucle = g.claves_bucle;
@@ -258,6 +287,7 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
             const base = efectoDefecto(g.efecto.tipo);
             const e = {tipo: g.efecto.tipo, nombre: g.nombre, en: [g.cx, g.cy]};
             for (const [k, v] of Object.entries(g.efecto)) if (k !== "tipo" && base[k] !== v) e[k] = v;
+            zDe(g, e);
             if (g.capa !== capa) e.capa = g.capa;
             const cl = clavesSimple(g.claves);
             if (cl) e.claves = cl;
@@ -311,6 +341,7 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
         else {
             if (g.visible === false) o.visible = false;
             if (typeof g.opacidad === "number") o.opacidad = g.opacidad;
+            zDe(g, o);
             if (g.color && g.color !== "#2b2b2b") o.borde = g.color;
             estiloDe(g, o);
             avisarDesconocidos(g, avisos);
@@ -319,6 +350,7 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
         const cl = clavesSimple(g.claves, (prop, v) => (prop === "x" ? v + ax : prop === "y" ? v + ay : v));
         if (cl) o.claves = cl;
         if (g.claves_bucle) o.repetir = g.claves_bucle;
+        if (g.paralaje) o.paralaje = g.paralaje.centro ? {...g.paralaje, centro: [...g.paralaje.centro]} : g.paralaje.factor;
         sonidoDeGrupo(g, o, avisos);
         if (g.instancia && g.instancia.audio && (g.instancia.audio.volumen !== undefined || g.instancia.audio.silencio)) {
             o.audio = {...(g.instancia.audio.volumen !== undefined ? {volumen: g.instancia.audio.volumen} : {}), ...(g.instancia.audio.silencio ? {silencio: true} : {})};
@@ -327,7 +359,7 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
         if (sub.length) {
             if (g.instancia) avisos.push(`${g.nombre}: la instancia tiene hijos guardados (se pierden)`);
             else o.partes = sub;
-        } else if (!g.instancia && !o.poligono && !o.crudo) o.partes = [];   // objeto vacio (pivote de sus hijos)
+        } else if (!g.instancia && !o.poligono && !o.crudo && !o.solido) o.partes = [];   // objeto vacio (pivote de sus hijos)
         def.objetos.push(o);
         capa++;
     }

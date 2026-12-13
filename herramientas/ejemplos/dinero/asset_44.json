@@ -1,0 +1,87 @@
+{
+ "tipo": "asset",
+ "nombre": "Plata (plano)",
+ "partes": [
+  {
+   "nombre": "plata_todo",
+   "partes": [
+    {
+     "nombre": "plata",
+     "partes": [
+      {
+       "nombre": "plata_trozo",
+       "poligono": [
+        [
+         -14,
+         0
+        ],
+        [
+         -16,
+         -8
+        ],
+        [
+         -8,
+         -16
+        ],
+        [
+         6,
+         -15
+        ],
+        [
+         15,
+         -8
+        ],
+        [
+         13,
+         0
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         0,
+         -16
+        ],
+        "a": [
+         0,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#d1d7e0"
+         ],
+         [
+          1,
+          "#b5bcc5"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "plata_brillo",
+       "color": "#f3f8fd",
+       "poligono": [
+        [
+         -6,
+         -12
+        ],
+        [
+         2,
+         -13
+        ],
+        [
+         -2,
+         -9
+        ]
+       ],
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  }
+ ]
+}
