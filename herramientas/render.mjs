@@ -47,13 +47,16 @@ export async function prepararEscena(idONombre, {proyecto} = {}) {
     m.configuracion_lienzo.y_delta_original = 0;
     m.procesandoEventos();                       // primer cuadro: activa relojes y pide los assets
     // esperar los assets (y los assets que pidan al cargarse)
-    for (let vuelta = 0; vuelta < 200; vuelta++) {
+    // (por tiempo: un asset cuadro a cuadro de 10 MB tarda varios segundos en llegar por la API)
+    const limite = Date.now() + 60000;
+    for (let vuelta = 0; Date.now() < limite; vuelta++) {
         const pendientes = [...m.assets.values()].filter((a) => a.estado === "cargando");
         if (!pendientes.length) break;
         await new Promise((r) => setTimeout(r, 20));
         if (vuelta % 5 === 4) m.procesandoEventos();
     }
     const errores = [...m.assets.values()].filter((a) => a.estado === "error").map((a) => `${a.id}: ${a.error}`);
+    for (const a of m.assets.values()) if (a.estado === "cargando") errores.push(`${a.id}: no termino de cargar en 60 s (no se dibuja)`);
     m.procesandoEventos();
     return {m, doc, errores};
 }

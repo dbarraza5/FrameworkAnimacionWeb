@@ -75,7 +75,7 @@ Yo **dibujo calculando puntos**, no trazando a mano. Eso alcanza para unas cosas
   - **Arreglo:** pasar las figuras pesadas a assets, que además quedan en la biblioteca.
 - **Al renderizar desde la base faltaban los assets más pesados** (8 y 10 MB, de unos 1.500 a 2.000 grupos), aunque estaban bien guardados.
   - El render esperaba unos 4 s a que cargaran.
-  - **Arreglo:** `herramientas/render.mjs` ahora espera hasta 60 s y avisa si algo no llegó (cambio local, todavía sin commit).
+  - **Arreglo:** `herramientas/render.mjs` ahora espera hasta 60 s y avisa si algo no llegó.
   - Esos assets también pueden tardar en aparecer la primera vez que se abren en el editor.
 - **Con paralaje 0,9 los lugares deben separarse 60.000 px.** Si no, se ven los de al lado.
 - **Una parte con escala exactamente 0 borra lo que se dibuja después** (en node-canvas). Hay que usar un valor muy chico, no 0.
@@ -109,7 +109,7 @@ Estos son los caminos, del más seguro al más arriesgado:
 - **Proyectos en el editor:**
   - "Hoja de viento (prueba de anime)": capítulo "Prueba de estilo".
   - "Choque en el cañón (prueba de pelea)": capítulos "Prueba de pelea" y "Prueba de ángulos".
-- **Código** (en `herramientas/ejemplos/`, fuera de los commits por ahora):
+- **Código** (en `herramientas/ejemplos/`):
   - `anime/`: `dibujo.mjs` (cel, ciclo, mechones, figura), `rostro.mjs`, `generar.mjs` y `sintetizar.mjs`.
   - `choque/`:
     - `luchador.mjs`: esqueleto de perfil y 15 acciones.
