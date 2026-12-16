@@ -144,12 +144,30 @@
     -36
    ],
    "circulo": {
-    "r": 90,
-    "lados": 45
+    "r": 110,
+    "lados": 55
    },
-   "color": "rgba(255,196,124,0.12)",
+   "color": "rgba(255,196,124,0)",
    "borde": "rgba(0,0,0,0)",
-   "mezcla": "suma"
+   "mezcla": "suma",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     -36
+    ],
+    "radio": 110,
+    "colores": [
+     [
+      0,
+      "rgba(255,196,124,0.35)"
+     ],
+     [
+      1,
+      "rgba(255,196,124,0)"
+     ]
+    ]
+   }
   },
   {
    "nombre": "ca_nieve",

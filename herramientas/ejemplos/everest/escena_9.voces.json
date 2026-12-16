@@ -1,0 +1,400 @@
+{
+ "tipo": "escena",
+ "nombre": "9. Los nombres",
+ "duracion": 14000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "sonido": "no_lleva",
+ "estilo": {
+  "papel": {
+   "intensidad": 0.12,
+   "fibras": 0.6,
+   "escala": 1
+  }
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     360,
+     "suave"
+    ],
+    [
+     14000,
+     360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     640,
+     "suave"
+    ],
+    [
+     14000,
+     600,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.12,
+     "suave"
+    ],
+    [
+     14000,
+     1,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo montaña al amanecer",
+   "nombre": "fondo_0",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -10
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "Penacho cima",
+   "en": [
+    420,
+    340
+   ],
+   "inicio": -3000,
+   "fin": 14000,
+   "tasa": 6,
+   "vida": 3600,
+   "velocidad": 120,
+   "angulo": -4,
+   "dispersion": 14,
+   "gravedad": -4,
+   "tam_ini": 14,
+   "tam_fin": 90,
+   "color_ini": "#fff1ea",
+   "color_fin": "#f6dcd2",
+   "suave": "si",
+   "opacidad": 0.4,
+   "sonido": "no_lleva"
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Ese día murieron ocho personas.",
+   "desde": 300,
+   "hasta": 4400,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 15
+  },
+  {
+   "estilo": "texto",
+   "texto": "ROB HALL",
+   "desde": 1000,
+   "hasta": 2200,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.5
+    ]
+   },
+   "tamano": 44,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 300,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "ANDY HARRIS",
+   "desde": 2300,
+   "hasta": 3500,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.5
+    ]
+   },
+   "tamano": 44,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 300,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "DOUG HANSEN",
+   "desde": 3600,
+   "hasta": 4800,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.5
+    ]
+   },
+   "tamano": 44,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 300,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "YASUKO NAMBA",
+   "desde": 4900,
+   "hasta": 6100,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.5
+    ]
+   },
+   "tamano": 44,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 300,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "SCOTT FISCHER",
+   "desde": 6200,
+   "hasta": 7400,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.5
+    ]
+   },
+   "tamano": 44,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 300,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "TSEWANG SAMANLA",
+   "desde": 7500,
+   "hasta": 10800,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.46
+    ]
+   },
+   "tamano": 30,
+   "color": "#d9e2f2",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 300,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "DORJE MORUP",
+   "desde": 7500,
+   "hasta": 10800,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.5
+    ]
+   },
+   "tamano": 30,
+   "color": "#d9e2f2",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 300,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "TSEWANG PALJOR",
+   "desde": 7500,
+   "hasta": 10800,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.54
+    ]
+   },
+   "tamano": 30,
+   "color": "#d9e2f2",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 300,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "(CARA NORTE)",
+   "desde": 7500,
+   "hasta": 10800,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.58
+    ]
+   },
+   "tamano": 22,
+   "color": "#d9e2f2",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 300,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "texto": "La cima es solo la mitad del camino.",
+   "desde": 7600,
+   "hasta": 10700,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 18
+  },
+  {
+   "estilo": "texto",
+   "texto": "¿TÚ HABRÍAS DADO LA VUELTA?",
+   "desde": 11000,
+   "hasta": 14000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.5
+    ]
+   },
+   "tamano": 40,
+   "color": "#ffd166",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 400,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "texto": "¿Tú habrías dado la vuelta?",
+   "desde": 11200,
+   "hasta": 13800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 24
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "hall": {
+   "motor": "elevenlabs",
+   "voz": "Yzf6MbjAm6T3WgC7SBWE"
+  },
+  "weathers": {
+   "motor": "elevenlabs",
+   "voz": "cFHyNjU5sA8lLsQ9uZtZ"
+  }
+ },
+ "sonidos": [
+  {
+   "sonido": "voz narrador 1ed6eb45",
+   "t": 300,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador b7ffc4e4",
+   "t": 7600,
+   "volumen": 1
+  },
+  {
+   "sonido": "voz narrador 061ad1ce",
+   "t": 11200,
+   "volumen": 1
+  },
+  {
+   "sonido": "Música: Lightless Dawn",
+   "t": 0,
+   "volumen": 0.42,
+   "recorte": [
+    163364,
+    165364
+   ],
+   "fundido": {
+    "entrada": 60,
+    "salida": 1900
+   }
+  },
+  {
+   "sonido": "Música: Lightless Dawn",
+   "t": 0,
+   "volumen": 0.42,
+   "recorte": [
+    353000,
+    367000
+   ],
+   "fundido": {
+    "entrada": 1900,
+    "salida": 400
+   }
+  },
+  {
+   "sonido": "Viento en la cumbre",
+   "t": 0,
+   "volumen": 0.12,
+   "recorte": [
+    0,
+    14000
+   ],
+   "fundido": {
+    "entrada": 800,
+    "salida": 1500
+   }
+  }
+ ]
+}

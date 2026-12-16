@@ -1,0 +1,335 @@
+[
+ {
+  "escena": 1,
+  "lineas": [
+   {
+    "i": 2,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "En el Everest hay una regla: si se te hace tarde, das la vuelta, aunque la cima esté ahí.",
+    "archivo": "elevenlabs_0e37ff8a.wav"
+   },
+   {
+    "i": 3,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Ese día no la cumplieron.",
+    "archivo": "elevenlabs_37b4ec8a.wav"
+   },
+   {
+    "i": 4,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Ocho personas no volvieron.",
+    "archivo": "elevenlabs_8b8cb521.wav"
+   }
+  ]
+ },
+ {
+  "escena": 2,
+  "lineas": [
+   {
+    "i": 1,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Dos de los mejores guías del mundo, Rob Hall y Scott Fischer, llevan clientes a la cima.",
+    "archivo": "elevenlabs_77e50655.wav"
+   },
+   {
+    "i": 10,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Algunos pagaron sesenta y cinco mil dólares.",
+    "archivo": "elevenlabs_9eedda96.wav"
+   },
+   {
+    "i": 12,
+    "rol": "hall",
+    "motor": "elevenlabs",
+    "voz": "Yzf6MbjAm6T3WgC7SBWE",
+    "texto": "Con suficiente terquedad, cualquier tonto sube esta montaña. Lo difícil es bajar vivo.",
+    "archivo": "elevenlabs_a2a681c9.wav"
+   }
+  ]
+ },
+ {
+  "escena": 3,
+  "lineas": [
+   {
+    "i": 2,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "A medianoche salen del último campamento: unos treinta alpinistas en una sola fila.",
+    "archivo": "elevenlabs_f238cbef.wav"
+   },
+   {
+    "i": 4,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Arriba faltan cuerdas.",
+    "archivo": "elevenlabs_06ea3ec5.wav"
+   },
+   {
+    "i": 10,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Pierden horas.",
+    "archivo": "elevenlabs_83a5f77a.wav"
+   }
+  ]
+ },
+ {
+  "escena": 4,
+  "lineas": [
+   {
+    "i": 2,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Había que dar la vuelta a la una o a las dos.",
+    "archivo": "elevenlabs_429d8f82.wav"
+   },
+   {
+    "i": 4,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Fischer llegó pasadas las tres y media, agotado.",
+    "archivo": "elevenlabs_46b1a246.wav"
+   },
+   {
+    "i": 6,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Doug Hansen, cerca de las cuatro.",
+    "archivo": "elevenlabs_634173eb.wav"
+   },
+   {
+    "i": 7,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Rob Hall lo esperó.",
+    "archivo": "elevenlabs_5ac6d881.wav"
+   }
+  ]
+ },
+ {
+  "escena": 5,
+  "lineas": [
+   {
+    "i": 0,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Al bajar, una tormenta subió desde el valle.",
+    "archivo": "elevenlabs_e00acae8.wav"
+   },
+   {
+    "i": 4,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Se hizo de noche, y un grupo quedó dando vueltas a unos cientos de metros de sus carpas, sin verlas.",
+    "archivo": "elevenlabs_0baa97d3.wav"
+   }
+  ]
+ },
+ {
+  "escena": 6,
+  "lineas": [
+   {
+    "i": 2,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Anatoli Boukreev salió solo a la tormenta y trajo de vuelta a tres personas.",
+    "archivo": "elevenlabs_ecd96a04.wav"
+   },
+   {
+    "i": 3,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Dos quedaron en el hielo.",
+    "archivo": "elevenlabs_4048f87f.wav"
+   },
+   {
+    "i": 6,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Yasuko Namba murió esa noche.",
+    "archivo": "elevenlabs_b31ddec5.wav"
+   }
+  ]
+ },
+ {
+  "escena": 7,
+  "lineas": [
+   {
+    "i": 1,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Rob Hall no dejó solo a Doug Hansen. Pasaron la noche en la Cumbre Sur.",
+    "archivo": "elevenlabs_78c27118.wav"
+   },
+   {
+    "i": 3,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Andy Harris subió a ayudarlos y desapareció.",
+    "archivo": "elevenlabs_ebdb7c34.wav"
+   },
+   {
+    "i": 4,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Al amanecer, Doug ya no estaba.",
+    "archivo": "elevenlabs_307077c9.wav"
+   },
+   {
+    "i": 5,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Esa tarde, por radio, Hall habló con su esposa, embarazada de siete meses.",
+    "archivo": "elevenlabs_a15be4ae.wav"
+   },
+   {
+    "i": 10,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Le dijo que durmiera bien y que no se preocupara demasiado.",
+    "archivo": "elevenlabs_b87cad40.wav"
+   },
+   {
+    "i": 11,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Rob Hall murió allí.",
+    "archivo": "elevenlabs_277923ea.wav"
+   },
+   {
+    "i": 12,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Su hija nació dos meses después.",
+    "archivo": "elevenlabs_6abfcc95.wav"
+   },
+   {
+    "i": 13,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Scott Fischer también murió en la bajada.",
+    "archivo": "elevenlabs_420b5957.wav"
+   }
+  ]
+ },
+ {
+  "escena": 8,
+  "lineas": [
+   {
+    "i": 0,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Entonces pasó algo que nadie esperaba.",
+    "archivo": "elevenlabs_f1e6c22d.wav"
+   },
+   {
+    "i": 3,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Beck Weathers, al que daban por muerto, despertó.",
+    "archivo": "elevenlabs_01e29faa.wav"
+   },
+   {
+    "i": 4,
+    "rol": "weathers",
+    "motor": "elevenlabs",
+    "voz": "cFHyNjU5sA8lLsQ9uZtZ",
+    "texto": "Pensé en mi familia. Y me levanté.",
+    "archivo": "elevenlabs_1b699ee7.wav"
+   },
+   {
+    "i": 5,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Casi ciego y congelado, se levantó y caminó solo hasta el campamento.",
+    "archivo": "elevenlabs_8daeb8d7.wav"
+   },
+   {
+    "i": 7,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Dos días después, un helicóptero lo rescató a seis mil metros.",
+    "archivo": "elevenlabs_f28a986c.wav"
+   },
+   {
+    "i": 8,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Perdió parte de un brazo, los dedos de la otra mano y la nariz.",
+    "archivo": "elevenlabs_a3b1fea6.wav"
+   },
+   {
+    "i": 9,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Pero vivió.",
+    "archivo": "elevenlabs_98598d67.wav"
+   }
+  ]
+ },
+ {
+  "escena": 9,
+  "lineas": [
+   {
+    "i": 0,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "Ese día murieron ocho personas.",
+    "archivo": "elevenlabs_a35c90b2.wav"
+   },
+   {
+    "i": 10,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "La cima es solo la mitad del camino.",
+    "archivo": "elevenlabs_fb3c5181.wav"
+   },
+   {
+    "i": 12,
+    "rol": "narrador",
+    "motor": "elevenlabs",
+    "voz": "BPwS5yO6aXvwg8auqNwS",
+    "texto": "¿Tú habrías dado la vuelta?",
+    "archivo": "elevenlabs_06748efd.wav"
+   }
+  ]
+ }
+]

@@ -37,6 +37,8 @@ const ASSETS = [
     ...Object.entries(TRAJES).map(([n, c]) => vestir(alpinista(`Alpinista ${n} (campamento)`, c, RASGOS[n]))),
     // paralaje: la capa lejana de cada fondo (cielo y montanas del fondo), aparte
     ...FONDOS.filter((f) => f.corte).map((f) => fondoAsset(`${f.nombre} (lejos)`, capasFondo(f).lejos)),
+    // fase 5: los tres clientes que trajo Boukreev (Pittman, Fox y Madsen), sin nombre en pantalla
+    ...[["Cliente 1", "#3aa3a0"], ["Cliente 2", "#c4507a"], ["Cliente 3", "#7a8794"]].map(([n, c]) => vestir(alpinista(`Alpinista ${n}`, c))),
 ];
 for (const f of fs.readdirSync(DIR).filter((f) => /^asset_\d+\.json$/.test(f))) fs.unlinkSync(path.join(DIR, f));
 ASSETS.forEach((a, i) => guardar(`asset_${String(i + 1).padStart(2, "0")}.json`, a));

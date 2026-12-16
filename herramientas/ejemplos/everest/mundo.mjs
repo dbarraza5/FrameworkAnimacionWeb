@@ -300,7 +300,7 @@ export function carpa(nombre, color, {luz = false} = {}) {
         poli("ca_varilla_1", [[-40, -88], [-36, -88], [-12, 0], [-16, 0]], osc),
         poli("ca_varilla_2", [[10, -96], [14, -96], [40, 0], [36, 0]], osc),
         poli("ca_puerta", [[-30, 0], [-14, -52], [8, -58], [26, -40], [30, 0]], luz ? "#ffcf7a" : osc),
-        ...(luz ? [circ("ca_brillo", [0, -36], 90, "rgba(255, 190, 110, 0.12)", {mezcla: "suma"})] : []),
+        ...(luz ? [circ("ca_brillo", [0, -36], 110, "rgba(255, 190, 110, 0)", {mezcla: "suma", degradado: radial([0, -36], 110, [[0, "rgba(255, 190, 110, 0.35)"], [1, "rgba(255, 190, 110, 0)"]])})] : []),
         poli("ca_nieve", [[-100, 4], [-80, -8], [-40, -4], [0, -10], [60, -6], [130, -4], [140, 6]], "#e6edf6"),
     ]};
 }
@@ -350,12 +350,43 @@ const banderas = (n, x, y, ancho, alto) => [
             bucle: "repetir", claves: {rotacion: [[0, -8, "suave"], [500 + k * 27, 8, "suave"], [1200, -8]]}};
     }),
 ];
+// la cumbre: un tripode de metal con cuatro cuerdas de banderas que bajan hasta la nieve y flamean con el viento
+const COLORES_LUNGTA = ["#2f6fd6", "#f2f2ee", "#d6332b", "#2f9a4e", "#f2c230"];
+function banderasCima(n, [cx, cy], alto = 92) {
+    const top = [cx, cy - alto], partes = [
+        poli(`${n}_pata_1`, [[cx - 26, cy + 6], [cx - 21, cy + 6], [cx + 1, cy - alto], [cx - 2, cy - alto]], "#8f99a6"),
+        poli(`${n}_pata_2`, [[cx + 22, cy + 8], [cx + 27, cy + 8], [cx + 2, cy - alto], [cx - 1, cy - alto]], "#6f7886"),
+        poli(`${n}_pata_3`, [[cx - 2, cy + 10], [cx + 3, cy + 10], [cx + 2, cy - alto], [cx - 1, cy - alto]], "#a7b0bc"),
+        poli(`${n}_tope`, [[cx - 4, cy - alto - 6], [cx + 4, cy - alto - 6], [cx + 4, cy - alto + 2], [cx - 4, cy - alto + 2]], "#5c6573"),
+    ];
+    // destinos de cada cuerda (en la nieve) y cuanto cuelga
+    [[cx - 170, enLinea(LINEAS.cresta, cx - 170) + 4, 26], [cx - 80, enLinea(LINEAS.cresta, cx - 80) + 2, 16],
+        [cx + 70, enLinea(LINEAS.cresta, cx + 70) + 2, 14], [cx + 150, enLinea(LINEAS.cresta, cx + 150) + 4, 22]].forEach(([dx, dy, cuelga], j) => {
+        const punto = (u) => [top[0] + (dx - top[0]) * u, top[1] + (dy - top[1]) * u + cuelga * 4 * u * (1 - u)];
+        const N = 7, linea = Array.from({length: N + 1}, (_, i) => punto(i / N));
+        partes.push(poli(`${n}_cuerda_${j}`, [...linea, ...linea.slice().reverse().map(([x, y]) => [x, y + 2])], "#2b2b2b"));
+        const cuantas = Math.round(Math.hypot(dx - top[0], dy - top[1]) / 20);
+        for (let k = 0; k < cuantas; k++) {
+            const [bx, by] = punto((k + 0.6) / (cuantas + 0.4)), lado = dx < cx ? -1 : 1;
+            partes.push({...poli(`${n}_bandera_${j}_${k}`, [[-7, 0], [7, 0], [8 + lado * 2, 17], [-6 + lado * 2, 18]], COLORES_LUNGTA[(k + j) % 5]),
+                en: [bx, by], pivote: [0, 0], bucle: "repetir",
+                claves: {rotacion: [[0, lado * -6 - 14, "suave"], [320 + ((k * 7 + j * 3) % 5) * 60, lado * -6 + 12, "suave"], [900, lado * -6 - 14]]}});
+        }
+    });
+    return partes;
+}
+// una roca que asoma de la nieve (base en y, punta hacia arriba) con un poco de nieve encima
+const rocaAfuera = (n, x, y, w, h, color) => [
+    poli(n, [[x - w / 2, y], [x - w * 0.32, y - h * 0.62], [x - w * 0.08, y - h], [x + w * 0.2, y - h * 0.78], [x + w * 0.36, y - h * 0.42], [x + w / 2, y]], color),
+    poli(`${n}_nieve`, [[x - w * 0.36, y - h * 0.55], [x - w * 0.08, y - h], [x + w * 0.2, y - h * 0.78], [x + w * 0.04, y - h * 0.7], [x - w * 0.1, y - h * 0.8], [x - w * 0.22, y - h * 0.52]], COL.nieve),
+    poli(`${n}_luz`, [[x + w * 0.2, y - h * 0.78], [x + w * 0.36, y - h * 0.42], [x + w / 2, y], [x + w * 0.22, y]], color === COL.roca ? COL.rocaClara : "#6e7b92"),
+];
 // la linea del piso de cada fondo (x, y del cuadro)
 export const LINEAS = {
     base: [[-140, 1000], [300, 990], [860, 1004]],
     ladera: [[-140, 1180], [200, 1080], [500, 960], [860, 820]],
     escalon: [[-140, 980], [400, 960], [470, 958], [480, 760], [860, 740]],
-    cresta: [[-140, 948], [150, 822], [330, 742], [470, 664], [560, 610], [660, 648], [860, 716]],
+    cresta: [[-140, 948], [150, 822], [330, 742], [470, 664], [560, 610], [598, 622], [660, 690], [860, 870]],
     collado: [[-140, 930], [200, 905], [420, 890], [620, 880], [860, 872]],
     cumbreSur: [[-140, 860], [120, 800], [260, 830], [430, 890], [600, 940], [860, 960]],
     valle: [[-140, 1010], [360, 1000], [860, 990]],
@@ -422,15 +453,20 @@ function fondoCresta() {
         poli("fc_lejos_2_nieve", [[672, 818], [700, 798], [730, 820], [708, 812], [690, 826]], COL.lejosNieve),
         poli("fc_nubes_atras", [...ondas(-140, 860, 868, 10, 14), [860, 1400], [-140, 1400]], COL.nubeSombra),
         poli("fc_nubes", [...ondas(-140, 860, 900, 14, 12, 1), [860, 1400], [-140, 1400]], COL.nube),
-        poli("fc_cara_norte", [[560, 610], [860, 668], [860, 716], [660, 648]], COL.nieveNorte),
+        poli("fc_cara_norte", [[560, 610], [700, 632], [860, 690], [860, 870], [660, 690], [598, 622]], COL.nieveNorte,
+            {degradado: lineal([0, 610], [0, 880], [[0, "#b7c6da"], [1, "#8b9cb6"]])}),
         poli("fc_cresta", [...LINEAS.cresta, [860, 1400], [-140, 1400]], COL.nieve, {degradado: lineal([0, 640], [0, 1300], [[0, COL.nieve], [1, COL.nieveSombra]])}),
-        ...[[-30, 170, 1], [120, 230, 0], [270, 200, 1], [420, 150, 0], [640, 120, 1]].map(([x, h, k2], k) => {
-            const y0 = enLinea(LINEAS.cresta, x - 10), y1 = enLinea(LINEAS.cresta, x + 26);
-            return poli(`fc_roca_${k}`, [[x - 10, y0 + 2], [x + 26, y1 + 2], [x + 20, y1 + h * 0.4], [x + 6, y0 + h], [x - 4, y0 + h * 0.45]], k2 ? COL.rocaClara : COL.roca);
+        // estrias de nieve: canales que bajan desde la cresta (asi se ve una cara del Himalaya)
+        ...Array.from({length: 7}, (_, k) => {
+            const x = -100 + k * 96 + (k % 2) * 22, yt = enLinea(LINEAS.cresta, x) + 14, largo = 170 + (k % 3) * 80, d = (k % 2 ? 1 : -1) * (8 + k * 3);
+            return poli(`fc_estria_${k}`, [[x - 2, yt], [x + 14, yt + 10], [x + d + 22, yt + largo * 0.6], [x + d + 6, yt + largo], [x + d - 6, yt + largo * 0.55]], "#d4deea");
         }),
-        poli("fc_sombra_1", [[60, 990], [260, 900], [420, 860], [300, 1060], [90, 1180]], COL.nieveSombra),
-        poli("fc_sombra_2", [[480, 760], [620, 720], [760, 780], [700, 960], [560, 900]], COL.nieveSombra),
-        ...banderas("fc_banderas", CIMA[0] - 68, CIMA[1] + 4, 140, 98),
+        // rocas que asoman de la nieve, mas abajo de la cresta
+        ...[[40, 150, 70, 52, COL.roca], [250, 120, 56, 40, COL.rocaClara], [420, 170, 84, 58, COL.roca], [-80, 260, 90, 64, COL.rocaClara], [520, 300, 70, 46, COL.rocaClara]]
+            .flatMap(([x, dy, w, h, c], k) => rocaAfuera(`fc_roca_${k}`, x, enLinea(LINEAS.cresta, x) + dy, w, h, c)),
+        // la cornisa de la cumbre, que vuela un poco hacia el lado de la cara norte
+        poli("fc_cornisa", [[540, 618], [560, 606], [612, 612], [640, 624], [606, 628], [580, 624]], "#f4f8fc"),
+        ...banderasCima("fc_banderas", CIMA),
     ];
 }
 function fondoCollado(dia) {

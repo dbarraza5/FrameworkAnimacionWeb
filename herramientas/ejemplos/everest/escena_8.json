@@ -1,0 +1,1009 @@
+{
+ "tipo": "escena",
+ "nombre": "8. Beck Weathers",
+ "duracion": 27500,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "sonido": "no_lleva",
+ "estilo": {
+  "papel": {
+   "intensidad": 0.12,
+   "fibras": 0.6,
+   "escala": 1
+  }
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     340,
+     "suave"
+    ],
+    [
+     6999,
+     350,
+     "mantener"
+    ],
+    [
+     7000,
+     370,
+     "suave"
+    ],
+    [
+     15499,
+     470,
+     "mantener"
+    ],
+    [
+     15500,
+     4360,
+     "suave"
+    ],
+    [
+     27500,
+     4380,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     900,
+     "suave"
+    ],
+    [
+     6999,
+     900,
+     "mantener"
+    ],
+    [
+     7000,
+     860,
+     "suave"
+    ],
+    [
+     15499,
+     840,
+     "mantener"
+    ],
+    [
+     15500,
+     720,
+     "suave"
+    ],
+    [
+     27500,
+     760,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.9,
+     "suave"
+    ],
+    [
+     6999,
+     1.8,
+     "mantener"
+    ],
+    [
+     7000,
+     1.5,
+     "suave"
+    ],
+    [
+     15499,
+     1.4,
+     "mantener"
+    ],
+    [
+     15500,
+     1,
+     "suave"
+    ],
+    [
+     27500,
+     1.12,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo collado de día (lejos)",
+   "nombre": "fondo_0_lejos",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo collado de día",
+   "nombre": "fondo_0",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Carpa amarilla",
+   "nombre": "carpa_1",
+   "en": [
+    600,
+    881
+   ],
+   "escala": 0.8
+  },
+  {
+   "instancia": "Carpa naranja",
+   "nombre": "carpa_2",
+   "en": [
+    720,
+    877
+   ],
+   "escala": 0.8
+  },
+  {
+   "instancia": "Alpinista Weathers",
+   "nombre": "weathers",
+   "en": [
+    200,
+    905
+   ],
+   "acciones": [
+    [
+     0,
+     "Tendido"
+    ],
+    [
+     7000,
+     "Levantarse",
+     false
+    ],
+    [
+     9600,
+     "Tambalearse"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      200,
+      "mantener"
+     ],
+     [
+      9600,
+      200
+     ],
+     [
+      9700,
+      205
+     ],
+     [
+      9800,
+      209
+     ],
+     [
+      9900,
+      214
+     ],
+     [
+      10000,
+      218
+     ],
+     [
+      10100,
+      223
+     ],
+     [
+      10200,
+      227
+     ],
+     [
+      10300,
+      232
+     ],
+     [
+      10400,
+      237
+     ],
+     [
+      10500,
+      241
+     ],
+     [
+      10600,
+      246
+     ],
+     [
+      10700,
+      250
+     ],
+     [
+      10800,
+      255
+     ],
+     [
+      10900,
+      259
+     ],
+     [
+      11000,
+      264
+     ],
+     [
+      11100,
+      269
+     ],
+     [
+      11200,
+      273
+     ],
+     [
+      11300,
+      278
+     ],
+     [
+      11400,
+      282
+     ],
+     [
+      11500,
+      287
+     ],
+     [
+      11600,
+      292
+     ],
+     [
+      11700,
+      296
+     ],
+     [
+      11800,
+      301
+     ],
+     [
+      11900,
+      305
+     ],
+     [
+      12000,
+      310
+     ],
+     [
+      12100,
+      314
+     ],
+     [
+      12200,
+      319
+     ],
+     [
+      12300,
+      324
+     ],
+     [
+      12400,
+      328
+     ],
+     [
+      12500,
+      333
+     ],
+     [
+      12600,
+      337
+     ],
+     [
+      12700,
+      342
+     ],
+     [
+      12800,
+      346
+     ],
+     [
+      12900,
+      351
+     ],
+     [
+      13000,
+      356
+     ],
+     [
+      13100,
+      360
+     ],
+     [
+      13200,
+      365
+     ],
+     [
+      13300,
+      369
+     ],
+     [
+      13400,
+      374
+     ],
+     [
+      13500,
+      378
+     ],
+     [
+      13600,
+      383
+     ],
+     [
+      13700,
+      388
+     ],
+     [
+      13800,
+      392
+     ],
+     [
+      13900,
+      397
+     ],
+     [
+      14000,
+      401
+     ],
+     [
+      14100,
+      406
+     ],
+     [
+      14200,
+      411
+     ],
+     [
+      14300,
+      415
+     ],
+     [
+      14400,
+      420
+     ],
+     [
+      14500,
+      424
+     ],
+     [
+      14600,
+      429
+     ],
+     [
+      14700,
+      433
+     ],
+     [
+      14800,
+      438
+     ],
+     [
+      14900,
+      443
+     ],
+     [
+      15000,
+      447
+     ],
+     [
+      15100,
+      452
+     ],
+     [
+      15200,
+      456
+     ],
+     [
+      15300,
+      461
+     ],
+     [
+      15400,
+      465
+     ],
+     [
+      15500,
+      470
+     ]
+    ],
+    "y": [
+     [
+      0,
+      905,
+      "mantener"
+     ],
+     [
+      9600,
+      905
+     ],
+     [
+      9700,
+      905
+     ],
+     [
+      9800,
+      904
+     ],
+     [
+      9900,
+      904
+     ],
+     [
+      10000,
+      904
+     ],
+     [
+      10100,
+      903
+     ],
+     [
+      10200,
+      903
+     ],
+     [
+      10300,
+      903
+     ],
+     [
+      10400,
+      903
+     ],
+     [
+      10500,
+      902
+     ],
+     [
+      10600,
+      902
+     ],
+     [
+      10700,
+      902
+     ],
+     [
+      10800,
+      901
+     ],
+     [
+      10900,
+      901
+     ],
+     [
+      11000,
+      901
+     ],
+     [
+      11100,
+      900
+     ],
+     [
+      11200,
+      900
+     ],
+     [
+      11300,
+      900
+     ],
+     [
+      11400,
+      899
+     ],
+     [
+      11500,
+      899
+     ],
+     [
+      11600,
+      899
+     ],
+     [
+      11700,
+      898
+     ],
+     [
+      11800,
+      898
+     ],
+     [
+      11900,
+      898
+     ],
+     [
+      12000,
+      898
+     ],
+     [
+      12100,
+      897
+     ],
+     [
+      12200,
+      897
+     ],
+     [
+      12300,
+      897
+     ],
+     [
+      12400,
+      896
+     ],
+     [
+      12500,
+      896
+     ],
+     [
+      12600,
+      896
+     ],
+     [
+      12700,
+      895
+     ],
+     [
+      12800,
+      895
+     ],
+     [
+      12900,
+      895
+     ],
+     [
+      13000,
+      894
+     ],
+     [
+      13100,
+      894
+     ],
+     [
+      13200,
+      894
+     ],
+     [
+      13300,
+      893
+     ],
+     [
+      13400,
+      893
+     ],
+     [
+      13500,
+      893
+     ],
+     [
+      13600,
+      893
+     ],
+     [
+      13700,
+      892
+     ],
+     [
+      13800,
+      892
+     ],
+     [
+      13900,
+      892
+     ],
+     [
+      14000,
+      891
+     ],
+     [
+      14100,
+      891
+     ],
+     [
+      14200,
+      891
+     ],
+     [
+      14300,
+      890
+     ],
+     [
+      14400,
+      890
+     ],
+     [
+      14500,
+      890
+     ],
+     [
+      14600,
+      890
+     ],
+     [
+      14700,
+      889
+     ],
+     [
+      14800,
+      889
+     ],
+     [
+      14900,
+      889
+     ],
+     [
+      15000,
+      889
+     ],
+     [
+      15100,
+      888
+     ],
+     [
+      15200,
+      888
+     ],
+     [
+      15300,
+      888
+     ],
+     [
+      15400,
+      888
+     ],
+     [
+      15500,
+      888
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "nieve_weathers",
+   "en": [
+    200,
+    905
+   ],
+   "plano": 2,
+   "poligono": [
+    [
+     -20,
+     4
+    ],
+    [
+     25,
+     -46.199999999999996
+    ],
+    [
+     100,
+     -66
+    ],
+    [
+     175,
+     -56.1
+    ],
+    [
+     260,
+     -19.8
+    ],
+    [
+     276,
+     4
+    ]
+   ],
+   "color": "#e9eff7",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.92,
+      "mantener"
+     ],
+     [
+      6400,
+      0.92,
+      "suave"
+     ],
+     [
+      7300,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo valle (lejos)",
+   "nombre": "fondo_1_lejos",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     4360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo valle",
+   "nombre": "fondo_1",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Alpinista Weathers",
+   "nombre": "weathers_valle",
+   "en": [
+    4520,
+    997
+   ],
+   "espejo": true,
+   "escala": 0.8,
+   "acciones": [
+    [
+     15500,
+     "Quieto"
+    ]
+   ]
+  },
+  {
+   "instancia": "Helicóptero",
+   "nombre": "heli",
+   "en": [
+    3500,
+    520
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     15500,
+     "Volar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      15500,
+      3500,
+      "suave"
+     ],
+     [
+      20500,
+      4330
+     ]
+    ],
+    "y": [
+     [
+      15500,
+      520,
+      "suave"
+     ],
+     [
+      20500,
+      881,
+      "suave"
+     ],
+     [
+      22500,
+      1001
+     ]
+    ]
+   }
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "Ráfaga 0",
+   "en": [
+    -40,
+    820
+   ],
+   "inicio": -2000,
+   "fin": 15500,
+   "tasa": 30,
+   "vida": 2400,
+   "velocidad": 330,
+   "angulo": -12,
+   "dispersion": 14,
+   "gravedad": 10,
+   "tam_ini": 3,
+   "tam_fin": 2,
+   "color_ini": "#ffffff",
+   "color_fin": "#e2ecf6",
+   "opacidad": 0.85,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Polvo heli",
+   "en": [
+    4330,
+    1001
+   ],
+   "inicio": 21100,
+   "fin": 27500,
+   "tasa": 30,
+   "vida": 1400,
+   "velocidad": 220,
+   "angulo": 0,
+   "dispersion": 180,
+   "gravedad": 60,
+   "tam_ini": 6,
+   "tam_fin": 26,
+   "color_ini": "#ffffff",
+   "color_fin": "#e2ecf6",
+   "opacidad": 0.6,
+   "sonido": "no_lleva"
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Entonces pasó algo que nadie esperaba.",
+   "desde": 300,
+   "hasta": 3200,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "estilo": "texto",
+   "texto": "BECK WEATHERS",
+   "desde": 3300,
+   "hasta": 15500,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 32,
+   "color": "#ffa36b",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "DADO POR MUERTO",
+   "desde": 3300,
+   "hasta": 15500,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.165
+    ]
+   },
+   "tamano": 26,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "texto": "Beck Weathers, al que daban por muerto, despertó.",
+   "desde": 3400,
+   "hasta": 6900,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "quien": "weathers",
+   "parte": "cara",
+   "texto": "Pensé en mi familia. Y me levanté.",
+   "desde": 7400,
+   "hasta": 11200,
+   "velocidad": 24
+  },
+  {
+   "texto": "Casi ciego y congelado, se levantó y caminó solo hasta el campamento.",
+   "desde": 11400,
+   "hasta": 15300,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "estilo": "texto",
+   "texto": "PILOTO: MADAN K. C. · ~6.000 m",
+   "desde": 15800,
+   "hasta": 27500,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 28,
+   "color": "#ffd166",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "texto": "Dos días después, un helicóptero lo rescató a seis mil metros.",
+   "desde": 15800,
+   "hasta": 21100,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "texto": "Perdió parte de un brazo, los dedos de la otra mano y la nariz.",
+   "desde": 21300,
+   "hasta": 24500,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "texto": "Pero vivió.",
+   "desde": 24700,
+   "hasta": 27300,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "hall": {
+   "motor": "elevenlabs",
+   "voz": "Yzf6MbjAm6T3WgC7SBWE"
+  },
+  "weathers": {
+   "motor": "elevenlabs",
+   "voz": "cFHyNjU5sA8lLsQ9uZtZ"
+  }
+ }
+}

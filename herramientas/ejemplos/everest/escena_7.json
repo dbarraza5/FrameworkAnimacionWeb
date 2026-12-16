@@ -1,0 +1,1389 @@
+{
+ "tipo": "escena",
+ "nombre": "7. Rob Hall",
+ "duracion": 36000,
+ "precision": "decimal",
+ "zona_segura": {
+  "arriba": 0.1,
+  "abajo": 0.22,
+  "izquierda": 0.05,
+  "derecha": 0.14
+ },
+ "sonido": "no_lleva",
+ "estilo": {
+  "papel": {
+   "intensidad": 0.12,
+   "fibras": 0.6,
+   "escala": 1
+  }
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   640
+  ],
+  "claves": {
+   "x": [
+    [
+     0,
+     380,
+     "suave"
+    ],
+    [
+     7999,
+     360,
+     "mantener"
+    ],
+    [
+     8000,
+     340,
+     "suave"
+    ],
+    [
+     13999,
+     400,
+     "mantener"
+    ],
+    [
+     14000,
+     4340,
+     "suave"
+    ],
+    [
+     18999,
+     4330,
+     "mantener"
+    ],
+    [
+     19000,
+     4320,
+     "suave"
+    ],
+    [
+     23599,
+     4315,
+     "mantener"
+    ],
+    [
+     23600,
+     8300,
+     "suave"
+    ],
+    [
+     28999,
+     8300,
+     "mantener"
+    ],
+    [
+     29000,
+     12360,
+     "suave"
+    ],
+    [
+     36000,
+     12360,
+     "suave"
+    ]
+   ],
+   "y": [
+    [
+     0,
+     760,
+     "suave"
+    ],
+    [
+     7999,
+     770,
+     "mantener"
+    ],
+    [
+     8000,
+     760,
+     "suave"
+    ],
+    [
+     13999,
+     760,
+     "mantener"
+    ],
+    [
+     14000,
+     780,
+     "suave"
+    ],
+    [
+     18999,
+     790,
+     "mantener"
+    ],
+    [
+     19000,
+     810,
+     "suave"
+    ],
+    [
+     23599,
+     815,
+     "mantener"
+    ],
+    [
+     23600,
+     860,
+     "suave"
+    ],
+    [
+     28999,
+     860,
+     "mantener"
+    ],
+    [
+     29000,
+     900,
+     "suave"
+    ],
+    [
+     36000,
+     910,
+     "suave"
+    ]
+   ],
+   "zoom": [
+    [
+     0,
+     1.35,
+     "suave"
+    ],
+    [
+     7999,
+     1.45,
+     "mantener"
+    ],
+    [
+     8000,
+     1.2,
+     "suave"
+    ],
+    [
+     13999,
+     1.2,
+     "mantener"
+    ],
+    [
+     14000,
+     1.45,
+     "suave"
+    ],
+    [
+     18999,
+     1.6,
+     "mantener"
+    ],
+    [
+     19000,
+     2,
+     "suave"
+    ],
+    [
+     23599,
+     2.1,
+     "mantener"
+    ],
+    [
+     23600,
+     1.7,
+     "suave"
+    ],
+    [
+     28999,
+     1.8,
+     "mantener"
+    ],
+    [
+     29000,
+     1.8,
+     "suave"
+    ],
+    [
+     36000,
+     2,
+     "suave"
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "instancia": "Fondo cumbre sur de noche (lejos)",
+   "nombre": "fondo_0_lejos",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo cumbre sur de noche",
+   "nombre": "fondo_0",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Alpinista Hansen",
+   "nombre": "hansen_noche",
+   "en": [
+    170,
+    899
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     0,
+     "Sentado"
+    ]
+   ]
+  },
+  {
+   "instancia": "Alpinista Hall",
+   "nombre": "hall_noche",
+   "en": [
+    300,
+    932
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     300,
+     "Sentado"
+    ]
+   ],
+   "claves_partes": {
+    "haz": {
+     "opacidad": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "instancia": "Alpinista Harris",
+   "nombre": "harris",
+   "en": [
+    -60,
+    842
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     8000,
+     "Subir"
+    ],
+    [
+     10600,
+     "Quieto"
+    ],
+    [
+     11600,
+     "Caminar"
+    ]
+   ],
+   "claves": {
+    "x": [
+     [
+      0,
+      -60,
+      "mantener"
+     ],
+     [
+      8000,
+      -60
+     ],
+     [
+      8100,
+      -53
+     ],
+     [
+      8200,
+      -45
+     ],
+     [
+      8300,
+      -38
+     ],
+     [
+      8400,
+      -31
+     ],
+     [
+      8500,
+      -23
+     ],
+     [
+      8600,
+      -16
+     ],
+     [
+      8700,
+      -9
+     ],
+     [
+      8800,
+      -2
+     ],
+     [
+      8900,
+      6
+     ],
+     [
+      9000,
+      13
+     ],
+     [
+      9100,
+      20
+     ],
+     [
+      9200,
+      28
+     ],
+     [
+      9300,
+      35
+     ],
+     [
+      9400,
+      42
+     ],
+     [
+      9500,
+      50
+     ],
+     [
+      9600,
+      57
+     ],
+     [
+      9700,
+      64
+     ],
+     [
+      9800,
+      72
+     ],
+     [
+      9900,
+      79
+     ],
+     [
+      10000,
+      86
+     ],
+     [
+      10100,
+      93
+     ],
+     [
+      10200,
+      101
+     ],
+     [
+      10300,
+      108
+     ],
+     [
+      10400,
+      115
+     ],
+     [
+      10500,
+      123
+     ],
+     [
+      10600,
+      130
+     ],
+     [
+      11600,
+      130
+     ],
+     [
+      11700,
+      150
+     ],
+     [
+      11800,
+      171
+     ],
+     [
+      11900,
+      191
+     ],
+     [
+      12000,
+      212
+     ],
+     [
+      12100,
+      232
+     ],
+     [
+      12200,
+      253
+     ],
+     [
+      12300,
+      273
+     ],
+     [
+      12400,
+      294
+     ],
+     [
+      12500,
+      314
+     ],
+     [
+      12600,
+      335
+     ],
+     [
+      12700,
+      355
+     ],
+     [
+      12800,
+      376
+     ],
+     [
+      12900,
+      396
+     ],
+     [
+      13000,
+      417
+     ],
+     [
+      13100,
+      437
+     ],
+     [
+      13200,
+      458
+     ],
+     [
+      13300,
+      478
+     ],
+     [
+      13400,
+      499
+     ],
+     [
+      13500,
+      519
+     ],
+     [
+      13600,
+      540
+     ],
+     [
+      13700,
+      560
+     ]
+    ],
+    "y": [
+     [
+      0,
+      842,
+      "mantener"
+     ],
+     [
+      8000,
+      842
+     ],
+     [
+      8100,
+      840
+     ],
+     [
+      8200,
+      838
+     ],
+     [
+      8300,
+      836
+     ],
+     [
+      8400,
+      835
+     ],
+     [
+      8500,
+      833
+     ],
+     [
+      8600,
+      831
+     ],
+     [
+      8700,
+      830
+     ],
+     [
+      8800,
+      828
+     ],
+     [
+      8900,
+      826
+     ],
+     [
+      9000,
+      825
+     ],
+     [
+      9100,
+      823
+     ],
+     [
+      9200,
+      821
+     ],
+     [
+      9300,
+      820
+     ],
+     [
+      9400,
+      818
+     ],
+     [
+      9500,
+      816
+     ],
+     [
+      9600,
+      815
+     ],
+     [
+      9700,
+      813
+     ],
+     [
+      9800,
+      811
+     ],
+     [
+      9900,
+      809
+     ],
+     [
+      10000,
+      808
+     ],
+     [
+      10100,
+      806
+     ],
+     [
+      10200,
+      804
+     ],
+     [
+      10300,
+      803
+     ],
+     [
+      10400,
+      801
+     ],
+     [
+      10500,
+      801
+     ],
+     [
+      10600,
+      802
+     ],
+     [
+      11600,
+      802
+     ],
+     [
+      11700,
+      807
+     ],
+     [
+      11800,
+      811
+     ],
+     [
+      11900,
+      815
+     ],
+     [
+      12000,
+      820
+     ],
+     [
+      12100,
+      824
+     ],
+     [
+      12200,
+      828
+     ],
+     [
+      12300,
+      835
+     ],
+     [
+      12400,
+      842
+     ],
+     [
+      12500,
+      849
+     ],
+     [
+      12600,
+      856
+     ],
+     [
+      12700,
+      864
+     ],
+     [
+      12800,
+      871
+     ],
+     [
+      12900,
+      878
+     ],
+     [
+      13000,
+      885
+     ],
+     [
+      13100,
+      892
+     ],
+     [
+      13200,
+      898
+     ],
+     [
+      13300,
+      904
+     ],
+     [
+      13400,
+      910
+     ],
+     [
+      13500,
+      916
+     ],
+     [
+      13600,
+      922
+     ],
+     [
+      13700,
+      928
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      8000,
+      1,
+      "mantener"
+     ],
+     [
+      12200,
+      1,
+      "suave"
+     ],
+     [
+      13600,
+      0
+     ]
+    ]
+   },
+   "claves_partes": {
+    "haz": {
+     "opacidad": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "nombre": "velo_noche",
+   "en": [
+    360,
+    640
+   ],
+   "plano": 6,
+   "rect": [
+    -700,
+    -1000,
+    700,
+    1000
+   ],
+   "color": "rgba(214, 226, 240, 1)",
+   "borde": "rgba(0,0,0,0)",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0.12,
+      "suave"
+     ],
+     [
+      8000,
+      0.2,
+      "suave"
+     ],
+     [
+      14000,
+      0.34
+     ]
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo cumbre sur al alba (lejos)",
+   "nombre": "fondo_1_lejos",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     4360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo cumbre sur al alba",
+   "nombre": "fondo_1",
+   "en": [
+    4000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Alpinista Hall",
+   "nombre": "hall_alba",
+   "en": [
+    4300,
+    932
+   ],
+   "escala": 1.1,
+   "acciones": [
+    [
+     14000,
+     "Sentado"
+    ],
+    [
+     19000,
+     "Radio sentado"
+    ]
+   ]
+  },
+  {
+   "instancia": "Fondo campamento base (lejos)",
+   "nombre": "fondo_2_lejos",
+   "en": [
+    8000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     8360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo campamento base",
+   "nombre": "fondo_2",
+   "en": [
+    8000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Carpa naranja",
+   "nombre": "carpa_radio",
+   "en": [
+    8180,
+    994
+   ],
+   "escala": 1
+  },
+  {
+   "instancia": "Operador de radio",
+   "nombre": "operador",
+   "en": [
+    8330,
+    991
+   ],
+   "acciones": [
+    [
+     23600,
+     "Radio"
+    ]
+   ],
+   "espejo": true
+  },
+  {
+   "instancia": "Fondo cumbre sur al alba (lejos)",
+   "nombre": "fondo_3_lejos",
+   "en": [
+    12000,
+    0
+   ],
+   "plano": -11,
+   "paralaje": {
+    "factor": 0.6,
+    "centro": [
+     12360,
+     640
+    ]
+   }
+  },
+  {
+   "instancia": "Fondo cumbre sur al alba",
+   "nombre": "fondo_3",
+   "en": [
+    12000,
+    0
+   ],
+   "plano": -10
+  },
+  {
+   "instancia": "Radio en la nieve",
+   "nombre": "radio_nieve",
+   "en": [
+    12360,
+    925
+   ],
+   "escala": 0.9,
+   "acciones": [
+    [
+     29000,
+     "Encendida"
+    ],
+    [
+     31600,
+     "Apagarse",
+     false
+    ],
+    [
+     33200,
+     "Apagada"
+    ]
+   ]
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 0 0",
+   "en": [
+    -220,
+    160
+   ],
+   "inicio": -2600,
+   "fin": 14000,
+   "tasa": 29,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 0 1",
+   "en": [
+    -220,
+    480
+   ],
+   "inicio": -2600,
+   "fin": 14000,
+   "tasa": 29,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 0 2",
+   "en": [
+    -220,
+    800
+   ],
+   "inicio": -2600,
+   "fin": 14000,
+   "tasa": 29,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 0 3",
+   "en": [
+    -220,
+    1120
+   ],
+   "inicio": -2600,
+   "fin": 14000,
+   "tasa": 29,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 1 0",
+   "en": [
+    3780,
+    160
+   ],
+   "inicio": 11400,
+   "fin": 23600,
+   "tasa": 9,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 1 1",
+   "en": [
+    3780,
+    480
+   ],
+   "inicio": 11400,
+   "fin": 23600,
+   "tasa": 9,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 1 2",
+   "en": [
+    3780,
+    800
+   ],
+   "inicio": 11400,
+   "fin": 23600,
+   "tasa": 9,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 1 3",
+   "en": [
+    3780,
+    1120
+   ],
+   "inicio": 11400,
+   "fin": 23600,
+   "tasa": 9,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 3 0",
+   "en": [
+    11780,
+    160
+   ],
+   "inicio": 26400,
+   "fin": 36000,
+   "tasa": 8,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 3 1",
+   "en": [
+    11780,
+    480
+   ],
+   "inicio": 26400,
+   "fin": 36000,
+   "tasa": 8,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 3 2",
+   "en": [
+    11780,
+    800
+   ],
+   "inicio": 26400,
+   "fin": 36000,
+   "tasa": 8,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "Ventisca 3 3",
+   "en": [
+    11780,
+    1120
+   ],
+   "inicio": 26400,
+   "fin": 36000,
+   "tasa": 8,
+   "vida": 2600,
+   "velocidad": 500,
+   "angulo": 8,
+   "dispersion": 20,
+   "gravedad": 40,
+   "tam_ini": 4,
+   "tam_fin": 3,
+   "color_ini": "#ffffff",
+   "color_fin": "#dbe6f2",
+   "opacidad": 0.75,
+   "sonido": "no_lleva"
+  }
+ ],
+ "dialogos": [
+  {
+   "estilo": "texto",
+   "texto": "CUMBRE SUR · 8.750 m",
+   "desde": 200,
+   "hasta": 8000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "texto": "Rob Hall no dejó solo a Doug Hansen. Pasaron la noche en la Cumbre Sur.",
+   "desde": 300,
+   "hasta": 7800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "estilo": "texto",
+   "texto": "ANDY HARRIS · GUÍA",
+   "desde": 8200,
+   "hasta": 14000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 32,
+   "color": "#7fd39b",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "texto": "Andy Harris subió a ayudarlos y desapareció.",
+   "desde": 8300,
+   "hasta": 13800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "texto": "Al amanecer, Doug ya no estaba.",
+   "desde": 14400,
+   "hasta": 18800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "texto": "Esa tarde, por radio, Hall habló con su esposa, embarazada de siete meses.",
+   "desde": 19200,
+   "hasta": 23500,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "estilo": "texto",
+   "texto": "AL OTRO LADO: JAN ARNOLD",
+   "desde": 19300,
+   "hasta": 23600,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ff8a7a",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "SU ESPOSA · EMBARAZADA DE 7 MESES",
+   "desde": 19300,
+   "hasta": 23600,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.165
+    ]
+   },
+   "tamano": 24,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "CAMPAMENTO BASE",
+   "desde": 23700,
+   "hasta": 29000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.12
+    ]
+   },
+   "tamano": 30,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "estilo": "texto",
+   "texto": "LA LLAMADA PASA POR LA RADIO Y UN TELÉFONO SATELITAL",
+   "desde": 23700,
+   "hasta": 29000,
+   "en": {
+    "cuadro": [
+     0.5,
+     0.165
+    ]
+   },
+   "tamano": 20,
+   "color": "#ffffff",
+   "alinear": "centro",
+   "velocidad": 0,
+   "entrada": 200,
+   "fuente": "sans",
+   "sombra": "rgba(6,12,28,0.9)",
+   "resplandor": 10
+  },
+  {
+   "texto": "Le dijo que durmiera bien y que no se preocupara demasiado.",
+   "desde": 23800,
+   "hasta": 28800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "texto": "Rob Hall murió allí.",
+   "desde": 29300,
+   "hasta": 31400,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "texto": "Su hija nació dos meses después.",
+   "desde": 31600,
+   "hasta": 33800,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  },
+  {
+   "texto": "Scott Fischer también murió en la bajada.",
+   "desde": 34000,
+   "hasta": 35900,
+   "estilo": "narrador",
+   "posicion": "abajo",
+   "velocidad": 30
+  }
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "hall": {
+   "motor": "elevenlabs",
+   "voz": "Yzf6MbjAm6T3WgC7SBWE"
+  },
+  "weathers": {
+   "motor": "elevenlabs",
+   "voz": "cFHyNjU5sA8lLsQ9uZtZ"
+  }
+ }
+}

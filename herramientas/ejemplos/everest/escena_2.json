@@ -420,7 +420,8 @@
    "entrada": 250,
    "fuente": "sans",
    "sombra": "rgba(6,12,28,0.95)",
-   "resplandor": 8
+   "resplandor": 8,
+   "voz": false
   },
   {
    "estilo": "texto",
@@ -441,7 +442,8 @@
    "entrada": 250,
    "fuente": "sans",
    "sombra": "rgba(6,12,28,0.95)",
-   "resplandor": 8
+   "resplandor": 8,
+   "voz": false
   },
   {
    "estilo": "texto",
@@ -462,7 +464,8 @@
    "entrada": 250,
    "fuente": "sans",
    "sombra": "rgba(6,12,28,0.95)",
-   "resplandor": 8
+   "resplandor": 8,
+   "voz": false
   },
   {
    "estilo": "texto",
@@ -483,7 +486,8 @@
    "entrada": 250,
    "fuente": "sans",
    "sombra": "rgba(6,12,28,0.95)",
-   "resplandor": 8
+   "resplandor": 8,
+   "voz": false
   },
   {
    "estilo": "texto",
@@ -524,7 +528,8 @@
    "entrada": 250,
    "fuente": "sans",
    "sombra": "rgba(6,12,28,0.95)",
-   "resplandor": 8
+   "resplandor": 8,
+   "voz": false
   },
   {
    "estilo": "texto",
@@ -545,7 +550,8 @@
    "entrada": 250,
    "fuente": "sans",
    "sombra": "rgba(6,12,28,0.95)",
-   "resplandor": 8
+   "resplandor": 8,
+   "voz": false
   },
   {
    "texto": "Algunos pagaron sesenta y cinco mil dólares.",
@@ -583,5 +589,19 @@
    "hasta": 15300,
    "velocidad": 28
   }
- ]
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "hall": {
+   "motor": "elevenlabs",
+   "voz": "Yzf6MbjAm6T3WgC7SBWE"
+  },
+  "weathers": {
+   "motor": "elevenlabs",
+   "voz": "cFHyNjU5sA8lLsQ9uZtZ"
+  }
+ }
 }

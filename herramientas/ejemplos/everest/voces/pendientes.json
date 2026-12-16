@@ -1,0 +1,26 @@
+[
+ {
+  "i": 0,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "Ese día murieron ocho personas.",
+  "archivo": "elevenlabs_a35c90b2.wav"
+ },
+ {
+  "i": 10,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "La cima es solo la mitad del camino.",
+  "archivo": "elevenlabs_fb3c5181.wav"
+ },
+ {
+  "i": 12,
+  "rol": "narrador",
+  "motor": "elevenlabs",
+  "voz": "BPwS5yO6aXvwg8auqNwS",
+  "texto": "¿Tú habrías dado la vuelta?",
+  "archivo": "elevenlabs_06748efd.wav"
+ }
+]

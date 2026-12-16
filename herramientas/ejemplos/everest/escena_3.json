@@ -1,7 +1,7 @@
 {
  "tipo": "escena",
  "nombre": "3. El ascenso",
- "duracion": 15000,
+ "duracion": 12500,
  "precision": "decimal",
  "zona_segura": {
   "arriba": 0.1,
@@ -44,17 +44,17 @@
      "suave"
     ],
     [
-     10499,
+     9499,
      4330,
      "mantener"
     ],
     [
-     10500,
+     9500,
      8360,
      "suave"
     ],
     [
-     15000,
+     12500,
      8360,
      "suave"
     ]
@@ -76,17 +76,17 @@
      "suave"
     ],
     [
-     10499,
+     9499,
      730,
      "mantener"
     ],
     [
-     10500,
+     9500,
      640,
      "suave"
     ],
     [
-     15000,
+     12500,
      640,
      "suave"
     ]
@@ -108,17 +108,17 @@
      "suave"
     ],
     [
-     10499,
+     9499,
      1.3,
      "mantener"
     ],
     [
-     10500,
+     9500,
      1,
      "suave"
     ],
     [
-     15000,
+     12500,
      1.05,
      "suave"
     ]
@@ -160,19 +160,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_0_halo",
+     "nombre": "linterna_0_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_0_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_0_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_0_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_0_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_0_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -211,19 +322,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_1_halo",
+     "nombre": "linterna_1_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_1_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_1_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_1_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_1_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_1_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -262,19 +484,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_2_halo",
+     "nombre": "linterna_2_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_2_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_2_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_2_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_2_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_2_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -313,19 +646,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_3_halo",
+     "nombre": "linterna_3_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_3_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_3_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_3_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_3_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_3_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -364,19 +808,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_4_halo",
+     "nombre": "linterna_4_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_4_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_4_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_4_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_4_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_4_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -415,19 +970,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_5_halo",
+     "nombre": "linterna_5_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_5_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_5_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_5_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_5_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_5_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -466,19 +1132,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_6_halo",
+     "nombre": "linterna_6_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_6_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_6_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_6_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_6_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_6_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -517,19 +1294,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_7_halo",
+     "nombre": "linterna_7_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_7_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_7_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_7_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_7_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_7_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -568,19 +1456,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_8_halo",
+     "nombre": "linterna_8_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_8_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_8_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_8_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_8_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_8_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -619,19 +1618,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_9_halo",
+     "nombre": "linterna_9_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_9_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_9_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_9_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_9_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_9_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -670,19 +1780,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_10_halo",
+     "nombre": "linterna_10_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_10_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_10_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_10_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_10_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_10_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -721,19 +1942,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_11_halo",
+     "nombre": "linterna_11_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_11_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_11_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_11_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_11_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_11_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -772,19 +2104,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_12_halo",
+     "nombre": "linterna_12_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_12_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_12_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_12_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_12_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_12_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -823,19 +2266,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_13_halo",
+     "nombre": "linterna_13_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_13_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_13_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_13_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_13_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_13_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -874,19 +2428,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_14_halo",
+     "nombre": "linterna_14_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_14_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_14_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_14_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_14_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_14_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -925,19 +2590,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_15_halo",
+     "nombre": "linterna_15_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_15_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_15_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_15_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_15_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_15_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -976,19 +2752,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_16_halo",
+     "nombre": "linterna_16_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_16_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_16_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_16_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_16_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_16_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1027,19 +2914,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_17_halo",
+     "nombre": "linterna_17_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_17_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_17_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_17_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_17_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_17_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1078,19 +3076,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_18_halo",
+     "nombre": "linterna_18_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_18_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_18_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_18_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_18_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_18_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1129,19 +3238,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_19_halo",
+     "nombre": "linterna_19_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_19_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_19_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_19_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_19_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_19_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1180,19 +3400,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_20_halo",
+     "nombre": "linterna_20_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_20_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_20_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_20_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_20_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_20_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1231,19 +3562,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_21_halo",
+     "nombre": "linterna_21_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_21_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_21_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_21_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_21_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_21_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1282,19 +3724,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_22_halo",
+     "nombre": "linterna_22_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_22_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_22_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_22_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_22_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_22_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1333,19 +3886,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_23_halo",
+     "nombre": "linterna_23_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_23_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_23_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_23_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_23_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_23_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1384,19 +4048,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_24_halo",
+     "nombre": "linterna_24_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_24_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_24_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_24_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_24_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_24_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1435,19 +4210,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_25_halo",
+     "nombre": "linterna_25_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_25_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_25_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_25_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_25_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_25_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1486,19 +4372,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_26_halo",
+     "nombre": "linterna_26_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_26_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_26_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_26_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_26_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_26_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -1537,19 +4534,130 @@
    "plano": 2,
    "partes": [
     {
-     "nombre": "linterna_27_halo",
+     "nombre": "linterna_27_haz",
+     "poligono": [
+      [
+       6,
+       -30
+      ],
+      [
+       46,
+       -46
+      ],
+      [
+       48,
+       -26
+      ]
+     ],
+     "color": "rgba(255, 240, 190, 0.22)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma"
+    },
+    {
+     "nombre": "linterna_27_cuerpo",
+     "poligono": [
+      [
+       -7,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1,
+       -9
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -22
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       -5,
+       -22
+      ],
+      [
+       -6,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_27_mochila",
+     "poligono": [
+      [
+       -11,
+       -23
+      ],
+      [
+       -4,
+       -24
+      ],
+      [
+       -4,
+       -12
+      ],
+      [
+       -10,
+       -12
+      ]
+     ],
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_27_cabeza",
+     "en": [
+      1,
+      -29
+     ],
      "circulo": {
-      "r": 10,
+      "r": 4.5,
+      "lados": 10
+     },
+     "color": "#10182a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "linterna_27_halo",
+     "en": [
+      5,
+      -30
+     ],
+     "circulo": {
+      "r": 8,
       "lados": 12
      },
-     "color": "rgba(255, 236, 170, 0.25)",
+     "color": "rgba(255, 236, 170, 0.3)",
      "borde": "rgba(0,0,0,0)",
      "mezcla": "suma"
     },
     {
      "nombre": "linterna_27_luz",
+     "en": [
+      5,
+      -30
+     ],
      "circulo": {
-      "r": 2.6,
+      "r": 2.2,
       "lados": 8
      },
      "color": "#fff6c4",
@@ -2847,6 +5955,46 @@
    "claves": {
     "x": [
      [
+      9500,
+      8270
+     ],
+     [
+      9600,
+      8270
+     ],
+     [
+      9700,
+      8270
+     ],
+     [
+      9800,
+      8270
+     ],
+     [
+      9900,
+      8270
+     ],
+     [
+      10000,
+      8270
+     ],
+     [
+      10100,
+      8270
+     ],
+     [
+      10200,
+      8270
+     ],
+     [
+      10300,
+      8270
+     ],
+     [
+      10400,
+      8270
+     ],
+     [
       10500,
       8270
      ],
@@ -2864,175 +6012,115 @@
      ],
      [
       10900,
-      8270
+      8290
      ],
      [
       11000,
-      8270
+      8310
      ],
      [
       11100,
-      8270
+      8330
      ],
      [
       11200,
-      8270
-     ],
-     [
-      11300,
-      8270
-     ],
-     [
-      11400,
-      8270
-     ],
-     [
-      11500,
-      8270
-     ],
-     [
-      11600,
-      8270
-     ],
-     [
-      11700,
-      8270
-     ],
-     [
-      11800,
-      8270
-     ],
-     [
-      11900,
-      8278.888888888889
-     ],
-     [
-      12000,
-      8287.777777777777
-     ],
-     [
-      12100,
-      8296.666666666666
-     ],
-     [
-      12200,
-      8305.555555555555
-     ],
-     [
-      12300,
-      8314.444444444445
-     ],
-     [
-      12400,
-      8323.333333333334
-     ],
-     [
-      12500,
-      8332.222222222223
-     ],
-     [
-      12600,
-      8341.111111111111
-     ],
-     [
-      12700,
       8350
      ],
      [
-      12800,
-      8358.888888888889
+      11300,
+      8370
      ],
      [
-      12900,
-      8367.777777777777
+      11400,
+      8390
      ],
      [
-      13000,
-      8376.666666666666
+      11500,
+      8410
      ],
      [
-      13100,
-      8385.555555555555
-     ],
-     [
-      13200,
-      8394.444444444445
-     ],
-     [
-      13300,
-      8403.333333333334
-     ],
-     [
-      13400,
-      8412.222222222223
-     ],
-     [
-      13500,
-      8421.111111111111
-     ],
-     [
-      13600,
+      11600,
       8430
      ],
      [
-      13700,
-      8438.888888888889
+      11700,
+      8450
      ],
      [
-      13800,
-      8447.777777777777
+      11800,
+      8470
      ],
      [
-      13900,
-      8456.666666666666
+      11900,
+      8490
      ],
      [
-      14000,
-      8465.555555555555
-     ],
-     [
-      14100,
-      8474.444444444445
-     ],
-     [
-      14200,
-      8483.333333333334
-     ],
-     [
-      14300,
-      8492.222222222223
-     ],
-     [
-      14400,
-      8501.111111111111
-     ],
-     [
-      14500,
+      12000,
       8510
      ],
      [
-      14600,
+      12100,
       8510
      ],
      [
-      14700,
+      12200,
       8510
      ],
      [
-      14800,
+      12300,
       8510
      ],
      [
-      14900,
+      12400,
       8510
      ],
      [
-      15000,
+      12500,
       8510
      ]
     ],
     "y": [
      [
+      9500,
+      820
+     ],
+     [
+      9600,
+      820
+     ],
+     [
+      9700,
+      820
+     ],
+     [
+      9800,
+      820
+     ],
+     [
+      9900,
+      820
+     ],
+     [
+      10000,
+      820
+     ],
+     [
+      10100,
+      820
+     ],
+     [
+      10200,
+      820
+     ],
+     [
+      10300,
+      820
+     ],
+     [
+      10400,
+      820
+     ],
+     [
       10500,
       820
      ],
@@ -3050,170 +6138,70 @@
      ],
      [
       10900,
-      820
+      786
      ],
      [
       11000,
-      820
+      751
      ],
      [
       11100,
-      820
+      717
      ],
      [
       11200,
-      820
-     ],
-     [
-      11300,
-      820
-     ],
-     [
-      11400,
-      820
-     ],
-     [
-      11500,
-      820
-     ],
-     [
-      11600,
-      820
-     ],
-     [
-      11700,
-      820
-     ],
-     [
-      11800,
-      820
-     ],
-     [
-      11900,
-      805
-     ],
-     [
-      12000,
-      790
-     ],
-     [
-      12100,
-      774
-     ],
-     [
-      12200,
-      759
-     ],
-     [
-      12300,
-      744
-     ],
-     [
-      12400,
-      729
-     ],
-     [
-      12500,
-      713
-     ],
-     [
-      12600,
-      698
-     ],
-     [
-      12700,
       680
      ],
      [
-      12800,
-      662
+      11300,
+      640
      ],
      [
-      12900,
-      644
+      11400,
+      600
      ],
      [
-      13000,
-      627
+      11500,
+      564
      ],
      [
-      13100,
-      609
-     ],
-     [
-      13200,
-      591
-     ],
-     [
-      13300,
-      575
-     ],
-     [
-      13400,
-      560
-     ],
-     [
-      13500,
-      546
-     ],
-     [
-      13600,
+      11600,
       532
      ],
      [
-      13700,
-      518
+      11700,
+      500
      ],
      [
-      13800,
-      504
+      11800,
+      470
      ],
      [
-      13900,
-      490
+      11900,
+      440
      ],
      [
-      14000,
-      477
-     ],
-     [
-      14100,
-      463
-     ],
-     [
-      14200,
-      450
-     ],
-     [
-      14300,
-      437
-     ],
-     [
-      14400,
-      423
-     ],
-     [
-      14500,
+      12000,
       410
      ],
      [
-      14600,
+      12100,
       410
      ],
      [
-      14700,
+      12200,
       410
      ],
      [
-      14800,
+      12300,
       410
      ],
      [
-      14900,
+      12400,
       410
      ],
      [
-      15000,
+      12500,
       410
      ]
     ]
@@ -3250,6 +6238,46 @@
    "claves": {
     "x": [
      [
+      9500,
+      8251
+     ],
+     [
+      9600,
+      8251
+     ],
+     [
+      9700,
+      8251
+     ],
+     [
+      9800,
+      8251
+     ],
+     [
+      9900,
+      8251
+     ],
+     [
+      10000,
+      8251
+     ],
+     [
+      10100,
+      8251
+     ],
+     [
+      10200,
+      8251
+     ],
+     [
+      10300,
+      8251
+     ],
+     [
+      10400,
+      8251
+     ],
+     [
       10500,
       8251
      ],
@@ -3267,175 +6295,115 @@
      ],
      [
       10900,
-      8251
+      8271
      ],
      [
       11000,
-      8251
+      8291
      ],
      [
       11100,
-      8251
+      8311
      ],
      [
       11200,
-      8251
-     ],
-     [
-      11300,
-      8251
-     ],
-     [
-      11400,
-      8251
-     ],
-     [
-      11500,
-      8251
-     ],
-     [
-      11600,
-      8251
-     ],
-     [
-      11700,
-      8251
-     ],
-     [
-      11800,
-      8251
-     ],
-     [
-      11900,
-      8259.888888888889
-     ],
-     [
-      12000,
-      8268.777777777777
-     ],
-     [
-      12100,
-      8277.666666666666
-     ],
-     [
-      12200,
-      8286.555555555555
-     ],
-     [
-      12300,
-      8295.444444444445
-     ],
-     [
-      12400,
-      8304.333333333334
-     ],
-     [
-      12500,
-      8313.222222222223
-     ],
-     [
-      12600,
-      8322.111111111111
-     ],
-     [
-      12700,
       8331
      ],
      [
-      12800,
-      8339.888888888889
+      11300,
+      8351
      ],
      [
-      12900,
-      8348.777777777777
+      11400,
+      8371
      ],
      [
-      13000,
-      8357.666666666666
+      11500,
+      8391
      ],
      [
-      13100,
-      8366.555555555555
-     ],
-     [
-      13200,
-      8375.444444444445
-     ],
-     [
-      13300,
-      8384.333333333334
-     ],
-     [
-      13400,
-      8393.222222222223
-     ],
-     [
-      13500,
-      8402.111111111111
-     ],
-     [
-      13600,
+      11600,
       8411
      ],
      [
-      13700,
-      8419.888888888889
+      11700,
+      8431
      ],
      [
-      13800,
-      8428.777777777777
+      11800,
+      8451
      ],
      [
-      13900,
-      8437.666666666666
+      11900,
+      8471
      ],
      [
-      14000,
-      8446.555555555555
-     ],
-     [
-      14100,
-      8455.444444444445
-     ],
-     [
-      14200,
-      8464.333333333334
-     ],
-     [
-      14300,
-      8473.222222222223
-     ],
-     [
-      14400,
-      8482.111111111111
-     ],
-     [
-      14500,
+      12000,
       8491
      ],
      [
-      14600,
+      12100,
       8491
      ],
      [
-      14700,
+      12200,
       8491
      ],
      [
-      14800,
+      12300,
       8491
      ],
      [
-      14900,
+      12400,
       8491
      ],
      [
-      15000,
+      12500,
       8491
      ]
     ],
     "y": [
      [
+      9500,
+      849
+     ],
+     [
+      9600,
+      849
+     ],
+     [
+      9700,
+      849
+     ],
+     [
+      9800,
+      849
+     ],
+     [
+      9900,
+      849
+     ],
+     [
+      10000,
+      849
+     ],
+     [
+      10100,
+      849
+     ],
+     [
+      10200,
+      849
+     ],
+     [
+      10300,
+      849
+     ],
+     [
+      10400,
+      849
+     ],
+     [
       10500,
       849
      ],
@@ -3453,170 +6421,70 @@
      ],
      [
       10900,
-      849
+      818
      ],
      [
       11000,
-      849
+      784
      ],
      [
       11100,
-      849
+      750
      ],
      [
       11200,
-      849
-     ],
-     [
-      11300,
-      849
-     ],
-     [
-      11400,
-      849
-     ],
-     [
-      11500,
-      849
-     ],
-     [
-      11600,
-      849
-     ],
-     [
-      11700,
-      849
-     ],
-     [
-      11800,
-      849
-     ],
-     [
-      11900,
-      835
-     ],
-     [
-      12000,
-      822
-     ],
-     [
-      12100,
-      807
-     ],
-     [
-      12200,
-      792
-     ],
-     [
-      12300,
-      776
-     ],
-     [
-      12400,
-      761
-     ],
-     [
-      12500,
-      746
-     ],
-     [
-      12600,
-      731
-     ],
-     [
-      12700,
       715
      ],
      [
-      12800,
-      700
+      11300,
+      678
      ],
      [
-      12900,
-      682
+      11400,
+      638
      ],
      [
-      13000,
-      665
+      11500,
+      598
      ],
      [
-      13100,
-      647
-     ],
-     [
-      13200,
-      629
-     ],
-     [
-      13300,
-      611
-     ],
-     [
-      13400,
-      594
-     ],
-     [
-      13500,
-      577
-     ],
-     [
-      13600,
+      11600,
       562
      ],
      [
-      13700,
-      548
+      11700,
+      530
      ],
      [
-      13800,
-      534
+      11800,
+      499
      ],
      [
-      13900,
-      520
+      11900,
+      469
      ],
      [
-      14000,
-      506
-     ],
-     [
-      14100,
-      492
-     ],
-     [
-      14200,
-      479
-     ],
-     [
-      14300,
-      465
-     ],
-     [
-      14400,
-      452
-     ],
-     [
-      14500,
+      12000,
       439
      ],
      [
-      14600,
+      12100,
       439
      ],
      [
-      14700,
+      12200,
       439
      ],
      [
-      14800,
+      12300,
       439
      ],
      [
-      14900,
+      12400,
       439
      ],
      [
-      15000,
+      12500,
       439
      ]
     ]
@@ -3653,6 +6521,46 @@
    "claves": {
     "x": [
      [
+      9500,
+      8238
+     ],
+     [
+      9600,
+      8238
+     ],
+     [
+      9700,
+      8238
+     ],
+     [
+      9800,
+      8238
+     ],
+     [
+      9900,
+      8238
+     ],
+     [
+      10000,
+      8238
+     ],
+     [
+      10100,
+      8238
+     ],
+     [
+      10200,
+      8238
+     ],
+     [
+      10300,
+      8238
+     ],
+     [
+      10400,
+      8238
+     ],
+     [
       10500,
       8238
      ],
@@ -3670,175 +6578,115 @@
      ],
      [
       10900,
-      8238
+      8258
      ],
      [
       11000,
-      8238
+      8278
      ],
      [
       11100,
-      8238
+      8298
      ],
      [
       11200,
-      8238
-     ],
-     [
-      11300,
-      8238
-     ],
-     [
-      11400,
-      8238
-     ],
-     [
-      11500,
-      8238
-     ],
-     [
-      11600,
-      8238
-     ],
-     [
-      11700,
-      8238
-     ],
-     [
-      11800,
-      8238
-     ],
-     [
-      11900,
-      8246.888888888889
-     ],
-     [
-      12000,
-      8255.777777777777
-     ],
-     [
-      12100,
-      8264.666666666666
-     ],
-     [
-      12200,
-      8273.555555555555
-     ],
-     [
-      12300,
-      8282.444444444445
-     ],
-     [
-      12400,
-      8291.333333333334
-     ],
-     [
-      12500,
-      8300.222222222223
-     ],
-     [
-      12600,
-      8309.111111111111
-     ],
-     [
-      12700,
       8318
      ],
      [
-      12800,
-      8326.888888888889
+      11300,
+      8338
      ],
      [
-      12900,
-      8335.777777777777
+      11400,
+      8358
      ],
      [
-      13000,
-      8344.666666666666
+      11500,
+      8378
      ],
      [
-      13100,
-      8353.555555555555
-     ],
-     [
-      13200,
-      8362.444444444445
-     ],
-     [
-      13300,
-      8371.333333333334
-     ],
-     [
-      13400,
-      8380.222222222223
-     ],
-     [
-      13500,
-      8389.111111111111
-     ],
-     [
-      13600,
+      11600,
       8398
      ],
      [
-      13700,
-      8406.888888888889
+      11700,
+      8418
      ],
      [
-      13800,
-      8415.777777777777
+      11800,
+      8438
      ],
      [
-      13900,
-      8424.666666666666
+      11900,
+      8458
      ],
      [
-      14000,
-      8433.555555555555
-     ],
-     [
-      14100,
-      8442.444444444445
-     ],
-     [
-      14200,
-      8451.333333333334
-     ],
-     [
-      14300,
-      8460.222222222223
-     ],
-     [
-      14400,
-      8469.111111111111
-     ],
-     [
-      14500,
+      12000,
       8478
      ],
      [
-      14600,
+      12100,
       8478
      ],
      [
-      14700,
+      12200,
       8478
      ],
      [
-      14800,
+      12300,
       8478
      ],
      [
-      14900,
+      12400,
       8478
      ],
      [
-      15000,
+      12500,
       8478
      ]
     ],
     "y": [
      [
+      9500,
+      868
+     ],
+     [
+      9600,
+      868
+     ],
+     [
+      9700,
+      868
+     ],
+     [
+      9800,
+      868
+     ],
+     [
+      9900,
+      868
+     ],
+     [
+      10000,
+      868
+     ],
+     [
+      10100,
+      868
+     ],
+     [
+      10200,
+      868
+     ],
+     [
+      10300,
+      868
+     ],
+     [
+      10400,
+      868
+     ],
+     [
       10500,
       868
      ],
@@ -3856,170 +6704,70 @@
      ],
      [
       10900,
-      868
+      838
      ],
      [
       11000,
-      868
+      806
      ],
      [
       11100,
-      868
+      772
      ],
      [
       11200,
-      868
-     ],
-     [
-      11300,
-      868
-     ],
-     [
-      11400,
-      868
-     ],
-     [
-      11500,
-      868
-     ],
-     [
-      11600,
-      868
-     ],
-     [
-      11700,
-      868
-     ],
-     [
-      11800,
-      868
-     ],
-     [
-      11900,
-      855
-     ],
-     [
-      12000,
-      841
-     ],
-     [
-      12100,
-      828
-     ],
-     [
-      12200,
-      814
-     ],
-     [
-      12300,
-      799
-     ],
-     [
-      12400,
-      783
-     ],
-     [
-      12500,
-      768
-     ],
-     [
-      12600,
-      753
-     ],
-     [
-      12700,
       738
      ],
      [
-      12800,
-      722
+      11300,
+      703
      ],
      [
-      12900,
-      707
+      11400,
+      664
      ],
      [
-      13000,
-      691
+      11500,
+      624
      ],
      [
-      13100,
-      673
-     ],
-     [
-      13200,
-      655
-     ],
-     [
-      13300,
-      637
-     ],
-     [
-      13400,
-      620
-     ],
-     [
-      13500,
-      602
-     ],
-     [
-      13600,
+      11600,
       584
      ],
      [
-      13700,
-      569
+      11700,
+      551
      ],
      [
-      13800,
-      555
+      11800,
+      519
      ],
      [
-      13900,
-      541
+      11900,
+      488
      ],
      [
-      14000,
-      526
-     ],
-     [
-      14100,
-      512
-     ],
-     [
-      14200,
-      498
-     ],
-     [
-      14300,
-      485
-     ],
-     [
-      14400,
-      471
-     ],
-     [
-      14500,
+      12000,
       458
      ],
      [
-      14600,
+      12100,
       458
      ],
      [
-      14700,
+      12200,
       458
      ],
      [
-      14800,
+      12300,
       458
      ],
      [
-      14900,
+      12400,
       458
      ],
      [
-      15000,
+      12500,
       458
      ]
     ]
@@ -4056,6 +6804,46 @@
    "claves": {
     "x": [
      [
+      9500,
+      8225
+     ],
+     [
+      9600,
+      8225
+     ],
+     [
+      9700,
+      8225
+     ],
+     [
+      9800,
+      8225
+     ],
+     [
+      9900,
+      8225
+     ],
+     [
+      10000,
+      8225
+     ],
+     [
+      10100,
+      8225
+     ],
+     [
+      10200,
+      8225
+     ],
+     [
+      10300,
+      8225
+     ],
+     [
+      10400,
+      8225
+     ],
+     [
       10500,
       8225
      ],
@@ -4073,175 +6861,115 @@
      ],
      [
       10900,
-      8225
+      8245
      ],
      [
       11000,
-      8225
+      8265
      ],
      [
       11100,
-      8225
+      8285
      ],
      [
       11200,
-      8225
-     ],
-     [
-      11300,
-      8225
-     ],
-     [
-      11400,
-      8225
-     ],
-     [
-      11500,
-      8225
-     ],
-     [
-      11600,
-      8225
-     ],
-     [
-      11700,
-      8225
-     ],
-     [
-      11800,
-      8225
-     ],
-     [
-      11900,
-      8233.888888888889
-     ],
-     [
-      12000,
-      8242.777777777777
-     ],
-     [
-      12100,
-      8251.666666666666
-     ],
-     [
-      12200,
-      8260.555555555555
-     ],
-     [
-      12300,
-      8269.444444444445
-     ],
-     [
-      12400,
-      8278.333333333334
-     ],
-     [
-      12500,
-      8287.222222222223
-     ],
-     [
-      12600,
-      8296.111111111111
-     ],
-     [
-      12700,
       8305
      ],
      [
-      12800,
-      8313.888888888889
+      11300,
+      8325
      ],
      [
-      12900,
-      8322.777777777777
+      11400,
+      8345
      ],
      [
-      13000,
-      8331.666666666666
+      11500,
+      8365
      ],
      [
-      13100,
-      8340.555555555555
-     ],
-     [
-      13200,
-      8349.444444444445
-     ],
-     [
-      13300,
-      8358.333333333334
-     ],
-     [
-      13400,
-      8367.222222222223
-     ],
-     [
-      13500,
-      8376.111111111111
-     ],
-     [
-      13600,
+      11600,
       8385
      ],
      [
-      13700,
-      8393.888888888889
+      11700,
+      8405
      ],
      [
-      13800,
-      8402.777777777777
+      11800,
+      8425
      ],
      [
-      13900,
-      8411.666666666666
+      11900,
+      8445
      ],
      [
-      14000,
-      8420.555555555555
-     ],
-     [
-      14100,
-      8429.444444444445
-     ],
-     [
-      14200,
-      8438.333333333334
-     ],
-     [
-      14300,
-      8447.222222222223
-     ],
-     [
-      14400,
-      8456.111111111111
-     ],
-     [
-      14500,
+      12000,
       8465
      ],
      [
-      14600,
+      12100,
       8465
      ],
      [
-      14700,
+      12200,
       8465
      ],
      [
-      14800,
+      12300,
       8465
      ],
      [
-      14900,
+      12400,
       8465
      ],
      [
-      15000,
+      12500,
       8465
      ]
     ],
     "y": [
      [
+      9500,
+      888
+     ],
+     [
+      9600,
+      888
+     ],
+     [
+      9700,
+      888
+     ],
+     [
+      9800,
+      888
+     ],
+     [
+      9900,
+      888
+     ],
+     [
+      10000,
+      888
+     ],
+     [
+      10100,
+      888
+     ],
+     [
+      10200,
+      888
+     ],
+     [
+      10300,
+      888
+     ],
+     [
+      10400,
+      888
+     ],
+     [
       10500,
       888
      ],
@@ -4259,170 +6987,70 @@
      ],
      [
       10900,
-      888
+      858
      ],
      [
       11000,
-      888
+      828
      ],
      [
       11100,
-      888
+      794
      ],
      [
       11200,
-      888
-     ],
-     [
-      11300,
-      888
-     ],
-     [
-      11400,
-      888
-     ],
-     [
-      11500,
-      888
-     ],
-     [
-      11600,
-      888
-     ],
-     [
-      11700,
-      888
-     ],
-     [
-      11800,
-      888
-     ],
-     [
-      11900,
-      874
-     ],
-     [
-      12000,
-      861
-     ],
-     [
-      12100,
-      848
-     ],
-     [
-      12200,
-      834
-     ],
-     [
-      12300,
-      821
-     ],
-     [
-      12400,
-      806
-     ],
-     [
-      12500,
-      790
-     ],
-     [
-      12600,
-      775
-     ],
-     [
-      12700,
       760
      ],
      [
-      12800,
-      745
+      11300,
+      726
      ],
      [
-      12900,
-      730
+      11400,
+      690
      ],
      [
-      13000,
-      714
+      11500,
+      650
      ],
      [
-      13100,
-      699
-     ],
-     [
-      13200,
-      681
-     ],
-     [
-      13300,
-      663
-     ],
-     [
-      13400,
-      646
-     ],
-     [
-      13500,
-      628
-     ],
-     [
-      13600,
+      11600,
       610
      ],
      [
-      13700,
-      592
+      11700,
+      572
      ],
      [
-      13800,
-      576
+      11800,
+      540
      ],
      [
-      13900,
-      561
+      11900,
+      508
      ],
      [
-      14000,
-      547
-     ],
-     [
-      14100,
-      533
-     ],
-     [
-      14200,
-      519
-     ],
-     [
-      14300,
-      504
-     ],
-     [
-      14400,
-      491
-     ],
-     [
-      14500,
+      12000,
       478
      ],
      [
-      14600,
+      12100,
       478
      ],
      [
-      14700,
+      12200,
       478
      ],
      [
-      14800,
+      12300,
       478
      ],
      [
-      14900,
+      12400,
       478
      ],
      [
-      15000,
+      12500,
       478
      ]
     ]
@@ -4459,6 +7087,46 @@
    "claves": {
     "x": [
      [
+      9500,
+      8212
+     ],
+     [
+      9600,
+      8212
+     ],
+     [
+      9700,
+      8212
+     ],
+     [
+      9800,
+      8212
+     ],
+     [
+      9900,
+      8212
+     ],
+     [
+      10000,
+      8212
+     ],
+     [
+      10100,
+      8212
+     ],
+     [
+      10200,
+      8212
+     ],
+     [
+      10300,
+      8212
+     ],
+     [
+      10400,
+      8212
+     ],
+     [
       10500,
       8212
      ],
@@ -4476,175 +7144,115 @@
      ],
      [
       10900,
-      8212
+      8232
      ],
      [
       11000,
-      8212
+      8252
      ],
      [
       11100,
-      8212
+      8272
      ],
      [
       11200,
-      8212
-     ],
-     [
-      11300,
-      8212
-     ],
-     [
-      11400,
-      8212
-     ],
-     [
-      11500,
-      8212
-     ],
-     [
-      11600,
-      8212
-     ],
-     [
-      11700,
-      8212
-     ],
-     [
-      11800,
-      8212
-     ],
-     [
-      11900,
-      8220.888888888889
-     ],
-     [
-      12000,
-      8229.777777777777
-     ],
-     [
-      12100,
-      8238.666666666666
-     ],
-     [
-      12200,
-      8247.555555555555
-     ],
-     [
-      12300,
-      8256.444444444445
-     ],
-     [
-      12400,
-      8265.333333333334
-     ],
-     [
-      12500,
-      8274.222222222223
-     ],
-     [
-      12600,
-      8283.111111111111
-     ],
-     [
-      12700,
       8292
      ],
      [
-      12800,
-      8300.888888888889
+      11300,
+      8312
      ],
      [
-      12900,
-      8309.777777777777
+      11400,
+      8332
      ],
      [
-      13000,
-      8318.666666666666
+      11500,
+      8352
      ],
      [
-      13100,
-      8327.555555555555
-     ],
-     [
-      13200,
-      8336.444444444445
-     ],
-     [
-      13300,
-      8345.333333333334
-     ],
-     [
-      13400,
-      8354.222222222223
-     ],
-     [
-      13500,
-      8363.111111111111
-     ],
-     [
-      13600,
+      11600,
       8372
      ],
      [
-      13700,
-      8380.888888888889
+      11700,
+      8392
      ],
      [
-      13800,
-      8389.777777777777
+      11800,
+      8412
      ],
      [
-      13900,
-      8398.666666666666
+      11900,
+      8432
      ],
      [
-      14000,
-      8407.555555555555
-     ],
-     [
-      14100,
-      8416.444444444445
-     ],
-     [
-      14200,
-      8425.333333333334
-     ],
-     [
-      14300,
-      8434.222222222223
-     ],
-     [
-      14400,
-      8443.111111111111
-     ],
-     [
-      14500,
+      12000,
       8452
      ],
      [
-      14600,
+      12100,
       8452
      ],
      [
-      14700,
+      12200,
       8452
      ],
      [
-      14800,
+      12300,
       8452
      ],
      [
-      14900,
+      12400,
       8452
      ],
      [
-      15000,
+      12500,
       8452
      ]
     ],
     "y": [
      [
+      9500,
+      907
+     ],
+     [
+      9600,
+      907
+     ],
+     [
+      9700,
+      907
+     ],
+     [
+      9800,
+      907
+     ],
+     [
+      9900,
+      907
+     ],
+     [
+      10000,
+      907
+     ],
+     [
+      10100,
+      907
+     ],
+     [
+      10200,
+      907
+     ],
+     [
+      10300,
+      907
+     ],
+     [
+      10400,
+      907
+     ],
+     [
       10500,
       907
      ],
@@ -4662,170 +7270,70 @@
      ],
      [
       10900,
-      907
+      877
      ],
      [
       11000,
-      907
+      847
      ],
      [
       11100,
-      907
+      817
      ],
      [
       11200,
-      907
-     ],
-     [
-      11300,
-      907
-     ],
-     [
-      11400,
-      907
-     ],
-     [
-      11500,
-      907
-     ],
-     [
-      11600,
-      907
-     ],
-     [
-      11700,
-      907
-     ],
-     [
-      11800,
-      907
-     ],
-     [
-      11900,
-      894
-     ],
-     [
-      12000,
-      880
-     ],
-     [
-      12100,
-      867
-     ],
-     [
-      12200,
-      854
-     ],
-     [
-      12300,
-      840
-     ],
-     [
-      12400,
-      827
-     ],
-     [
-      12500,
-      813
-     ],
-     [
-      12600,
-      798
-     ],
-     [
-      12700,
       782
      ],
      [
-      12800,
-      767
+      11300,
+      748
      ],
      [
-      12900,
-      752
+      11400,
+      714
      ],
      [
-      13000,
-      737
+      11500,
+      676
      ],
      [
-      13100,
-      721
-     ],
-     [
-      13200,
-      706
-     ],
-     [
-      13300,
-      689
-     ],
-     [
-      13400,
-      672
-     ],
-     [
-      13500,
-      654
-     ],
-     [
-      13600,
+      11600,
       636
      ],
      [
-      13700,
-      618
+      11700,
+      596
      ],
      [
-      13800,
-      600
+      11800,
+      561
      ],
      [
-      13900,
-      583
+      11900,
+      529
      ],
      [
-      14000,
-      568
-     ],
-     [
-      14100,
-      554
-     ],
-     [
-      14200,
-      539
-     ],
-     [
-      14300,
-      525
-     ],
-     [
-      14400,
-      511
-     ],
-     [
-      14500,
+      12000,
       497
      ],
      [
-      14600,
+      12100,
       497
      ],
      [
-      14700,
+      12200,
       497
      ],
      [
-      14800,
+      12300,
       497
      ],
      [
-      14900,
+      12400,
       497
      ],
      [
-      15000,
+      12500,
       497
      ]
     ]
@@ -4862,6 +7370,46 @@
    "claves": {
     "x": [
      [
+      9500,
+      8199
+     ],
+     [
+      9600,
+      8199
+     ],
+     [
+      9700,
+      8199
+     ],
+     [
+      9800,
+      8199
+     ],
+     [
+      9900,
+      8199
+     ],
+     [
+      10000,
+      8199
+     ],
+     [
+      10100,
+      8199
+     ],
+     [
+      10200,
+      8199
+     ],
+     [
+      10300,
+      8199
+     ],
+     [
+      10400,
+      8199
+     ],
+     [
       10500,
       8199
      ],
@@ -4879,175 +7427,115 @@
      ],
      [
       10900,
-      8199
+      8219
      ],
      [
       11000,
-      8199
+      8239
      ],
      [
       11100,
-      8199
+      8259
      ],
      [
       11200,
-      8199
-     ],
-     [
-      11300,
-      8199
-     ],
-     [
-      11400,
-      8199
-     ],
-     [
-      11500,
-      8199
-     ],
-     [
-      11600,
-      8199
-     ],
-     [
-      11700,
-      8199
-     ],
-     [
-      11800,
-      8199
-     ],
-     [
-      11900,
-      8207.888888888889
-     ],
-     [
-      12000,
-      8216.777777777777
-     ],
-     [
-      12100,
-      8225.666666666666
-     ],
-     [
-      12200,
-      8234.555555555555
-     ],
-     [
-      12300,
-      8243.444444444445
-     ],
-     [
-      12400,
-      8252.333333333334
-     ],
-     [
-      12500,
-      8261.222222222223
-     ],
-     [
-      12600,
-      8270.111111111111
-     ],
-     [
-      12700,
       8279
      ],
      [
-      12800,
-      8287.888888888889
+      11300,
+      8299
      ],
      [
-      12900,
-      8296.777777777777
+      11400,
+      8319
      ],
      [
-      13000,
-      8305.666666666666
+      11500,
+      8339
      ],
      [
-      13100,
-      8314.555555555555
-     ],
-     [
-      13200,
-      8323.444444444445
-     ],
-     [
-      13300,
-      8332.333333333334
-     ],
-     [
-      13400,
-      8341.222222222223
-     ],
-     [
-      13500,
-      8350.111111111111
-     ],
-     [
-      13600,
+      11600,
       8359
      ],
      [
-      13700,
-      8367.888888888889
+      11700,
+      8379
      ],
      [
-      13800,
-      8376.777777777777
+      11800,
+      8399
      ],
      [
-      13900,
-      8385.666666666666
+      11900,
+      8419
      ],
      [
-      14000,
-      8394.555555555555
-     ],
-     [
-      14100,
-      8403.444444444445
-     ],
-     [
-      14200,
-      8412.333333333334
-     ],
-     [
-      14300,
-      8421.222222222223
-     ],
-     [
-      14400,
-      8430.111111111111
-     ],
-     [
-      14500,
+      12000,
       8439
      ],
      [
-      14600,
+      12100,
       8439
      ],
      [
-      14700,
+      12200,
       8439
      ],
      [
-      14800,
+      12300,
       8439
      ],
      [
-      14900,
+      12400,
       8439
      ],
      [
-      15000,
+      12500,
       8439
      ]
     ],
     "y": [
      [
+      9500,
+      927
+     ],
+     [
+      9600,
+      927
+     ],
+     [
+      9700,
+      927
+     ],
+     [
+      9800,
+      927
+     ],
+     [
+      9900,
+      927
+     ],
+     [
+      10000,
+      927
+     ],
+     [
+      10100,
+      927
+     ],
+     [
+      10200,
+      927
+     ],
+     [
+      10300,
+      927
+     ],
+     [
+      10400,
+      927
+     ],
+     [
       10500,
       927
      ],
@@ -5065,170 +7553,70 @@
      ],
      [
       10900,
-      927
+      897
      ],
      [
       11000,
-      927
+      867
      ],
      [
       11100,
-      927
+      837
      ],
      [
       11200,
-      927
-     ],
-     [
-      11300,
-      927
-     ],
-     [
-      11400,
-      927
-     ],
-     [
-      11500,
-      927
-     ],
-     [
-      11600,
-      927
-     ],
-     [
-      11700,
-      927
-     ],
-     [
-      11800,
-      927
-     ],
-     [
-      11900,
-      913
-     ],
-     [
-      12000,
-      900
-     ],
-     [
-      12100,
-      887
-     ],
-     [
-      12200,
-      873
-     ],
-     [
-      12300,
-      860
-     ],
-     [
-      12400,
-      847
-     ],
-     [
-      12500,
-      833
-     ],
-     [
-      12600,
-      820
-     ],
-     [
-      12700,
       805
      ],
      [
-      12800,
-      789
+      11300,
+      770
      ],
      [
-      12900,
-      774
+      11400,
+      736
      ],
      [
-      13000,
-      759
+      11500,
+      702
      ],
      [
-      13100,
-      744
-     ],
-     [
-      13200,
-      728
-     ],
-     [
-      13300,
-      713
-     ],
-     [
-      13400,
-      698
-     ],
-     [
-      13500,
-      680
-     ],
-     [
-      13600,
+      11600,
       662
      ],
      [
-      13700,
-      644
+      11700,
+      622
      ],
      [
-      13800,
-      626
+      11800,
+      582
      ],
      [
-      13900,
-      609
+      11900,
+      550
      ],
      [
-      14000,
-      591
-     ],
-     [
-      14100,
-      574
-     ],
-     [
-      14200,
-      560
-     ],
-     [
-      14300,
-      546
-     ],
-     [
-      14400,
-      532
-     ],
-     [
-      14500,
+      12000,
       518
      ],
      [
-      14600,
+      12100,
       518
      ],
      [
-      14700,
+      12200,
       518
      ],
      [
-      14800,
+      12300,
       518
      ],
      [
-      14900,
+      12400,
       518
      ],
      [
-      15000,
+      12500,
       518
      ]
     ]
@@ -5265,6 +7653,46 @@
    "claves": {
     "x": [
      [
+      9500,
+      8186
+     ],
+     [
+      9600,
+      8186
+     ],
+     [
+      9700,
+      8186
+     ],
+     [
+      9800,
+      8186
+     ],
+     [
+      9900,
+      8186
+     ],
+     [
+      10000,
+      8186
+     ],
+     [
+      10100,
+      8186
+     ],
+     [
+      10200,
+      8186
+     ],
+     [
+      10300,
+      8186
+     ],
+     [
+      10400,
+      8186
+     ],
+     [
       10500,
       8186
      ],
@@ -5282,175 +7710,115 @@
      ],
      [
       10900,
-      8186
+      8206
      ],
      [
       11000,
-      8186
+      8226
      ],
      [
       11100,
-      8186
+      8246
      ],
      [
       11200,
-      8186
-     ],
-     [
-      11300,
-      8186
-     ],
-     [
-      11400,
-      8186
-     ],
-     [
-      11500,
-      8186
-     ],
-     [
-      11600,
-      8186
-     ],
-     [
-      11700,
-      8186
-     ],
-     [
-      11800,
-      8186
-     ],
-     [
-      11900,
-      8194.888888888889
-     ],
-     [
-      12000,
-      8203.777777777777
-     ],
-     [
-      12100,
-      8212.666666666666
-     ],
-     [
-      12200,
-      8221.555555555555
-     ],
-     [
-      12300,
-      8230.444444444445
-     ],
-     [
-      12400,
-      8239.333333333334
-     ],
-     [
-      12500,
-      8248.222222222223
-     ],
-     [
-      12600,
-      8257.111111111111
-     ],
-     [
-      12700,
       8266
      ],
      [
-      12800,
-      8274.888888888889
+      11300,
+      8286
      ],
      [
-      12900,
-      8283.777777777777
+      11400,
+      8306
      ],
      [
-      13000,
-      8292.666666666666
+      11500,
+      8326
      ],
      [
-      13100,
-      8301.555555555555
-     ],
-     [
-      13200,
-      8310.444444444445
-     ],
-     [
-      13300,
-      8319.333333333334
-     ],
-     [
-      13400,
-      8328.222222222223
-     ],
-     [
-      13500,
-      8337.111111111111
-     ],
-     [
-      13600,
+      11600,
       8346
      ],
      [
-      13700,
-      8354.888888888889
+      11700,
+      8366
      ],
      [
-      13800,
-      8363.777777777777
+      11800,
+      8386
      ],
      [
-      13900,
-      8372.666666666666
+      11900,
+      8406
      ],
      [
-      14000,
-      8381.555555555555
-     ],
-     [
-      14100,
-      8390.444444444445
-     ],
-     [
-      14200,
-      8399.333333333334
-     ],
-     [
-      14300,
-      8408.222222222223
-     ],
-     [
-      14400,
-      8417.111111111111
-     ],
-     [
-      14500,
+      12000,
       8426
      ],
      [
-      14600,
+      12100,
       8426
      ],
      [
-      14700,
+      12200,
       8426
      ],
      [
-      14800,
+      12300,
       8426
      ],
      [
-      14900,
+      12400,
       8426
      ],
      [
-      15000,
+      12500,
       8426
      ]
     ],
     "y": [
      [
+      9500,
+      945
+     ],
+     [
+      9600,
+      945
+     ],
+     [
+      9700,
+      945
+     ],
+     [
+      9800,
+      945
+     ],
+     [
+      9900,
+      945
+     ],
+     [
+      10000,
+      945
+     ],
+     [
+      10100,
+      945
+     ],
+     [
+      10200,
+      945
+     ],
+     [
+      10300,
+      945
+     ],
+     [
+      10400,
+      945
+     ],
+     [
       10500,
       945
      ],
@@ -5468,170 +7836,70 @@
      ],
      [
       10900,
-      945
+      916
      ],
      [
       11000,
-      945
+      886
      ],
      [
       11100,
-      945
+      856
      ],
      [
       11200,
-      945
-     ],
-     [
-      11300,
-      945
-     ],
-     [
-      11400,
-      945
-     ],
-     [
-      11500,
-      945
-     ],
-     [
-      11600,
-      945
-     ],
-     [
-      11700,
-      945
-     ],
-     [
-      11800,
-      945
-     ],
-     [
-      11900,
-      933
-     ],
-     [
-      12000,
-      919
-     ],
-     [
-      12100,
-      906
-     ],
-     [
-      12200,
-      893
-     ],
-     [
-      12300,
-      879
-     ],
-     [
-      12400,
-      866
-     ],
-     [
-      12500,
-      853
-     ],
-     [
-      12600,
-      839
-     ],
-     [
-      12700,
       826
      ],
      [
-      12800,
-      812
+      11300,
+      793
      ],
      [
-      12900,
-      796
+      11400,
+      758
      ],
      [
-      13000,
-      781
+      11500,
+      724
      ],
      [
-      13100,
-      766
-     ],
-     [
-      13200,
-      751
-     ],
-     [
-      13300,
-      735
-     ],
-     [
-      13400,
-      720
-     ],
-     [
-      13500,
-      705
-     ],
-     [
-      13600,
+      11600,
       688
      ],
      [
-      13700,
-      670
+      11700,
+      648
      ],
      [
-      13800,
-      652
+      11800,
+      608
      ],
      [
-      13900,
-      635
+      11900,
+      570
      ],
      [
-      14000,
-      617
-     ],
-     [
-      14100,
-      599
-     ],
-     [
-      14200,
-      581
-     ],
-     [
-      14300,
-      567
-     ],
-     [
-      14400,
-      553
-     ],
-     [
-      14500,
+      12000,
       538
      ],
      [
-      14600,
+      12100,
       538
      ],
      [
-      14700,
+      12200,
       538
      ],
      [
-      14800,
+      12300,
       538
      ],
      [
-      14900,
+      12400,
       538
      ],
      [
-      15000,
+      12500,
       538
      ]
     ]
@@ -5692,7 +7960,7 @@
    "estilo": "texto",
    "texto": "06:00",
    "desde": 6600,
-   "hasta": 10500,
+   "hasta": 9500,
    "en": {
     "cuadro": [
      0.5,
@@ -5711,7 +7979,7 @@
   {
    "texto": "Arriba faltan cuerdas.",
    "desde": 6700,
-   "hasta": 10300,
+   "hasta": 9300,
    "estilo": "narrador",
    "posicion": "abajo",
    "velocidad": 30
@@ -5719,8 +7987,8 @@
   {
    "estilo": "texto",
    "texto": "Campamento 4\n7.900 m",
-   "desde": 10500,
-   "hasta": 15000,
+   "desde": 9500,
+   "hasta": 12500,
    "en": [
     8132,
     1032
@@ -5737,8 +8005,8 @@
   {
    "estilo": "texto",
    "texto": "El Balcón\n8.400 m",
-   "desde": 10500,
-   "hasta": 15000,
+   "desde": 9500,
+   "hasta": 12500,
    "en": [
     8248,
     812
@@ -5755,8 +8023,8 @@
   {
    "estilo": "texto",
    "texto": "Cumbre Sur\n8.750 m",
-   "desde": 10500,
-   "hasta": 15000,
+   "desde": 9500,
+   "hasta": 12500,
    "en": [
     8428,
     492
@@ -5773,8 +8041,8 @@
   {
    "estilo": "texto",
    "texto": "Escalón Hillary\n8.790 m",
-   "desde": 10500,
-   "hasta": 15000,
+   "desde": 9500,
+   "hasta": 12500,
    "en": [
     8488,
     402
@@ -5791,8 +8059,8 @@
   {
    "estilo": "texto",
    "texto": "Cima\n8.848 m",
-   "desde": 10500,
-   "hasta": 15000,
+   "desde": 9500,
+   "hasta": 12500,
    "en": [
     8538,
     322
@@ -5808,8 +8076,8 @@
   },
   {
    "texto": "Pierden horas.",
-   "desde": 10700,
-   "hasta": 14800,
+   "desde": 9700,
+   "hasta": 12300,
    "estilo": "narrador",
    "posicion": "arriba",
    "velocidad": 30
@@ -5817,8 +8085,8 @@
   {
    "estilo": "texto",
    "texto": "06:00",
-   "desde": 10600,
-   "hasta": 12000,
+   "desde": 9600,
+   "hasta": 11000,
    "en": {
     "cuadro": [
      0.24,
@@ -5838,8 +8106,8 @@
   {
    "estilo": "texto",
    "texto": "11:30",
-   "desde": 13700,
-   "hasta": 15000,
+   "desde": 11200,
+   "hasta": 12500,
    "en": {
     "cuadro": [
      0.24,
@@ -5855,5 +8123,19 @@
    "sombra": "rgba(6,12,28,0.9)",
    "resplandor": 10
   }
- ]
+ ],
+ "voces": {
+  "narrador": {
+   "motor": "elevenlabs",
+   "voz": "BPwS5yO6aXvwg8auqNwS"
+  },
+  "hall": {
+   "motor": "elevenlabs",
+   "voz": "Yzf6MbjAm6T3WgC7SBWE"
+  },
+  "weathers": {
+   "motor": "elevenlabs",
+   "voz": "cFHyNjU5sA8lLsQ9uZtZ"
+  }
+ }
 }

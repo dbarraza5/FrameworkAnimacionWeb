@@ -41,8 +41,8 @@ Se trabaja **una fase a la vez** y el usuario revisa cada una antes de seguir. C
 | 1 | Guion verificado en la web, con gancho en el segundo 0 y largo medido. Tabla de datos con sus fuentes | **aprobada** |
 | 2 | **Prueba de estilo 3D y mejora del motor "terreno"** (ver la sección 3D), más **3 estilos en 2D** | **aprobada** (elegido: papel recortado frío, 2D) |
 | 3 | Mundo y personajes **en papel recortado 2D**: alpinistas con traje de pluma, máscara, linterna frontal y mochila, uno por color (Hall, Fischer, Hansen, Weathers, Harris, Namba y Boukreev), con acciones (caminar en la nieve, subir con cuerda, acurrucarse, caer, levantarse, radio). Sherpas y el operador de radio. Lugares: campamento base, Collado Sur con carpas, ladera con la fila, cumbre con banderas, Cumbre Sur. Objetos: reloj, radio, tanques y helicóptero | **aprobada** |
-| 4 | Escenas 1 a 4 (gancho, equipos, ascenso, hora límite), revisadas en memoria | **hecha, a revisar** |
-| 5 | Escenas 5 a 9 (tormenta, rescates, Rob Hall, Beck Weathers, cierre) | pendiente |
+| 4 | Escenas 1 a 4 (gancho, equipos, ascenso, hora límite), revisadas en memoria | **aprobada** (con los detalles del 2026-12-13) |
+| 5 | Escenas 5 a 9 (tormenta, rescates, Rob Hall, Beck Weathers, cierre) | **hecha, a revisar** |
 | 6 | Audio: voces (con la estimación de créditos antes de generar), música sobria que suene en todo el video, efectos (viento, ventisca, crampones en el hielo, radio, respiración con oxígeno, helicóptero) y la boca con la voz | pendiente |
 | 7 | Guardar y exportar: subir a un proyecto (necesita una llave de autoría) y "Ver y exportar" a 1080×1920 | pendiente |
 
@@ -228,3 +228,29 @@ El usuario pidió las mejoras 1 a 3 que propuse después de la fase 4:
   - actualizados los fondos, las escenas 1 a 4 y las dos galerías, con respaldo automático;
   - llave revocada.
 - **Verificación:** pruebas 157/157; regresión 1124/1124 iguales (lo que ya existía no cambia).
+
+## Fase 4: detalles de la revisión del usuario (2026-12-13)
+
+El usuario revisó las escenas 1 a 4 y marcó cuatro detalles:
+
+- **La cumbre se veía rara (escena 1, segundo 6):** el primer sherpa pasaba la cima y bajaba por el otro lado. Ahora la fila termina antes de la cima. La cumbre tiene una cornisa y del otro lado se ve la cara norte que cae en pendiente (`LINEAS.cresta` baja más después de la cima).
+- **Las luces del ascenso no se entendían (escena 3):** eran puntos. Ahora son siluetas chicas de alpinistas con mochila, la linterna en la frente y su haz.
+- **Los "picos invertidos" grises:** eran rocas que colgaban de la cresta. Ahora son rocas que asoman de la nieve, con nieve encima (`rocaAfuera`), y canales de nieve que bajan por la ladera en lugar de las sombras grandes.
+- **Las banderas de la cumbre:** ahora un trípode de metal con cuatro cuerdas de banderas de oración que bajan a la nieve y flamean (`banderasCima`).
+- **Subidas:** "Fondo cresta", su capa lejana, las escenas 1, 3 y 4 y la galería de lugares, con respaldo automático; llave revocada. La escena 4 se renderizó desde la base y se ve igual.
+- **Verificación:** pruebas 157/157.
+
+## Fase 5: resultado (2026-12-13)
+
+- **Generador:** las escenas 5 a 9 están en el mismo `escenas.mjs` (escribe `escena_1.json` a `escena_9.json`). Piezas nuevas: `ventisca`, `velo`, `montonNieve` (la nieve que va cubriendo a alguien tendido), `vueltas` (alguien que camina en círculos y se da vuelta con `escala_x`), `sentado` y `enMundo`.
+- **Assets nuevos:** "Alpinista Cliente 1/2/3" (los tres que trajo Boukreev: Pittman, Fox y Madsen, sin nombre en pantalla). El brillo de la "Carpa con luz" ahora es un degradado y no un disco.
+- **Escenas (113,5 s; total del video, unos 2:52):**
+  - **5. La tormenta (17 s):** la fila baja por la cresta mientras las nubes suben y oscurece. De noche en el Collado, cinco linternas dan vueltas en la ventisca; a la derecha, lejos, las carpas con luz y el rótulo "las carpas". "VIENTO HURACANADO · −40 °C DE SENSACIÓN".
+  - **6. Rescates (17,5 s):** Boukreev sale solo de la carpa hacia la ventisca y vuelve con los tres clientes. Namba y Weathers tendidos; la nieve los va cubriendo. Rótulos de Boukreev y de Namba.
+  - **7. Rob Hall (36 s):** Hall y Hansen sentados en la Cumbre Sur de noche. Harris llega con su linterna y se pierde en la ventisca. Al alba, Hall solo. Hall con la radio ("AL OTRO LADO: JAN ARNOLD"). Corte al campamento base: el operador con la radio ("la llamada pasa por la radio y un teléfono satelital"). La radio en la nieve se apaga.
+  - **8. Beck Weathers (27,5 s):** cubierto de nieve en el Collado de día; se levanta (globo: "Pensé en mi familia. Y me levanté.") y camina tambaleándose hacia las carpas. El helicóptero aterriza en el valle; "PILOTO: MADAN K. C. · ~6.000 m".
+  - **9. Los nombres (15,5 s):** la montaña al amanecer; los cinco nombres de la ruta sur de a uno, grandes; después los tres de la cara norte. Cierra con "¿TÚ HABRÍAS DADO LA VUELTA?".
+- **Arreglos de la revisión propia:** el rótulo de Jan Arnold estaba sobre el operador (parecía que él era Jan): pasó al plano de Hall. "Dos días después" salía dos veces. Los nombres se enciman con la cumbre: ahora salen de a uno sobre la cara oscura. El grupo perdido y las carpas entran en el cuadro; la cámara sigue a Boukreev con los tres.
+- **Subidas:** las 5 escenas creadas en el capítulo, los 3 clientes creados, la carpa y las dos galerías actualizadas (con respaldo); llave revocada. La escena 6 desde la base es igual a la de memoria (0 píxeles distintos).
+- **Verificación:** pruebas 157/157.
+- **No se probó:** el editor en el navegador (la ventisca usa partículas sin `suave`, pero hay hasta 4 emisores por plano).
