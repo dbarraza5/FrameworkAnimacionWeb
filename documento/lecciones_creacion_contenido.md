@@ -64,6 +64,10 @@ Cada lección dice **qué pasó**, **la regla** y, cuando hace falta, **cómo co
 - **Revisar con `render_memoria.mjs` en varios instantes**, sobre todo en los cortes, el inicio y el final de cada escena y donde el usuario marcó algo.
 - **El GIF de revisión tiene 256 colores.** Si el usuario ve "parpadeo" o "franjas", comparar con un cuadro PNG en tamaño completo para separar la compresión del dibujo. Desde "Desplegable", el GIF usa una sola paleta para todo el video (`herramientas/lib/gif.mjs`). Antes, una paleta por cuadro hacía parpadear los degradados.
 - **En 3D, lo que se apoya sobre otra cosa** (hojas sobre una página, ventanas sobre una pared) se ordena por su altura sobre el plano, no por el centro. Hacer que se toquen sin atravesarse: a 1 px alcanza.
+- **Un grupo que camina no puede compartir la misma animación: parece un desfile.** Dar a cada persona su ritmo, desfase, camino y gesto, y que alguno se detenga, corra o se dé vuelta (en "Trece": `camina.des`, `camina.brazos` y `mira` de `dePie`).
+- **Mirar a qué se parece una forma, además de lo que es.** Una boca de cueva con estalactitas parejas parecía una boca con dientes que se comía a los niños. En historias reales con víctimas, evitar esas metáforas.
+- **Si el gancho adelanta un hecho, la historia tiene que volver a mostrarlo en su momento.** En "Trece", el rescate pasaba de las bombas a las cartas sin mostrar que los buzos ya habían llegado, y el usuario perdió el hilo.
+- **El narrador habla desde el segundo 0** en videos cortos: unos segundos de ambiente sin voz hacen perder espectadores.
 
 ## 6. Audio
 
