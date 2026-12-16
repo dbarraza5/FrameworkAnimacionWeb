@@ -1,5 +1,5 @@
 import { Cookies } from 'react-cookie';
-import {useEffect, useRef, useState} from "react";
+import {useEffect, useMemo, useRef, useState} from "react";
 import {exportarProyecto, exportarTodos, importarProyectos} from "./apiRespaldo";
 import axios from "axios";
 import config from "../../config";
@@ -140,6 +140,24 @@ function Proyectos(props){
 
     const navigate = useNavigate();
 
+    // del mas reciente al mas antiguo (por fecha de creacion) y en paginas
+    const POR_PAGINA = 10;
+    const [pagina, setPagina] = useState(1);
+    const ordenados = useMemo(() => {
+        const fecha = (p) => { const t = new Date(p.fecha_creacion).getTime(); return isNaN(t) ? 0 : t; };
+        return [...proyectos].sort((a, b) => fecha(b) - fecha(a));
+    }, [proyectos]);
+    const paginas = Math.max(1, Math.ceil(ordenados.length / POR_PAGINA));
+    useEffect(() => { if (pagina > paginas) setPagina(paginas); }, [pagina, paginas]);
+    const desde = (Math.min(pagina, paginas) - 1) * POR_PAGINA;
+    const visibles = ordenados.slice(desde, desde + POR_PAGINA);
+    // numeros de pagina a mostrar: la primera, la ultima y dos alrededor de la actual ("…" en los saltos)
+    const numeros = useMemo(() => {
+        const l = [];
+        for (let i = 1; i <= paginas; i++) if (i === 1 || i === paginas || Math.abs(i - pagina) <= 2) l.push(i);
+        return l.flatMap((n, k) => (k && n - l[k - 1] > 1 ? ["…", n] : [n]));
+    }, [pagina, paginas]);
+
     return(
         <div className="table-responsive">
             <div className="table-wrapper">
@@ -193,15 +211,15 @@ function Proyectos(props){
                     </tr>
                     </thead>
                     <tbody>
-                    {proyectos.map((p, index)=>{
+                    {visibles.map((p, index)=>{
                         const fecha_creacion = new Date(p.fecha_creacion).toLocaleString();
                         const fecha_actualizacion = new Date(p.fecha_actualizacion).toLocaleString();
 
                         const id_modal = "modal_proyec_"+p._id;
 
                         return(
-                            <tr>
-                                <th scope="row">{index+1}</th>
+                            <tr key={p._id}>
+                                <th scope="row">{desde+index+1}</th>
                                 <td>{p.nombre}</td>
                                 <td>{p.descripcion?p.descripcion.substring(0, 30): ""}...</td>
                                 <td>{fecha_creacion}</td>
@@ -231,6 +249,24 @@ function Proyectos(props){
                     })}
                     </tbody>
                 </table>
+                {paginas > 1 && (
+                    <nav className="d-flex justify-content-between align-items-center px-2" aria-label="Páginas de proyectos">
+                        <small className="text-muted">{desde + 1}–{desde + visibles.length} de {ordenados.length} proyectos</small>
+                        <ul className="pagination pagination-sm mb-0">
+                            <li className={"page-item" + (pagina <= 1 ? " disabled" : "")}>
+                                <button type="button" className="page-link" onClick={() => setPagina(pagina - 1)} aria-label="Anterior">&laquo;</button>
+                            </li>
+                            {numeros.map((n, k) => n === "…"
+                                ? <li key={"s" + k} className="page-item disabled"><span className="page-link">…</span></li>
+                                : <li key={n} className={"page-item" + (n === pagina ? " active" : "")}>
+                                    <button type="button" className="page-link" onClick={() => setPagina(n)}>{n}</button>
+                                </li>)}
+                            <li className={"page-item" + (pagina >= paginas ? " disabled" : "")}>
+                                <button type="button" className="page-link" onClick={() => setPagina(pagina + 1)} aria-label="Siguiente">&raquo;</button>
+                            </li>
+                        </ul>
+                    </nav>
+                )}
             </div>
             <ModalProyecto id_modal="modal-actualizar-proyecto" accion="put" user={props.user} proyectos={proyectos} setProyectos={setProyectos}/>
             <ModalProyecto id_modal="modal-crear-proyecto" accion="post" user={props.user} proyectos={proyectos} setProyectos={setProyectos}/>
