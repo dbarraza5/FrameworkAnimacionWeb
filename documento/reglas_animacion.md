@@ -536,6 +536,54 @@ Antes de dibujar un objeto del que depende el chiste o la solución, entender c�
 - **Cómo se arregló:** en `estandarte` (`mundo.mjs`) la cara de atrás es lisa con la costura, hay aros en la varilla y la tela cuelga 8 cm delante del palo. La escena 10 encuadra el estandarte a tres cuartos (`E10`, `M10`) y el giro dura 2,7 s. Se quitó el diagrama.
 - **Cómo revisar:** renderizar el objeto antes, durante y después del giro desde la cámara de la escena y comprobar qué pieza tapa a cuál; preguntarle al usuario cómo era el objeto si la historia es suya.
 
+### 49. Un vehículo grande se presenta entero antes del primer plano, y el detalle conserva una parte que lo identifique
+
+Un trozo de avión (un ala que cruza el cuadro, un motor cortado) no se entiende solo: no se sabe de qué lado está ni si es un ala. Primero va un plano general con el vehículo entero y reconocible (nariz, ventanas, cola, ruedas en el piso). El primer plano usa el mismo dibujo ampliado y deja a la vista algo que lo identifique, como el fuselaje con sus ventanas o el tren. Nada queda suelto: cada pieza toca el avión o el piso.
+
+- **Dónde pasó:** "Sin una gota" (Vuelo 143), 2026-12-23, galería de la fase 3, plano de Montreal (0:00). Había un ala gigante sin fuselaje, un motor cortado, carenas y un pilono sin apoyo, y la torre de control asomaba detrás del ala. El usuario no entendió de qué lado estaba el avión, si era un ala, y vio cosas flotando.
+- **Cómo se arregló:** `avionTierra` (`vuelo143/lugares.mjs`) usa el perfil del 767 de `mundo.mjs` y le agrega el tren de nariz, el tren principal y la sombra en el piso. Montreal quedó en dos planos con el mismo dibujo: lejos (el avión entero, el camión conectado al ala, la terminal) y cerca (×4,5: arriba el fuselaje con las ventanas, el ala, el tren y el técnico con la varilla).
+- **Cómo revisar:** mirar cada plano a tamaño de celular sin el título y preguntarse qué es y hacia dónde mira. Buscar piezas que no toquen nada.
+
+### 50. Un contorno curvo no tiene picos: junto a un tramo largo van puntos intermedios
+
+Una curva suavizada por puntos se pasa de largo cuando a un tramo corto le sigue uno muy largo: aparece un pico o una lámina fina que sale del contorno.
+
+- **Dónde pasó:** "Sin una gota" (Vuelo 143), 2026-12-23. La nariz del 767 tenía un pico arriba, en todas las escenas. Al pasar del parabrisas al lomo, la curva iba de `[-232, -32]` a `[210, -32]` de un salto.
+- **Cómo se arregló:** `perfil` (`vuelo143/mundo.mjs`): la nariz tiene más puntos y el lomo lleva puntos intermedios (`-200`, `-120`).
+- **Cómo revisar:** renderizar la pieza de cerca (escala 4 o más) y recorrer el borde buscando picos o láminas.
+
+### 51. Un brazo tiene grosor parejo, con la manga, la piel y una mano de su tamaño
+
+Un trazo que se afina en las dos puntas (`tinta`) parece un tentáculo, no un brazo. El brazo se arma con `cinta`, de ancho casi constante: la manga hasta el codo y después el antebrazo de piel. La mano es del ancho de la muñeca y el dedo que señala es corto. Un brazo levantado no pasa mucho más arriba de la cabeza.
+
+- **Dónde pasó:** "Sin una gota", 2026-12-23, escena 4 (1:12): el brazo del copiloto que señala.
+- **Cómo se arregló:** `brazo` en `vuelo143/escenas1a4.mjs` arma la manga y el antebrazo con `cinta`, más el puño, el pulgar y el índice.
+- **Cómo revisar:** renderizar el gesto de cerca y comparar el ancho del brazo con el cuello y la mano con la cabeza.
+
+### 52. Si el guion dice que algo anda, en pantalla avanza
+
+Unos chicos en bicicleta pedalean y avanzan; un auto en marcha se desplaza. Mover solo las piernas o las ruedas en el lugar se ve como si estuvieran quietos. Al hacerlos avanzar, revisar el último cuadro: no pueden terminar encima de otra cosa.
+
+- **Dónde pasó:** "Sin una gota", 2026-12-23, escena 5 (1:31): los chicos pedaleaban sin moverse de su lugar.
+- **Cómo se arregló:** `gimliCostado(..., {apartan: 200})`: los chicos parten 200 px antes y terminan en su lugar de siempre, sin chocar con el auto azul.
+- **Cómo revisar:** renderizar el principio y el final del plano y mirar que la posición cambie y que no se pise con nada.
+
+### 53. Acercar o alejar un objeto es un movimiento continuo: escala pareja, curva suave y sin cortes
+
+Cuando algo se acerca o se aleja (el avión que llega, el que se va), el ancho y el alto crecen juntos (`escala_x` = `escala_y`) con una curva suave, en un solo plano. No se achata un eje para simular un giro: se ve como un estirón. No se corta a otro plano donde el objeto aparece con otro tamaño o en otro lugar.
+
+- **Dónde pasó:** "Sin una gota", 2026-12-23. En la escena 6 (1:35), el avión crecía en alto y después en ancho, a saltos: tres planos con escalas distintas y el ancho achatado por el ladeo. En la escena 8 (2:20), el avión que se aleja cambiaba de tamaño y de lugar en el corte.
+- **Cómo se arregló:** la escena 6 es un solo plano de 17 s: la escala sube con una curva que acelera, el ladeo entra y sale con `sv` y el ancho no se achata. En la escena 8, los dos planos finales son uno solo de 13,5 s: el avión deriva y se aleja hacia el sol achicándose con una curva suave. Las nubes tienen bolas de sobra (`antes`) para que la capa no se acabe.
+- **Cómo revisar:** renderizar 6 a 8 cuadros a lo largo del plano y comparar el tamaño y la posición: tienen que cambiar de a poco, sin saltos y sin que cambien las proporciones.
+
+### 54. Una pieza plegada o guardada va detrás del cuerpo que la guarda
+
+El tren de aterrizaje plegado, una pata recogida o un brazo detrás de la espalda se dibujan antes que el cuerpo (capa de atrás). Si van delante, la pieza parece pegada encima.
+
+- **Dónde pasó:** "Sin una gota", 2026-12-23, escena 7 (1:54): el tren de nariz plegado se veía encima del fuselaje.
+- **Cómo se arregló:** `avionGimli` (`vuelo143/lugares.mjs`) pone el tren de nariz antes que el perfil. Bajado se ve bajo la panza; plegado se esconde y solo asoma la rueda.
+- **Cómo revisar:** renderizar la pieza desplegada y plegada, y mirar qué tapa a qué.
+
 ## Textos
 
 ### 10. El texto de un globo o cartel va centrado en él

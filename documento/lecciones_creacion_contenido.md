@@ -92,6 +92,8 @@ Cada lección dice **qué pasó**, **la regla** y, cuando hace falta, **cómo co
 
 - **Para repetir un plano de otra escena, leerlo del JSON generado**, no copiar el código. En "27 horas", la escena 5 toma la lámina 1 del gancho filtrando sus objetos de `escena_gpapel.json`. `montar` le corre los tiempos y el lugar.
 
+- **Ancho de los subtítulos en vertical (720 px):** con la letra sans, una línea mide unos 0,52 × tamaño por letra. A 40, una línea de más de 29 letras toca los bordes y se corta en TikTok o Shorts. Usar tamaño 36 (unas 32 letras), partir las líneas largas y calcular los rótulos con `min(36, 1120/largo)`. Pasó en Vuelo 143, fase 6: cinco subtítulos y la pregunta final llegaban de x 4 a x 716.
+
 ## 6. Audio
 
 ### ElevenLabs (créditos del usuario)
@@ -120,6 +122,9 @@ Cada lección dice **qué pasó**, **la regla** y, cuando hace falta, **cómo co
 - **Después de crear sonidos nuevos, el editor abierto no los tiene.** Pedir que recargue con Ctrl+F5 antes de concluir que algo está mal.
 - **Música de escena vs. banda sonora:** si en pantalla hay músicos tocando, su música (efecto en bucle) suena solo mientras se los ve.
 - **Colocar el sonido con un script que lea los tiempos reales de la escena** (cortes de cámara, acciones, opacidades), después de `voces.mjs --reubicar`, que corre los tiempos. Nunca con tiempos fijos.
+
+- **Música que no se oye por ser casi toda bajo** (Vuelo 143, 2026-12-23): la muestra de ElevenLabs Music ("deep pulsing synth bass") tenía -15 dB en total pero -27 dB sobre 150 Hz; con volumen 0,1 el usuario no la oía. Medir la energía sobre 150 Hz, no solo el total. Arreglo: paso alto (~140 Hz) y normalizar a -20 dB RMS antes de mezclar (`vuelo143/musica.mjs`). En el prompt, evitar pedir "deep bass" como protagonista.
+- **Un sonido subido con otra llave no se puede reemplazar** (409 "no lo creo esta llave"): si cambia el audio, subirlo con un nombre nuevo (p. ej. "musica2_N") y apuntar las escenas a ese nombre. Revisar la salida de `subir-sonido` antes de subir las escenas.
 
 ## 7. Herramientas y entorno
 

@@ -326,7 +326,7 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
      confundir "Alpinista Hall" con "Alpinista Hall (campamento)".
    - **Un sonido lo reemplaza solo la llave que lo creó.** Con llaves temporales, un sonido de otra fase no se puede pisar: subirlo
      con otro nombre.
-   - **Nunca escala 0** (ni `escala_x`/`escala_y` en 0, fija o al inicio de las claves): el render deja de dibujar todo lo que viene después
+   - **Nunca escala 0** (ni `escala_x`/`escala_y` en 0, fija o al inicio de las claves): el render deja de dibujar todo lo que viene después. **Tampoco una escala muy chica**: con `escala_y` 0,02 en un grupo con degradado, en todos los cuadros anteriores dejaron de verse los textos de la escena, incluso los de otros planos (Vuelo 143, escena 2, los tanques). Usar 0,1 como mínimo y esconder la pieza con `opacidad` hasta que crezca.
      en la lista, sin error. Para que algo aparezca creciendo, empezar en 0,02 con `opacidad: 0` y encenderla en el mismo instante.
    - **`| tail -1` esconde los errores**: buscar "ERROR" en la salida completa.
 8. **Agregar un campo nuevo al motor** (una capacidad general, no un truco para un caso):

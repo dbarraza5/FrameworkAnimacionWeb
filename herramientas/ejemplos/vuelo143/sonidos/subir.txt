@@ -1,0 +1,34 @@
+sonidos/aeropuerto.wav|Vuelo 143: aeropuerto
+sonidos/alarma.wav|Vuelo 143: alarma
+sonidos/bicis.wav|Vuelo 143: bicis
+sonidos/cabina.wav|Vuelo 143: cabina
+sonidos/carreras.wav|Vuelo 143: carreras
+sonidos/combustible.wav|Vuelo 143: combustible
+sonidos/crucero.wav|Vuelo 143: crucero
+sonidos/gente.wav|Vuelo 143: gente
+sonidos/marcador.wav|Vuelo 143: marcador
+sonidos/motor_apaga.wav|Vuelo 143: motor_apaga
+sonidos/musica2_1.wav|Vuelo 143: musica2_1
+sonidos/musica2_2.wav|Vuelo 143: musica2_2
+sonidos/musica2_3.wav|Vuelo 143: musica2_3
+sonidos/musica2_4.wav|Vuelo 143: musica2_4
+sonidos/musica2_5.wav|Vuelo 143: musica2_5
+sonidos/musica2_6.wav|Vuelo 143: musica2_6
+sonidos/musica2_7.wav|Vuelo 143: musica2_7
+sonidos/musica2_8.wav|Vuelo 143: musica2_8
+sonidos/neumaticos.wav|Vuelo 143: neumaticos
+sonidos/pantallas.wav|Vuelo 143: pantallas
+sonidos/raspado.wav|Vuelo 143: raspado
+sonidos/rat.wav|Vuelo 143: rat
+sonidos/tarjeta.wav|Vuelo 143: tarjeta
+sonidos/toque.wav|Vuelo 143: toque
+sonidos/tren_cede.wav|Vuelo 143: tren_cede
+sonidos/viento.wav|Vuelo 143: viento
+voces/el/escena_1.wav|Vuelo 143 voz 1
+voces/el/escena_2.wav|Vuelo 143 voz 2
+voces/el/escena_3.wav|Vuelo 143 voz 3
+voces/el/escena_4.wav|Vuelo 143 voz 4
+voces/el/escena_5.wav|Vuelo 143 voz 5
+voces/el/escena_6.wav|Vuelo 143 voz 6
+voces/el/escena_7.wav|Vuelo 143 voz 7
+voces/el/escena_8.wav|Vuelo 143 voz 8
