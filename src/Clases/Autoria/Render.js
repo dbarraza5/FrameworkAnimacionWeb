@@ -56,7 +56,8 @@ export function dibujarCuadro(m, ctx, w, h, t, {todo = false, fondo = "#ffffff",
     if (fps_anim > 0) t = Math.floor(t * fps_anim / 1000 + 1e-6) * 1000 / fps_anim;
     m._t_forzado = t / 1000;
     try { m.procesandoEventos(); } finally { m._t_forzado = forzado_antes; }
-    m.gestion_grupos.procesarPosicionFinalFiguras();
+    const conIndice = (fn) => (m.conIndice ? m.conIndice(fn) : fn());
+    conIndice(() => m.gestion_grupos.procesarPosicionFinalFiguras());
     let r = m.rectCamara();
     const z = typeof zona === "function" ? zona(m) : zona;
     if (z && z.w > 0 && z.h > 0) r = {x0: z.x0, y0: z.y0, w: z.w, h: z.h};
@@ -81,10 +82,10 @@ export function dibujarCuadro(m, ctx, w, h, t, {todo = false, fondo = "#ffffff",
     imp.ctx = ctx;
     imp.atenuados = null;
     // 3D proyectado (planeacion_3d.md): proyeccion de este cuadro, null en escenas 2D
-    const proy = m.proyeccion3d ? m.proyeccion3d(true) : null;
+    const proy = m.proyeccion3d ? conIndice(() => m.proyeccion3d(true)) : null;
     imp.proyeccion = proy;
     try {
-        imp.imprimirListaGrupos(m.ordenDibujo(proy), [], [], [], null, null, null, null, true);
+        conIndice(() => imp.imprimirListaGrupos(m.ordenDibujo(proy), [], [], [], null, null, null, null, true));
         m.dibujarEfectos(ctx, 0, 0, 1 / esc, false);
         // estilo de imagen de la escena (duotono con tramado, etc.): sobre lo que ve la camara, antes de los globos
         const estilo = m.escena && m.escena.estilo;

@@ -1,0 +1,14 @@
+voces/el/escena_1.wav|Alcatraz voz 1
+voces/el/escena_2.wav|Alcatraz voz 2
+voces/el/escena_3.wav|Alcatraz voz 3
+voces/el/escena_4.wav|Alcatraz voz 4
+voces/el/escena_5.wav|Alcatraz voz 5
+voces/el/escena_6.wav|Alcatraz voz 6
+voces/el/escena_7.wav|Alcatraz voz 7
+voces/el/escena_8.wav|Alcatraz voz 8
+voces/el/escena_9.wav|Alcatraz voz 9
+voces/el/escena_10.wav|Alcatraz voz 10
+voces/el/escena_11.wav|Alcatraz voz 11
+voces/el/escena_12.wav|Alcatraz voz 12
+voces/el/escena_13.wav|Alcatraz voz 13
+voces/el/escena_14.wav|Alcatraz voz 14

@@ -46,7 +46,7 @@ Se trabaja **una fase a la vez** y el usuario revisa cada una.
 | 3 | Mundo y personajes: estadio, colegio, foso, colchonetas, saltadores grises, Dick a dos edades, contador, globos | **aprobada** (2026-12-16) |
 | 4 | Escenas 1 a 5 | **aprobada** (2026-12-16) |
 | 5 | Escenas 6 a 10 | a revisar |
-| 6 | Audio: voz (después del 2026-12-20), música y efectos | pendiente |
+| 6 | Audio: voz (después del 2026-12-20), música y efectos | hecha (2026-12-21), a escuchar |
 | 7 | Subir y exportar a 1080×1920 | pendiente |
 
 **El riesgo principal es el salto.** Por eso va en la fase 2, antes de dibujar todo lo demás. Si el Flop no se ve bien de perfil, se ajusta el estilo antes de seguir.
@@ -138,3 +138,30 @@ Se trabaja **una fase a la vez** y el usuario revisa cada una.
   - `armar`: escribe `escena_N.voz.json` con los clips ("Voz local …", recortados al tramo con voz) y los subtítulos ajustados a cada voz.
 - **Ojo:** los generadores (`gancho.mjs`, `escenas_a.mjs`, `escenas_b.mjs`) escriben las escenas SIN voz. Después de cambiar una escena, correr `voz_local.mjs armar` y subir los `.voz.json`.
 - **Sin probar:** no las escuché (solo medí pausas y velocidad). Pueden tener palabras mal dichas.
+
+### Fase 6 (2026-12-21): voz y efectos con ElevenLabs
+
+Pedido: "quiero poner sonido y musica a El peor saltador".
+
+- **Voz:** Damián (`BPwS5yO6aXvwg8auqNwS`, eleven_v4), una toma por escena (10 tomas, **807 créditos**). Cada toma se cortó en las frases de sus subtítulos con los tiempos de cada palabra (`voces/el/`, `elegidas.json`, `frases.json`). `VOZ_FUENTE=el node voz_local.mjs armar` arma los `escena_N.voz.json` con los sonidos "Voz EL escN_k".
+- **Escenas alargadas para que entre la voz:**
+  - 1: `MED` 7000 → 7600 (el salto congelado dura 0,6 s más) y `FIN` 10200 → 11600.
+  - 2: 12500 → 13000.
+  - El capítulo dura ~2:34.
+- **Marcas:** los generadores anotan en `marcas.json` los momentos de cada acción (`marca()` en `util.mjs`): despegue, caída, barra que cae, papeles, globos, miedo, explosión.
+- **Efectos (21, `eleven_text_to_sound_v3`, ~110 créditos):** estadio, colegio, pasos, impulso, caída en arena y en espuma, barra que cae, risas, arrastre de la colchoneta, papel, tiza, globo que aparece, latido, respiración, ovación, globos que explotan, calendario, marcador, medalla, viento y la decepción del público. `ambiente.mjs` los pone con las marcas y escribe `escena_N.audio.json` y `sonidos/subir.txt` ("Fosbury: x").
+- **Mezcla medida con `mezcla.mjs`:** voz −13/−14 dB; fondo entre −27 y −42 dB, de 14 a 29 dB por debajo (la ovación del oro es lo más alto). Pico 0,96.
+- **Se subieron** 58 sonidos y las 10 escenas (respaldo automático).
+- **Música:** el usuario eligió "The Builder" (Kevin MacLeod, `fosbury/musica/`). El tema dura 1:58, así que se alargó: se pegó otra vez desde los 20 s, con un fundido de 3 s, y se cortó en 154,1 s, con un fundido final en el negro del cierre. Va partido en un tramo por escena (`sonidos/musica_N.wav`, "Fosbury: musica_N"), con `MUSICA = 0.18`. Medido: la voz en −13 dB y el fondo entre −27 y −36 dB. Crédito para la descripción: "Music: The Builder by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0".
+- **Falta:** que el usuario escuche. Después, exportar (fase 7).
+
+**Ajuste del usuario en el editor (2026-12-21): la colchoneta.** El usuario achicó a mano la colchoneta de la escena 1 (tapa al 84 % de ancho y 10 px más abajo, frente al 95 %, vivo al 96 %, desde el centro) y pidió replicarla en las demás. Se leyó con `descompilar`, se comparó con el generado (solo cambiaban `col_tapa`, `col_frente` y `col_vivo`) y el ajuste pasó a `salto()` en `mundo.mjs`. Así vale para las 8 colchonetas (escenas 1, 5, 6, 7 y 8) y sobrevive si se regenera. Se subieron de nuevo 1, 5, 6, 7 y 8.
+
+**Corrección del usuario (2026-12-21): voces que se repetían.** En 0:09 se oía "y y cambió", en 0:17 un "por" raro y en 0:34 "así" dos veces. Era un error del corte de la voz, no del editor: cada frase se cortaba con 0,15 s de margen después de la última palabra, y en esas uniones la frase siguiente empieza antes, así que el corte se llevaba su comienzo. Además, los tiempos de palabra de ElevenLabs llegan unos 40 ms tarde. Ahora cada unión se corta en el punto más silencioso de la forma de onda entre las dos palabras (`silencio()` en el script de cortes). Se rehicieron las 37 frases ("Voz EL escN_kc"), se comprobó que todos los cortes caen en silencio y se subieron las 10 escenas.
+
+**Revisión del capítulo completo (2026-12-21, pedido del usuario).**
+- **Voz:** se exportó solo la voz de la mezcla (`mezcla.mjs` escribe `sonidos/voz_previa.wav`) y se transcribió con ElevenLabs (scribe, **845 créditos**). La transcripción coincide palabra por palabra con el guion: no quedan palabras repetidas ni cortadas.
+- **Validador:** 0 errores en las 10 escenas después de dos correcciones.
+  - **Escena 8:** el cartel "2,24 m" y los dos globos de burla aparecían durante el plano de Dick esperando y salían cortados a la derecha. Ahora aparecen con el corte a la barra (2,8 s).
+  - **Escena 9:** el primer subtítulo era demasiado ancho; ahora va en tres líneas.
+  - Se subieron 8 y 9.

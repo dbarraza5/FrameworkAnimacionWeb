@@ -137,5 +137,110 @@ export function revisar(m, doc, motor, {dur, sonidos = [], paso = 200} = {}) {
     for (const x of tramosQueSePisan(voces))
         aviso("aviso", "voces", `"${x.a.nombre}" y "${x.b.nombre}" se pisan entre ${seg(x.desde)} y ${seg(x.hasta)}`, "correr una (o usar voces.mjs --reubicar)", x.desde);
 
+    // 5) 3D: objetos que aparecen o desaparecen de golpe dentro del cuadro, y paredes dibujadas encima de lo que tienen delante
+    for (const v of saltosYCapas3d(m, motor, {dur})) avisos.push(v);
+
+    return avisos;
+}
+
+// ---------------------------------------------------------------- 3D: saltos y capas (Alcatraz, fase 4; pedido del usuario)
+// a) SALTOS: un objeto que estaba dibujado y ocupaba parte del cuadro deja de dibujarse de un instante al siguiente
+//    (o al reves), sin un corte de camara ni claves de opacidad. Pasa cuando su ANCLA queda detras de la camara
+//    o mas cerca que `cerca`: el motor oculta el objeto entero (paredes anchas ancladas en una punta, tramos al lado de la camara).
+// b) CAPAS: un plano girado (pared con rot_y / rot_x) que se dibuja DESPUES de un objeto que esta del mismo lado que la
+//    camara (delante de la pared) y se solapan en pantalla: la pared tapa algo que tiene delante. Pasa porque el orden
+//    usa la profundidad del ancla (las paredes van ancladas a media altura). Se mira el ancla del objeto, con margen.
+const area = (c) => (c ? Math.max(0, c.x1 - c.x0) * Math.max(0, c.y1 - c.y0) : 0);
+const corte = (a, b) => (a && b ? {x0: Math.max(a.x0, b.x0), y0: Math.max(a.y0, b.y0), x1: Math.min(a.x1, b.x1), y1: Math.min(a.y1, b.y1)} : null);
+const comoCaja = (r) => ({x0: r.x0, y0: r.y0, x1: r.x0 + r.w, y1: r.y0 + r.h});
+const val = (k, i) => (Array.isArray(k) ? k[i] : i === 0 ? k.t : i === 1 ? k.v : k.interp);
+export function saltosYCapas3d(m, motor, {dur, paso = 200, pasoCapas = 500, minFrac = 0.01, margen = 8} = {}) {
+    if (!m.proyeccion3d) return [];
+    const {Render, Fisica} = motor, avisos = [];
+    const ctx = createCanvas(32, 32).getContext("2d");
+    const orig = m.gestion_grupos_originales.grupos_figuras;
+    const porNombre = new Map(orig.map((g) => [g.nombre, g]));
+    const raizDe = (g) => { let x = g; while (x && x.nodo_padre && x.nodo_padre !== "root") x = porNombre.get(x.nodo_padre); return x ? x.nombre : g.nombre; };
+    const camNombre = m.nombreCamara ? m.nombreCamara() : null;
+    const raices = orig.filter((g) => (!g.nodo_padre || g.nodo_padre === "root") && !g._virtual && g.nombre !== camNombre && g.nombre !== "default" && !Fisica.grupoEsEfecto(g) && !(g.tres_d && g.tres_d.pantalla));
+    // raices con opacidad animada (en ellas o en sus partes): aparecer o desaparecer puede ser a proposito
+    const conOpacidad = new Set(orig.filter((g) => g.claves && g.claves.opacidad).map(raizDe));
+    // cortes de camara: la clave que sigue a una "mantener"
+    const cortes = [];
+    const camO = camNombre ? porNombre.get(camNombre) : null;
+    for (const lista of Object.values((camO && camO.claves) || {})) {
+        if (!Array.isArray(lista)) continue;
+        for (let i = 0; i + 1 < lista.length; i++) if (val(lista[i], 2) === "mantener") cortes.push(val(lista[i + 1], 0));
+    }
+    const hayCorte = (t0, t1) => cortes.some((c) => c > t0 && c <= t1 + 1);
+    const prev = new Map(), saltos = new Map(), capas = new Map();
+    for (let t = 0; t <= dur; t += paso) {
+        Render.dibujarCuadro(m, ctx, 32, 32, t, {});
+        const proy = m.proyeccion3d();
+        if (!proy) return [];
+        const r = m.rectCamara() || {x0: 0, y0: 0, w: 1280, h: 720}, R = comoCaja(r), aR = r.w * r.h;
+        const estado = new Map();
+        for (const o of raices) {
+            const g = m.gestion_grupos.getGrupo(o.nombre);
+            if (!g) continue;
+            let caja = null, oculto = true;
+            try { caja = Render.cajaMundo(m, o.nombre); oculto = !caja || proy.oculto(g); } catch (e) { continue; }
+            estado.set(o.nombre, {g, caja, dibujado: !oculto, frac: oculto ? 0 : area(corte(caja, R)) / aR});
+        }
+        // a) saltos
+        for (const [n, e] of estado) {
+            const p = prev.get(n);
+            if (!p || conOpacidad.has(n) || hayCorte(t - paso, t) || saltos.has(n)) continue;
+            if (p.dibujado && !e.dibujado && p.frac > minFrac) saltos.set(n, {t, que: "desaparece", frac: p.frac});
+            else if (!p.dibujado && e.dibujado && e.frac > minFrac) saltos.set(n, {t, que: "aparece", frac: e.frac});
+        }
+        for (const [n, e] of estado) prev.set(n, e);
+        // b) capas (cada pasoCapas)
+        if (t % pasoCapas) continue;
+        const orden = new Map(m.ordenDibujo(proy).map((g, i) => [g.nombre, i]));
+        const C = proy.camara.C;
+        const punto = (g) => { const a = proy.afin(g).A; return {x: a.x, y: a.y, z: proy.zTotal(proy.nodo(g))}; };
+        const visibles = [...estado.values()].filter((e) => e.dibujado && e.frac > 0);
+        for (const pe of visibles) {
+            const o = porNombre.get(pe.g.nombre), td = pe.g.tres_d || (o && o.tres_d) || {};
+            const ry = parseFloat(td.rot_y) || 0, rx = parseFloat(td.rot_x) || 0;
+            if (!ry && !rx) continue;
+            if (proy.esPiso(pe.g)) continue;
+            const a = ry * Math.PI / 180, b = rx * Math.PI / 180, nrm = {x: Math.sin(a) * Math.cos(b), y: -Math.sin(b), z: -Math.cos(a) * Math.cos(b)};
+            // el plano de verdad: si todas sus partes llevan casi la misma z (ancla corrida hacia atras), se suma
+            const hijos = orig.filter((x) => x.nodo_padre === pe.g.nombre), zh = hijos.map((x) => parseFloat((x.tres_d || {}).z) || 0);
+            const P = punto(pe.g);
+            if (hijos.length && Math.max(...zh) - Math.min(...zh) < 10) P.z += zh.reduce((x, y) => x + y, 0) / zh.length;
+            const lado = (Q) => nrm.x * (Q.x - P.x) + nrm.y * (Q.y - P.y) + nrm.z * (Q.z - P.z);
+            const sC = lado(C), esPlano = (g) => { const x = g.tres_d || (porNombre.get(g.nombre) || {}).tres_d || {}; return (parseFloat(x.rot_y) || 0) || (parseFloat(x.rot_x) || 0) ? x : null; };
+            for (const oe of visibles) {
+                if (oe === pe || proy.esPiso(oe.g) || capas.has(pe.g.nombre + " / " + oe.g.nombre)) continue;
+                if (area(oe.caja) > 4 * aR) continue;                                            // fondos enormes: el ancla no dice de que lado estan
+                const otro = esPlano(oe.g);                                                     // dos paredes que se cruzan en una esquina: no se compara
+                if (otro) { const a2 = (parseFloat(otro.rot_y) || 0) * Math.PI / 180, b2 = (parseFloat(otro.rot_x) || 0) * Math.PI / 180;
+                    const d = Math.abs(nrm.x * Math.sin(a2) * Math.cos(b2) - nrm.y * Math.sin(b2) - nrm.z * Math.cos(a2) * Math.cos(b2));
+                    if (d < 0.5) continue;
+                    if (d > 0.9 && Math.abs(lado(punto(oe.g))) < 60) continue; }                // paredes dobles (entre celdas vecinas)
+                // el ancla del objeto tiene que caer dentro de la pared en pantalla (si no, solo se tocan los bordes)
+                let pa = null; try { pa = proy.transformarPunto(oe.g, proy.afin(oe.g).A); } catch (e) { pa = null; }
+                if (!pa || pa.x < pe.caja.x0 || pa.x > pe.caja.x1 || pa.y < pe.caja.y0 || pa.y > pe.caja.y1) continue;
+                if ((orden.get(pe.g.nombre) ?? -1) <= (orden.get(oe.g.nombre) ?? -1)) continue;   // la pared ya va antes
+                const sO = lado(punto(oe.g));
+                if (sC * sO <= 0 || Math.abs(sO) < margen) continue;                            // el objeto esta detras (o pegado)
+                const sol = area(corte(corte(pe.caja, oe.caja), R));
+                if (sol / aR < 0.002) continue;
+                capas.set(pe.g.nombre + " / " + oe.g.nombre, {t, pared: pe.g.nombre, objeto: oe.g.nombre, frac: sol / aR});
+            }
+        }
+    }
+    for (const [n, s] of saltos)
+        avisos.push({nivel: "aviso", tipo: "salto3d", t: s.t, msj: `"${n}" ${s.que} de golpe en ${seg(s.t)} (ocupaba el ${Math.round(s.frac * 100)} % del cuadro), sin corte de cámara`,
+            sugerencia: "su ancla queda detrás de la cámara o más cerca que \"cerca\": partir el plano en tramos chicos anclados en su centro, o mover la cámara"});
+    // capas: una linea por pared (con los objetos que tapa)
+    const porPared = new Map();
+    for (const c of capas.values()) { if (!porPared.has(c.pared)) porPared.set(c.pared, []); porPared.get(c.pared).push(c); }
+    for (const [pared, l] of porPared)
+        avisos.push({nivel: "aviso", tipo: "capas3d", t: l[0].t, msj: `"${pared}" se dibuja encima de ${l.map((c) => `"${c.objeto}" (${seg(c.t)})`).slice(0, 4).join(", ")}${l.length > 4 ? ` y ${l.length - 4} más` : ""}, que están delante de esa pared`,
+            sugerencia: "el orden usa el ancla: alejar el ancla de la pared (tramos más chicos, o anclarla detrás) o juntar las piezas en un mismo objeto"});
     return avisos;
 }

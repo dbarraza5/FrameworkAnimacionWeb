@@ -1,0 +1,10 @@
+voces/el/escena_1.wav|Nutty voz 1
+voces/el/escena_2.wav|Nutty voz 2
+voces/el/escena_3.wav|Nutty voz 3
+voces/el/escena_4.wav|Nutty voz 4
+voces/el/escena_5.wav|Nutty voz 5
+voces/el/escena_6.wav|Nutty voz 6
+voces/el/escena_7.wav|Nutty voz 7
+voces/el/escena_8.wav|Nutty voz 8
+voces/el/escena_9.wav|Nutty voz 9
+voces/el/escena_10.wav|Nutty voz 10

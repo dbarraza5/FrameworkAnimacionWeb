@@ -55,10 +55,12 @@ export function salto(bx, h, {caida = "colchon", madera = false, cae = null, ven
     const x0 = bx - 130, x1 = bx + 640, arriba = GY - 110, abajo = GY + 22, fondo = 46, r = 18;
     out.push(pz("col_sombra", disco(1, 0, 0, 32).map(([x, y]) => [(x0 + x1) / 2 + x * (x1 - x0) * 0.56, abajo + 4 + y * 16]), "rgba(60,25,15,0.28)"));
     // tapa: trapecio que se angosta hacia el fondo, sin salirse de los bordes del frente
-    out.push(pz("col_tapa", curva([[x0 + 4, arriba + 4], [x0 + 26, arriba - fondo + 6], [x0 + 44, arriba - fondo, 1], [x1 - 44, arriba - fondo, 1], [x1 - 26, arriba - fondo + 6], [x1 - 4, arriba + 4]], 4), T.colchonL));
+    // ajuste del usuario en el editor (escena 1, 2026-12-21): tapa, frente y vivo mas angostos desde el centro; la tapa, 10 px mas abajo
+    const cx = (x0 + x1) / 2;
+    out.push(pz("col_tapa", curva([[x0 + 4, arriba + 4], [x0 + 26, arriba - fondo + 6], [x0 + 44, arriba - fondo, 1], [x1 - 44, arriba - fondo, 1], [x1 - 26, arriba - fondo + 6], [x1 - 4, arriba + 4]], 4), T.colchonL, {en: [1.31, 10.45], escala: [0.843, 1], pivote: [cx, arriba + 8]}));
     const frente = curva([[x0, arriba + r, 1], [x0 + r, arriba, 1], [x1 - r, arriba, 1], [x1, arriba + r, 1], [x1, abajo, 1], [x0, abajo, 1]], 3);
-    out.push(pz("col_frente", frente, T.colchon, {degradado: vertical(arriba, abajo, [[0, T.colchonL], [0.12, T.colchon], [1, T.colchonS]])}));
-    out.push(pz("col_vivo", cinta(curva([[x0 + 4, arriba + 10], [(x0 + x1) / 2, arriba + 7], [x1 - 4, arriba + 10]], 4, false), () => 2.2), "#1d4a6d"));
+    out.push(pz("col_frente", frente, T.colchon, {degradado: vertical(arriba, abajo, [[0, T.colchonL], [0.12, T.colchon], [1, T.colchonS]]), escala: [0.95, 1], pivote: [cx, abajo]}));
+    out.push(pz("col_vivo", cinta(curva([[x0 + 4, arriba + 10], [(x0 + x1) / 2, arriba + 7], [x1 - 4, arriba + 10]], 4, false), () => 2.2), "#1d4a6d", {escala: 0.959, pivote: [cx, arriba + 12]}));
     for (let k = 1; k < 6; k++) { const x = x0 + k * (x1 - x0) / 6; out.push(pz("col_c" + k, cinta(curva([[x, arriba + 12], [x + 3, (arriba + abajo) / 2], [x, abajo - 6]], 3, false), () => 1.8), "#1d4a6d"));
         out.push(pz("col_t" + k, cinta([[x + 4, arriba - fondo * 0.15], [x + fondo * 0.5, arriba - fondo * 0.85]], () => 1.4), "#3f7fa9")); }
     for (let k = 0; k < 6; k++) for (const v of [0.4, 0.75]) out.push(pz(`col_b${k}_${v}`, disco(3.2, x0 + (k + 0.5) * (x1 - x0) / 6, arriba + (abajo - arriba) * v, 8), "#1d4a6d"));

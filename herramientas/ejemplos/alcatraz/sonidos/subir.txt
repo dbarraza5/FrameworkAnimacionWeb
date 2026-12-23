@@ -1,0 +1,53 @@
+sonidos/acordeon.wav|Alcatraz: acordeon
+sonidos/auto.wav|Alcatraz: auto
+sonidos/avion.wav|Alcatraz: avion
+sonidos/bahia.wav|Alcatraz: bahia
+sonidos/bloque.wav|Alcatraz: bloque
+sonidos/cabeza.wav|Alcatraz: cabeza
+sonidos/carton.wav|Alcatraz: carton
+sonidos/clic.wav|Alcatraz: clic
+sonidos/fuelle.wav|Alcatraz: fuelle
+sonidos/golpe.wav|Alcatraz: golpe
+sonidos/lancha.wav|Alcatraz: lancha
+sonidos/mar.wav|Alcatraz: mar
+sonidos/marcador.wav|Alcatraz: marcador
+sonidos/modelar.wav|Alcatraz: modelar
+sonidos/musica_1.wav|Alcatraz: musica_1
+sonidos/musica_10.wav|Alcatraz: musica_10
+sonidos/musica_11.wav|Alcatraz: musica_11
+sonidos/musica_12.wav|Alcatraz: musica_12
+sonidos/musica_13.wav|Alcatraz: musica_13
+sonidos/musica_14.wav|Alcatraz: musica_14
+sonidos/musica_2.wav|Alcatraz: musica_2
+sonidos/musica_3.wav|Alcatraz: musica_3
+sonidos/musica_4.wav|Alcatraz: musica_4
+sonidos/musica_5.wav|Alcatraz: musica_5
+sonidos/musica_6.wav|Alcatraz: musica_6
+sonidos/musica_7.wav|Alcatraz: musica_7
+sonidos/musica_8.wav|Alcatraz: musica_8
+sonidos/musica_9.wav|Alcatraz: musica_9
+sonidos/pincel.wav|Alcatraz: pincel
+sonidos/raspado.wav|Alcatraz: raspado
+sonidos/rejilla.wav|Alcatraz: rejilla
+sonidos/remache.wav|Alcatraz: remache
+sonidos/remos.wav|Alcatraz: remos
+sonidos/sirena.wav|Alcatraz: sirena
+sonidos/taladro.wav|Alcatraz: taladro
+sonidos/taller.wav|Alcatraz: taller
+sonidos/tapa.wav|Alcatraz: tapa
+sonidos/tela.wav|Alcatraz: tela
+sonidos/viento.wav|Alcatraz: viento
+voces/el/escena_1.wav|Alcatraz voz 1
+voces/el/escena_10.wav|Alcatraz voz 10
+voces/el/escena_11.wav|Alcatraz voz 11
+voces/el/escena_12.wav|Alcatraz voz 12
+voces/el/escena_13.wav|Alcatraz voz 13
+voces/el/escena_14.wav|Alcatraz voz 14
+voces/el/escena_2.wav|Alcatraz voz 2
+voces/el/escena_3.wav|Alcatraz voz 3
+voces/el/escena_4.wav|Alcatraz voz 4
+voces/el/escena_5.wav|Alcatraz voz 5
+voces/el/escena_6.wav|Alcatraz voz 6
+voces/el/escena_7.wav|Alcatraz voz 7
+voces/el/escena_8.wav|Alcatraz voz 8
+voces/el/escena_9.wav|Alcatraz voz 9

@@ -10,11 +10,16 @@ const tramo = (s, t0, t1, volumen, entrada = 500, salida = 500) => {
     return r;
 };
 const varios = (s, ts, v) => ts.map((t) => clip(s, t, v));
-const MUSICA = 0.34;
+const MUSICA = 0.23;   // Lightless Dawn (+12 dB en el archivo), medido con mezcla.mjs: fondo 16-18 dB bajo la voz
+export const MUSICA_LD = (n) => `Música (LD): escena ${n}`;
 // el usuario pidio bajar los efectos (2026-12-14): todos al 60 %
 export const EFECTOS = 0.6;
 // 2026-12-15: los efectos de dentro de la cueva sonaban chillones o a lija; se usan las versiones sin agudos de suave.mjs
-export const SUAVE = Object.fromEntries(["gota", "respiración", "salpicadura", "lápiz", "corriente", "burbujas"].map((n) => [`Cueva: ${n}`, `Cueva: ${n} suave`]));
+export const SUAVE_VIEJO = Object.fromEntries(["gota", "respiración", "salpicadura", "lápiz", "corriente", "burbujas"].map((n) => [`Cueva: ${n}`, `Cueva: ${n} suave`]));
+// 2026-12-21: los efectos sintetizados se cambian por efectos de ElevenLabs ("Cueva (EL): x", archivos en sonidos_el_norm/,
+// con el mismo nivel que los anteriores) y la musica por "Lightless Dawn" (Kevin MacLeod, CC BY 4.0). Pedido del usuario.
+export const EL = ["gota", "respiración", "salpicadura", "lápiz", "corriente", "burbujas", "lluvia", "trueno", "aire", "bomba", "viento", "grillos", "ambiente"];
+export const SUAVE = Object.fromEntries(EL.map((n) => [`Cueva: ${n}`, `Cueva (EL): ${n}`]));
 export const suave = (c) => ({...c, sonido: SUAVE[c.sonido] || c.sonido});
 const E = {
     2: ([a, b, c, d], f) => [...tramo("Cueva: viento", a, b, 0.12), ...tramo("Cueva: aire", b, c, 0.18, 300, 300), ...tramo("Cueva: aire", c, d, 0.18, 0, 300),
@@ -36,5 +41,5 @@ const E = {
 };
 // inicios: comienzo de cada plano (ms); duracion: largo de la escena
 export function ambiente(n, inicios, duracion) {
-    return [clip(`Música: escena ${n}`, 0, n === 10 ? 0.55 : MUSICA, {fundido: {entrada: n === 2 ? 600 : 0, salida: 0}}), ...E[n](inicios, duracion).map(suave).map((c) => ({...c, volumen: Math.round(c.volumen * EFECTOS * 1000) / 1000}))];
+    return [clip(MUSICA_LD(n), 0, MUSICA, {fundido: {entrada: n === 2 ? 600 : 0, salida: 0}}), ...E[n](inicios, duracion).map(suave).map((c) => ({...c, volumen: Math.round(c.volumen * EFECTOS * 1000) / 1000}))];
 }

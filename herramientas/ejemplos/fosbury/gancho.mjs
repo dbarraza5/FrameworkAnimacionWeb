@@ -4,6 +4,7 @@ import fs from "fs"; import path from "path"; import {fileURLToPath} from "url";
 import {saltador, silueta, FLOP, TEC_FLOP, PX} from "./cuerpo.mjs";
 import {crearSalto, muestras} from "./salto.mjs";
 import {estadio, salto, globo, medalla, GY, TINTA} from "./mundo.mjs";
+import {marca} from "./util.mjs";
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const r2 = (v) => Math.round(v * 100) / 100;
 
@@ -20,7 +21,7 @@ const ESTILO = {papel: {intensidad: 0.16, fibras: 0.5, escala: 1}};
 // ---------------------------------------------------------------- 1. Gancho
 {
     // reloj de la escena -> tiempo real: normal en la carrera, x3 mas lento desde el apoyo, y congelado en la cumbre
-    const LENTO = 3, CONGELA = TP + (APEX - TP) * LENTO, MED = 7000, FIN = 10200;
+    const LENTO = 3, CONGELA = TP + (APEX - TP) * LENTO, MED = 7600, FIN = 11600; // 2026-12-21: 7000/10200 -> la voz de ElevenLabs necesita 1 s mas
     const real = (s) => s < TP ? s : Math.min(APEX, TP + (s - TP) / LENTO);
     const dick = saltador("dk_", (s) => pose(real(s)), muestras(CONGELA));
     const S = salto(BX, H), MX = 9000, MY = 640;
@@ -36,6 +37,7 @@ const ESTILO = {papel: {intensidad: 0.16, fibras: 0.5, escala: 1}};
         {estilo: "texto", texto: "«El saltador más\nflojo del mundo»", desde: 2450, hasta: 99999, en: [BX - 80, 330], tamano: 26, color: TINTA.negro, alinear: "centro", vertical: "centro", velocidad: 0, fuente: "sans"},
         {estilo: "texto", texto: "«Como un pez\nen un bote»", desde: 3050, hasta: 99999, en: [BX + 100, 470], tamano: 26, color: TINTA.negro, alinear: "centro", vertical: "centro", velocidad: 0, fuente: "sans"},
         sub("Se reían de él\nporque saltaba al revés.", 200, 3400), sub("En 1968, saltando así,\nganó la medalla de oro…", 3500, MED - 100), sub("…y cambió el deporte\npara siempre.", MED + 200, FIN - 300)];
+    marca(1, {despega: TP, medalla: MED});
     const escena = {tipo: "escena", nombre: "1. El peor saltador (gancho)", duracion: FIN, precision: "decimal", profundidad: false, sonido: "no_lleva", estilo: ESTILO,
         camara: {tamano: [720, 1280], centro: [360, 640], claves: cam},
         objetos: [estadio(-600, 4200), ...S.atras, ...dick, ...S.delante, ...globos, medalla(MX, MY, 250, sil)], efectos: [], dialogos: dialogos.map(({_sub, ...d}) => d)};

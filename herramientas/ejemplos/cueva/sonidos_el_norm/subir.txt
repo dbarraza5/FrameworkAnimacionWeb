@@ -1,0 +1,22 @@
+sonidos_el_norm/gota.wav|Cueva (EL): gota
+sonidos_el_norm/respiracion.wav|Cueva (EL): respiración
+sonidos_el_norm/salpicadura.wav|Cueva (EL): salpicadura
+sonidos_el_norm/lapiz.wav|Cueva (EL): lápiz
+sonidos_el_norm/corriente.wav|Cueva (EL): corriente
+sonidos_el_norm/burbujas.wav|Cueva (EL): burbujas
+sonidos_el_norm/lluvia.wav|Cueva (EL): lluvia
+sonidos_el_norm/trueno.wav|Cueva (EL): trueno
+sonidos_el_norm/aire.wav|Cueva (EL): aire
+sonidos_el_norm/bomba.wav|Cueva (EL): bomba
+sonidos_el_norm/viento.wav|Cueva (EL): viento
+sonidos_el_norm/grillos.wav|Cueva (EL): grillos
+sonidos_el_norm/cueva.wav|Cueva (EL): ambiente
+sonidos_el_norm/ld_2.wav|Música (LD): escena 2
+sonidos_el_norm/ld_3.wav|Música (LD): escena 3
+sonidos_el_norm/ld_4.wav|Música (LD): escena 4
+sonidos_el_norm/ld_5.wav|Música (LD): escena 5
+sonidos_el_norm/ld_6.wav|Música (LD): escena 6
+sonidos_el_norm/ld_7.wav|Música (LD): escena 7
+sonidos_el_norm/ld_8.wav|Música (LD): escena 8
+sonidos_el_norm/ld_9.wav|Música (LD): escena 9
+sonidos_el_norm/ld_10.wav|Música (LD): escena 10

@@ -60,8 +60,11 @@ export default function PanelObjetosEscena({refLienzo, ruta, seleccion}) {
                 setItems(lista);
             }
         };
-        leer();
-        const id = setInterval(leer, 400);
+        // con el indice de grupos armado una vez por lectura (si no, cada objeto
+        // recorria todos los grupos: lento en escenas de cientos de piezas)
+        const leerConIndice = () => { const e = ev(); return e.conIndice ? e.conIndice(leer) : leer(); };
+        leerConIndice();
+        const id = setInterval(leerConIndice, 400);
         return () => clearInterval(id);
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [ruta]);

@@ -1,0 +1,58 @@
+voces/local/93d25fb4_t3.wav|Voz local 93d25fb4_t3
+voces/local/6f80b778.wav|Voz local 6f80b778
+sonidos/casa.wav|Enfield: casa
+sonidos/reloj.wav|Enfield: reloj
+sonidos/linterna.wav|Enfield: linterna
+sonidos/dron.wav|Enfield: dron
+sonidos/silla.wav|Enfield: silla
+sonidos/golpe_corte.wav|Enfield: golpe_corte
+voces/local/efde7017.wav|Voz local efde7017
+voces/local/707949a1_t3.wav|Voz local 707949a1_t3
+voces/local/4454a909.wav|Voz local 4454a909
+voces/local/165cca5f.wav|Voz local 165cca5f
+voces/local/36990f25.wav|Voz local 36990f25
+sonidos/calle.wav|Enfield: calle
+sonidos/paso_calle.wav|Enfield: paso_calle
+sonidos/golpe.wav|Enfield: golpe
+voces/local/a04be0b0.wav|Voz local a04be0b0
+voces/local/30c25d52.wav|Voz local 30c25d52
+voces/local/3f4b1238_t2.wav|Voz local 3f4b1238_t2
+voces/local/eb07d663.wav|Voz local eb07d663
+voces/local/85c8325e_t3.wav|Voz local 85c8325e_t3
+voces/local/c2267ced.wav|Voz local c2267ced
+sonidos/paso_casa.wav|Enfield: paso_casa
+voces/local/a0202380_t3.wav|Voz local a0202380_t3
+voces/local/719b425b_t3.wav|Voz local 719b425b_t3
+voces/local/6765d705.wav|Voz local 6765d705
+voces/local/3127af8e.wav|Voz local 3127af8e
+voces/local/13de05f0.wav|Voz local 13de05f0
+voces/local/4aba7d76.wav|Voz local 4aba7d76
+voces/local/41177983.wav|Voz local 41177983
+voces/local/ac6c4e15.wav|Voz local ac6c4e15
+voces/local/db7e6fc9.wav|Voz local db7e6fc9
+voces/local/36efae13.wav|Voz local 36efae13
+sonidos/flash.wav|Enfield: flash
+sonidos/pieza.wav|Enfield: pieza
+voces/local/d0644f92.wav|Voz local d0644f92
+voces/local/5d87a99b_t3.wav|Voz local 5d87a99b_t3
+voces/local/804d7a6d.wav|Voz local 804d7a6d
+sonidos/cinta.wav|Enfield: cinta
+voces/local/d038fff2.wav|Voz local d038fff2
+voces/local/e8262cbe_t2.wav|Voz local e8262cbe_t2
+voces/local/ca37c8c3.wav|Voz local ca37c8c3
+voces/local/2732acf7.wav|Voz local 2732acf7
+voces/local/e0c56e98_t3.wav|Voz local e0c56e98_t3
+sonidos/voz_ronca.wav|Enfield: voz_ronca
+voces/local/60c3cbe3.wav|Voz local 60c3cbe3
+voces/local/f4497e0f_t2.wav|Voz local f4497e0f_t2
+voces/local/cedb3493_t2.wav|Voz local cedb3493_t2
+voces/local/0c5fcd8c.wav|Voz local 0c5fcd8c
+voces/local/e227b469.wav|Voz local e227b469
+voces/local/8e5bec05.wav|Voz local 8e5bec05
+sonidos/golpe_techo.wav|Enfield: golpe_techo
+voces/local/f17c64bf.wav|Voz local f17c64bf
+voces/local/3375d5a1.wav|Voz local 3375d5a1
+voces/local/db28d08b_t3.wav|Voz local db28d08b_t3
+voces/local/976ffceb_t2.wav|Voz local 976ffceb_t2
+voces/local/da03d078.wav|Voz local da03d078
+sonidos/roce.wav|Enfield: roce

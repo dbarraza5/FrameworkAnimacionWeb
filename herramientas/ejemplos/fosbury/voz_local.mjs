@@ -5,7 +5,9 @@
 // Los subtitulos son los textos "texto" pegados al cuadro en y = 0.74. Cada voz arranca en su subtitulo (o despues de la
 // anterior, con un respiro); el subtitulo se ajusta a lo que dura su voz.
 import fs from "fs"; import path from "path"; import crypto from "crypto"; import {fileURLToPath} from "url";
-const DIR = path.dirname(fileURLToPath(import.meta.url)), CACHE = path.join(DIR, "voces", "local");
+// VOZ_FUENTE=el: la voz final de ElevenLabs (Damián, 2026-12-21), cortada por subtitulo en voces/el (elegidas.json); sonidos "Voz EL …"
+const FUENTE = process.env.VOZ_FUENTE === "el" ? "el" : "local", PREFIJO = FUENTE === "el" ? "Voz EL" : "Voz local";
+const DIR = path.dirname(fileURLToPath(import.meta.url)), CACHE = path.join(DIR, "voces", FUENTE);
 const VOZ = {referencia: "zorro.wav", exageracion: 0.55, cfg: 0.5, temperatura: 0.8};
 const URL = process.env.CHATTERBOX || "http://chatterbox_container:8881";
 const ESCENAS = Array.from({length: 10}, (_, i) => i + 1);
@@ -68,12 +70,12 @@ if (modo === "revisar") {
             if (!fs.existsSync(f)) throw new Error(`falta la voz de "${limpio(d.texto)}" (corre generar)`);
             // solo la parte con voz (sin el silencio de las puntas)
             const x = analizar(f), a = Math.max(0, x.ini - 40), b = Math.min(durWav(f), x.fin + 100), dur = b - a, t = Math.round(Math.max(d.desde + ANTES, fin + RESPIRO));
-            clips.push({sonido: `Voz local ${id}`, t, volumen: 1, recorte: [a, Math.round(b)], fundido: {entrada: 15, salida: 60}}); fin = t + dur;
+            clips.push({sonido: `${PREFIJO} ${id}`, t, volumen: 1, recorte: [a, Math.round(b)], fundido: {entrada: 15, salida: 60}}); fin = t + dur;
             d.desde = t - ANTES; d._fin = Math.round(fin + LEER);
         });
         subs.forEach((d, i) => { d.hasta = Math.min(d._fin, subs[i + 1] ? subs[i + 1].desde : e.duracion); delete d._fin; });
         if (fin > e.duracion) console.log(`  AVISO escena ${n}: la voz termina en ${Math.round(fin)} ms y la escena dura ${e.duracion}`);
-        e.sonidos = [...(e.sonidos || []).filter((s) => !String(s.sonido).startsWith("Voz local")), ...clips]; e.sonido = "lleva";
+        e.sonidos = [...(e.sonidos || []).filter((s) => !/^Voz (local|EL) /.test(String(s.sonido))), ...clips]; e.sonido = "lleva";
         fs.writeFileSync(path.join(DIR, `escena_${n}.voz.json`), JSON.stringify(e));
         console.log(`escena_${n}.voz.json: ${clips.length} voces, la voz termina en ${Math.round(fin)} de ${e.duracion} ms`);
     }

@@ -326,6 +326,8 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
      confundir "Alpinista Hall" con "Alpinista Hall (campamento)".
    - **Un sonido lo reemplaza solo la llave que lo creó.** Con llaves temporales, un sonido de otra fase no se puede pisar: subirlo
      con otro nombre.
+   - **Nunca escala 0** (ni `escala_x`/`escala_y` en 0, fija o al inicio de las claves): el render deja de dibujar todo lo que viene después
+     en la lista, sin error. Para que algo aparezca creciendo, empezar en 0,02 con `opacidad: 0` y encenderla en el mismo instante.
    - **`| tail -1` esconde los errores**: buscar "ERROR" en la salida completa.
 8. **Agregar un campo nuevo al motor** (una capacidad general, no un truco para un caso):
    1. el motor (`src/Clases/...`);
@@ -419,12 +421,13 @@ Solo por la API: el editor no tiene controles para esto. Todo es opcional; sin `
   - `z: 800` y claves `z`;
   - la `z` de una parte se **suma** a la de su objeto;
   - sin giro son **cartones**: siempre de frente a la cámara, se agrandan y achican alrededor de sus pies (su ancla).
+    - **Ojo con lo fijo:** una pared, un monitor o un cartel plano sin giro también es cartón, y al girar la cámara parece que se da vuelta hacia ella. Con `rot_y: 0.01` (un giro invisible) se proyecta como un plano de verdad. Ver la regla 20 de `reglas_animacion.md`.
 - **Giro 3D** (fase 2) de objetos y partes: `rot_y` (sobre el eje vertical; + = el lado derecho se aleja) y `rot_x` (sobre el horizontal; + = el borde de arriba se aleja), ambos con claves y `bucle`.
   - **Pivote:** giran alrededor de su ancla: los pies en los objetos, `pivote` en las partes. Para una puerta, el pivote va en la bisagra.
   - **Jerarquía:** los giros se encadenan. El picaporte, hijo de la hoja, gira con ella.
   - **Perspectiva:** el lado que se aleja se ve más chico, como un trapecio; el dibujo pasa cada punto por la proyección.
   - **De espaldas:** por defecto se ve el dibujo espejado. `dorso: "oculto"` no lo dibuja.
-  - **Frente y reverso:** partes con `cara: "frente"` o `cara: "atras"`, cada una se ve solo de su lado. La de atrás se dibuja **como se ve desde atrás** y el motor la refleja (ejemplo: la carta de `herramientas/ejemplos/tres_d/giros/`). Sin giro, la cara de atrás no se ve.
+  - **Frente y reverso:** partes con `cara: "frente"` o `cara: "atras"`, cada una se ve solo de su lado. **Ojo** (¿Cómo llegué aquí?, 2026-12-22): en la práctica, la cara de atrás **no** salió espejada por el motor (el escudo del revés hubo que dibujarlo espejado a mano), y una pieza chica con `en` propio se ordenó por su ancla y quedó **detrás** del fondo de su misma cara. Las piezas chicas encima de un fondo van con coordenadas absolutas, sin `en`. Ejemplo: `escudo()` en `comollegue/mundo.mjs`. La de atrás se dibuja **como se ve desde atrás** y el motor la refleja (ejemplo: la carta de `herramientas/ejemplos/tres_d/giros/`). Sin giro, la cara de atrás no se ve.
   - **Límites:** los giros 3D se aplican después de la rotación 2D de toda la cadena. Si un objeto girado atraviesa a otro, el orden por distancia puede fallar: el pintor no corta polígonos.
 - **Sólidos** (fase 3): en objetos y partes, `solido: {...}` en vez de una forma, con `color` (el color base; la luz lo sombrea por cara). Coordenadas desde los pies, `z` hacia adentro:
   - `{tipo: "caja", ancho, alto, fondo, caras?: {frente, atras, izquierda, derecha, arriba, abajo}}`: apoyada en el piso y centrada en x y z. `frente` mira a la cámara;
@@ -452,6 +455,7 @@ Solo por la API: el editor no tiene controles para esto. Todo es opcional; sin `
   - `giro_x`: mirar hacia arriba (+);
   - `giro_z`: inclinar la cámara en sentido horario;
   - `fov`: el valor fijo da la fuerza de la perspectiva (45 por defecto, entre 1 y 170). Con claves es un **zoom de lente**: la cámara no se mueve. Para un "vértigo", animar `fov` y `z` juntos;
+    - **La posición del ojo sale del `fov` FIJO** (`camara.fov`), no del animado: el ojo está en `z_clave − (ancho/2)/tan(fov_fijo/2)` (`Proyeccion.js`, `fov_base`). Si una escena junta tomas con distinto `fov` (rondas de cámaras de seguridad, un zoom), hay que calcular todas las claves de `z` con el `fov` fijo. Si no, cada toma queda corrida hacia adelante o hacia atrás. Pasó en Cámara 4, fase 5: la escena empezaba con un zoom (fov 34) y el aula de después salía vista desde lejos. Ver `vigilancia()` en `herramientas/ejemplos/camara4/tomas.mjs`.
   - `mira: [x, y, z]` o `mira: "<objeto>"`: calcula `giro_x` y `giro_y` para apuntar ahí (y los ignora si también vienen);
   - `centro`, `zoom` y `tamano` siguen funcionando como en 2D.
 - **Orden de dibujo:** en cada nivel, primero lo más lejos. Si dos objetos están a la misma distancia, decide lo de siempre (`plano`, pies, `capa`).
@@ -474,6 +478,12 @@ Solo por la API: el editor no tiene controles para esto. Todo es opcional; sin `
 - **Encuadre con subtítulos (vertical):** la cámara mira al centro del cuadro. Para que la acción quede por encima de la franja del narrador, se apunta un poco **por debajo** del tema (en la ballena, unos 330 px a la distancia de la órbita).
 - **Editor:** en una escena 3D, el lienzo muestra la vista proyectada con un aviso arriba. **No selecciona ni arrastra** objetos con el mouse ni con las flechas: el arrastre del mouse panea la vista. Los objetos se eligen en la lista (se marcan con su caja proyectada) y se cambian con el Inspector o desde la autoría.
 - **Validación:** el compilador avisa si dos objetos quietos con sólido se atraviesan. Se pueden dibujar en mal orden: conviene separarlos o hacerlos partes de un mismo objeto.
+- **Planos grandes (paredes, techos) en primera persona** (Enfield, fase 1): el orden de dibujo y la ocultación de un objeto girado usan su **ancla**. Anclar cada pared en su **centro** (`rect: [-L/2, ...]`), partirla en tramos de ~100 y poner un fondo oscuro muy lejos para tapar huecos. Con el ancla en una esquina, la pared del fondo tapaba la silla y los tramos se ocultaban al girar la cámara. Ejemplo: `herramientas/ejemplos/enfield/prueba_pov.mjs`.
+- **Cosas pegadas a una pared** (Alcatraz, fase 4: rejilla, carteles, notas): se ordenan por la profundidad del **ancla** a lo largo de la mirada, no por su z. Con 1 u de separación, una cámara un poco girada o mirando hacia abajo deja el ancla de la pared (a media altura) "más cerca", y la pared tapa la cosa. Hay que separarlas **3 a 5 u** de la pared, o poner la cámara a la altura de la cosa y mirando derecho. Lo mismo vale delante de una reja: las notas que salen de una celda van a ~50 u de los barrotes. Ejemplo: `herramientas/ejemplos/alcatraz/escenas.mjs` (escena 4).
+- **Claves `x` / `y` de una parte** se suman a su `en`; las de un objeto, en cambio, son la posición. Por eso, al pasar un objeto a parte de otro, sus claves se tienen que convertir en desplazamientos.
+  - **Ojo (¿Cómo llegué aquí?, 2026-12-22):** en una parte de un dibujo con `circulo`/`elipse`, las claves `x`/`y` **reemplazaron** su `en`: las pupilas quedaron en el mentón (0, 0). Lo seguro es poner la parte dentro de un grupo con el `en` y las claves en la parte de adentro, sin `en`. Ejemplo: `c_ojo` en `comollegue/gancho3d.mjs`.
+- **Validador 3D** (`lib/revisiones.mjs`, `saltosYCapas3d`): `[salto3d]` marca un objeto que se deja de dibujar (o aparece) de golpe dentro del cuadro sin corte de cámara, porque su ancla queda detrás de la cámara. `[capas3d]` marca un plano girado que se dibuja encima de algo que está delante. Para que una pared se ordene como **fondo**, se corre su ancla hacia atrás y se compensa en el dibujo: con `rect` en las paredes con `rot_y: 90` (`lado(..., atras)` de `alcatraz/mundo.mjs`) y con `z` en las partes de las paredes de frente. Los frentes anchos van en tramos anclados en su centro (`planoTramos`). **Las partes de un mismo objeto también se ordenan por su ancla:** un muro de una sola parte, anclado al centro, tapa las rejas de los costados que van delante. Hay que partirlo en un tramo por reja y poner cada reja unas 2 u delante de su tramo. El validador no lo ve, porque compara objetos enteros.
+- **Paredes altas: el ancla también a media altura** (Cámara 4, fase 4). Usar `en: [x, -alto/2]` con `rect: [-50, -alto/2, 50, alto/2]`. Con el ancla en el piso, cuando la cámara mira hacia arriba o hacia abajo la pared cuenta como más cercana y tapa lo que tiene delante (una figura en un descanso, un monitor). Además: nada de paredes justo detrás o al lado de la cámara (se proyectan mal), y un fondo negro delante y otro detrás (sin techo se ve blanco). Ejemplo: `herramientas/ejemplos/camara4/escuela.mjs`.
 - **Objetos en pantalla:** `pantalla: true` en un objeto (y sus partes) hace que no pase por la cámara 3D.
   - **Coordenadas:** son **de la pantalla**, en px del cuadro de la cámara (0, 0 arriba a la izquierda; en vertical, de 720 × 1280), y no se mueven con la cámara.
   - **Orden:** se dibujan encima de todo.

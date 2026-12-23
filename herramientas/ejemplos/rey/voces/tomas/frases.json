@@ -1,0 +1,243 @@
+{
+ "1": {
+  "dur": 7.92,
+  "frases": [
+   [
+    "Todo el reino aplaudía el traje nuevo del emperador.",
+    0,
+    3.36
+   ],
+   [
+    "Había un pequeño problema: el traje no existía.",
+    3.84,
+    8
+   ]
+  ]
+ },
+ "2": {
+  "dur": 10,
+  "frases": [
+   [
+    "Había una vez un emperador al que solo le importaba la ropa.",
+    0,
+    4.2
+   ],
+   [
+    "Tenía un traje para cada hora del día…",
+    4.4,
+    7.12
+   ],
+   [
+    "…y mientras se cambiaba, el reino esperaba.",
+    7.16,
+    10.08
+   ]
+  ]
+ },
+ "3": {
+  "dur": 10.56,
+  "frases": [
+   [
+    "Un día llegaron al palacio dos forasteros.",
+    0,
+    3.2
+   ],
+   [
+    "Dijeron que eran tejedores, y que su tela era la más hermosa del mundo.",
+    3.44,
+    8.08
+   ],
+   [
+    "Pero tenía un secreto.",
+    8.64,
+    10.64
+   ]
+  ]
+ },
+ "4": {
+  "dur": 9.92,
+  "frases": [
+   [
+    "Era invisible para los tontos y para quien no merecía su cargo.",
+    0,
+    3.84
+   ],
+   [
+    "«Así sabré quién sirve en mi reino», pensó el emperador.",
+    4.32,
+    7.84
+   ],
+   [
+    "Y les pagó por adelantado.",
+    8.24,
+    10
+   ]
+  ]
+ },
+ "5": {
+  "dur": 9.2,
+  "frases": [
+   [
+    "Pidieron seda fina e hilo de oro, y lo guardaron todo en sus bolsas.",
+    0,
+    4.72
+   ],
+   [
+    "Después trabajaron día y noche… en telares vacíos.",
+    4.96,
+    9.28
+   ]
+  ]
+ },
+ "6": {
+  "dur": 10.72,
+  "frases": [
+   [
+    "El emperador mandó a su ministro más sabio.",
+    0,
+    2.72
+   ],
+   [
+    "El anciano miró el telar y no vio nada. «¿Seré tonto?», pensó.",
+    3.2,
+    7.92
+   ],
+   [
+    "Por las dudas, elogió los colores.",
+    8.4,
+    10.8
+   ]
+  ]
+ },
+ "7": {
+  "dur": 10.08,
+  "frases": [
+   [
+    "Al fin fue el emperador en persona, con toda su corte.",
+    0,
+    3.6
+   ],
+   [
+    "Tampoco vio nada. Pero si todos los demás la veían…",
+    4,
+    8.24
+   ],
+   [
+    "«¡Magnífico!», dijo.",
+    8.34,
+    10.16
+   ]
+  ]
+ },
+ "8": {
+  "dur": 11.52,
+  "frases": [
+   [
+    "La víspera del desfile, los tejedores lo vistieron,",
+    0,
+    3.36
+   ],
+   [
+    "pieza por pieza, con muchísimo cuidado.",
+    3.52,
+    6.4
+   ],
+   [
+    "Los chambelanes levantaron la cola del traje…",
+    6.96,
+    10
+   ],
+   [
+    "…o eso parecía.",
+    10.08,
+    11.6
+   ]
+  ]
+ },
+ "9": {
+  "dur": 8.56,
+  "frases": [
+   [
+    "Y salió a la calle. La gente no veía ningún traje,",
+    0,
+    3.76
+   ],
+   [
+    "pero nadie quería parecer tonto.",
+    3.84,
+    5.92
+   ],
+   [
+    "«¡Qué tela! ¡Qué colores!»",
+    6.16,
+    8.64
+   ]
+  ]
+ },
+ "10": {
+  "dur": 14.56,
+  "frases": [
+   [
+    "Hasta que un niño dijo en voz alta lo que todos estaban viendo:",
+    0,
+    3.92
+   ],
+   [
+    "«¡Pero si va desnudo!»",
+    3.94,
+    5.76
+   ],
+   [
+    "Su padre exclamó: «¡Escuchen al niño! Él no sabe mentir».",
+    5.84,
+    10.16
+   ],
+   [
+    "Y la verdad corrió de boca en boca, hasta que todo el pueblo lo gritó.",
+    10.2,
+    14.64
+   ]
+  ]
+ },
+ "11": {
+  "dur": 14.48,
+  "frases": [
+   [
+    "El emperador sintió vergüenza, porque sabía que tenían razón.",
+    0,
+    4.08
+   ],
+   [
+    "Pero el desfile debía seguir.",
+    4.56,
+    6.52
+   ],
+   [
+    "Así que levantó la cabeza y caminó más orgulloso que nunca,",
+    6.72,
+    10.72
+   ],
+   [
+    "mientras los chambelanes sostenían una cola que no existía.",
+    10.8,
+    14.56
+   ]
+  ]
+ },
+ "12": {
+  "dur": 5.84,
+  "frases": [
+   [
+    "¿Cuántas veces hemos aplaudido algo en lo que no creemos…",
+    0,
+    3.92
+   ],
+   [
+    "…solo para no quedarnos solos?",
+    3.96,
+    5.92
+   ]
+  ]
+ },
+ "_": "Voz del narrador (ElevenLabs, Damián BPwS5yO6aXvwg8auqNwS, eleven_v4), una toma por escena (voces/tomas/escena_N.wav). Frases = los subtitulos de la escena, con inicio y fin en segundos (tiempos por palabra de ElevenLabs)."
+}

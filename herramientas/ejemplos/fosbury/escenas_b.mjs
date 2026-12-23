@@ -5,7 +5,7 @@ import {saltador, persona, silueta, esqueleto, frente, FLOP, TEC_FLOP, DICK, GRI
 import {crearSalto, muestras} from "./salto.mjs";
 import {curva, cinta} from "../anime/dibujo.mjs";
 import {estadio, colegio, contador, recorte, pezBote, calendario, pizarra, globo, ojos, confeti, podio, medallaPecho, pz, rect, disco, G_, GY, TINTA} from "./mundo.mjs";
-import {r2, M, T, sub, enMundo, visible, prefija, saltoP, escribe, salto_en, camara, ventana, textoGlobo} from "./util.mjs";
+import {r2, M, T, sub, enMundo, visible, prefija, saltoP, escribe, marca, salto_en, camara, ventana, textoGlobo} from "./util.mjs";
 
 // antes de "desde" el saltador espera fuera de cuadro (lejos); pasa a su lugar en 1 ms, justo en el corte
 const desdeAhi = (pose, desde) => (s) => s < desde ? {...pose(desde), cad: [-20000, 0]} : pose(s);
@@ -38,6 +38,7 @@ const ojosEn = (ox, op) => ojos("ojo", op).map((o) => ({...o, en: [(o.en ? o.en[
         globo("gl_1", BX - 120, 360, 300, 116, 15400, {cola: 1, fin: DUR}), globo("gl_2", BX + 170, 520, 260, 110, 16000, {cola: -1, fin: DUR})];
     const cam = camara([[0, CX, 700, 0.95], [1400, CX, 700, 0.95], [2400, CX - 120, 540, 1.3], [5600, CX - 110, 550, 1.32], [6600, CX + 150, 880, 1.3], [9999, CX + 160, 880, 1.32, "mantener"],
         [10000, BX - 760, 790, 1.35], [13999, BX - 760, 790, 1.4, "mantener"], [14000, sd.pose(14000).cad[0] + 200, 790, 1.15], [sd.cumbre, BX + 20, 720, 1.0], [DUR - 1, BX + 40, 700, 1.0]]);
+    marca(6, {papel: [2020, 6420], tiza: [10000], salta: [14000], cae: [sd.cae], globos: [15400, 16000]});
     escribe(6, "6. Las burlas", DUR, cam, objs, [
         textoGlobo("«EL SALTADOR MÁS\nFLOJO DEL MUNDO»", CX - 120, 365, 2150, 9999, 24), textoGlobo("«COMO UN PEZ\nEN UN BOTE»", CX + 150, 730, 6550, 9999, 26),
         textoGlobo("«El saltador más\nflojo del mundo»", BX - 120, 360, 15700, DUR, 26), textoGlobo("«Como un pez\nen un bote»", BX + 170, 520, 16300, DUR, 26),
@@ -62,6 +63,7 @@ const ojosEn = (ox, op) => ojos("ojo", op).map((o) => ({...o, en: [(o.en ? o.en[
     // antes de 3500 el Dick que salta esta fuera de cuadro (empieza a correr lejos) y despues queda en la colchoneta, fuera del plano de la fila
     const cam = camara([[0, FX + 260, 820, 1.05], [3499, FX + 300, 815, 1.08, "mantener"], [3500, BX + 60, 770, 0.95], [7499, BX + 70, 770, 0.96, "mantener"], [7500, BX + 20, 755, 1.0], [10499, BX + 30, 755, 1.0, "mantener"],
         [10500, FX + 260, 820, 1.05], [DUR - 1, FX + 300, 815, 1.1]]);
+    marca(7, {salta: J.map((j) => j.a), cae: J.map((j) => j.s.cae), fuera: fuera.slice(0, 4)});
     escribe(7, "7. México 1968", DUR, cam, objs, [T("Juegos de México, 1968", 200, 3400, 0.13, 42), T("Final de salto alto", 3600, 7000, 0.13, 40),
         ...J.map((j) => enMundo(j.h.toFixed(2).replace(".", ",") + " m", BX - 160, 360, j.a + 150, j.b - 1, 40)),
         sub("Cinco años después llegó a los Juegos\nde México, con 21 años.", 200, 4200), sub("Nadie lo conocía.", 4300, 5800), sub("Pero pasó cada altura\nal primer intento.", 5900, 10200), sub("Al final, solo quedaban dos.", 10400, DUR - 200)]);
@@ -82,13 +84,14 @@ const ojosEn = (ox, op) => ojos("ojo", op).map((o) => ({...o, en: [(o.en ? o.en[
         ...ventana(persona("dkq_", (t) => SX + 3 * Math.sin(t / 330), balancea, muestras(DUR, 60), DICK), [[0, 2800], [8400, 10400]]),
         ...saltador("dk_", desdeAhi(pose, 2800), tsDesde(2800, DUR)),
         ...[P1, P2, P3].flatMap((P) => P.delante),
-        globo("gl_1", BX - 130, 360, 300, 116, 200, {cola: 1, fin: POP}), globo("gl_2", BX + 170, 500, 260, 110, 200, {cola: -1, fin: POP + 120}),
+        globo("gl_1", BX - 130, 360, 300, 116, 2800, {cola: 1, fin: POP}), globo("gl_2", BX + 170, 500, 260, 110, 2800, {cola: -1, fin: POP + 120}),
         confeti("conf1", BX - 130, 360, POP), confeti("conf2", BX + 170, 500, POP + 120), confeti("conf3", BX + 20, 250, POP + 260, {cuantos: 30, fuerza: 1.3}),
-        contador("cont", BX - 160, 200, "", {e: 0.8, t0: 150}), ...ojosEn(OX, {t0: 10400 + 150, gira: 12300, fin: 16200})];
+        contador("cont", BX - 160, 200, "", {e: 0.8, t0: 2850}), ...ojosEn(OX, {t0: 10400 + 150, gira: 12300, fin: 16200})];
     const cam = camara([[0, SX + 250, 780, 0.95], [2799, SX + 270, 780, 0.97, "mantener"], [2800, BX + 50, 760, 0.95], [5599, BX + 60, 760, 0.96, "mantener"], [5600, BX + 10, 740, 1.02], [8399, BX + 20, 740, 1.03, "mantener"],
         [8400, SX + 10, GY - 170, 1.6], [10399, SX + 10, GY - 175, 1.75, "mantener"], [10400, OX + 360, 640, 1], [16199, OX + 360, 640, 1, "mantener"], [16200, BX + 60, 600, 1.0], [DUR - 1, BX + 60, 620, 0.95]]);
-    escribe(8, "8. El último salto", DUR, cam, objs, [enMundo("2,24 m", BX - 160, 200, 300, 10400, 40), enMundo("2,24 m", BX - 160, 200, 16200, DUR, 40),
-        textoGlobo("«El saltador más\nflojo del mundo»", BX - 130, 360, 400, POP), textoGlobo("«Como un pez\nen un bote»", BX + 170, 500, 400, POP + 120),
+    marca(8, {salta: [2800, 5600, 16200], barra: [f1.cumbre - 40, f2.cumbre - 40], cae: [f1.cae, f2.cae, fin.cae], respira: [8400], miedo: [10400], pop: [POP]});
+    escribe(8, "8. El último salto", DUR, cam, objs, [enMundo("2,24 m", BX - 160, 200, 2900, 10400, 40), enMundo("2,24 m", BX - 160, 200, 16200, DUR, 40),
+        textoGlobo("«El saltador más\nflojo del mundo»", BX - 130, 360, 3000, POP), textoGlobo("«Como un pez\nen un bote»", BX + 170, 500, 3000, POP + 120),
         T("Tercer y último intento", 8500, 10300, 0.13, 40), T("ORO\nRÉCORD OLÍMPICO", POP + 1300, DUR - 100, 0.3, 54, "#f4c75a"),
         sub("La barra subió a\ndos metros veinticuatro.", 200, 2700), sub("Falló una vez.", 2900, 5400), sub("Falló dos.", 5700, 8200), sub("En su último intento,\ncorrió hacia ella…", 8500, 11700), sub("…y se dio vuelta.", 11800, 13300),
         sub("Medalla de oro\ny récord olímpico.", POP + 1400, DUR - 200)], {temblor: {desde: POP, hasta: POP + 1200, amplitud: 7}});
@@ -150,7 +153,7 @@ const ojosEn = (ox, op) => ojos("ojo", op).map((o) => ({...o, en: [(o.en ? o.en[
         chalk("FLOP", 0, B - 170, 3300, FIN1, 32, oro), chalk("el centro pasa ¡por DEBAJO!", 0, B - 128, 5800, FIN1, 24, oro),
         ...anios.map(([a, d, hh]) => textoGlobo(String(a), OX + 1240, 448, d, hh, 44)), enMundo("2,45 m", OX + 1530, 430, 13200, DUR, 40),
         T("1972: 28 de 40", 8800, 11400, 0.13, 42), T("Hoy: todos", 13600, DUR - 100, 0.13, 46, "#f4c75a"),
-        sub("El secreto: al arquearse, el centro de su\ncuerpo podía pasar por debajo de la barra.", 200, FIN1 - 200), sub("Cuatro años después, siete de cada diez\nsaltadores olímpicos saltaban como él.", 8300, 13400), sub("Hoy, todos.", 13700, DUR - 200)]);
+        sub("El secreto: al arquearse,\nel centro de su cuerpo podía\npasar por debajo de la barra.", 200, FIN1 - 200), sub("Cuatro años después, siete de cada diez\nsaltadores olímpicos saltaban como él.", 8300, 13400), sub("Hoy, todos.", 13700, DUR - 200)]);
 }
 
 // ================================================================ 10. Cierre

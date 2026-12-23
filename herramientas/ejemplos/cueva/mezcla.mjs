@@ -3,8 +3,9 @@
 //   node herramientas/ejemplos/cueva/mezcla.mjs  -> sonidos/mezcla_previa.wav + niveles de voz y fondo por escena
 import fs from "fs"; import path from "path"; import {fileURLToPath} from "url";
 const DIR = path.dirname(fileURLToPath(import.meta.url)), R = 44100;
+const ARCH_EL = {"gota": "gota", "respiración": "respiracion", "salpicadura": "salpicadura", "lápiz": "lapiz", "corriente": "corriente", "burbujas": "burbujas", "lluvia": "lluvia", "trueno": "trueno", "aire": "aire", "bomba": "bomba", "viento": "viento", "grillos": "grillos", "ambiente": "cueva"};
 const ARCH = {"Cueva: gota suave": "sonidos/gota_suave.wav", "Cueva: respiración suave": "sonidos/respiracion_suave.wav", "Cueva: salpicadura suave": "sonidos/salpicadura_suave.wav", "Cueva: lápiz suave": "sonidos/lapiz_suave.wav", "Cueva: corriente suave": "sonidos/corriente_suave.wav", "Cueva: burbujas suave": "sonidos/burbujas_suave.wav", "Cueva: ambiente": "sonidos/cueva.wav", "Cueva: respiración": "sonidos/respiracion.wav", "Cueva: lápiz": "sonidos/lapiz.wav", "Voz: niño": "voces/tomas/nino.wav", "Voz: buzo": "voces/tomas/buzo.wav", "Voz: escena 7b": "voces/tomas/escena_7.wav"};
-const archivo = (s) => ARCH[s] || (s.startsWith("Voz: escena ") ? `voces/tomas/escena_${s.slice(12)}.wav` : s.startsWith("Música: escena ") ? `sonidos/musica_${s.slice(15)}.wav` : `sonidos/${s.slice(7)}.wav`);
+const archivo = (s) => ARCH[s] || (s.startsWith("Cueva (EL): ") ? `sonidos_el_norm/${ARCH_EL[s.slice(12)]}.wav` : s.startsWith("Música (LD): escena ") ? `sonidos_el_norm/ld_${s.slice(20)}.wav` : s.startsWith("Voz: escena ") ? `voces/tomas/escena_${s.slice(12)}.wav` : s.startsWith("Música: escena ") ? `sonidos/musica_${s.slice(15)}.wav` : `sonidos/${s.slice(7)}.wav`);
 const cache = {};
 const leer = (s) => { if (cache[s]) return cache[s]; const b = fs.readFileSync(path.join(DIR, archivo(s)));
     let o = 12, sr = 0, d = null; while (o + 8 <= b.length) { const id = b.toString("ascii", o, o + 4), n = b.readUInt32LE(o + 4); if (id === "fmt ") sr = b.readUInt32LE(o + 12); if (id === "data") { d = b.subarray(o + 8, o + 8 + n); break; } o += 8 + n + (n % 2); }

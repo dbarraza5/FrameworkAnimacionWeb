@@ -29,10 +29,17 @@ export function cabeza(pre, {piel = 0, pelo = 0, vista = "frente", ojos = "abier
 
 // corre las claves des ms hacia atras (para que no caminen todos a la vez)
 export const adelanta = (l, des) => { if (!des) return l; const s = l.map(([t, v, i]) => [Math.round(t - des), v, i]), j = s.findIndex((k) => k[0] > 0); if (j < 1) return s; const a = s[j - 1], b = s[j], u = -a[0] / (b[0] - a[0]), q = u * u * (3 - 2 * u); return [[0, r2(a[1] + (b[1] - a[1]) * q), "lineal"], ...s.slice(j)]; };
+// casco de espeleologo con lampara (Nutty Putty). Origen: base del cuello, como la cabeza
+export const cascoDe = (pre, color, atras = false) => { const CS = mezcla(color, "#0c1226", 0.38), CL = mezcla(color, "#ffffff", 0.3);
+    return [pieza(pre + "cs", curva([[-39, -42, 1], [-37, -68], [-22, -90], [0, -96], [22, -90], [37, -68], [39, -42, 1], [0, -50]], 4), color, {degradado: cel([-38, -60], [38, -80], 0.34, CS, color, CL, 0.8)}),
+        pieza(pre + "csa", cinta([[-44, -44], [-20, -48], [20, -48], [44, -44]], () => 5), CS),
+        ...(atras ? [pieza(pre + "csb", curva([[-12, -60, 1], [12, -60, 1], [12, -44, 1], [-12, -44, 1]], 2), "#2a2a30")]
+            : [{nombre: pre + "csl", en: [0, -76], circulo: {r: 10, lados: 16}, color: "#3a3a42", borde: T0}, {nombre: pre + "csf", en: [0, -76], circulo: {r: 6, lados: 14}, color: "#fff4d0", borde: T0},
+               {nombre: pre + "csh", en: [0, -76], mezcla: "suma", circulo: {r: 30, lados: 20}, color: "#ffe6a8", borde: T0, degradado: radial([0, 0], 30, [[0, "rgba(255,236,180,0.7)"], [1, "rgba(255,220,150,0)"]])}])]; };
 // persona de pie, de frente o de espaldas (alto ~260). camina: {per, hasta}
 const BRAZOS = {abajo: (l) => [[32 * l, -182], [46 * l, -146], [44 * l, -108]], pecho: (l) => [[32 * l, -182], [50 * l, -146], [10 * l, -136]], carta: (l) => [[32 * l, -182], [50 * l, -142], [24 * l, -128]],
     alza: (l) => l > 0 ? [[32, -182], [62, -206], [58, -250]] : [[-32, -182], [-46, -146], [-44, -108]]};
-export function dePie(pre, {tela = "#c2412e", pantalon = "#26324a", botas = "#141821", impermeable = false, sombrero = false, brazos = "abajo", ...cab} = {}, {camina, fin = 4000, des = 0, mira = null} = {}) {
+export function dePie(pre, {tela = "#c2412e", pantalon = "#26324a", botas = "#141821", impermeable = false, sombrero = false, casco = null, brazos = "abajo", ...cab} = {}, {camina, fin = 4000, des = 0, mira = null} = {}) {
     const cd = (camina && camina.des) || 0, anda = (a, b, p, h, d = 0) => adelanta(vaiven(a, b, p, h + cd, d), cd), br = (camina && camina.brazos) || 1;
     const TS = mezcla(tela, "#0c1226", 0.42), TL = mezcla(tela, "#ffe2b0", 0.22), [P] = PIELES[cab.piel || 0], per = camina ? camina.per : 1000;
     const pierna = (n, x, d, c) => ({nombre: pre + n, pivote: [x, -104], claves: {escala_y: camina ? anda(1, 0.84, per, camina.hasta, d) : [[0, 1]]}, partes: [
@@ -42,7 +49,7 @@ export function dePie(pre, {tela = "#c2412e", pantalon = "#26324a", botas = "#14
         {nombre: pre + n + "h", en: pts[pts.length - 1], circulo: {r: 8.5, lados: 12}, color: P, borde: T0}]});
     const B = BRAZOS[brazos], baja = impermeable ? -56 : -96, an = impermeable ? 52 : 38;
     const torso = pieza(pre + "to", curva([[-15, -198], [15, -198], [36, -188], [42, -150], [an, baja, 1], [-an, baja, 1], [-42, -150], [-36, -188]], 4), tela, {degradado: cel([-44, -120], [44, -160], 0.3, TS, tela, TL, 0.82)});
-    const gorro = !sombrero ? [] : [pieza(pre + "s1", curva([[-62, -44, 1], [0, -98, 1], [62, -44, 1], [0, -34]], 4), "#d9b46a", {degradado: cel([-60, -50], [60, -60], 0.42, "#a27a3c", "#d9b46a")}),
+    const gorro = casco ? cascoDe(pre, casco, cab.vista === "espalda") : !sombrero ? [] : [pieza(pre + "s1", curva([[-62, -44, 1], [0, -98, 1], [62, -44, 1], [0, -34]], 4), "#d9b46a", {degradado: cel([-60, -50], [60, -60], 0.42, "#a27a3c", "#d9b46a")}),
         tinta(pre + "s2", [[0, -94], [-18, -64], [-26, -40]], 3, "#a27a3c"), tinta(pre + "s3", [[0, -94], [20, -64], [28, -40]], 3, "#a27a3c")];
     // de espaldas los brazos van detras del cuerpo (se dibujan antes del torso)
     const brazos2 = [brazo("bi", -1, 0, B(-1)), brazo("bd", 1, per / 2, B(1))], atras = cab.vista === "espalda";

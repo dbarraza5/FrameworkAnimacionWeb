@@ -1,0 +1,68 @@
+sonidos/arena.wav|Fosbury: arena
+sonidos/arrastre.wav|Fosbury: arrastre
+sonidos/barra.wav|Fosbury: barra
+sonidos/calendario.wav|Fosbury: calendario
+sonidos/colegio.wav|Fosbury: colegio
+sonidos/decepcion.wav|Fosbury: decepcion
+sonidos/espuma.wav|Fosbury: espuma
+sonidos/estadio.wav|Fosbury: estadio
+sonidos/explota.wav|Fosbury: explota
+sonidos/impulso.wav|Fosbury: impulso
+sonidos/latido.wav|Fosbury: latido
+sonidos/medalla.wav|Fosbury: medalla
+sonidos/musica_1.wav|Fosbury: musica_1
+sonidos/musica_10.wav|Fosbury: musica_10
+sonidos/musica_2.wav|Fosbury: musica_2
+sonidos/musica_3.wav|Fosbury: musica_3
+sonidos/musica_4.wav|Fosbury: musica_4
+sonidos/musica_5.wav|Fosbury: musica_5
+sonidos/musica_6.wav|Fosbury: musica_6
+sonidos/musica_7.wav|Fosbury: musica_7
+sonidos/musica_8.wav|Fosbury: musica_8
+sonidos/musica_9.wav|Fosbury: musica_9
+sonidos/ovacion.wav|Fosbury: ovacion
+sonidos/papel.wav|Fosbury: papel
+sonidos/pasos.wav|Fosbury: pasos
+sonidos/plop.wav|Fosbury: plop
+sonidos/respira.wav|Fosbury: respira
+sonidos/risas.wav|Fosbury: risas
+sonidos/tic.wav|Fosbury: tic
+sonidos/tiza.wav|Fosbury: tiza
+sonidos/viento.wav|Fosbury: viento
+voces/el/esc10_1c.wav|Voz EL esc10_1c
+voces/el/esc10_2c.wav|Voz EL esc10_2c
+voces/el/esc10_3c.wav|Voz EL esc10_3c
+voces/el/esc1_1c.wav|Voz EL esc1_1c
+voces/el/esc1_2c.wav|Voz EL esc1_2c
+voces/el/esc1_3c.wav|Voz EL esc1_3c
+voces/el/esc2_1c.wav|Voz EL esc2_1c
+voces/el/esc2_2c.wav|Voz EL esc2_2c
+voces/el/esc2_3c.wav|Voz EL esc2_3c
+voces/el/esc3_1c.wav|Voz EL esc3_1c
+voces/el/esc3_2c.wav|Voz EL esc3_2c
+voces/el/esc3_3c.wav|Voz EL esc3_3c
+voces/el/esc4_1c.wav|Voz EL esc4_1c
+voces/el/esc4_2c.wav|Voz EL esc4_2c
+voces/el/esc4_3c.wav|Voz EL esc4_3c
+voces/el/esc4_4c.wav|Voz EL esc4_4c
+voces/el/esc4_5c.wav|Voz EL esc4_5c
+voces/el/esc5_1c.wav|Voz EL esc5_1c
+voces/el/esc5_2c.wav|Voz EL esc5_2c
+voces/el/esc6_1c.wav|Voz EL esc6_1c
+voces/el/esc6_2c.wav|Voz EL esc6_2c
+voces/el/esc6_3c.wav|Voz EL esc6_3c
+voces/el/esc6_4c.wav|Voz EL esc6_4c
+voces/el/esc6_5c.wav|Voz EL esc6_5c
+voces/el/esc7_1c.wav|Voz EL esc7_1c
+voces/el/esc7_2c.wav|Voz EL esc7_2c
+voces/el/esc7_3c.wav|Voz EL esc7_3c
+voces/el/esc7_4c.wav|Voz EL esc7_4c
+voces/el/esc8_1c.wav|Voz EL esc8_1c
+voces/el/esc8_2c.wav|Voz EL esc8_2c
+voces/el/esc8_3c.wav|Voz EL esc8_3c
+voces/el/esc8_4c.wav|Voz EL esc8_4c
+voces/el/esc8_5c.wav|Voz EL esc8_5c
+voces/el/esc8_6c.wav|Voz EL esc8_6c
+voces/el/esc9_1c.wav|Voz EL esc9_1c
+voces/el/esc9_2c.wav|Voz EL esc9_2c
+voces/el/esc9_3c.wav|Voz EL esc9_3c

@@ -1053,8 +1053,10 @@ function EditorEvento(props){
             </section>
 
             {/* ---- modo Dibujo: editor de figuras (aun con su aspecto anterior) ---- */}
+            {/* solo se monta en modo Dibujo: oculto, se volvia a renderizar con cada cambio del editor
+                (un selector por grupo) y bajaba el lienzo a ~1 cuadro por segundo en escenas grandes */}
             <div className="ed-dibujo">
-                {edicion_figuras}
+                {modo === "dibujo" && edicion_figuras}
             </div>
 
             <BarraEstado refLienzo={refLienzo}/>

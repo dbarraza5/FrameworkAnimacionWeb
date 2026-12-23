@@ -1,0 +1,36 @@
+sonidos/afuera.wav|Nutty: afuera
+sonidos/clic.wav|Nutty: clic
+sonidos/concreto.wav|Nutty: concreto
+sonidos/cuerda.wav|Nutty: cuerda
+sonidos/cueva.wav|Nutty: cueva
+sonidos/derrumbe.wav|Nutty: derrumbe
+sonidos/falla.wav|Nutty: falla
+sonidos/gateo.wav|Nutty: gateo
+sonidos/golpe.wav|Nutty: golpe
+sonidos/gota.wav|Nutty: gota
+sonidos/latido.wav|Nutty: latido
+sonidos/llegada.wav|Nutty: llegada
+sonidos/musica_1.wav|Nutty: musica_1
+sonidos/musica_10.wav|Nutty: musica_10
+sonidos/musica_2.wav|Nutty: musica_2
+sonidos/musica_3.wav|Nutty: musica_3
+sonidos/musica_4.wav|Nutty: musica_4
+sonidos/musica_5.wav|Nutty: musica_5
+sonidos/musica_6.wav|Nutty: musica_6
+sonidos/musica_7.wav|Nutty: musica_7
+sonidos/musica_8.wav|Nutty: musica_8
+sonidos/musica_9.wav|Nutty: musica_9
+sonidos/pasos.wav|Nutty: pasos
+sonidos/piedras.wav|Nutty: piedras
+sonidos/respiracion.wav|Nutty: respiracion
+sonidos/taladro.wav|Nutty: taladro
+voces/el/escena_1.wav|Nutty voz 1
+voces/el/escena_10.wav|Nutty voz 10
+voces/el/escena_2.wav|Nutty voz 2
+voces/el/escena_3.wav|Nutty voz 3
+voces/el/escena_4.wav|Nutty voz 4
+voces/el/escena_5.wav|Nutty voz 5
+voces/el/escena_6.wav|Nutty voz 6
+voces/el/escena_7.wav|Nutty voz 7
+voces/el/escena_8.wav|Nutty voz 8
+voces/el/escena_9.wav|Nutty voz 9

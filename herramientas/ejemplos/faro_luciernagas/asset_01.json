@@ -1,0 +1,687 @@
+{
+ "tipo": "asset",
+ "nombre": "Velero nocturno",
+ "duracion": 7000,
+ "marcas": {
+  "EventoGeneral": "no_lleva"
+ },
+ "enganches": {
+  "proa": {
+   "parte": "baupres",
+   "en": [
+    90,
+    -37
+   ]
+  }
+ },
+ "partes": [
+  {
+   "nombre": "reflejo_casco",
+   "poligono": [
+    [
+     -66,
+     2
+    ],
+    [
+     68,
+     2
+    ],
+    [
+     58,
+     16
+    ],
+    [
+     -56,
+     16
+    ]
+   ],
+   "borde": "rgba(0,0,0,0)",
+   "capa": 0,
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     2
+    ],
+    "a": [
+     0,
+     16
+    ],
+    "colores": [
+     [
+      0,
+      "rgba(8,20,38,0.48)"
+     ],
+     [
+      1,
+      "rgba(8,20,38,0)"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "stay_atras",
+   "poligono": [
+    [
+     -56,
+     -24
+    ],
+    [
+     -54,
+     -24
+    ],
+    [
+     -3,
+     -142
+    ],
+    [
+     -5,
+     -142
+    ]
+   ],
+   "color": "#4d5c6e",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 1
+  },
+  {
+   "nombre": "stay_proa",
+   "poligono": [
+    [
+     0,
+     -142
+    ],
+    [
+     2,
+     -142
+    ],
+    [
+     88,
+     -38
+    ],
+    [
+     86,
+     -38
+    ]
+   ],
+   "color": "#5e6e82",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 1
+  },
+  {
+   "nombre": "vela_mayor",
+   "capa": 2,
+   "poligono": [
+    [
+     -4,
+     -138
+    ],
+    [
+     -12,
+     -108
+    ],
+    [
+     -16,
+     -74
+    ],
+    [
+     -10,
+     -40
+    ],
+    [
+     42,
+     -46
+    ],
+    [
+     52,
+     -78
+    ],
+    [
+     32,
+     -114
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     -14,
+     -90
+    ],
+    "a": [
+     50,
+     -70
+    ],
+    "colores": [
+     [
+      0,
+      "#bfc8d6"
+     ],
+     [
+      0.45,
+      "#ece6d6"
+     ],
+     [
+      1,
+      "#f7e3b6"
+     ]
+    ]
+   },
+   "borde": "rgba(0,0,0,0)",
+   "formas": {
+    "inflada": {
+     "poligono": [
+      [
+       -4,
+       -138
+      ],
+      [
+       -16,
+       -106
+      ],
+      [
+       -21,
+       -72
+      ],
+      [
+       -12,
+       -39
+      ],
+      [
+       46,
+       -45
+      ],
+      [
+       58,
+       -76
+      ],
+      [
+       36,
+       -112
+      ]
+     ]
+    }
+   },
+   "claves": {
+    "forma": [
+     [
+      0,
+      ""
+     ],
+     [
+      1750,
+      "inflada",
+      "suave"
+     ],
+     [
+      3500,
+      "",
+      "suave"
+     ],
+     [
+      5250,
+      "inflada",
+      "suave"
+     ],
+     [
+      7000,
+      "",
+      "suave"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "foque",
+   "capa": 2,
+   "poligono": [
+    [
+     6,
+     -128
+    ],
+    [
+     26,
+     -86
+    ],
+    [
+     56,
+     -50
+    ],
+    [
+     80,
+     -39
+    ],
+    [
+     10,
+     -44
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     6,
+     -85
+    ],
+    "a": [
+     76,
+     -45
+    ],
+    "colores": [
+     [
+      0,
+      "#aeb8c7"
+     ],
+     [
+      0.6,
+      "#dfd8c8"
+     ],
+     [
+      1,
+      "#f5dcac"
+     ]
+    ]
+   },
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "nombre": "mastil",
+   "rect": [
+    -5,
+    -150,
+    2,
+    -18
+   ],
+   "color": "#3e2b22",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 3
+  },
+  {
+   "nombre": "botavara",
+   "rect": [
+    -12,
+    -41,
+    46,
+    -36
+   ],
+   "color": "#5a3c2d",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 3
+  },
+  {
+   "nombre": "banderin_1",
+   "pivote": [
+    0,
+    -148
+   ],
+   "poligono": [
+    [
+     0,
+     -152
+    ],
+    [
+     -18,
+     -148
+    ],
+    [
+     -18,
+     -142
+    ],
+    [
+     0,
+     -144
+    ]
+   ],
+   "color": "#e45d4a",
+   "borde": "rgba(0,0,0,0)",
+   "inercia": {
+    "rigidez": 16,
+    "amortiguacion": 2.2,
+    "limite": 38,
+    "fuerza": 2.4
+   },
+   "partes": [
+    {
+     "nombre": "banderin_2",
+     "pivote": [
+      -18,
+      -145
+     ],
+     "poligono": [
+      [
+       -18,
+       -148
+      ],
+      [
+       -38,
+       -145
+      ],
+      [
+       -18,
+       -142
+      ]
+     ],
+     "color": "#f2815d",
+     "borde": "rgba(0,0,0,0)",
+     "inercia": {
+      "rigidez": 12,
+      "amortiguacion": 1.8,
+      "limite": 45,
+      "fuerza": 2.8
+     }
+    }
+   ],
+   "capa": 3
+  },
+  {
+   "nombre": "cabina",
+   "capa": 4,
+   "poligono": [
+    [
+     -40,
+     -24
+    ],
+    [
+     -36,
+     -40
+    ],
+    [
+     8,
+     -42
+    ],
+    [
+     14,
+     -24
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     -12,
+     -42
+    ],
+    "a": [
+     -12,
+     -22
+    ],
+    "colores": [
+     [
+      0,
+      "#7c523c"
+     ],
+     [
+      1,
+      "#4a2f22"
+     ]
+    ]
+   },
+   "borde": "rgba(0,0,0,0)",
+   "partes": [
+    {
+     "nombre": "techo_cabina",
+     "rect": [
+      -42,
+      -42,
+      12,
+      -38
+     ],
+     "color": "#cfd4d8",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "halo_cabina",
+     "en": [
+      -13,
+      -32
+     ],
+     "circulo": {
+      "r": 24,
+      "lados": 20
+     },
+     "mezcla": "suma",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 24,
+      "colores": [
+       [
+        0,
+        "rgba(255,210,120,0.48)"
+       ],
+       [
+        1,
+        "rgba(255,159,58,0)"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "ventana_cabina",
+     "en": [
+      -22,
+      -32
+     ],
+     "circulo": {
+      "r": 4.5,
+      "lados": 12
+     },
+     "color": "#ffd578",
+     "borde": "#2b1c14"
+    },
+    {
+     "nombre": "ventana_cabina_2",
+     "en": [
+      -5,
+      -32
+     ],
+     "circulo": {
+      "r": 4.5,
+      "lados": 12
+     },
+     "color": "#ffc25c",
+     "borde": "#2b1c14"
+    }
+   ]
+  },
+  {
+   "nombre": "baupres",
+   "capa": 4,
+   "poligono": [
+    [
+     52,
+     -24
+    ],
+    [
+     91,
+     -39
+    ],
+    [
+     92,
+     -34
+    ],
+    [
+     54,
+     -18
+    ]
+   ],
+   "color": "#6a4735",
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "nombre": "casco",
+   "capa": 5,
+   "poligono": [
+    [
+     -68,
+     -22
+    ],
+    [
+     -56,
+     -24
+    ],
+    [
+     58,
+     -22
+    ],
+    [
+     74,
+     -26
+    ],
+    [
+     66,
+     -6
+    ],
+    [
+     46,
+     5
+    ],
+    [
+     -46,
+     5
+    ],
+    [
+     -62,
+     -6
+    ]
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -26
+    ],
+    "a": [
+     0,
+     6
+    ],
+    "colores": [
+     [
+      0,
+      "#5a3228"
+     ],
+     [
+      0.45,
+      "#3e221b"
+     ],
+     [
+      1,
+      "#1e1210"
+     ]
+    ]
+   },
+   "borde": "rgba(0,0,0,0)",
+   "partes": [
+    {
+     "nombre": "borda",
+     "poligono": [
+      [
+       -68,
+       -22
+      ],
+      [
+       -56,
+       -25
+      ],
+      [
+       58,
+       -23
+      ],
+      [
+       74,
+       -27
+      ],
+      [
+       73,
+       -22
+      ],
+      [
+       58,
+       -18
+      ],
+      [
+       -56,
+       -20
+      ],
+      [
+       -67,
+       -18
+      ]
+     ],
+     "color": "#e6dbc4",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "franja_roja",
+     "poligono": [
+      [
+       -62,
+       -13
+      ],
+      [
+       67,
+       -12
+      ],
+      [
+       65,
+       -8
+      ],
+      [
+       -60,
+       -9
+      ]
+     ],
+     "color": "#b63d34",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "luz_casco",
+     "poligono": [
+      [
+       38,
+       -20
+      ],
+      [
+       72,
+       -22
+      ],
+      [
+       69,
+       -15
+      ],
+      [
+       40,
+       -14
+      ]
+     ],
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       38,
+       -18
+      ],
+      "a": [
+       72,
+       -18
+      ],
+      "colores": [
+       [
+        0,
+        "rgba(255,217,138,0)"
+       ],
+       [
+        0.6,
+        "rgba(255,217,138,0.25)"
+       ],
+       [
+        1,
+        "rgba(255,217,138,0.35)"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

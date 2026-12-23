@@ -417,6 +417,19 @@ class GestionEvento{
     // Indice de una lista de grupos (Fase 4: estas consultas corren en cada cuadro):
     // nombre -> grupo, padre -> hijos y "tiene figuras en su sub-arbol". O(n).
     _indice(lista){
+        // dentro de conIndice se reusa el indice de la misma lista (misma referencia y largo)
+        const cache = this._cache_indice;
+        if(cache){
+            const x = cache.get(lista);
+            if(x && x.largo === lista.length) return x.indice;
+            const indice = this._armarIndice(lista);
+            cache.set(lista, {largo: lista.length, indice});
+            return indice;
+        }
+        return this._armarIndice(lista);
+    }
+
+    _armarIndice(lista){
         const por_nombre = new Map();
         const hijos = new Map();
         for(const g of lista){
@@ -586,12 +599,19 @@ class GestionEvento{
         const capa = (g) => Number(g.capa) || 0;
         const resultado = [];
         const vistos = new Set();
+        // profundidad de cada grupo, una vez por cuadro (el sort la pedia en cada comparacion)
+        const memo_prof = new Map();
+        const prof = (g) => {
+            let d = memo_prof.get(g);
+            if(d === undefined){ d = proy.profundidad(g); memo_prof.set(g, d); }
+            return d;
+        };
         const visitar = (padre, profundo) => {
             const hs = (hijos.get(padre) || []).slice();
             // 3D: lo mas lejos primero (con medio pixel de tolerancia; si empatan, decide lo de siempre)
             const lejania = (a, b) => {
                 if(!proy) return 0;
-                const d = proy.profundidad(b) - proy.profundidad(a);
+                const d = prof(b) - prof(a);
                 return Math.abs(d) > 0.5 ? d : 0;
             };
             if(profundo){
@@ -1929,6 +1949,20 @@ class GestionEvento{
         }
     }
 
+    // Corre fn con el indice de grupos (por nombre y por padre) de las dos gestiones: para una
+    // pasada de dibujo, donde la estructura no cambia (ver GestionAnimacion.conIndice).
+    conIndice(fn){
+        const o = this.gestion_grupos_originales, g = this.gestion_grupos;
+        // tambien guarda los _indice(lista) ya armados durante la pasada
+        const antes = this._cache_indice;
+        this._cache_indice = new Map();
+        try{
+            return g.conIndice(() => (o && o !== g ? o.conIndice(fn) : fn()));
+        }finally{
+            this._cache_indice = antes;
+        }
+    }
+
     imprimirEventos(){
         const canvas = document.getElementById(this.id_canvas);
         if(canvas === null)
@@ -1936,14 +1970,16 @@ class GestionEvento{
         const ctx = canvas.getContext('2d');
         //ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-        this.gestion_grupos.procesarPosicionFinalFiguras()
-        // 3D proyectado: proyeccion de este cuadro (null en escenas 2D)
-        const proy = this.proyeccion3d(true);
-        this.imprimir_animacion.proyeccion = proy;
-        // Fase 8B: orden de dibujo con profundidad (por capa, o por plano y altura)
-        const lista_grupo_root = this.ordenDibujo(proy);
-        this.imprimir_animacion.imprimirListaGrupos(lista_grupo_root, [], [], [],
-            null, null, null, null, true)
+        this.conIndice(() => {
+            this.gestion_grupos.procesarPosicionFinalFiguras()
+            // 3D proyectado: proyeccion de este cuadro (null en escenas 2D)
+            const proy = this.proyeccion3d(true);
+            this.imprimir_animacion.proyeccion = proy;
+            // Fase 8B: orden de dibujo con profundidad (por capa, o por plano y altura)
+            const lista_grupo_root = this.ordenDibujo(proy);
+            this.imprimir_animacion.imprimirListaGrupos(lista_grupo_root, [], [], [],
+                null, null, null, null, true)
+        });
     }
 
     // Sonido (planeacion_sonido.md): lo que suena en la escena, en ms absolutos de la escena

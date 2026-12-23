@@ -1,0 +1,13 @@
+{
+"1": {"dur": 6.24, "frases": [["Apretó un tornillo durante dos segundos.", 0, 2.8], ["Cobró diez mil dólares.", 3.04, 4.96], ["Y tenía razón.", 5.12, 6.32]]},
+"2": {"dur": 10.96, "frases": [["Había una vez una fábrica con la máquina más complicada del mundo.", 0, 4.32], ["Miles de engranajes, tubos y palancas.", 4.8, 7.68], ["Si ella se detenía, se detenía todo.", 8.08, 11.04]]},
+"3": {"dur": 8.48, "frases": [["Y una mañana… se detuvo.", 0, 2.24], ["Los obreros se quedaron de brazos cruzados,", 2.72, 5.36], ["y cada hora quieta costaba una fortuna.", 5.44, 8.56]]},
+"4": {"dur": 8.96, "frases": [["Los mejores mecánicos lo intentaron todo.", 0, 2.56], ["Desarmaron, cambiaron piezas, leyeron cada manual.", 2.88, 6.76], ["Pero nadie encontraba la falla.", 6.96, 9.04]]},
+"5": {"dur": 7.6, "frases": [["Entonces alguien habló de un viejo experto.", 0, 2.96], ["Llegó con una caja de herramientas pequeña,", 3.44, 6.08], ["y casi no habló.", 6.2, 7.68]]},
+"6": {"dur": 8.32, "frases": [["Primero no tocó nada.", 0, 1.76], ["Caminó alrededor de la máquina.", 2, 3.96], ["Apoyó la mano.", 4.16, 5.32], ["Escuchó.", 5.52, 6.4], ["El dueño miraba el reloj.", 6.64, 8.4]]},
+"7": {"dur": 6.96, "frases": [["Al fin sacó un destornillador,", 0, 2.08], ["buscó un tornillo entre miles…", 2.16, 4.64], ["y lo giró un cuarto de vuelta.", 4.72, 7.04]]},
+"8": {"dur": 7.76, "frases": [["Días después llegó la cuenta.", 0, 1.84], ["El dueño se puso pálido.", 2.24, 4], ["«¡Solo apretó un tornillo!", 4.48, 5.92], ["Quiero la cuenta detallada».", 6.32, 7.84]]},
+"9": {"dur": 9.28, "frases": [["El experto la mandó de nuevo.", 0, 1.68], ["Apretar un tornillo: un dólar.", 2.24, 4.4], ["Saber qué tornillo apretar: nueve mil novecientos noventa y nueve.", 4.88, 9.36]]},
+"10": {"dur": 11.68, "frases": [["Pero ese cuarto de vuelta no le había llevado dos segundos.", 0, 3.52], ["Le había llevado treinta años:", 3.84, 6.24], ["máquinas rotas, noches sin dormir, errores.", 6.32, 9.76], ["Y el dueño pagó.", 10.24, 11.76]]},
+"11": {"dur": 8.16, "frases": [["Hacer tiene su precio.", 0, 1.6], ["Saber tiene uno mayor.", 2, 3.96], ["¿Tú cobras solo lo que haces…", 4.24, 6.4], ["o también lo que sabes?", 6.52, 8.24]]}
+}

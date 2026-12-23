@@ -1,0 +1,151 @@
+{
+ "tipo": "asset",
+ "nombre": "Gaviota nocturna",
+ "duracion": 700,
+ "marcas": {
+  "EventoGeneral": "no_lleva"
+ },
+ "partes": [
+  {
+   "nombre": "ala_i",
+   "poligono": [
+    [
+     0,
+     0
+    ],
+    [
+     -12,
+     -12
+    ],
+    [
+     -26,
+     -15
+    ],
+    [
+     -14,
+     -4
+    ]
+   ],
+   "color": "#dce5f2",
+   "borde": "rgba(0,0,0,0)",
+   "formas": {
+    "abajo": {
+     "poligono": [
+      [
+       0,
+       0
+      ],
+      [
+       -12,
+       3
+      ],
+      [
+       -25,
+       10
+      ],
+      [
+       -13,
+       3
+      ]
+     ]
+    }
+   },
+   "claves": {
+    "forma": [
+     [
+      0,
+      ""
+     ],
+     [
+      350,
+      "abajo",
+      "suave"
+     ],
+     [
+      700,
+      "",
+      "suave"
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  },
+  {
+   "nombre": "cuerpo_g",
+   "en": [
+    1,
+    0
+   ],
+   "elipse": [
+    8,
+    3.2
+   ],
+   "color": "#eef2f8",
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "nombre": "ala_d",
+   "poligono": [
+    [
+     0,
+     0
+    ],
+    [
+     12,
+     -12
+    ],
+    [
+     26,
+     -15
+    ],
+    [
+     14,
+     -4
+    ]
+   ],
+   "color": "#dce5f2",
+   "borde": "rgba(0,0,0,0)",
+   "formas": {
+    "abajo": {
+     "poligono": [
+      [
+       0,
+       0
+      ],
+      [
+       12,
+       3
+      ],
+      [
+       25,
+       10
+      ],
+      [
+       13,
+       3
+      ]
+     ]
+    }
+   },
+   "claves": {
+    "forma": [
+     [
+      0,
+      ""
+     ],
+     [
+      350,
+      "abajo",
+      "suave"
+     ],
+     [
+      700,
+      "",
+      "suave"
+     ]
+    ]
+   },
+   "bucle": "repetir"
+  }
+ ]
+}

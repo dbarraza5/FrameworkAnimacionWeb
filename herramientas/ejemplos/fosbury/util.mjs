@@ -19,6 +19,9 @@ export function escribe(n, nombre, dur, cam, objetos, dialogos, camExtra = {}) {
     fs.writeFileSync(path.join(DIR, `escena_${n}.json`), JSON.stringify(escena));
     console.log(`escena_${n}.json`, dur, "ms", Math.round(JSON.stringify(escena).length / 1024), "KB");
 }
+// marcas de tiempo (ms de la escena) para poner los efectos de sonido (ambiente.mjs); se guardan en marcas.json
+export function marca(n, m) { const f = path.join(DIR, "marcas.json"), t = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {};
+    t[n] = Object.fromEntries(Object.entries(m).map(([k, v]) => [k, Array.isArray(v) ? v.map(Math.round) : Math.round(v)])); fs.writeFileSync(f, JSON.stringify(t, null, 1)); }
 // un salto visto desde el reloj de la escena: empieza en s0, con la carrera desde r0 (ms reales) y lento veces mas lento
 export function salto_en(S, s0, {r0 = 1500, lento = 1.3} = {}) {
     const real = (s) => r0 + (s - s0) / lento, esc = (r) => Math.round(s0 + (r - r0) * lento);

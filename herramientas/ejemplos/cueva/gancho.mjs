@@ -90,8 +90,8 @@ const narra = dialogos.filter((d) => d._sub), voz = ponerVoz(1, narra, {duracion
 narra.forEach((d) => delete d._sub); voz.avisos.forEach((a) => console.log("  AVISO 1", a));
 const voces = [...voz.clips, q("Voz: buzo", 7800, 1, {recorte: [0, 900], fundido: {entrada: 20, salida: 80}}), q("Voz: niño", 9300, 0.9, {recorte: [280, 1250], fundido: {entrada: 20, salida: 120}}),
     q("Voz: buzo", 10500, 1, {recorte: [1290, 3300], fundido: {entrada: 20, salida: 150}})];
-const sonidos = [...voces, q("Cueva: ambiente", 0, 0.45), q("Cueva: respiración", 100, 0.35), q("Cueva: salpicadura", SALE - 130, 0.8), q("Cueva: salpicadura", S2 + 100, 0.3), q("Cueva: respiración", 8300, 0.15), q("Cueva: respiración", 14500, 0.3), q("Cueva: salpicadura", 15300, 0.35),
-    ...GOTAS.map((g) => q("Cueva: gota", g[4] + 420, 0.6))].map(suave).map((c) => c.sonido === "Cueva: ambiente" || c.sonido.startsWith("Voz") ? c : {...c, volumen: Math.round(c.volumen * EFECTOS * 1000) / 1000});
+const sonidos = [...voces, q("Cueva: ambiente", 0, 0.8), q("Cueva: respiración", 100, 0.35), q("Cueva: salpicadura", SALE - 130, 0.8), q("Cueva: salpicadura", S2 + 100, 0.3), q("Cueva: respiración", 8300, 0.15), q("Cueva: respiración", 14500, 0.3), q("Cueva: salpicadura", 15300, 0.35),
+    ...GOTAS.map((g) => q("Cueva: gota", g[4] + 420, 0.6))].map(suave).map((c) => /: ambiente$/.test(c.sonido) || c.sonido.startsWith("Voz") ? c : {...c, volumen: Math.round(c.volumen * EFECTOS * 1000) / 1000});
 const escena = {tipo: "escena", nombre: "1. Trece (gancho)", duracion: FIN, precision: "decimal", profundidad: false, sonido: "lleva", sonidos, estilo: {papel: {intensidad: 0.12, fibras: 0.6, escala: 1}},
     camara: {tamano: [720, 1280], centro: [360, 640], claves: {x: [[0, 360, "suave"], [7500, 385, "suave"], [8800, 385, "suave"], [12200, 360]], y: [[0, 790, "suave"], [SALE + 900, 650, "suave"], [7600, 600, "suave"], [12400, 640, "suave"], [FIN, 630]], zoom: [[0, 1.2, "suave"], [4600, 1.12, "suave"], [7700, 1.3, "suave"], [8900, 1.3, "suave"], [12400, 1.0, "suave"], [15800, 1.1, "suave"], [FIN, 1.12]]}},
     objetos: [fondo, techo,

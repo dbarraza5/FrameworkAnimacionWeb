@@ -287,7 +287,35 @@ class GestionAnimacion{
         return this.grupos_figuras.reduce((anterior, actual) =>anterior.concat(actual.nombre), [])
     }
 
+    // Indice por nombre y por padre, solo durante una pasada de dibujo (conIndice). Sin el,
+    // getGrupo y get_grupos_hijos recorren toda la lista en cada llamada, y un cuadro las
+    // llama una o mas veces por grupo: con ~800 grupos eran ~70 ms de cada cuadro. Mientras
+    // se dibuja la estructura (nombres, padres, orden) no cambia; si la lista se reemplaza
+    // o cambia de largo, el indice se descarta y se vuelve a la busqueda normal.
+    conIndice(fn){
+        const antes = this._indice;
+        this._indice = {arr: this.grupos_figuras, largo: this.grupos_figuras.length, nombre: null, hijos: null};
+        try { return fn(); } finally { this._indice = antes; }
+    }
+
+    _indiceVigente(){
+        const x = this._indice;
+        if(!x || x.arr !== this.grupos_figuras || x.largo !== this.grupos_figuras.length) return null;
+        if(!x.nombre){
+            x.nombre = new Map(); x.hijos = new Map();
+            for(const g of x.arr){
+                if(!x.nombre.has(g.nombre)) x.nombre.set(g.nombre, g);   // el primero, como filter()[0]
+                let l = x.hijos.get(g.nodo_padre);
+                if(!l) x.hijos.set(g.nodo_padre, l = []);
+                l.push(g);
+            }
+        }
+        return x;
+    }
+
     getGrupo(nombre_grupo){
+        const x = this._indiceVigente();
+        if(x) return x.nombre.get(nombre_grupo) || null;
         const grupo = this.grupos_figuras.filter((g)=>{
             return g.nombre===nombre_grupo
         })
@@ -360,6 +388,8 @@ class GestionAnimacion{
     }
 
     get_grupos_hijos(nombre_grupo){
+        const x = this._indiceVigente();
+        if(x) return (x.hijos.get(nombre_grupo) || []).slice();
         return this.grupos_figuras.filter((grupo)=>grupo.nodo_padre===nombre_grupo)
     }
 

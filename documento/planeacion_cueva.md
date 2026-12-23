@@ -124,3 +124,23 @@
   - `suave.mjs` les corta los agudos y hace una gota más grave.
   - Se subieron como "Cueva: gota/respiración/salpicadura/lápiz/corriente/burbujas suave", y las escenas 1 a 9 ya usan esas versiones.
 - **Lluvia de la escena 9 (2026-12-16):** al usuario le sonaba a ruido blanco y pidió quitarla. Se quitó de toda la escena 9, que antes la tenía de 2:18 a 2:25 y desde 2:25 hasta el final.
+
+## Audio nuevo: efectos de ElevenLabs y música libre (2026-12-21, a escuchar)
+
+Pedido del usuario: "ahora el rescate de los 13 niños", después de poner el audio de Alcatraz. La voz (Damián) no cambia.
+
+- **Música:** "Lightless Dawn" (Kevin MacLeod, CC BY 4.0). La eligió el usuario en una página de prueba con 10 temas, y dio permiso para descargarla (15,2 MB, incompetech.com): `musica/lightless_dawn.mp3`.
+  - Reemplaza la música sintetizada de `musica.mjs`. Es un tramo seguido por escena, de la 2 a la 10, como "Música (LD): escena N".
+  - Entra en 2 s en la escena 2 y se apaga en los últimos 4 s de la 10. El gancho sigue sin música.
+  - El tema está grabado muy bajo (−30 dB de media, pico 0,2), así que el archivo lleva +12 dB y en la escena va a 0,23. La escena 10 ya no sube a 0,55.
+  - **Crédito para la descripción:** "Music: Lightless Dawn by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0".
+- **Efectos:** los 13 sintetizados se cambian por efectos de ElevenLabs (eleven_text_to_sound_v3, **124 créditos**). Son ambiente, respiración, salpicadura, gota, lluvia, corriente, aire, bomba, viento, grillos, trueno, burbujas y lápiz.
+  - Se pidieron suaves y graves, porque los anteriores sonaban "chillones", "a lija" y "a ruido blanco".
+  - Tienen la misma duración y el mismo nivel que los que se usaban (las versiones "suaves" donde las había). Los fondos se igualaron por la media; si eso los saturaba, quedaron más bajos.
+  - Están en `sonidos_el/` (originales) y `sonidos_el_norm/` (los que se suben), con los nombres "Cueva (EL): x". Los nombres viejos los creó otra llave y no se pueden reemplazar.
+  - Los tiempos y volúmenes de cada clip son los mismos de antes: el cambio está en `SUAVE` (`ambiente.mjs`). Los archivos sintetizados quedan en `sonidos/` como respaldo.
+- **Gancho:** el ambiente sube de 0,45 a 0,8, porque el de ElevenLabs es más bajo.
+- **Mezcla (`mezcla.mjs`):** la voz queda entre −13 y −14 dB, el fondo entre 14 y 19 dB por debajo, y el pico en 0,88. La mezcla anterior quedó en el scratchpad de la sesión.
+- **Antes de subir:** comparé las 10 escenas de la base con el generador (compiladas, con `diferencias()`) y eran iguales.
+- **Subido:** 22 sonidos y las 10 escenas (hay respaldos automáticos). En la base, los 154 clips apuntan a sonidos listos y ninguno es sintetizado.
+- **No probado:** escucharlo en el editor.
