@@ -12,7 +12,8 @@ const RAIZ = path.resolve(AQUI, "../..");
 const CACHE = path.join(RAIZ, "node_modules/.cache/autoria");
 
 const ENTRADA = `
-export {GestionEvento} from "./src/Clases/EditorEvento/GestionEvento.js";
+export {GestionEvento, estadisticasCacheSprites} from "./src/Clases/EditorEvento/GestionEvento.js";
+export {estadisticasPoolLienzos} from "./src/Clases/EditorAnimacion/ImprimirAnimacion.js";
 export * as Fisica from "./src/Clases/EditorEvento/Fisica.js";
 export * as Claves from "./src/Clases/EditorEvento/Claves.js";
 export * as Compilador from "./src/Clases/Autoria/Compilador.js";
@@ -29,6 +30,8 @@ export * as Pista from "./src/Clases/Sonido/Pista.js";
 export * as Seguimiento from "./src/Clases/Sonido/Seguimiento.js";
 export * as Tres from "./src/Clases/Tres/Proyeccion.js";
 export * as Solidos from "./src/Clases/Tres/Solidos.js";
+export * as Rasterizador from "./src/Clases/Tres/Rasterizador.js";
+export * as Mat4 from "./src/Clases/Tres/Mat4.js";
 export {default as ControlObjetosLienzo} from "./src/Clases/EditorEvento/ControlObjetosLienzo.js";
 `;
 

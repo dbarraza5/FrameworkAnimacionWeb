@@ -1,0 +1,1089 @@
+{
+ "tipo": "escena",
+ "nombre": "Fase 1B — Velero en la niebla (Mat4 + malla + cel)",
+ "duracion": 8000,
+ "sonido": "no_lleva",
+ "tres_d": {
+  "zbuffer": true,
+  "cerca": 60,
+  "piso": 580,
+  "luz": {
+   "direccion": [
+    -0.6,
+    0.9,
+    0.45
+   ],
+   "color": "#fff2d6",
+   "intensidad": 0.62,
+   "ambiente": 0.55,
+   "cielo": "#7eb8f0",
+   "suelo": "#6b4c35"
+  },
+  "niebla": {
+   "color": "#c8dced",
+   "desde": 1950,
+   "hasta": 4400,
+   "densidad": 0.9,
+   "claves": {
+    "densidad": [
+     [
+      0,
+      0.65,
+      "suave"
+     ],
+     [
+      4200,
+      0.95,
+      "suave"
+     ],
+     [
+      8000,
+      0.75
+     ]
+    ]
+   }
+  },
+  "contorno": {
+   "color": "#1b2432",
+   "grosor": 1.8,
+   "umbral": 35
+  }
+ },
+ "camara": {
+  "centro": [
+   640,
+   325
+  ],
+  "z": -240,
+  "giro_x": -5,
+  "claves": {
+   "x": [
+    [
+     0,
+     550,
+     "suave"
+    ],
+    [
+     4000,
+     730,
+     "suave"
+    ],
+    [
+     8000,
+     600
+    ]
+   ],
+   "giro_y": [
+    [
+     0,
+     6,
+     "suave"
+    ],
+    [
+     4000,
+     -5,
+     "suave"
+    ],
+    [
+     8000,
+     4
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "nombre": "cielo",
+   "en": [
+    640,
+    580
+   ],
+   "z": 12000,
+   "sin_niebla": true,
+   "rect": [
+    -34000,
+    -22000,
+    34000,
+    14000
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -10000
+    ],
+    "a": [
+     0,
+     1400
+    ],
+    "colores": [
+     [
+      0,
+      "#3d7ab5"
+     ],
+     [
+      0.6,
+      "#9cc3e4"
+     ],
+     [
+      1,
+      "#cde0f0"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "sol",
+   "en": [
+    2240,
+    -770
+   ],
+   "z": 6800,
+   "sin_niebla": true,
+   "circulo": {
+    "r": 340,
+    "lados": 28
+   },
+   "color": "#fff3c4",
+   "borde": "#fff3c4"
+  },
+  {
+   "nombre": "mar",
+   "en": [
+    640,
+    580
+   ],
+   "z": -2000,
+   "contorno": false,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 9000,
+    "fondo": 7600,
+    "cuadros": 16,
+    "colores": [
+     "#2b6a94",
+     "#266087"
+    ]
+   },
+   "color": "#2b6a94"
+  },
+  {
+   "nombre": "isla_cerca",
+   "en": [
+    1200,
+    584
+   ],
+   "z": 520,
+   "contorno": false,
+   "solido": {
+    "tipo": "terreno",
+    "ancho": 1300,
+    "fondo": 900,
+    "cuadros": 12,
+    "picos": [
+     {
+      "x": -180,
+      "z": 360,
+      "alto": 210,
+      "radio": 380,
+      "forma": "suave"
+     },
+     {
+      "x": 160,
+      "z": 540,
+      "alto": 290,
+      "radio": 360,
+      "forma": "cono"
+     }
+    ],
+    "bandas": [
+     [
+      0,
+      "#4f7c58"
+     ],
+     [
+      110,
+      "#6d665d"
+     ],
+     [
+      220,
+      "#d8e0e8"
+     ]
+    ],
+    "roca": {
+     "color": "#5c5752",
+     "pendiente": 42
+    }
+   },
+   "color": "#4f7c58"
+  },
+  {
+   "nombre": "cordillera",
+   "en": [
+    540,
+    584
+   ],
+   "z": 1750,
+   "contorno": false,
+   "solido": {
+    "tipo": "terreno",
+    "ancho": 4200,
+    "fondo": 1600,
+    "cuadros": 16,
+    "picos": [
+     {
+      "x": -1100,
+      "z": 820,
+      "alto": 520,
+      "radio": 900,
+      "forma": "cono"
+     },
+     {
+      "x": 150,
+      "z": 980,
+      "alto": 620,
+      "radio": 1050,
+      "forma": "suave"
+     },
+     {
+      "x": 1250,
+      "z": 760,
+      "alto": 460,
+      "radio": 820,
+      "forma": "cono"
+     }
+    ],
+    "bandas": [
+     [
+      0,
+      "#3f6356"
+     ],
+     [
+      240,
+      "#5c6573"
+     ],
+     [
+      430,
+      "#e2ebf4"
+     ]
+    ],
+    "roca": {
+     "color": "#4d5663",
+     "pendiente": 44
+    }
+   },
+   "color": "#3f6356"
+  },
+  {
+   "nombre": "faro",
+   "en": [
+    310,
+    580
+   ],
+   "z": 260,
+   "sombra3d": {
+    "opacidad": 0.32,
+    "desenfoque": 3
+   },
+   "partes": [
+    {
+     "nombre": "roca_base",
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 120,
+      "alto": 40,
+      "lados": 10,
+      "caras": {
+       "arriba": "#718096"
+      }
+     },
+     "color": "#4a5568"
+    },
+    {
+     "nombre": "torre",
+     "en": [
+      0,
+      -40
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 54,
+      "alto": 195,
+      "lados": 14,
+      "caras": {
+       "arriba": "#2d3748"
+      }
+     },
+     "color": "#edf2f7"
+    },
+    {
+     "nombre": "franja_roja",
+     "en": [
+      0,
+      -110
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 57,
+      "alto": 48,
+      "lados": 14
+     },
+     "color": "#d64545"
+    },
+    {
+     "nombre": "techo_faro",
+     "en": [
+      0,
+      -235
+     ],
+     "solido": {
+      "tipo": "malla",
+      "vertices": [
+       [
+        -68,
+        0,
+        -68
+       ],
+       [
+        68,
+        0,
+        -68
+       ],
+       [
+        68,
+        0,
+        68
+       ],
+       [
+        -68,
+        0,
+        68
+       ],
+       [
+        0,
+        -56,
+        0
+       ]
+      ],
+      "caras": [
+       {
+        "p": [
+         0,
+         1,
+         4
+        ],
+        "color": "#b83232"
+       },
+       {
+        "p": [
+         1,
+         2,
+         4
+        ],
+        "color": "#b83232"
+       },
+       {
+        "p": [
+         2,
+         3,
+         4
+        ],
+        "color": "#b83232"
+       },
+       {
+        "p": [
+         3,
+         0,
+         4
+        ],
+        "color": "#b83232"
+       },
+       [
+        0,
+        3,
+        2,
+        1
+       ]
+      ]
+     },
+     "color": "#b83232"
+    }
+   ]
+  },
+  {
+   "nombre": "cristal",
+   "en": [
+    310,
+    274
+   ],
+   "z": 260,
+   "sin_niebla": true,
+   "solido": {
+    "tipo": "malla",
+    "vertices": [
+     [
+      0,
+      -78,
+      0
+     ],
+     [
+      -32,
+      -39,
+      -32
+     ],
+     [
+      32,
+      -39,
+      -32
+     ],
+     [
+      32,
+      -39,
+      32
+     ],
+     [
+      -32,
+      -39,
+      32
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "caras": [
+     {
+      "p": [
+       1,
+       2,
+       0
+      ],
+      "color": "#5ce1e6"
+     },
+     {
+      "p": [
+       2,
+       3,
+       0
+      ],
+      "color": "#38b6ff"
+     },
+     {
+      "p": [
+       3,
+       4,
+       0
+      ],
+      "color": "#5ce1e6"
+     },
+     {
+      "p": [
+       4,
+       1,
+       0
+      ],
+      "color": "#7be8f0"
+     },
+     {
+      "p": [
+       2,
+       1,
+       5
+      ],
+      "color": "#2b90d9"
+     },
+     {
+      "p": [
+       3,
+       2,
+       5
+      ],
+      "color": "#1d6fa5"
+     },
+     {
+      "p": [
+       4,
+       3,
+       5
+      ],
+      "color": "#2b90d9"
+     },
+     {
+      "p": [
+       1,
+       4,
+       5
+      ],
+      "color": "#38b6ff"
+     }
+    ]
+   },
+   "color": "#5ce1e6",
+   "claves": {
+    "rot_y": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      8000,
+      360
+     ]
+    ],
+    "escala_z": [
+     [
+      0,
+      0.65,
+      "suave"
+     ],
+     [
+      2000,
+      2,
+      "suave"
+     ],
+     [
+      4000,
+      0.65,
+      "suave"
+     ],
+     [
+      6000,
+      2,
+      "suave"
+     ],
+     [
+      8000,
+      0.65
+     ]
+    ],
+    "y": [
+     [
+      0,
+      274,
+      "suave"
+     ],
+     [
+      2000,
+      256,
+      "suave"
+     ],
+     [
+      4000,
+      274,
+      "suave"
+     ],
+     [
+      6000,
+      256,
+      "suave"
+     ],
+     [
+      8000,
+      274
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "molino_poste",
+   "en": [
+    490,
+    580
+   ],
+   "z": 320,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 26,
+    "alto": 180,
+    "fondo": 26
+   },
+   "color": "#8c6239",
+   "sombra3d": {
+    "opacidad": 0.3,
+    "desenfoque": 2
+   }
+  },
+  {
+   "nombre": "molino_rotor",
+   "en": [
+    490,
+    415
+   ],
+   "z": 300,
+   "claves": {
+    "rotacion": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      8000,
+      360
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "eje",
+     "solido": {
+      "tipo": "caja",
+      "ancho": 22,
+      "alto": 22,
+      "fondo": 28
+     },
+     "color": "#4a5568"
+    },
+    {
+     "nombre": "aspa_1",
+     "en": [
+      0,
+      -8
+     ],
+     "pivote": [
+      0,
+      8
+     ],
+     "rot_y": 32,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 26,
+      "alto": 95,
+      "fondo": 8
+     },
+     "color": "#f6e05e"
+    },
+    {
+     "nombre": "aspa_2",
+     "en": [
+      0,
+      -8
+     ],
+     "pivote": [
+      0,
+      8
+     ],
+     "rotacion": 120,
+     "rot_y": 32,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 26,
+      "alto": 95,
+      "fondo": 8
+     },
+     "color": "#f6ad55"
+    },
+    {
+     "nombre": "aspa_3",
+     "en": [
+      0,
+      -8
+     ],
+     "pivote": [
+      0,
+      8
+     ],
+     "rotacion": 240,
+     "rot_y": 32,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 26,
+      "alto": 95,
+      "fondo": 8
+     },
+     "color": "#fc8181"
+    }
+   ]
+  },
+  {
+   "nombre": "velero",
+   "en": [
+    600,
+    584
+   ],
+   "z": 80,
+   "rot_y": -18,
+   "claves": {
+    "x": [
+     [
+      0,
+      580,
+      "suave"
+     ],
+     [
+      4500,
+      860,
+      "suave"
+     ],
+     [
+      8000,
+      1060
+     ]
+    ],
+    "z": [
+     [
+      0,
+      60,
+      "suave"
+     ],
+     [
+      4500,
+      920,
+      "suave"
+     ],
+     [
+      8000,
+      1650
+     ]
+    ],
+    "rotacion": [
+     [
+      0,
+      -3,
+      "suave"
+     ],
+     [
+      2000,
+      3,
+      "suave"
+     ],
+     [
+      4000,
+      -3,
+      "suave"
+     ],
+     [
+      6000,
+      3,
+      "suave"
+     ],
+     [
+      8000,
+      -2
+     ]
+    ],
+    "rot_y": [
+     [
+      0,
+      -14,
+      "suave"
+     ],
+     [
+      4500,
+      -32,
+      "suave"
+     ],
+     [
+      8000,
+      -45
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "casco",
+     "solido": {
+      "tipo": "malla",
+      "vertices": [
+       [
+        155,
+        -52,
+        0
+       ],
+       [
+        75,
+        -42,
+        -52
+       ],
+       [
+        75,
+        -42,
+        52
+       ],
+       [
+        -110,
+        -44,
+        -46
+       ],
+       [
+        -110,
+        -44,
+        46
+       ],
+       [
+        90,
+        0,
+        0
+       ],
+       [
+        -90,
+        0,
+        -28
+       ],
+       [
+        -90,
+        0,
+        28
+       ]
+      ],
+      "caras": [
+       {
+        "p": [
+         0,
+         2,
+         1
+        ],
+        "color": "#d4a373"
+       },
+       {
+        "p": [
+         1,
+         2,
+         4,
+         3
+        ],
+        "color": "#d4a373"
+       },
+       {
+        "p": [
+         0,
+         1,
+         5
+        ],
+        "color": "#c83e37"
+       },
+       {
+        "p": [
+         1,
+         3,
+         6,
+         5
+        ],
+        "color": "#9c5a32"
+       },
+       {
+        "p": [
+         2,
+         0,
+         5
+        ],
+        "color": "#c83e37"
+       },
+       {
+        "p": [
+         4,
+         2,
+         5,
+         7
+        ],
+        "color": "#9c5a32"
+       },
+       {
+        "p": [
+         3,
+         4,
+         7,
+         6
+        ],
+        "color": "#7d4524"
+       },
+       [
+        5,
+        6,
+        7
+       ]
+      ]
+     },
+     "color": "#9c5a32"
+    },
+    {
+     "nombre": "mastil",
+     "en": [
+      6,
+      -42
+     ],
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 5,
+      "alto": 235,
+      "lados": 8
+     },
+     "color": "#6b4226"
+    },
+    {
+     "nombre": "vela",
+     "solido": {
+      "tipo": "malla",
+      "vertices": [
+       [
+        8,
+        -265,
+        0
+       ],
+       [
+        115,
+        -52,
+        16
+       ],
+       [
+        -85,
+        -54,
+        -22
+       ]
+      ],
+      "caras": [
+       {
+        "p": [
+         0,
+         1,
+         2
+        ],
+        "color": "#fff8e8"
+       }
+      ],
+      "doble_cara": true
+     },
+     "color": "#fff8e8"
+    }
+   ]
+  },
+  {
+   "nombre": "boya_1",
+   "en": [
+    820,
+    582
+   ],
+   "z": 180,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 22,
+    "divisiones": 10
+   },
+   "color": "#e53e3e"
+  },
+  {
+   "nombre": "boya_2",
+   "en": [
+    895,
+    582
+   ],
+   "z": 620,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 22,
+    "divisiones": 10
+   },
+   "color": "#ecc94b"
+  },
+  {
+   "nombre": "boya_3",
+   "en": [
+    970,
+    582
+   ],
+   "z": 1180,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 22,
+    "divisiones": 10
+   },
+   "color": "#e53e3e"
+  },
+  {
+   "nombre": "boya_4",
+   "en": [
+    1045,
+    582
+   ],
+   "z": 1820,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 22,
+    "divisiones": 10
+   },
+   "color": "#ecc94b"
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "espuma",
+   "en": [
+    505,
+    576
+   ],
+   "z": 60,
+   "claves": {
+    "x": [
+     [
+      0,
+      495,
+      "suave"
+     ],
+     [
+      4500,
+      775,
+      "suave"
+     ],
+     [
+      8000,
+      980
+     ]
+    ],
+    "z": [
+     [
+      0,
+      60,
+      "suave"
+     ],
+     [
+      4500,
+      920,
+      "suave"
+     ],
+     [
+      8000,
+      1650
+     ]
+    ]
+   },
+   "inicio": 0,
+   "fin": 8000,
+   "tasa": 28,
+   "vida": 1400,
+   "velocidad": 22,
+   "angulo": 180,
+   "dispersion": 45,
+   "gravedad": 5,
+   "tam_ini": 14,
+   "tam_fin": 26,
+   "color_ini": "#ffffff",
+   "color_fin": "#c4e2f7",
+   "suave": "si",
+   "opacidad": 0.72
+  }
+ ],
+ "dialogos": [
+  {
+   "estilo": "texto",
+   "texto": "FASE 1B — MALLA + MAT4 + NIEBLA + HEMISFERICA + CEL",
+   "en": {
+    "cuadro": "arriba-izquierda",
+    "desplazar": [
+     28,
+     24
+    ]
+   },
+   "tamano": 22,
+   "color": "#1a202c",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "desde": 0,
+   "hasta": 8000
+  }
+ ]
+}

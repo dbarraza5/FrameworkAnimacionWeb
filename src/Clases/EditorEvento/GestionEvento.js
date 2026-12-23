@@ -46,6 +46,70 @@ class Evento{
   }
 };
 
+// Fase 2 (planeacion_mejoras_motor.md): cache de sprites pre-renderizados para particulas `suave: "si"`,
+// evitando crear un createRadialGradient por particula en cada cuadro (causa principal de congelamiento).
+const CACHE_SPRITES_PARTICULAS = new Map();
+const MAX_SPRITES_PARTICULAS = 256;
+const CUBOS_RADIO_SPRITE = [16, 24, 32, 48, 64, 96, 128];
+let SPRITE_HITS = 0, SPRITE_MISSES = 0;
+
+function cuantizarColorSprite(color) {
+    const m = typeof color === "string" && color.match(/^rgb\((\d+),(\d+),(\d+)\)$/);
+    if (!m) return color;
+    const q = (s) => Math.min(255, Math.round(parseInt(s, 10) / 4) * 4);
+    return `rgb(${q(m[1])},${q(m[2])},${q(m[3])})`;
+}
+
+function spriteParticulaSuave(ctx, color, radio) {
+    const c = ctx && ctx.canvas;
+    if (!c || typeof ctx.drawImage !== "function") return null;
+    const dObj = Math.ceil(radio * 2);
+    let tam = 128;
+    for (let i = 0; i < CUBOS_RADIO_SPRITE.length; i++) {
+        if (CUBOS_RADIO_SPRITE[i] >= dObj) { tam = CUBOS_RADIO_SPRITE[i]; break; }
+    }
+    const col = cuantizarColorSprite(color);
+    const clave = `${col}|${tam}`;
+    const hit = CACHE_SPRITES_PARTICULAS.get(clave);
+    if (hit) {
+        SPRITE_HITS++;
+        return hit;
+    }
+    let o = null;
+    try {
+        if (typeof document !== "undefined" && document.createElement) {
+            o = document.createElement("canvas");
+            o.width = tam; o.height = tam;
+        } else if (c.constructor && c.constructor !== Object) {
+            o = new c.constructor(tam, tam);
+        }
+    } catch (e) {
+        return null;
+    }
+    if (!o) return null;
+    const octx = o.getContext("2d");
+    if (!octx || typeof octx.createRadialGradient !== "function") return null;
+    const mit = tam / 2;
+    const gr = octx.createRadialGradient(mit, mit, 0, mit, mit, mit);
+    gr.addColorStop(0, col);
+    gr.addColorStop(1, col.replace("rgb(", "rgba(").replace(")", ",0)"));
+    octx.fillStyle = gr;
+    octx.beginPath();
+    octx.arc(mit, mit, mit, 0, Math.PI * 2);
+    octx.fill();
+    if (CACHE_SPRITES_PARTICULAS.size >= MAX_SPRITES_PARTICULAS) {
+        const primera = CACHE_SPRITES_PARTICULAS.keys().next().value;
+        CACHE_SPRITES_PARTICULAS.delete(primera);
+    }
+    CACHE_SPRITES_PARTICULAS.set(clave, o);
+    SPRITE_MISSES++;
+    return o;
+}
+
+export function estadisticasCacheSprites() {
+    return {tamano: CACHE_SPRITES_PARTICULAS.size, hits: SPRITE_HITS, misses: SPRITE_MISSES};
+}
+
 class GestionEvento{
     grupos=[];
     eventos=[];
@@ -565,7 +629,7 @@ class GestionEvento{
     // 3D proyectado (planeacion_3d.md): la proyeccion del cuadro actual, o null si la escena
     // no es 3D. Se arma con la copia en vivo (necesita cx_solid: procesarPosicionFinalFiguras)
     // y se guarda hasta el proximo cuadro (procesandoEventos) o hasta pedir una `nueva`.
-    proyeccion3d(nueva = false){
+    proyeccion3d(nueva = false, viewport = null){
         if(!escenaEs3d(this.escena)) return null;
         if(!nueva && this._proy && this._proy_cuadro === this._cuadro) return this._proy;
         const grupos = this.gestion_grupos.grupos_figuras;
@@ -573,7 +637,7 @@ class GestionEvento{
         const nombre = this.nombreCamara();
         const gcam = nombre ? this.gestion_grupos.getGrupo(nombre) : null;
         if(!Object.prototype.hasOwnProperty.call(this, "_proy")) Object.defineProperty(this, "_proy", {value: null, enumerable: false, writable: true});
-        this._proy = crearProyeccion(this.escena, grupos, gcam, this.tiempoActualMs());
+        this._proy = crearProyeccion(this.escena, grupos, gcam, this.tiempoActualMs(), viewport);
         this._proy_cuadro = this._cuadro;
         return this._proy;
     }
@@ -682,27 +746,87 @@ class GestionEvento{
         pintarDialogos(this, ctx, ox, oy, this.tiempoActualMs());
     }
 
+    // Fase 1A: dibuja un emisor de particulas en 3D (con z propia por particula), ya sea en
+    // el orden del pintor (rast === null) o probado pixel a pixel contra Z-buffer (rast).
+    dibujarEfectoEn3d(ctx, g, ox, oy, proy, rast = null){
+        const orig = this.gestion_grupos_originales.getGrupo(g.nombre) || g;
+        const ef = orig && orig.efecto;
+        if(!ef || ef.tipo !== "particulas") return;
+        const t = this.tiempoActualMs();
+        const pos = (tt) => ({
+            x: this.valorPropiedad(orig.nombre, "x", tt),
+            y: this.valorPropiedad(orig.nombre, "y", tt),
+            z: this.valorPropiedad(orig.nombre, "z", tt),
+        });
+        const suave = ef.suave === "si";
+        const modo = ef.mezcla === "suma" ? "lighter" : ef.mezcla === "pantalla" ? "screen" : null;
+        const ps = [];
+        for(const p of particulasEn(ef, pos, tiempoDeEfecto(ef, t))){
+            const P = proy.proyectar(p.x, p.y, p.z);
+            if(!P || P.prof < proy.cerca || P.prof > proy.lejos) continue;
+            ps.push({p, P});
+        }
+        if(!ps.length) return;
+        ps.sort((a, b) => b.P.prof - a.P.prof);
+        const sinN = proy.sinNiebla ? proy.sinNiebla(orig) : false;
+        if(rast){
+            for(const {p, P} of ps){
+                const r = Math.max(0.5, p.tam / 2) * P.escala;
+                rast.dibujarCirculo(P.x, P.y, r, 1 / P.prof, p.color, Math.max(0, Math.min(1, p.alfa)), suave, modo, ox, oy, sinN);
+            }
+            return;
+        }
+        ctx.save();
+        if(modo) ctx.globalCompositeOperation = modo;
+        for(const {p, P} of ps){
+            ctx.globalAlpha = Math.max(0, Math.min(1, p.alfa));
+            const r = Math.max(0.5, p.tam / 2) * P.escala;
+            const px = P.x + ox, py = P.y + oy;
+            const col = (proy.mezclarNiebla && modo !== "lighter" && modo !== "screen") ? proy.mezclarNiebla(p.color, P.prof, sinN) : p.color;
+            const sp = suave ? spriteParticulaSuave(ctx, col, r) : null;
+            if(sp){
+                ctx.drawImage(sp, px - r, py - r, r * 2, r * 2);
+                continue;
+            }
+            const gr = suave && typeof ctx.createRadialGradient === "function" ? ctx.createRadialGradient(px, py, 0, px, py, r) : null;
+            if(gr && typeof gr.addColorStop === "function"){
+                gr.addColorStop(0, col);
+                gr.addColorStop(1, col.replace("rgb(", "rgba(").replace(")", ",0)"));
+                ctx.fillStyle = gr;
+            } else ctx.fillStyle = col;
+            ctx.beginPath();
+            ctx.arc(px, py, r, 0, Math.PI * 2);
+            ctx.fill();
+        }
+        ctx.restore();
+    }
+
     dibujarEfectos(ctx, ox, oy, px, mostrar_iconos){
         const t = this.tiempoActualMs();
         const efs = this.gestion_grupos_originales.grupos_figuras.filter((g) => grupoEsEfecto(g) && !g._virtual);
-        for(const g of efs){
+        const proy = this.proyeccion3d();
+        // En 3D, si imprimirListaGrupos ya dibujo las particulas en su profundidad, no repetirlas encima de todo
+        const omitir_particulas = !!(proy && this.imprimir_animacion && this.imprimir_animacion._efectos3d_hechos === this._cuadro);
+        if(!omitir_particulas) for(const g of efs){
             const ef = g.efecto;
             if(ef.tipo !== "particulas") continue;
+            if(proy){
+                this.dibujarEfectoEn3d(ctx, g, ox, oy, proy, null);
+                continue;
+            }
             const pos = (tt) => ({x: this.valorPropiedad(g.nombre, "x", tt), y: this.valorPropiedad(g.nombre, "y", tt)});
             // opcionales: bordes suaves (degradado radial) y mezcla (suma / pantalla)
             const suave = ef.suave === "si";
             const modo = ef.mezcla === "suma" ? "lighter" : ef.mezcla === "pantalla" ? "screen" : null;
             if(modo) ctx.globalCompositeOperation = modo;
-            // 3D proyectado: las particulas van a la profundidad de su efecto
-            const proy = this.proyeccion3d();
-            const g3 = proy ? this.gestion_grupos.getGrupo(g.nombre) : null;
-            if(g3){
-                ctx.save();
-                if(!proy.aplicarEnCanvas(ctx, g3, ox, oy)){ ctx.restore(); if(modo) ctx.globalCompositeOperation = "source-over"; continue; }
-            }
             for(const p of particulasEn(ef, pos, tiempoDeEfecto(ef, t))){      // (con su reloj propio: congelar, rebobinar)
                 ctx.globalAlpha = Math.max(0, Math.min(1, p.alfa));
                 const r = Math.max(0.5, p.tam / 2);
+                const sp = suave ? spriteParticulaSuave(ctx, p.color, r) : null;
+                if(sp){
+                    ctx.drawImage(sp, p.x + ox - r, p.y + oy - r, r * 2, r * 2);
+                    continue;
+                }
                 // (contextos de prueba, como el del reporte, pueden no crear degradados)
                 const gr = suave && typeof ctx.createRadialGradient === "function" ? ctx.createRadialGradient(p.x + ox, p.y + oy, 0, p.x + ox, p.y + oy, r) : null;
                 if(gr && typeof gr.addColorStop === "function"){
@@ -714,7 +838,6 @@ class GestionEvento{
                 ctx.arc(p.x + ox, p.y + oy, r, 0, Math.PI * 2);
                 ctx.fill();
             }
-            if(g3) ctx.restore();
             ctx.globalAlpha = 1;
             if(modo) ctx.globalCompositeOperation = "source-over";
         }
@@ -1104,6 +1227,77 @@ class GestionEvento{
         return [...ts];
     }
 
+    // Fase 3 (planeacion_mejoras_motor.md): camara 2D con seguimiento suave (`camara.sigue`).
+    // Evaluacion 100% determinista en t_ms (no depende del cuadro anterior: sirve con buscarTiempo,
+    // render.mjs y exportacion MP4). Se ejecuta antes de _aplicarParalaje para que el paralaje la siga.
+    _aplicarSeguimientoCamara(t_ms){
+        const nomCam = this.nombreCamara();
+        if(!nomCam) return;
+        const camO = this.gestion_grupos_originales.getGrupo(nomCam);
+        const sigue = camO && camO.camara && camO.camara.sigue;
+        if(!sigue) return;
+        const cfg = typeof sigue === "string" ? {objeto: sigue} : sigue;
+        if(!cfg || typeof cfg.objeto !== "string") return;
+        const objO = this.gestion_grupos_originales.getGrupo(cfg.objeto);
+        const camD = this.gestion_grupos.getGrupo(nomCam);
+        if(!objO || !camD) return;
+        const tObj = normalizarTransformacion(objO.transformacion);
+        const ax = tObj ? tObj.ancla_x : 0, ay = tObj ? tObj.ancla_y : 0;
+        const posEn = (tau) => {
+            const x = this.valorPropiedad(objO.nombre, "x", tau);
+            const y = this.valorPropiedad(objO.nombre, "y", tau);
+            return {x: (x ?? (parseFloat(objO.cx) || 0)) + ax, y: (y ?? (parseFloat(objO.cy) || 0)) + ay};
+        };
+        const tau = Math.max(0, parseFloat(cfg.suavizado) || 0);
+        let fx, fy;
+        if(tau <= 0.5){
+            const objD = this.gestion_grupos.getGrupo(cfg.objeto);
+            if(objD){
+                fx = (parseFloat(objD.cx) || 0) + ax;
+                fy = (parseFloat(objD.cy) || 0) + ay;
+            } else {
+                const p = posEn(t_ms);
+                fx = p.x; fy = p.y;
+            }
+        } else {
+            const PASO = 16;
+            const t0 = Math.max(0, t_ms - Math.ceil(6 * tau));
+            const p0 = posEn(t0);
+            fx = p0.x; fy = p0.y;
+            const alpha = 1 - Math.exp(-PASO / tau);
+            let cur = t0;
+            while(cur + PASO <= t_ms){
+                cur += PASO;
+                const p = posEn(cur);
+                fx += (p.x - fx) * alpha;
+                fy += (p.y - fy) * alpha;
+            }
+            if(t_ms > cur){
+                const p = posEn(t_ms);
+                const aRem = 1 - Math.exp(-(t_ms - cur) / tau);
+                fx += (p.x - fx) * aRem;
+                fy += (p.y - fy) * aRem;
+            }
+        }
+        const off = Array.isArray(cfg.desplazar) ? cfg.desplazar : [0, 0];
+        let cx = fx + (parseFloat(off[0]) || 0);
+        let cy = fy + (parseFloat(off[1]) || 0);
+        if(Array.isArray(cfg.limites) && cfg.limites.length === 4){
+            const [lx0, ly0, lx1, ly1] = cfg.limites.map((v) => parseFloat(v));
+            const cam = {...GestionEvento.CAMARA_DEFECTO, ...(camD.camara || {})};
+            const zoom = Math.max(0.01, parseFloat(cam.zoom) || 1);
+            const hw = (cam.ancho / zoom) / 2, hh = (cam.alto / zoom) / 2;
+            if(Number.isFinite(lx0) && Number.isFinite(lx1)){
+                cx = lx1 - lx0 <= 2 * hw ? (lx0 + lx1) / 2 : Math.max(lx0 + hw, Math.min(lx1 - hw, cx));
+            }
+            if(Number.isFinite(ly0) && Number.isFinite(ly1)){
+                cy = ly1 - ly0 <= 2 * hh ? (ly0 + ly1) / 2 : Math.max(ly0 + hh, Math.min(ly1 - hh, cy));
+            }
+        }
+        camD.cx = cx;
+        camD.cy = cy;
+    }
+
     // Paralaje (profundidad): un objeto de primer nivel con `paralaje: {factor: f, centro?: [x, y]}` se ve como si
     // la camara estuviera amortiguada: centro c' = r + (c - r)(1 - f) y zoom z' = z^(1 - f), con r = centro (donde
     // se ve tal como esta dibujado; por defecto, donde mira la camara en t = 0). Se logra moviendo el objeto y
@@ -1178,7 +1372,7 @@ class GestionEvento{
                     d._color_animado = true;
                 }
             }
-            const props_t = ["rotacion", "escala_x", "escala_y"].filter((p) => Claves.tienePista(c, p));
+            const props_t = ["rotacion", "escala_x", "escala_y", "sesgo_x", "sesgo_y"].filter((p) => Claves.tienePista(c, p));
             if(props_t.length){
                 const t = {...(o.transformacion || {rotacion: 0, escala_x: 1, escala_y: 1, ancla_x: 0, ancla_y: 0})};
                 for(const p of props_t) t[p] = Claves.valorObjeto(c, p, t_ms, o.claves_bucle);
@@ -1541,6 +1735,7 @@ class GestionEvento{
 
             // Fase 7: fotogramas clave de propiedades de objeto
             this._aplicarClaves((this._t_escena || 0) * 1000);
+            this._aplicarSeguimientoCamara((this._t_escena || 0) * 1000);
             this._aplicarParalaje((this._t_escena || 0) * 1000);
 
             // Fase 6: instancias por referencia (sus partes las anima el motor de su asset)
@@ -1975,10 +2170,17 @@ class GestionEvento{
             // 3D proyectado: proyeccion de este cuadro (null en escenas 2D)
             const proy = this.proyeccion3d(true);
             this.imprimir_animacion.proyeccion = proy;
+            const ef3d_antes = this.imprimir_animacion.dibujarEfecto3d;
+            this.imprimir_animacion.dibujarEfecto3d = proy ? (c, g, ox, oy, p, rast) => this.dibujarEfectoEn3d(c, g, ox, oy, p, rast) : null;
             // Fase 8B: orden de dibujo con profundidad (por capa, o por plano y altura)
             const lista_grupo_root = this.ordenDibujo(proy);
-            this.imprimir_animacion.imprimirListaGrupos(lista_grupo_root, [], [], [],
-                null, null, null, null, true)
+            try {
+                this.imprimir_animacion.imprimirListaGrupos(lista_grupo_root, [], [], [],
+                    null, null, null, null, true)
+                if(proy) this.imprimir_animacion._efectos3d_hechos = this._cuadro;
+            } finally {
+                this.imprimir_animacion.dibujarEfecto3d = ef3d_antes;
+            }
         });
     }
 

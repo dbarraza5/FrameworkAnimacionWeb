@@ -25,6 +25,7 @@
 import {cadenaTransformaciones, mapaGrupos, normalizarTransformacion, transformarPunto} from "../EditorAnimacion/TransformacionInstancia";
 import {leerColor, valorEn} from "../EditorEvento/Claves";
 import {normalNewell, compilarSolido} from "./Solidos";
+import * as Mat4 from "./Mat4";
 
 // caras de un solido (grupo.tres_d.solido = {tipo, ..., color}), armadas una vez por definicion
 const CARAS_SOLIDO = new WeakMap();
@@ -47,14 +48,70 @@ export function luzEn(def, t = 0) {
     const ambiente = Array.isArray(cl.ambiente) && cl.ambiente.length ? valorEn(cl.ambiente, t) : num(L.ambiente, LUZ_DEFECTO.ambiente);
     const n = Math.hypot(d[0], d[1], d[2]) || 1;
     const c = leerColor(L.color) || [255, 255, 255, 1];
-    return {haciaLuz: [-d[0] / n, -d[1] / n, -d[2] / n], intensidad, ambiente, color: c};
+    // Fase 1B: luz hemisferica opcional (cielo arriba -y, suelo abajo +y)
+    const hemisferica = !!(L.cielo || L.suelo);
+    const cielo = hemisferica ? (leerColor(L.cielo) || [255, 255, 255, 1]) : null;
+    const suelo = hemisferica ? (leerColor(L.suelo) || [102, 102, 102, 1]) : null;
+    return {haciaLuz: [-d[0] / n, -d[1] / n, -d[2] / n], intensidad, ambiente, color: c, hemisferica, cielo, suelo};
 }
 // color de una cara con normal n (unitaria, hacia afuera)
 export function sombrear(color, n, luz) {
     const c = leerColor(color) || [136, 136, 136, 1];
-    const k = luz.ambiente + luz.intensidad * Math.max(0, n[0] * luz.haciaLuz[0] + n[1] * luz.haciaLuz[1] + n[2] * luz.haciaLuz[2]);
-    const v = [0, 1, 2].map((i) => Math.max(0, Math.min(255, Math.round(c[i] * k * luz.color[i] / 255))));
+    const dif = Math.max(0, n[0] * luz.haciaLuz[0] + n[1] * luz.haciaLuz[1] + n[2] * luz.haciaLuz[2]);
+    let v;
+    if (luz.hemisferica) {
+        // -y apunta al cielo (up = 1), +y al suelo (up = 0)
+        const up = Math.max(0, Math.min(1, (-n[1] + 1) * 0.5));
+        v = [0, 1, 2].map((i) => {
+            const amb = (luz.suelo[i] * (1 - up) + luz.cielo[i] * up) / 255 * luz.ambiente;
+            const dir = (luz.color[i] / 255) * luz.intensidad * dif;
+            return Math.max(0, Math.min(255, Math.round(c[i] * (amb + dir))));
+        });
+    } else {
+        const k = luz.ambiente + luz.intensidad * dif;
+        v = [0, 1, 2].map((i) => Math.max(0, Math.min(255, Math.round(c[i] * k * luz.color[i] / 255))));
+    }
     return c[3] < 1 ? `rgba(${v[0]},${v[1]},${v[2]},${c[3]})` : `rgb(${v[0]},${v[1]},${v[2]})`;
+}
+
+// Fase 1B: niebla por profundidad (escena.tres_d.niebla = {color?, desde?, hasta?, densidad?, claves?})
+export function nieblaEn(def, t = 0) {
+    if (!def || typeof def !== "object") return null;
+    const cl = def.claves || {};
+    const desde = Array.isArray(cl.desde) && cl.desde.length ? valorEn(cl.desde, t) : num(def.desde, 500);
+    const hasta = Array.isArray(cl.hasta) && cl.hasta.length ? valorEn(cl.hasta, t) : num(def.hasta, 3500);
+    const densidad = Math.max(0, Math.min(1, Array.isArray(cl.densidad) && cl.densidad.length ? valorEn(cl.densidad, t) : num(def.densidad, 1)));
+    if (densidad <= 0.001 || hasta <= desde) return null;
+    const c = leerColor(def.color || "#d8e6f3") || [216, 230, 243, 1];
+    return {r: c[0], g: c[1], b: c[2], desde, hasta, invSpan: 1 / (hasta - desde), densidad, css: `rgb(${c[0]},${c[1]},${c[2]})`};
+}
+export function factorNiebla(niebla, prof) {
+    if (!niebla || !Number.isFinite(prof) || prof <= niebla.desde) return 0;
+    const u = Math.min(1, (prof - niebla.desde) * niebla.invSpan);
+    return u * niebla.densidad;
+}
+export function mezclarConNiebla(colorCss, niebla, prof) {
+    const f = factorNiebla(niebla, prof);
+    if (f <= 0.001) return colorCss;
+    const c = leerColor(colorCss);
+    if (!c) return colorCss;
+    const r = Math.round(c[0] + (niebla.r - c[0]) * f);
+    const g = Math.round(c[1] + (niebla.g - c[1]) * f);
+    const b = Math.round(c[2] + (niebla.b - c[2]) * f);
+    return c[3] < 1 ? `rgba(${r},${g},${b},${c[3]})` : `rgb(${r},${g},${b})`;
+}
+
+// Fase 1B: normaliza contorno cel (true | {color?, grosor?, umbral?})
+function normalizarContorno(v, base = null) {
+    if (v === false) return null;
+    if (v === undefined || v === null) return base;
+    const o = v === true ? {} : v;
+    if (!o || typeof o !== "object") return base;
+    return {
+        color: typeof o.color === "string" ? o.color : (base ? base.color : "#1a1a22"),
+        grosor: Math.max(0.5, num(o.grosor, base ? base.grosor : 1.5)),
+        umbral: Math.max(0, Math.min(180, num(o.umbral, base ? base.umbral : 35))),
+    };
 }
 
 export const FOV_DEFECTO = 45;
@@ -150,11 +207,14 @@ const aplicarM = (M, v) => ({x: M[0][0] * v.x + M[0][1] * v.y + M[0][2] * v.z, y
 
 // Proyeccion de un cuadro. `grupos`: la copia en vivo (con cx_solid ya calculado),
 // `escena`: escena.tres_d activa. Devuelve null si la escena no es 3D.
-export function crearProyeccion(escena, grupos, gcam, t_ms = 0) {
+export function crearProyeccion(escena, grupos, gcam, t_ms = 0, viewport = null) {
     if (!escenaEs3d(escena)) return null;
     const conf = escena.tres_d;
     const cerca = Math.max(0.001, num(conf.cerca, CERCA_DEFECTO));
     const lejos = num(conf.lejos, Infinity);
+    const zbuffer = conf.zbuffer === true;
+    const niebla = nieblaEn(conf.niebla, t_ms);
+    const contornoEscena = normalizarContorno(conf.contorno, null);
     const mapa = mapaGrupos(grupos);
 
     const cacheNodo = new Map(), cacheZ = new Map(), cacheAfin = new Map();
@@ -263,10 +323,81 @@ export function crearProyeccion(escena, grupos, gcam, t_ms = 0) {
         }
         return null;
     };
-    const porPuntos = (g) => !enPantalla(g) && giros(g).length > 0;
-    // punto del dibujo 2D (ya con la cadena 2D) -> mundo 3D. espejo: la cara de atras se dibuja
-    // como se ve desde atras, asi que se refleja (en x, sobre el ancla del giro mas interno)
+    // ---- Fase 1B: matriz Mat4 unificada por nodo (composicion exacta padre -> hijo en 2D + 3D) ----
+    // Cadena de ancestros de raiz a g; cada nodo aplica su T(A) * Ry * Rx * Rz * S(sx, sy, sz) * T(-A)
+    // alrededor de su ancla en el espacio sin girar. Conserva exactitud 100% en escenas existentes.
+    const cacheMat4 = new Map(), cacheUsaMat4 = new Map(), cacheSinNiebla = new Map(), cacheContorno = new Map();
+    const ancestros = (g) => {
+        const lista = [], vistos = new Set();
+        for (let x = g; x && !vistos.has(x.nombre); x = raizDe(x) ? null : mapa.get(x.nodo_padre)) {
+            vistos.add(x.nombre);
+            lista.unshift(x);
+        }
+        return lista;
+    };
+    const tieneEscalaZ = (g) => !!(g && g.tres_d && Number.isFinite(parseFloat(g.tres_d.escala_z)) && parseFloat(g.tres_d.escala_z) !== 1);
+    const usaMat4 = (g) => {
+        if (cacheUsaMat4.has(g.nombre)) return cacheUsaMat4.get(g.nombre);
+        const lista = ancestros(g);
+        // se activa si algun nodo tiene escala_z explicita o si hay mezcla de rotacion 2D en un ancestro y giro 3D en un descendiente
+        let hayEscZ = false, hayRot2d = false, hayMix = false;
+        for (const x of lista) {
+            if (tieneEscalaZ(x)) hayEscZ = true;
+            if (tieneGiro3d(x) && hayRot2d) hayMix = true;
+            const tx = normalizarTransformacion(x.transformacion);
+            if (tx && tx.rotacion) hayRot2d = true;
+        }
+        const r = hayEscZ || hayMix;
+        cacheUsaMat4.set(g.nombre, r);
+        return r;
+    };
+    const mat4De = (g) => {
+        if (cacheMat4.has(g.nombre)) return cacheMat4.get(g.nombre);
+        let M = Mat4.identidad();
+        for (const x of ancestros(g)) {
+            const t = normalizarTransformacion(x.transformacion) || {rotacion: 0, escala_x: 1, escala_y: 1, ancla_x: 0, ancla_y: 0};
+            const t3 = x.tres_d || {};
+            const rot_x = num(t3.rot_x, 0), rot_y = num(t3.rot_y, 0);
+            const sx = t.escala_x, sy = t.escala_y;
+            const sz = Number.isFinite(parseFloat(t3.escala_z)) ? parseFloat(t3.escala_z) : Math.sqrt(Math.abs(sx * sy)) || 1;
+            if (!t.rotacion && sx === 1 && sy === 1 && sz === 1 && !rot_x && !rot_y) continue;
+            const A = {
+                x: num(x.cx_solid, num(x.cx, 0)) + t.ancla_x,
+                y: num(x.cy_solid, num(x.cy, 0)) + t.ancla_y,
+                z: zTotal(x),
+            };
+            M = Mat4.multiplicar(M, Mat4.matrizNodo(A, {rotacion: t.rotacion, escala_x: sx, escala_y: sy, escala_z: sz, rot_x, rot_y}));
+        }
+        cacheMat4.set(g.nombre, M);
+        return M;
+    };
+    const sinNiebla = (g) => {
+        if (cacheSinNiebla.has(g.nombre)) return cacheSinNiebla.get(g.nombre);
+        let r = false;
+        for (const x of ancestros(g)) if (x.tres_d && x.tres_d.sin_niebla === true) r = true;
+        cacheSinNiebla.set(g.nombre, r);
+        return r;
+    };
+    const contornoDe = (g) => {
+        if (cacheContorno.has(g.nombre)) return cacheContorno.get(g.nombre);
+        let c = contornoEscena;
+        for (const x of ancestros(g)) if (x.tres_d && x.tres_d.contorno !== undefined) c = normalizarContorno(x.tres_d.contorno, c);
+        cacheContorno.set(g.nombre, c);
+        return c;
+    };
+
+    const porPuntos = (g) => !enPantalla(g) && (giros(g).length > 0 || usaMat4(g));
+    // punto del dibujo 2D -> mundo 3D. Si usaMat4(g), p debe venir SIN cadena 2D (o se invierte);
+    // para cartones con giro puro (sin mezcla 2D+3D) mantiene el camino exacto de siempre.
     const mundo3d = (g, p, espejo, dz = 0) => {
+        if (usaMat4(g)) {
+            const v = {x: p.x, y: p.y, z: zTotal(g) + dz};
+            if (espejo) {
+                const gs = giros(g);
+                if (gs.length) v.x = 2 * gs[0].A3.x - v.x;
+            }
+            return Mat4.aplicarPunto(mat4De(g), v);
+        }
         const gs = giros(g);
         let v = {x: p.x, y: p.y, z: zTotal(g) + dz};
         if (espejo && gs.length) v.x = 2 * gs[0].A3.x - v.x;
@@ -289,17 +420,31 @@ export function crearProyeccion(escena, grupos, gcam, t_ms = 0) {
     // estado de un grupo con giro: si se ve de frente o de espaldas, si se dibuja, su profundidad
     const estadoGiro = (g) => {
         if (cacheEstado.has(g.nombre)) return cacheEstado.get(g.nombre);
-        let n = {x: 0, y: 0, z: -1};                                   // el frente mira a la camara
-        for (const {M} of giros(g)) n = aplicarM(M, n);
+        let n;
+        let P3;
+        if (usaMat4(g)) {
+            const M = mat4De(g);
+            const t = normalizarTransformacion(g.transformacion);
+            const A0 = {x: num(g.cx_solid, num(g.cx, 0)) + (t ? t.ancla_x : 0), y: num(g.cy_solid, num(g.cy, 0)) + (t ? t.ancla_y : 0), z: zTotal(g)};
+            P3 = Mat4.aplicarPunto(M, A0);
+            const nv = Mat4.aplicarVector(M, {x: 0, y: 0, z: -1});
+            const L = Math.hypot(nv.x, nv.y, nv.z) || 1;
+            n = {x: nv.x / L, y: nv.y / L, z: nv.z / L};
+        } else {
+            n = {x: 0, y: 0, z: -1};                                   // el frente mira a la camara
+            for (const {M} of giros(g)) n = aplicarM(M, n);
+            P3 = mundo3d(g, ancla(g), heredado3d(g, "cara") === "atras");
+        }
         const cara = heredado3d(g, "cara"), dorso = heredado3d(g, "dorso");
-        const P3 = mundo3d(g, ancla(g), cara === "atras");
         const deFrente = n.x * (P3.x - cam.C.x) + n.y * (P3.y - cam.C.y) + n.z * (P3.z - cam.C.z) < 0;
         const P = proyectarPunto(cam, P3.x, P3.y, P3.z);
-        let oculto = !P || P.prof < cerca || P.prof > lejos;
+        // Fase 1A: si el ancla pasa detras de la camara, NO ocultar si alguna parte podria cruzar
+        // por delante cuando se recorta contra `cerca`: solo ocultar si cara/dorso lo oculta o lejos.
+        let oculto = (P && P.prof > lejos);
         if (cara === "frente" && !deFrente) oculto = true;
         if (cara === "atras" && deFrente) oculto = true;
         if (!cara && dorso === "oculto" && !deFrente) oculto = true;
-        const r = {oculto, deFrente, espejo: cara === "atras", prof: P ? P.prof : -Infinity, escala: P ? P.escala : 1};
+        const r = {oculto, deFrente, espejo: cara === "atras", prof: P ? P.prof : -Infinity, escala: P ? P.escala : 1, n, P3};
         cacheEstado.set(g.nombre, r);
         return r;
     };
@@ -330,20 +475,40 @@ export function crearProyeccion(escena, grupos, gcam, t_ms = 0) {
     // caras del solido en el mundo 3D: {signo, caras: [{w: [vertices], c: color}]}
     const carasMundo = (g) => {
         if (cacheMundo.has(g.nombre)) return cacheMundo.get(g.nombre);
-        const cad = cadenaTransformaciones(g, mapa);
-        const o = transformarPunto(cad, {x: 0, y: 0}), ex = transformarPunto(cad, {x: 1, y: 0}), ey = transformarPunto(cad, {x: 0, y: 1});
-        const det = (ex.x - o.x) * (ey.y - o.y) - (ex.y - o.y) * (ey.x - o.x);
-        const sz = Math.sqrt(Math.abs(det)) || 1, signo = det < 0 ? -1 : 1;      // (un espejo da vuelta las normales)
         const ox = num(g.cx_solid, num(g.cx, 0)), oy = num(g.cy_solid, num(g.cy, 0));
-        const r = {signo, caras: carasSolido(g.tres_d.solido).map((f) => ({c: f.c,
-            w: f.p.map(([x, y, z]) => mundo3d(g, transformarPunto(cad, {x: ox + x, y: oy + y}), false, z * sz))}))};
+        let r;
+        if (usaMat4(g)) {
+            const M = mat4De(g), z0 = zTotal(g);
+            const signo = Mat4.det3(M) < 0 ? -1 : 1;
+            r = {signo, caras: carasSolido(g.tres_d.solido).map((f) => ({c: f.c,
+                w: f.p.map(([x, y, z]) => Mat4.aplicarPunto(M, {x: ox + x, y: oy + y, z: z0 + z}))}))};
+        } else {
+            const cad = cadenaTransformaciones(g, mapa);
+            const o = transformarPunto(cad, {x: 0, y: 0}), ex = transformarPunto(cad, {x: 1, y: 0}), ey = transformarPunto(cad, {x: 0, y: 1});
+            const det = (ex.x - o.x) * (ey.y - o.y) - (ex.y - o.y) * (ey.x - o.x);
+            const sz = Math.sqrt(Math.abs(det)) || 1, signo = det < 0 ? -1 : 1;      // (un espejo da vuelta las normales)
+            r = {signo, caras: carasSolido(g.tres_d.solido).map((f) => ({c: f.c,
+                w: f.p.map(([x, y, z]) => mundo3d(g, transformarPunto(cad, {x: ox + x, y: oy + y}), false, z * sz))}))};
+        }
         cacheMundo.set(g.nombre, r);
         return r;
+    };
+    const claveVert = (v) => `${Math.round(v.x * 20)},${Math.round(v.y * 20)},${Math.round(v.z * 20)}`;
+    const recortarSegCerca = (a, b) => {
+        const ia = a[2] >= cerca, ib = b[2] >= cerca;
+        if (!ia && !ib) return null;
+        if (ia && ib) return [a, b];
+        const t = (cerca - a[2]) / (b[2] - a[2]);
+        const m = [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]), cerca];
+        return ia ? [a, m] : [m, b];
     };
     const carasDe = (g) => {
         if (cacheCaras.has(g.nombre)) return cacheCaras.get(g.nombre);
         const {signo, caras: enMundo} = carasMundo(g);
-        const caras = [];
+        const caras = [], aristas = [];
+        const cont = contornoDe(g);
+        const sinN = sinNiebla(g);
+        const aristasMapa = cont ? new Map() : null;
         let sx = 0, sy = 0, szz = 0, nv = 0, profMax = -Infinity;
         for (const {w, c} of enMundo) {
             const f = {c};
@@ -354,6 +519,17 @@ export function crearProyeccion(escena, grupos, gcam, t_ms = 0) {
             const nn = normalNewell(w.map((v) => [v.x, v.y, v.z])), L = Math.hypot(nn[0], nn[1], nn[2]) || 1;
             const n = nn.map((v) => v * signo / L);
             const deFrente = n[0] * (m.x - cam.C.x) + n[1] * (m.y - cam.C.y) + n[2] * (m.z - cam.C.z) < 0;
+            // Fase 1B: registrar aristas para silueta y pliegues de contorno cel
+            if (aristasMapa) {
+                for (let i = 0; i < w.length; i++) {
+                    const va = w[i], vb = w[(i + 1) % w.length];
+                    const ka = claveVert(va), kb = claveVert(vb);
+                    const k = ka < kb ? `${ka}|${kb}` : `${kb}|${ka}`;
+                    let e = aristasMapa.get(k);
+                    if (!e) { e = {va, vb, caras: []}; aristasMapa.set(k, e); }
+                    e.caras.push({n, deFrente});
+                }
+            }
             if (!deFrente) continue;
             // fase 4: la cara se recorta contra el plano cercano (una cara grande del piso que pasa
             // por detras de la camara se dibuja hasta ahi, en vez de desaparecer entera)
@@ -361,12 +537,52 @@ export function crearProyeccion(escena, grupos, gcam, t_ms = 0) {
             if (cs.length < 3) continue;
             const prof = P && P.prof >= cerca ? P.prof : cs.reduce((s, c) => s + c[2], 0) / cs.length;
             if (prof > lejos) continue;
-            caras.push({pts: cs.map(deCamara), prof, color: sombrear(f.c, n, luz), n, plano: n[0] * m.x + n[1] * m.y + n[2] * m.z, m});
+            const pts = cs.map(deCamara);
+            // Fase 1A: frustum culling cuando se conoce el rectangulo visible de la camara
+            if (viewport) {
+                let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+                for (const q of pts) { if (q.x < x0) x0 = q.x; if (q.x > x1) x1 = q.x; if (q.y < y0) y0 = q.y; if (q.y > y1) y1 = q.y; }
+                const mg = 4;
+                if (x1 < viewport.x0 - mg || x0 > viewport.x0 + viewport.w + mg || y1 < viewport.y0 - mg || y0 > viewport.y0 + viewport.h + mg) continue;
+            }
+            const invZs = cs.map((c) => 1 / c[2]);
+            // En modo pintor, la niebla se aplica por cara; en Z-buffer se aplica por pixel en Rasterizador
+            let colorCara = sombrear(f.c, n, luz);
+            if (!zbuffer && niebla && !sinN) colorCara = mezclarConNiebla(colorCara, niebla, prof);
+            caras.push({pts, invZs, prof, color: colorCara, n, plano: n[0] * m.x + n[1] * m.y + n[2] * m.z, m, sinNiebla: sinN});
+        }
+        // Fase 1B: extraer aristas de silueta o pliegue (>= umbral) del contorno cel
+        if (aristasMapa && caras.length) {
+            const cosU = Math.cos(cont.umbral * RAD);
+            for (const {va, vb, caras: inc} of aristasMapa.values()) {
+                const frente = inc.filter((x) => x.deFrente);
+                if (!frente.length) continue;
+                let dibujar = false;
+                if (inc.length === 1) dibujar = true;                                              // borde abierto (malla/terreno)
+                else if (frente.length < inc.length) dibujar = true;                               // silueta (frente + atras)
+                else if (frente.length >= 2) {                                                     // pliegue entre dos caras visibles
+                    const a = frente[0].n, b = frente[1].n;
+                    if (a[0] * b[0] + a[1] * b[1] + a[2] * b[2] < cosU) dibujar = true;
+                }
+                if (!dibujar) continue;
+                const seg = recortarSegCerca(aCamara(va), aCamara(vb));
+                if (!seg) continue;
+                const prof = (seg[0][2] + seg[1][2]) * 0.5;
+                if (prof > lejos) continue;
+                const p0 = deCamara(seg[0]), p1 = deCamara(seg[1]);
+                if (viewport) {
+                    const mg = 6;
+                    if (Math.max(p0.x, p1.x) < viewport.x0 - mg || Math.min(p0.x, p1.x) > viewport.x0 + viewport.w + mg
+                        || Math.max(p0.y, p1.y) < viewport.y0 - mg || Math.min(p0.y, p1.y) > viewport.y0 + viewport.h + mg) continue;
+                }
+                const col = (!zbuffer && niebla && !sinN) ? mezclarConNiebla(cont.color, niebla, prof) : cont.color;
+                aristas.push({p0, p1, invZ0: 1 / seg[0][2], invZ1: 1 / seg[1][2], prof, color: col, grosor: cont.grosor, sinNiebla: sinN});
+            }
         }
         const C = nv ? proyectarPunto(cam, sx / nv, sy / nv, szz / nv) : null;
         // el suelo y el terreno se ordenan por su borde mas lejano (asi quedan detras de lo que esta encima)
         const prof = ["suelo", "terreno"].includes(g.tres_d.solido.tipo) ? profMax : (C ? C.prof : -Infinity);
-        const r = {caras, prof, profMax};
+        const r = {caras, aristas, prof, profMax};
         cacheCaras.set(g.nombre, r);
         return r;
     };
@@ -375,10 +591,33 @@ export function crearProyeccion(escena, grupos, gcam, t_ms = 0) {
     // Un punto del mundo se lleva al plano y = piso siguiendo la luz y se proyecta con la camara.
     // piso: el de la sombra, el de la escena (tres_d.piso) o la altura del ancla (los pies) del objeto.
     const haciaDonde = [-luz.haciaLuz[0], -luz.haciaLuz[1], -luz.haciaLuz[2]];
-    const alSuelo = (v, piso) => {
+    const alSueloMundo = (v, piso) => {
         if (haciaDonde[1] < 0.02) return null;                       // luz horizontal o desde abajo: sin sombra
         const t = Math.max(0, (piso - v.y) / haciaDonde[1]);
-        return proyectarPlano({x: v.x + haciaDonde[0] * t, y: piso, z: v.z + haciaDonde[2] * t});
+        return {x: v.x + haciaDonde[0] * t, y: piso, z: v.z + haciaDonde[2] * t};
+    };
+    const alSuelo = (v, piso) => {
+        const w = alSueloMundo(v, piso);
+        return w ? proyectarPlano(w) : null;
+    };
+    const vecACamara = (v) => {
+        const R = cam.R;
+        return [R[0][0] * v.x + R[0][1] * v.y + R[0][2] * v.z, R[1][0] * v.x + R[1][1] * v.y + R[1][2] * v.z, R[2][0] * v.x + R[2][1] * v.y + R[2][2] * v.z];
+    };
+    const planoPiso = (piso) => {
+        const nCam = vecACamara({x: 0, y: -1, z: 0});
+        const pCam = aCamara({x: cam.C.x, y: piso, z: cam.C.z});
+        return {nCam, d: nCam[0] * pCam[0] + nCam[1] * pCam[1] + nCam[2] * pCam[2]};
+    };
+    const planoGrupo = (g) => {
+        if (porPuntos(g)) {
+            const e = estadoGiro(g);
+            const nCam = vecACamara(e.n);
+            const pCam = aCamara(e.P3);
+            return {nCam, d: nCam[0] * pCam[0] + nCam[1] * pCam[1] + nCam[2] * pCam[2]};
+        }
+        const a = afin(g);
+        return {nCam: [0, 0, 1], d: a.prof};
     };
     const pisoDe = (raiz) => {
         const s = raiz.tres_d && raiz.tres_d.sombra;
@@ -413,21 +652,52 @@ export function crearProyeccion(escena, grupos, gcam, t_ms = 0) {
 
     return {
         activa: true,
+        zbuffer,
+        niebla,
+        cerca,
+        lejos,
+        viewport,
         camara: cam,
         nodo,
         zTotal,
         afin,
         luz,
+        usaMat4,
+        mat4De,
+        sinNiebla,
+        contornoDe,
+        nieblaCarton(g) {
+            if (!niebla || enPantalla(g) || sinNiebla(g)) return null;
+            const prof = porPuntos(g) ? estadoGiro(g).prof : afin(g).prof;
+            const f = factorNiebla(niebla, prof);
+            return f > 0.005 ? {r: niebla.r, g: niebla.g, b: niebla.b, f} : null;
+        },
+        mezclarNiebla: (colorCss, prof, sinN = false) => (!niebla || sinN ? colorCss : mezclarConNiebla(colorCss, niebla, prof)),
         // fase 3: solidos
         esSolido,
         carasDe,
-        // fase 4: sombras sobre el piso
+        // fase 4 + Fase 1A: sombras sobre el piso (recortadas contra `cerca`)
         esPiso,
         pisoDe,
-        // punto del dibujo 2D de un grupo -> su sombra en el piso (plano proyectado)
+        planoPiso,
+        planoGrupo,
+        aCamara: (g, p) => {
+            const e = porPuntos(g) ? estadoGiro(g) : null;
+            return aCamara(mundo3d(g, p, e ? e.espejo : false));
+        },
+        deCamara,
         aSuelo: (g, p, piso) => alSuelo(mundo3d(g, p, false), piso),
-        // todas las caras de un solido (tambien las de atras) llevadas al piso
-        carasEnSuelo: (g, piso) => carasMundo(g).caras.map(({w}) => w.map((v) => alSuelo(v, piso))).filter((pts) => pts.every(Boolean)),
+        aSueloCamara: (g, p, piso) => {
+            const w = alSueloMundo(mundo3d(g, p, false), piso);
+            return w ? aCamara(w) : null;
+        },
+        // todas las caras de un solido (tambien las de atras) llevadas al piso y recortadas contra cerca
+        carasEnSuelo: (g, piso) => carasMundo(g).caras.map(({w}) => {
+            const sw = w.map((v) => alSueloMundo(v, piso));
+            if (!sw.every(Boolean)) return null;
+            const cs = recortarCerca(sw.map(aCamara));
+            return cs.length >= 3 ? cs.map(deCamara) : null;
+        }).filter(Boolean),
         // fase 2: true si el grupo (o un ancestro) gira en X o Y: se dibuja punto por punto
         porPuntos,
         estadoGiro,
@@ -440,9 +710,15 @@ export function crearProyeccion(escena, grupos, gcam, t_ms = 0) {
         // normal del plano del carton (girada con sus giros 3D) del lado que se ve; null si no se usa
         luzCarton(g) {
             if (!(conf.luz && conf.luz.cartones === true) || enPantalla(g)) return null;
-            let n = {x: 0, y: 0, z: -1};
-            for (const {M} of giros(g)) n = aplicarM(M, n);
-            if (porPuntos(g) && !estadoGiro(g).deFrente) n = {x: -n.x, y: -n.y, z: -n.z};
+            let n;
+            if (usaMat4(g)) {
+                const e = estadoGiro(g);
+                n = e.deFrente ? e.n : {x: -e.n.x, y: -e.n.y, z: -e.n.z};
+            } else {
+                n = {x: 0, y: 0, z: -1};
+                for (const {M} of giros(g)) n = aplicarM(M, n);
+                if (porPuntos(g) && !estadoGiro(g).deFrente) n = {x: -n.x, y: -n.y, z: -n.z};
+            }
             const k = luz.ambiente + luz.intensidad * Math.max(0, n.x * luz.haciaLuz[0] + n.y * luz.haciaLuz[1] + n.z * luz.haciaLuz[2]);
             return Math.max(0, Math.min(1, k));
         },

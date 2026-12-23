@@ -1,6 +1,8 @@
 import {getCoorPunto, getCoorRecta, numPos} from "./GestionAnimacion";
 import {aplicarEnCanvas, cadenaTransformaciones, mapaGrupos, transformarPunto} from "./TransformacionInstancia";
 import {ContextoProyectado} from "../Tres/ContextoProyectado";
+import {Rasterizador3d} from "../Tres/Rasterizador";
+import {grupoEsEfecto} from "../EditorEvento/Fisica";
 
 // Un grupo se dibuja solo si el y todos sus ancestros estan visibles.
 function visibleEfectivo(grupo, mapa) {
@@ -65,6 +67,38 @@ function lienzoAparte(ctx) {
     } catch (e) {
         return null;
     }
+}
+
+// Fase 2 (planeacion_mejoras_motor.md): pool reutilizable de lienzos offscreen por ranura
+// ("sombra", "zbuf_capa", "zbuf_blur") para evitar instanciar <canvas> en cada objeto/cuadro.
+const POOL_LIENZOS = new Map();
+let POOL_CREACIONES = 0;
+function lienzoTemporal(ctx, ranura = "sombra") {
+    const c = ctx && ctx.canvas;
+    if (!c || !c.width || !c.height) return null;
+    const w = c.width, h = c.height;
+    const esDom = typeof document !== "undefined" && !!document.createElement;
+    let entry = POOL_LIENZOS.get(ranura);
+    if (entry && (esDom || entry.ctor === c.constructor)) {
+        const o = entry.canvas, octx = entry.ctx;
+        if (o.width !== w || o.height !== h) {
+            o.width = w; o.height = h;
+        } else {
+            octx.setTransform(1, 0, 0, 1, 0, 0);
+            octx.globalAlpha = 1;
+            octx.globalCompositeOperation = "source-over";
+            octx.shadowBlur = 0;
+            octx.shadowOffsetX = 0;
+            octx.shadowOffsetY = 0;
+            octx.clearRect(0, 0, w, h);
+        }
+        return o;
+    }
+    const o = lienzoAparte(ctx);
+    if (!o) return null;
+    POOL_CREACIONES++;
+    POOL_LIENZOS.set(ranura, {canvas: o, ctx: o.getContext("2d"), ctor: c.constructor});
+    return o;
 }
 
 function esDescendiente(g, raiz, mapa) {
@@ -182,6 +216,10 @@ class ImprimirAnimacion{
         const oy = !this.seccion_pintar ? this.configuracion_lienzo.y_delta_original : 0;
         // 3D proyectado: la proyeccion del cuadro (la pone el motor de la escena; null en 2D)
         const proy = pintado && this.proyeccion ? this.proyeccion : null;
+        // Fase 1A: Z-buffer por software (opt-in con escena.tres_d.zbuffer: true)
+        if(proy && proy.zbuffer && this.imprimirConZBuffer(lista_grupo_root, mapa, ox, oy, proy, pintado)){
+            return;
+        }
         const solidos_hechos = new Set();              // objetos cuyos solidos ya se dibujaron
 
         // fase 4 de capacidades: objetos que proyectan sombra (se dibujan antes que su plano)
@@ -218,8 +256,48 @@ class ImprimirAnimacion{
         }
         const sombras3d = () => { for(const c of con_sombra3d) this.dibujarSombra3d(c, lista_grupo_root, mapa, ox, oy, proy); };
 
+        // Fase 3 (planeacion_mejoras_motor.md): pila de mascaras de recorte activas (grupo.recortar === true).
+        // Cada mascara recorta mediante ctx.clip() a todos sus descendientes y se cierra al salir de su subarbol.
+        const pila_recorte = [];
+        const cerrarRecortesHasta = (g) => {
+            while(pila_recorte.length && (!g || !esDescendiente(g, pila_recorte[pila_recorte.length - 1], mapa))){
+                pila_recorte.pop();
+                this.ctx.restore();
+            }
+        };
+        const abrirRecorte = (grupo, cadena) => {
+            const ctx = this.ctx;
+            if(!ctx || typeof ctx.clip !== "function" || typeof ctx.getTransform !== "function") return;
+            const base = ctx.getTransform();
+            if(!base || !Number.isFinite(base.a)) return;
+            const pint = (grupo.lista_pintado || []).filter((p) => p && p.visible !== false);
+            if(!pint.length) return;
+            ctx.save();
+            if(proy) proy.aplicarEnCanvas(ctx, grupo, ox, oy);
+            if(cadena.length) aplicarEnCanvas(ctx, cadena, ox, oy);
+            ctx.beginPath();
+            let tieneContorno = false;
+            for(const p of pint){
+                for(const elems of p.elementos || []){
+                    const pts = obtenerPuntosContorno(grupo, elems);
+                    if(pts.length < 3) continue;
+                    tieneContorno = true;
+                    ctx.moveTo(pts[0].x + ox, pts[0].y + oy);
+                    for(let k = 1; k < pts.length; k++) ctx.lineTo(pts[k].x + ox, pts[k].y + oy);
+                    ctx.closePath();
+                }
+            }
+            if(!tieneContorno){ ctx.restore(); return; }
+            ctx.clip();
+            // restaurar matriz base manteniendo la region de recorte activa para que cada hijo aplique su propia cadena
+            ctx.setTransform(base.a, base.b, base.c, base.d, base.e, base.f);
+            pila_recorte.push(grupo.nombre);
+        };
+
+        try {
         for (let i = 0; i < lista_grupo_root.length; i++) {
             const grupo = lista_grupo_root[i]
+            if(pila_recorte.length) cerrarRecortesHasta(grupo);
             if(i === turno_sombras3d) sombras3d();
             if(turno_sombras.has(i)){
                 for(const c of turno_sombras.get(i)){
@@ -254,6 +332,11 @@ class ImprimirAnimacion{
             if(proy && proy.oculto(grupo)){
                 continue;
             }
+            // Fase 1A: particulas integradas en el orden de profundidad 3D
+            if(proy && grupoEsEfecto(grupo)){
+                if(this.dibujarEfecto3d) this.dibujarEfecto3d(this.ctx, grupo, ox, oy, proy, null);
+                continue;
+            }
             // 3D, fase 3: solidos. Las caras de todos los solidos de un mismo objeto se juntan y se
             // ordenan entre si (por ejemplo, la carroceria y las ruedas de un auto)
             if(proy && proy.esSolido(grupo)){
@@ -271,12 +354,17 @@ class ImprimirAnimacion{
             if(con_estado){
                 this.ctx.save();
                 if(por_puntos){
-                    // la cadena 2D y la proyeccion se aplican a cada punto (no al canvas)
+                    // la cadena 2D y la proyeccion se aplican a cada punto (no al canvas), con recorte contra `cerca`
+                    const conCad = !proy.usaMat4(grupo) && cadena.length > 0;
                     this.ctx = new ContextoProyectado(ctx_real, (x, y) => {
-                        const q = cadena.length ? transformarPunto(cadena, {x: x - ox, y: y - oy}) : {x: x - ox, y: y - oy};
+                        const q = conCad ? transformarPunto(cadena, {x: x - ox, y: y - oy}) : {x: x - ox, y: y - oy};
                         const r = proy.transformarPunto(grupo, q);
                         return r ? {x: r.x + ox, y: r.y + oy} : null;
-                    }, proy.escala(grupo));
+                    }, proy.escala(grupo), {
+                        aCamara: (x, y) => proy.aCamara(grupo, conCad ? transformarPunto(cadena, {x: x - ox, y: y - oy}) : {x: x - ox, y: y - oy}),
+                        deCamara: (c) => { const q = proy.deCamara(c); return {x: q.x + ox, y: q.y + oy}; },
+                        cerca: proy.cerca,
+                    });
                 } else {
                     // la proyeccion va por fuera de todo (es la camara)
                     if(proy) proy.aplicarEnCanvas(this.ctx, grupo, ox, oy);
@@ -320,13 +408,20 @@ class ImprimirAnimacion{
 
             }
 
-            // 3D (tres_d.luz.cartones): el carton se oscurece segun la luz, repintando su silueta en
-            // negro con la transparencia que falta (no a lo que brilla: mezcla suma / pantalla)
+            // 3D (tres_d.luz.cartones y tres_d.niebla): oscurecer con la luz y fundir con la niebla (en modo pintor)
             if(proy && pintado && desenfoque <= 0 && modo !== "lighter" && modo !== "screen"){
                 const k = proy.luzCarton(grupo);
                 if(k !== null && k < 0.995){
                     const silueta_antes = this._silueta;
                     this._silueta = `rgba(0,0,0,${(1 - k).toFixed(3)})`;
+                    try {
+                        for(const pintura of grupo.lista_pintado) if(pintura.visible !== false) this.pintarGrupoAnimacion(grupo, pintura, true);
+                    } finally { this._silueta = silueta_antes; }
+                }
+                const nb = proy.nieblaCarton(grupo);
+                if(nb){
+                    const silueta_antes = this._silueta;
+                    this._silueta = `rgba(${nb.r},${nb.g},${nb.b},${nb.f.toFixed(3)})`;
                     try {
                         for(const pintura of grupo.lista_pintado) if(pintura.visible !== false) this.pintarGrupoAnimacion(grupo, pintura, true);
                     } finally { this._silueta = silueta_antes; }
@@ -338,28 +433,278 @@ class ImprimirAnimacion{
             if(con_estado){
                 this.ctx.restore();
             }
+            if(pintado && grupo.recortar === true && !por_puntos){
+                abrirRecorte(grupo, cadena);
+            }
+        }
+        } finally {
+            cerrarRecortesHasta(null);
         }
         // (el ultimo piso era lo ultimo de la lista)
         if(turno_sombras3d >= lista_grupo_root.length) sombras3d();
     }
 
-    // 3D, fase 4: sombra de un objeto sobre el piso, segun la luz de la escena (Tres/Proyeccion.js
-    // aSuelo, carasEnSuelo). Como las sombras 2D: la silueta (todas sus partes, y todas las caras
-    // de sus solidos) se arma en un lienzo aparte y se pega con su opacidad y desenfoque.
-    dibujarSombra3d(objeto, lista, mapa, ox, oy, proy){
+    // Fase 1A: render 3D con Z-buffer por software (profundidad por pixel, 1/rz exacto).
+    // Devuelve true si pudo ejecutarse (requiere getImageData/getTransform reales), false si
+    // corresponde caer al pintor clasico (p. ej. contextos simulados de reporte.mjs).
+    imprimirConZBuffer(lista_grupo_root, mapa, ox, oy, proy, pintado){
         const ctx = this.ctx;
-        if(!ctx || typeof ctx.getTransform !== "function" || !visibleEfectivo(objeto, mapa)) return;
-        const s = objeto.tres_d.sombra || {};
-        const opacidad = Math.max(0, Math.min(1, numS(s.opacidad, 0.35))) * opacidadEfectiva(objeto, mapa);
-        if(opacidad <= 0.002) return;
+        if(!ctx || typeof ctx.getImageData !== "function" || typeof ctx.getTransform !== "function") return false;
+        const canvas = ctx.canvas;
+        if(!canvas || !canvas.width || !canvas.height) return false;
         const base = ctx.getTransform();
-        if(!base || !Number.isFinite(base.a)) return;          // (contextos de prueba, como el del reporte)
-        const o = lienzoAparte(ctx);
-        if(!o) return;
-        const octx = o.getContext("2d");
-        octx.setTransform(base.a, base.b, base.c, base.d, base.e, base.f);
-        const color = s.color || "#000000", piso = proy.pisoDe(objeto);
-        const partes = lista.filter((g) => esDescendiente(g, objeto.nombre, mapa) && visibleEfectivo(g, mapa));
+        if(!base || !Number.isFinite(base.a)) return false;
+
+        const W = canvas.width, H = canvas.height;
+        const rast = new Rasterizador3d(ctx, proy.niebla);
+        const raiz = (g) => !g.nodo_padre || g.nodo_padre === "root";
+
+        const solidos_opacos = [], solidos_transp = [], cartones_opacos = [], cartones_transp = [];
+        const efectos = [], en_pantalla = [], con_sombra3d = [];
+
+        for(const grupo of lista_grupo_root){
+            if(raiz(grupo) && grupo.tres_d && grupo.tres_d.sombra && visibleEfectivo(grupo, mapa)) con_sombra3d.push(grupo);
+            if(!visibleEfectivo(grupo, mapa)) continue;
+            const atenuado = !!(this.atenuados && this.atenuados.has(grupo.nombre));
+            const alfa = opacidadEfectiva(grupo, mapa) * (atenuado ? 0.25 : 1);
+            if(alfa <= 0.001) continue;
+            if(proy.oculto(grupo)) continue;
+            const mezcla = heredado(grupo, mapa, "mezcla");
+            const modo = mezcla && mezcla !== "normal" && MODOS_MEZCLA[mezcla] ? MODOS_MEZCLA[mezcla] : null;
+            const desenfoque = Math.max(0, Number(heredado(grupo, mapa, "desenfoque")) || 0);
+            if(proy.enPantalla(grupo)){
+                en_pantalla.push({grupo, alfa, modo, desenfoque});
+                continue;
+            }
+            if(grupoEsEfecto(grupo)){
+                efectos.push(grupo);
+                continue;
+            }
+            if(proy.esSolido(grupo)){
+                if(alfa >= 0.999 && !modo) solidos_opacos.push(grupo);
+                else solidos_transp.push({grupo, alfa, modo});
+                continue;
+            }
+            const tieneDibujo = (pintado && (grupo.lista_pintado || []).some((p) => (p.elementos || []).some((e) => e.length)))
+                || ((desenfoque <= 0 || !pintado) && (grupo.lista_figuras || []).length > 0);
+            if(!tieneDibujo) continue;
+            const item = {grupo, alfa, modo, desenfoque};
+            if(alfa >= 0.999 && !modo && desenfoque <= 0) cartones_opacos.push(item);
+            else cartones_transp.push(item);
+        }
+
+        // Pasada 1: todos los solidos opacos (de todos los objetos juntos) con profundidad exacta por pixel
+        const aristas_opacas = [];
+        for(const g of solidos_opacos){
+            const cd = proy.carasDe(g);
+            for(const c of cd.caras){
+                rast.dibujarPoligono(c.pts, c.invZs, c.color, 1, null, true, ox, oy, c.sinNiebla);
+            }
+            if(cd.aristas && cd.aristas.length) aristas_opacas.push(...cd.aristas);
+        }
+        // Contorno cel opcional sobre solidos opacos (probado contra zbuf para quedar tapado por objetos mas cercanos)
+        for(const a of aristas_opacas){
+            rast.dibujarLinea(a.p0, a.p1, a.invZ0, a.invZ1, a.color, a.grosor, 1, ox, oy, a.sinNiebla);
+        }
+
+        // Lienzos offscreen reutilizados del pool (Fase 2: sin instanciar <canvas> en cada cuadro)
+        let off = null, octx = null, offBlur = null, octxBlur = null;
+        const asegurarOff = () => {
+            if(!off){ off = lienzoTemporal(ctx, "zbuf_capa"); if(off) octx = off.getContext("2d"); }
+            return octx;
+        };
+        const asegurarOffBlur = () => {
+            if(!offBlur){ offBlur = lienzoTemporal(ctx, "zbuf_blur"); if(offBlur) octxBlur = offBlur.getContext("2d"); }
+            return octxBlur;
+        };
+
+        // Pasada 2: sombras 3D sobre el plano del piso, probadas contra zbuf (con ligero sesgo hacia la camara)
+        const esc_vista = Math.sqrt(Math.abs(base.a * base.d - base.b * base.c)) || 1;
+        for(const objeto of con_sombra3d){
+            const s = objeto.tres_d.sombra || {};
+            const opacidad = Math.max(0, Math.min(1, numS(s.opacidad, 0.35))) * opacidadEfectiva(objeto, mapa);
+            if(opacidad <= 0.002) continue;
+            if(!asegurarOff()) continue;
+            octx.setTransform(1, 0, 0, 1, 0, 0);
+            octx.clearRect(0, 0, W, H);
+            octx.setTransform(base.a, base.b, base.c, base.d, base.e, base.f);
+            const color = s.color || "#000000", piso = proy.pisoDe(objeto);
+            const partes = lista_grupo_root.filter((g) => esDescendiente(g, objeto.nombre, mapa) && visibleEfectivo(g, mapa));
+            this._dibujarSiluetaSombra3d(octx, partes, mapa, ox, oy, proy, piso, color);
+            const blur = Math.max(0, numS(s.desenfoque, 3));
+            let fuente = octx;
+            if(blur > 0.2 && asegurarOffBlur()){
+                octxBlur.setTransform(1, 0, 0, 1, 0, 0);
+                octxBlur.clearRect(0, 0, W, H);
+                const LEJOS = 20000;
+                octxBlur.save();
+                octxBlur.shadowColor = color;
+                octxBlur.shadowBlur = 2 * blur * esc_vista;
+                octxBlur.shadowOffsetX = LEJOS;
+                octxBlur.drawImage(off, -LEJOS, 0);
+                octxBlur.restore();
+                fuente = octxBlur;
+            }
+            const pl = proy.planoPiso(piso);
+            const invZEn = rast.planoInvZ(proy.camara, pl.nCam, pl.d, 1e-3, ox, oy);
+            rast.componerCapa(fuente.getImageData(0, 0, W, H), invZEn, {x0: 0, y0: 0, alfa: opacidad, modo: null, escribirZ: false, sinNiebla: true});
+        }
+
+        // Pasada 3: cartones 2D (opacos escriben zbuf; transparentes/mezcla/desenfoque leen zbuf)
+        const componerCarton = ({grupo, alfa, modo, desenfoque}, escribirZ) => {
+            if(!asegurarOff()) return;
+            const cadena = cadenaTransformaciones(grupo, mapa);
+            const por_puntos = proy.porPuntos(grupo);
+            // caja ajustada en pixeles para evitar leer todo el lienzo en cartones chicos sin giro ni desenfoque
+            let bx0 = 0, by0 = 0, bw = W, bh = H;
+            if(!por_puntos && desenfoque <= 0 && (grupo.lista_figuras || []).length){
+                let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+                const meter = (wx, wy) => {
+                    const q = cadena.length ? transformarPunto(cadena, {x: wx, y: wy}) : {x: wx, y: wy};
+                    const pr = proy.transformarPunto(grupo, q);
+                    if(!pr) return;
+                    const px = rast.aPixel(pr.x + ox, pr.y + oy);
+                    if(px.x < x0) x0 = px.x; if(px.x > x1) x1 = px.x;
+                    if(px.y < y0) y0 = px.y; if(px.y > y1) y1 = px.y;
+                };
+                for(const f of grupo.lista_figuras){
+                    if(f.tipo_figura === "RECTA"){
+                        const c = getCoorRecta(f, grupo);
+                        meter(c.x1, c.y1); meter(c.x2, c.y2);
+                    } else if(f.tipo_figura === "PUNTO"){
+                        const c = getCoorPunto(f, grupo);
+                        meter(c.x, c.y);
+                    } else if(f.tipo_figura === "CIRCULO"){
+                        const cx = numPos(f.atributos.cx, grupo) + numPos(grupo.cx_solid, grupo);
+                        const cy = numPos(f.atributos.cy, grupo) + numPos(grupo.cy_solid, grupo);
+                        const rx = numPos(f.atributos.radiox, grupo), ry = numPos(f.atributos.radioy, grupo);
+                        meter(cx - rx, cy - ry); meter(cx + rx, cy + ry);
+                    }
+                }
+                if(x0 <= x1 && y0 <= y1){
+                    const mg = 4;
+                    bx0 = Math.max(0, Math.floor(x0 - mg));
+                    by0 = Math.max(0, Math.floor(y0 - mg));
+                    const bx1 = Math.min(W, Math.ceil(x1 + mg));
+                    const by1 = Math.min(H, Math.ceil(y1 + mg));
+                    bw = bx1 - bx0; bh = by1 - by0;
+                    if(bw <= 0 || bh <= 0) return;
+                }
+            }
+            octx.setTransform(1, 0, 0, 1, 0, 0);
+            octx.clearRect(bx0, by0, bw, bh);
+            octx.save();
+            octx.setTransform(base.a, base.b, base.c, base.d, base.e, base.f);
+            const ctx_real = this.ctx;
+            if(por_puntos){
+                const conCad = !proy.usaMat4(grupo) && cadena.length > 0;
+                this.ctx = new ContextoProyectado(octx, (x, y) => {
+                    const q = conCad ? transformarPunto(cadena, {x: x - ox, y: y - oy}) : {x: x - ox, y: y - oy};
+                    const r = proy.transformarPunto(grupo, q);
+                    return r ? {x: r.x + ox, y: r.y + oy} : null;
+                }, proy.escala(grupo), {
+                    aCamara: (x, y) => proy.aCamara(grupo, conCad ? transformarPunto(cadena, {x: x - ox, y: y - oy}) : {x: x - ox, y: y - oy}),
+                    deCamara: (c) => { const q = proy.deCamara(c); return {x: q.x + ox, y: q.y + oy}; },
+                    cerca: proy.cerca,
+                });
+            } else {
+                this.ctx = octx;
+                proy.aplicarEnCanvas(octx, grupo, ox, oy);
+                if(cadena.length) aplicarEnCanvas(octx, cadena, ox, oy);
+            }
+            this._desenfoque = desenfoque;
+            try {
+                if(pintado){
+                    for(let j = 0; j < grupo.lista_pintado.length; j++){
+                        this.pintarGrupoAnimacion(grupo, grupo.lista_pintado[j], true);
+                    }
+                }
+                const n_figuras = desenfoque > 0 && pintado ? 0 : grupo.lista_figuras.length;
+                for(let j = 0; j < n_figuras; j++){
+                    const figura = grupo.lista_figuras[j];
+                    if(figura.tipo_figura === "RECTA") this.imprimir_recta(figura, grupo, grupo.color, null, null, null, false);
+                    else if(figura.tipo_figura === "PUNTO") this.imprimir_punto(figura, grupo, grupo.color, null, false);
+                    else if(figura.tipo_figura === "CIRCULO") this.imprimir_circulo(figura, grupo, grupo.color, null, null, false);
+                }
+                if(pintado && desenfoque <= 0 && modo !== "lighter" && modo !== "screen"){
+                    const k = proy.luzCarton(grupo);
+                    if(k !== null && k < 0.995){
+                        const silueta_antes = this._silueta;
+                        this._silueta = `rgba(0,0,0,${(1 - k).toFixed(3)})`;
+                        try {
+                            for(const pintura of grupo.lista_pintado) if(pintura.visible !== false) this.pintarGrupoAnimacion(grupo, pintura, true);
+                        } finally { this._silueta = silueta_antes; }
+                    }
+                }
+            } finally {
+                this._desenfoque = 0;
+                this.ctx = ctx_real;
+                octx.restore();
+            }
+            const pl = proy.planoGrupo(grupo);
+            const invZEn = rast.planoInvZ(proy.camara, pl.nCam, pl.d, 0, ox, oy);
+            rast.componerCapa(octx.getImageData(bx0, by0, bw, bh), invZEn, {x0: bx0, y0: by0, alfa, modo, escribirZ, sinNiebla: proy.sinNiebla(grupo)});
+        };
+        for(const item of cartones_opacos) componerCarton(item, true);
+        for(const item of cartones_transp) componerCarton(item, false);
+
+        // Pasada 4: particulas 3D probadas pixel a pixel contra zbuf
+        if(this.dibujarEfecto3d){
+            for(const g of efectos) this.dibujarEfecto3d(ctx, g, ox, oy, proy, rast);
+        }
+
+        // Pasada 5: solidos semitransparentes o con mezcla, de lejos a cerca, leen zbuf sin escribirlo
+        if(solidos_transp.length){
+            const carasT = [], aristasT = [];
+            for(const {grupo, alfa, modo} of solidos_transp){
+                const cd = proy.carasDe(grupo);
+                for(const c of cd.caras) carasT.push({c, alfa, modo});
+                if(cd.aristas && cd.aristas.length) for(const a of cd.aristas) aristasT.push({a, alfa});
+            }
+            carasT.sort((a, b) => b.c.prof - a.c.prof);
+            for(const {c, alfa, modo} of carasT){
+                rast.dibujarPoligono(c.pts, c.invZs, c.color, alfa, modo, false, ox, oy, c.sinNiebla);
+            }
+            for(const {a, alfa} of aristasT){
+                rast.dibujarLinea(a.p0, a.p1, a.invZ0, a.invZ1, a.color, a.grosor, alfa, ox, oy, a.sinNiebla);
+            }
+        }
+
+        // Volcar Z-buffer al canvas real
+        rast.volcar();
+
+        // Pasada 6: objetos en pantalla (pantalla: true), encima de todo sin camara 3D
+        for(const {grupo, alfa, modo, desenfoque} of en_pantalla){
+            const cadena = cadenaTransformaciones(grupo, mapa);
+            ctx.save();
+            proy.aplicarEnCanvas(ctx, grupo, ox, oy);
+            if(cadena.length) aplicarEnCanvas(ctx, cadena, ox, oy);
+            if(alfa < 1) ctx.globalAlpha = alfa;
+            if(modo) ctx.globalCompositeOperation = modo;
+            this._desenfoque = desenfoque;
+            try {
+                if(pintado){
+                    for(let j = 0; j < grupo.lista_pintado.length; j++){
+                        this.pintarGrupoAnimacion(grupo, grupo.lista_pintado[j], true);
+                    }
+                }
+                const n_figuras = desenfoque > 0 && pintado ? 0 : grupo.lista_figuras.length;
+                for(let j = 0; j < n_figuras; j++){
+                    const figura = grupo.lista_figuras[j];
+                    if(figura.tipo_figura === "RECTA") this.imprimir_recta(figura, grupo, grupo.color, null, null, null, false);
+                    else if(figura.tipo_figura === "PUNTO") this.imprimir_punto(figura, grupo, grupo.color, null, false);
+                    else if(figura.tipo_figura === "CIRCULO") this.imprimir_circulo(figura, grupo, grupo.color, null, null, false);
+                }
+            } finally {
+                this._desenfoque = 0;
+                ctx.restore();
+            }
+        }
+        return true;
+    }
+
+    // Dibuja la silueta proyectada sobre y = piso de las partes de un objeto (compartido por pintor y Z-buffer)
+    _dibujarSiluetaSombra3d(octx, partes, mapa, ox, oy, proy, piso, color){
         for(const g of partes){
             if(proy.esSolido(g)){
                 octx.fillStyle = color; octx.strokeStyle = color; octx.lineWidth = 1;
@@ -374,12 +719,17 @@ class ImprimirAnimacion{
             }
             if(!(g.lista_pintado || []).length) continue;
             const cad = cadenaTransformaciones(g, mapa);
+            const conCad = !proy.usaMat4(g) && cad.length > 0;
             const ctx_antes = this.ctx, silueta_antes = this._silueta;
             this.ctx = new ContextoProyectado(octx, (x, y) => {
-                const q = cad.length ? transformarPunto(cad, {x: x - ox, y: y - oy}) : {x: x - ox, y: y - oy};
+                const q = conCad ? transformarPunto(cad, {x: x - ox, y: y - oy}) : {x: x - ox, y: y - oy};
                 const r = proy.aSuelo(g, q, piso);
                 return r ? {x: r.x + ox, y: r.y + oy} : null;
-            }, 1);
+            }, 1, {
+                aCamara: (x, y) => proy.aSueloCamara(g, conCad ? transformarPunto(cad, {x: x - ox, y: y - oy}) : {x: x - ox, y: y - oy}, piso),
+                deCamara: (c) => { const q = proy.deCamara(c); return {x: q.x + ox, y: q.y + oy}; },
+                cerca: proy.cerca,
+            });
             this._silueta = color;
             try {
                 for(const pintura of g.lista_pintado) if(pintura.visible !== false) this.pintarGrupoAnimacion(g, pintura, true);
@@ -388,6 +738,26 @@ class ImprimirAnimacion{
                 this._silueta = silueta_antes;
             }
         }
+    }
+
+    // 3D, fase 4: sombra de un objeto sobre el piso, segun la luz de la escena (Tres/Proyeccion.js
+    // aSuelo, carasEnSuelo). Como las sombras 2D: la silueta (todas sus partes, y todas las caras
+    // de sus solidos) se arma en un lienzo aparte y se pega con su opacidad y desenfoque.
+    dibujarSombra3d(objeto, lista, mapa, ox, oy, proy){
+        const ctx = this.ctx;
+        if(!ctx || typeof ctx.getTransform !== "function" || !visibleEfectivo(objeto, mapa)) return;
+        const s = objeto.tres_d.sombra || {};
+        const opacidad = Math.max(0, Math.min(1, numS(s.opacidad, 0.35))) * opacidadEfectiva(objeto, mapa);
+        if(opacidad <= 0.002) return;
+        const base = ctx.getTransform();
+        if(!base || !Number.isFinite(base.a)) return;          // (contextos de prueba, como el del reporte)
+        const o = lienzoTemporal(ctx, "sombra3d");
+        if(!o) return;
+        const octx = o.getContext("2d");
+        octx.setTransform(base.a, base.b, base.c, base.d, base.e, base.f);
+        const color = s.color || "#000000", piso = proy.pisoDe(objeto);
+        const partes = lista.filter((g) => esDescendiente(g, objeto.nombre, mapa) && visibleEfectivo(g, mapa));
+        this._dibujarSiluetaSombra3d(octx, partes, mapa, ox, oy, proy, piso, color);
         const blur = Math.max(0, numS(s.desenfoque, 3));
         const esc_vista = Math.sqrt(Math.abs(base.a * base.d - base.b * base.c)) || 1;
         ctx.save();
@@ -481,7 +851,7 @@ class ImprimirAnimacion{
     // 3D, fase 3: caras de los solidos del objeto `raiz` (el y sus partes), de lejos a cerca, cada
     // una con su luz (Tres/Proyeccion.js carasDe). Respeta visibilidad, opacidad y mezcla.
     dibujarSolidos(raiz, lista, mapa, ox, oy, proy){
-        const ctx = this.ctx, caras = [];
+        const ctx = this.ctx, caras = [], aristas = [];
         for(const g of lista){
             if(!proy.esSolido(g) || !esDescendiente(g, raiz, mapa) || !visibleEfectivo(g, mapa)) continue;
             const atenuado = !!(this.atenuados && this.atenuados.has(g.nombre));
@@ -489,7 +859,9 @@ class ImprimirAnimacion{
             if(alfa <= 0.001) continue;
             const mezcla = heredado(g, mapa, "mezcla");
             const modo = mezcla && mezcla !== "normal" && MODOS_MEZCLA[mezcla] ? MODOS_MEZCLA[mezcla] : null;
-            for(const c of proy.carasDe(g).caras) caras.push({c, alfa, modo, caja: cajaPuntos(c.pts)});
+            const cd = proy.carasDe(g);
+            for(const c of cd.caras) caras.push({c, alfa, modo, caja: cajaPuntos(c.pts)});
+            if(cd.aristas && cd.aristas.length) for(const a of cd.aristas) aristas.push({a, alfa});
         }
         // de lejos a cerca por el centro de cada cara; pero dos caras paralelas que se tapan (una hoja
         // sobre una pagina, una ventana sobre una pared) van por su altura sobre ese plano: la que esta
@@ -503,10 +875,14 @@ class ImprimirAnimacion{
             }
             return B.prof - A.prof;
         });
+        if(!caras.length) return;
+        ctx.save();
+        ctx.lineWidth = 1;
+        let alfaActual = ctx.globalAlpha, modoActual = ctx.globalCompositeOperation || "source-over";
         for(const {c, alfa, modo} of caras){
-            ctx.save();
-            if(alfa < 1) ctx.globalAlpha = alfa;
-            if(modo) ctx.globalCompositeOperation = modo;
+            const m = modo || "source-over";
+            if(alfa !== alfaActual){ ctx.globalAlpha = alfa; alfaActual = alfa; }
+            if(m !== modoActual){ ctx.globalCompositeOperation = m; modoActual = m; }
             ctx.beginPath();
             c.pts.forEach((p, k) => (k ? ctx.lineTo(p.x + ox, p.y + oy) : ctx.moveTo(p.x + ox, p.y + oy)));
             ctx.closePath();
@@ -514,10 +890,22 @@ class ImprimirAnimacion{
             ctx.fill();
             // borde del mismo color: tapa las rendijas entre caras vecinas
             ctx.strokeStyle = c.color;
-            ctx.lineWidth = 1;
             ctx.stroke();
-            ctx.restore();
         }
+        if(aristas.length){
+            ctx.lineCap = "round";
+            ctx.globalCompositeOperation = "source-over";
+            for(const {a, alfa} of aristas){
+                ctx.globalAlpha = alfa;
+                ctx.strokeStyle = a.color;
+                ctx.lineWidth = a.grosor;
+                ctx.beginPath();
+                ctx.moveTo(a.p0.x + ox, a.p0.y + oy);
+                ctx.lineTo(a.p1.x + ox, a.p1.y + oy);
+                ctx.stroke();
+            }
+        }
+        ctx.restore();
     }
 
     // Sombras proyectadas de un objeto (ver arriba "Fase 4"). `lista`: todos los grupos en
@@ -557,19 +945,48 @@ class ImprimirAnimacion{
             const opacidad = Math.max(0, Math.min(1, numS(s.opacidad, 0.35))) * alfa_objeto * Math.max(0.15, 1 - altura / 300) * lejania;
             const blur = Math.max(0, numS(s.desenfoque, 4)) + altura * 0.06;
             if(opacidad <= 0.002) continue;
-            const o = lienzoAparte(ctx);
+            const o = lienzoTemporal(ctx, "sombra2d");
             if(!o) return;
             const octx = o.getContext("2d");
             octx.setTransform(base.a, base.b, base.c, base.d, base.e, base.f);
             const Pp = P + oy;
             // x' = x + k (P - y) ;  y' = P - (P - y) aplastar
             octx.transform(1, 0, -k, aplastar, k * Pp, Pp * (1 - aplastar));
+            // Fase 2: caja ajustada de la silueta en pixeles para evitar pasar todo el lienzo WxH por shadowBlur
+            const ms = octx.getTransform();
+            let sx0 = Infinity, sy0 = Infinity, sx1 = -Infinity, sy1 = -Infinity;
+            const meterS = (wx, wy) => {
+                const px = ms.a * (wx + ox) + ms.c * (wy + oy) + ms.e;
+                const py = ms.b * (wx + ox) + ms.d * (wy + oy) + ms.f;
+                if(px < sx0) sx0 = px; if(px > sx1) sx1 = px;
+                if(py < sy0) sy0 = py; if(py > sy1) sy1 = py;
+            };
             const ctx_antes = this.ctx, silueta_antes = this._silueta;
             this.ctx = octx;
             this._silueta = s.color || "#000000";
             try {
                 for(const g of partes){
                     const cad = cadenaTransformaciones(g, mapa);
+                    for(const f of g.lista_figuras || []){
+                        if(f.tipo_figura === "RECTA"){
+                            const c = getCoorRecta(f, g);
+                            const q1 = cad.length ? transformarPunto(cad, {x: c.x1, y: c.y1}) : {x: c.x1, y: c.y1};
+                            const q2 = cad.length ? transformarPunto(cad, {x: c.x2, y: c.y2}) : {x: c.x2, y: c.y2};
+                            meterS(q1.x, q1.y); meterS(q2.x, q2.y);
+                        } else if(f.tipo_figura === "PUNTO"){
+                            const c = getCoorPunto(f, g);
+                            const q = cad.length ? transformarPunto(cad, c) : c;
+                            meterS(q.x, q.y);
+                        } else if(f.tipo_figura === "CIRCULO"){
+                            const cx = numPos(f.atributos.cx, g) + numPos(g.cx_solid, g);
+                            const cy = numPos(f.atributos.cy, g) + numPos(g.cy_solid, g);
+                            const rx = numPos(f.atributos.radiox, g), ry = numPos(f.atributos.radioy, g);
+                            for(const [dx, dy] of [[-rx, -ry], [rx, -ry], [rx, ry], [-rx, ry]]){
+                                const q = cad.length ? transformarPunto(cad, {x: cx + dx, y: cy + dy}) : {x: cx + dx, y: cy + dy};
+                                meterS(q.x, q.y);
+                            }
+                        }
+                    }
                     octx.save();
                     if(cad.length) aplicarEnCanvas(octx, cad, ox, oy);
                     for(const pintura of g.lista_pintado) if(pintura.visible !== false) this.pintarGrupoAnimacion(g, pintura, true);
@@ -579,6 +996,13 @@ class ImprimirAnimacion{
                 this.ctx = ctx_antes;
                 this._silueta = silueta_antes;
             }
+            const mg = 4;
+            const bx0 = sx0 <= sx1 ? Math.max(0, Math.floor(sx0 - mg)) : 0;
+            const by0 = sy0 <= sy1 ? Math.max(0, Math.floor(sy0 - mg)) : 0;
+            const bx1 = sx0 <= sx1 ? Math.min(o.width, Math.ceil(sx1 + mg)) : o.width;
+            const by1 = sy0 <= sy1 ? Math.min(o.height, Math.ceil(sy1 + mg)) : o.height;
+            const bw = bx1 - bx0, bh = by1 - by0;
+            if(bw <= 0 || bh <= 0) continue;
             ctx.save();
             ctx.setTransform(1, 0, 0, 1, 0, 0);
             ctx.globalAlpha = opacidad;
@@ -587,9 +1011,9 @@ class ImprimirAnimacion{
                 ctx.shadowColor = s.color || "#000000";
                 ctx.shadowBlur = 2 * blur * esc_vista;
                 ctx.shadowOffsetX = LEJOS;
-                ctx.drawImage(o, -LEJOS, 0);
+                ctx.drawImage(o, bx0, by0, bw, bh, bx0 - LEJOS, by0, bw, bh);
             } else {
-                ctx.drawImage(o, 0, 0);
+                ctx.drawImage(o, bx0, by0, bw, bh, bx0, by0, bw, bh);
             }
             ctx.restore();
         }
@@ -875,16 +1299,41 @@ function pintarGrupo(ctx, grupo) {
 
 
 
+// Fase 2 (planeacion_mejoras_motor.md): indice Map nombre -> figura cacheado por WeakMap sobre
+// lista_figuras (invalidado automaticamente si cambia la referencia o el largo), evitando el
+// filter() O(n) por cada vertice de cada poligono en cada cuadro.
+const INDICE_FIGURAS = new WeakMap();
+function indiceFigurasDe(lista) {
+    if (!Array.isArray(lista)) return null;
+    let entry = INDICE_FIGURAS.get(lista);
+    if (!entry || entry.len !== lista.length) {
+        const mapa = new Map();
+        for (let i = 0; i < lista.length; i++) {
+            const f = lista[i];
+            if (f && !mapa.has(f.nombre)) mapa.set(f.nombre, f);
+        }
+        entry = {len: lista.length, mapa};
+        INDICE_FIGURAS.set(lista, entry);
+    }
+    return entry.mapa;
+}
+
 function obtenerPuntosContorno(grupo_, elementos){
-    const lista_coor = []
+    const lista_coor = [];
+    const figs = grupo_.lista_figuras;
+    const mapa = indiceFigurasDe(figs);
+    if (!mapa) return lista_coor;
     for (let i = 0; i < elementos.length; i++) {
         const e = elementos[i];
-        let figura = grupo_.lista_figuras.filter((f)=>f.nombre===e.nombre)
+        let figura = mapa.get(e.nombre);
+        if (!figura || figura.nombre !== e.nombre) {
+            figura = figs.find((f) => f && f.nombre === e.nombre);
+            if (figura) mapa.set(e.nombre, figura);
+        }
         let x, y;
-        if(figura.length>0){
-            figura = figura[0];
+        if (figura) {
             if (figura.tipo_figura === "RECTA"){
-                const coor = getCoorRecta(figura, grupo_)
+                const coor = getCoorRecta(figura, grupo_);
                 if(e.componente === "PUNTO1"){
                     x = coor.x1;
                     y = coor.y1;
@@ -895,7 +1344,7 @@ function obtenerPuntosContorno(grupo_, elementos){
                 }
             }
             if (figura.tipo_figura === "PUNTO"){
-                const coor = getCoorPunto(figura, grupo_)
+                const coor = getCoorPunto(figura, grupo_);
                 if(e.componente === "PUNTO_C"){
                     x = coor.x;
                     y = coor.y;
@@ -904,7 +1353,7 @@ function obtenerPuntosContorno(grupo_, elementos){
             lista_coor.push({
                 x: x,
                 y: y
-            })
+            });
         }
     }
     return lista_coor;
@@ -1016,6 +1465,10 @@ function dibujar_rec_transparencia(ctx, colorBorde, colorRelleno, x, y, w, h, al
     ctx.restore(); // Restauramos el estado original (alpha = 1.0)
 }
 
+
+export function estadisticasPoolLienzos() {
+    return {ranuras: POOL_LIENZOS.size, creaciones: POOL_CREACIONES};
+}
 
 export {pintarGrupo,
     dibujar_punto, dibujar_circulo, dibujar_linea, dibujar_rectangulo, dibujar_linea_segmentada,dibujar_rec_transparencia, ImprimirAnimacion};

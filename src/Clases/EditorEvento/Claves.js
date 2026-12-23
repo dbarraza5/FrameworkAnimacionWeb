@@ -19,15 +19,18 @@ export const PROPIEDADES = {
     rotacion: {etiqueta: "Rotación",   base: (g) => num(g.transformacion?.rotacion, 0)},
     escala_x: {etiqueta: "Escala X",   base: (g) => num(g.transformacion?.escala_x, 1)},
     escala_y: {etiqueta: "Escala Y",   base: (g) => num(g.transformacion?.escala_y, 1)},
+    sesgo_x:  {etiqueta: "Sesgo X (°)", base: (g) => num(g.transformacion?.sesgo_x, 0)},
+    sesgo_y:  {etiqueta: "Sesgo Y (°)", base: (g) => num(g.transformacion?.sesgo_y, 0)},
     opacidad: {etiqueta: "Opacidad",   base: (g) => num(g.opacidad, 1)},
     // 8A: solo la camara
     zoom:     {etiqueta: "Zoom",       base: (g) => num(g.camara?.zoom, 1)},
     // 3D proyectado (planeacion_3d.md): solo cuentan si la escena tiene escena.tres_d.
     // z: profundidad de cualquier objeto; giro_* y fov: solo la camara. Se guardan en grupo.tres_d
     z:        {etiqueta: "Profundidad Z", base: (g) => num(g.tres_d?.z, 0), tres_d: true},
-    // fase 2: giro 3D de un objeto (sobre su ancla)
+    // fase 2: giro 3D de un objeto (sobre su ancla); Fase 1B: escala_z
     rot_x:    {etiqueta: "Giro 3D en X", base: (g) => num(g.tres_d?.rot_x, 0), tres_d: true},
     rot_y:    {etiqueta: "Giro 3D en Y", base: (g) => num(g.tres_d?.rot_y, 0), tres_d: true},
+    escala_z: {etiqueta: "Escala Z (3D)", base: (g) => num(g.tres_d?.escala_z, 1), tres_d: true},
     giro_x:   {etiqueta: "Giro X (cámara 3D)", base: (g) => num(g.tres_d?.giro_x, 0), tres_d: true},
     giro_y:   {etiqueta: "Giro Y (cámara 3D)", base: (g) => num(g.tres_d?.giro_y, 0), tres_d: true},
     giro_z:   {etiqueta: "Giro Z (cámara 3D)", base: (g) => num(g.tres_d?.giro_z, 0), tres_d: true},
@@ -35,12 +38,77 @@ export const PROPIEDADES = {
 };
 export const PROPIEDADES_3D = Object.keys(PROPIEDADES).filter((p) => PROPIEDADES[p].tres_d);
 
+// Fase 3 (planeacion_mejoras_motor.md): curvas expresivas + bezier cubica [x1, y1, x2, y2]
+function rebote(u) {
+    const n1 = 7.5625, d1 = 2.75;
+    if (u < 1 / d1) return n1 * u * u;
+    if (u < 2 / d1) { u -= 1.5 / d1; return n1 * u * u + 0.75; }
+    if (u < 2.5 / d1) { u -= 2.25 / d1; return n1 * u * u + 0.9375; }
+    u -= 2.625 / d1;
+    return n1 * u * u + 0.984375;
+}
+function elastico(u) {
+    if (u <= 0) return 0;
+    if (u >= 1) return 1;
+    const c4 = (2 * Math.PI) / 3;
+    return Math.pow(2, -10 * u) * Math.sin((u * 10 - 0.75) * c4) + 1;
+}
+function rebasar(u) {
+    const c1 = 1.70158, c3 = c1 + 1;
+    return 1 + c3 * Math.pow(u - 1, 3) + c1 * Math.pow(u - 1, 2);
+}
+
+export function evaluarBezier(x1, y1, x2, y2, u) {
+    if (u <= 0) return 0;
+    if (u >= 1) return 1;
+    const cx = 3 * x1, bx = 3 * (x2 - x1) - cx, ax = 1 - cx - bx;
+    const cy = 3 * y1, by = 3 * (y2 - y1) - cy, ay = 1 - cy - by;
+    const sampleX = (t) => ((ax * t + bx) * t + cx) * t;
+    const sampleY = (t) => ((ay * t + by) * t + cy) * t;
+    const sampleDX = (t) => (3 * ax * t + 2 * bx) * t + cx;
+    let t = u;
+    for (let i = 0; i < 6; i++) {
+        const err = sampleX(t) - u;
+        if (Math.abs(err) < 1e-6) return sampleY(t);
+        const dx = sampleDX(t);
+        if (Math.abs(dx) < 1e-6) break;
+        t = Math.max(0, Math.min(1, t - err / dx));
+    }
+    let lo = 0, hi = 1;
+    t = u;
+    for (let i = 0; i < 16; i++) {
+        const x = sampleX(t);
+        if (Math.abs(x - u) < 1e-6) break;
+        if (u > x) lo = t; else hi = t;
+        t = 0.5 * (lo + hi);
+    }
+    return sampleY(t);
+}
+
+export function puntosBezier(interp) {
+    const arr = Array.isArray(interp) ? interp : (interp && typeof interp === "object" && Array.isArray(interp.bezier) ? interp.bezier : null);
+    if (!arr || arr.length !== 4) return null;
+    if (!arr.every((v) => typeof v === "number" && Number.isFinite(v))) return null;
+    if (arr[0] < 0 || arr[0] > 1 || arr[2] < 0 || arr[2] > 1) return null;
+    return arr;
+}
+
+export function funcionInterp(interp) {
+    if (typeof interp === "string" && INTERPOLACIONES[interp]) return INTERPOLACIONES[interp].f;
+    const bz = puntosBezier(interp);
+    if (bz) return (u) => evaluarBezier(bz[0], bz[1], bz[2], bz[3], u);
+    return INTERPOLACIONES[INTERP_DEFECTO].f;
+}
+
 export const INTERPOLACIONES = {
     lineal:   {etiqueta: "Lineal",   f: (u) => u},
     suave:    {etiqueta: "Suave",    f: (u) => u * u * (3 - 2 * u)},       // entra y sale despacio
     entrar:   {etiqueta: "Acelera",  f: (u) => u * u},
     salir:    {etiqueta: "Frena",    f: (u) => 1 - (1 - u) * (1 - u)},
     mantener: {etiqueta: "Mantener", f: () => 0},                          // salto al llegar a la siguiente
+    rebote:   {etiqueta: "Rebote",   f: rebote},
+    elastico: {etiqueta: "Elástico", f: elastico},
+    rebasar:  {etiqueta: "Rebasar",  f: rebasar},
 };
 
 export const INTERP_DEFECTO = "suave";
@@ -70,7 +138,7 @@ export function valorEn(pista, t){
     }
     const a = pista[lo], b = pista[hi];
     const u = (t - a.t) / ((b.t - a.t) || 1);
-    const f = (INTERPOLACIONES[a.interp] || INTERPOLACIONES[INTERP_DEFECTO]).f;
+    const f = funcionInterp(a.interp);
     return a.v + (b.v - a.v) * f(Math.max(0, Math.min(1, u)));
 }
 
@@ -194,7 +262,7 @@ export function formaEn(claves, t, modo){
     }
     const a = pista[lo], b = pista[hi];
     const u = (tt - a.t) / ((b.t - a.t) || 1);
-    const f = (INTERPOLACIONES[a.interp] || INTERPOLACIONES[INTERP_DEFECTO]).f;
+    const f = funcionInterp(a.interp);
     return {a: a.v, b: b.v, u: f(Math.max(0, Math.min(1, u)))};
 }
 
@@ -293,6 +361,8 @@ const PROPS_PARTE = {
     rotacion: {leer: (g) => num(g.transformacion?.rotacion, 0)},
     escala_x: {leer: (g) => num(g.transformacion?.escala_x, 1)},
     escala_y: {leer: (g) => num(g.transformacion?.escala_y, 1)},
+    sesgo_x:  {leer: (g) => num(g.transformacion?.sesgo_x, 0)},
+    sesgo_y:  {leer: (g) => num(g.transformacion?.sesgo_y, 0)},
     opacidad: {leer: (g) => num(g.opacidad, 1)},
 };
 export function aplicarClavesParte(g, pistas, t){

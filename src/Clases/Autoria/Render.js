@@ -19,7 +19,8 @@ export function cajaMundo(m, nombre, mapa = mapaGrupos(m.gestion_grupos.grupos_f
     let q = [];
     if (lim) {
         const cad = cadenaTransformaciones(g, mapa);
-        q = [[lim.x0, lim.y0], [lim.x1, lim.y0], [lim.x1, lim.y1], [lim.x0, lim.y1]].map(([x, y]) => transformarPunto(cad, {x, y}));
+        const usaMat4 = !!(proy && proy.usaMat4 && proy.usaMat4(g) && !(m.esCamara && m.esCamara(nombre)));
+        q = [[lim.x0, lim.y0], [lim.x1, lim.y0], [lim.x1, lim.y1], [lim.x0, lim.y1]].map(([x, y]) => (usaMat4 ? {x, y} : transformarPunto(cad, {x, y})));
         // 3D proyectado: la caja como se ve (null si queda detras de la camara); la camara no se proyecta
         if (proy && !(m.esCamara && m.esCamara(nombre))) {
             q = q.map((p) => proy.transformarPunto(g, p));
@@ -78,14 +79,16 @@ export function dibujarCuadro(m, ctx, w, h, t, {todo = false, fondo = "#ffffff",
     const cfg = imp.configuracion_lienzo || m.configuracion_lienzo;
     const dx = cfg.x_delta_original, dy = cfg.y_delta_original;
     cfg.x_delta_original = 0; cfg.y_delta_original = 0;
-    const ctx_antes = imp.ctx, atenuados = imp.atenuados, proy_antes = imp.proyeccion;
+    const ctx_antes = imp.ctx, atenuados = imp.atenuados, proy_antes = imp.proyeccion, ef3d_antes = imp.dibujarEfecto3d;
     imp.ctx = ctx;
     imp.atenuados = null;
     // 3D proyectado (planeacion_3d.md): proyeccion de este cuadro, null en escenas 2D
-    const proy = m.proyeccion3d ? conIndice(() => m.proyeccion3d(true)) : null;
+    const proy = m.proyeccion3d ? conIndice(() => m.proyeccion3d(true, r)) : null;
     imp.proyeccion = proy;
+    imp.dibujarEfecto3d = proy && m.dibujarEfectoEn3d ? (c, g, ox0, oy0, p, rast) => m.dibujarEfectoEn3d(c, g, ox0, oy0, p, rast) : null;
     try {
         conIndice(() => imp.imprimirListaGrupos(m.ordenDibujo(proy), [], [], [], null, null, null, null, true));
+        if (proy) imp._efectos3d_hechos = m._cuadro;
         m.dibujarEfectos(ctx, 0, 0, 1 / esc, false);
         // estilo de imagen de la escena (duotono con tramado, etc.): sobre lo que ve la camara, antes de los globos
         const estilo = m.escena && m.escena.estilo;
@@ -95,6 +98,7 @@ export function dibujarCuadro(m, ctx, w, h, t, {todo = false, fondo = "#ffffff",
         imp.ctx = ctx_antes;
         imp.atenuados = atenuados;
         imp.proyeccion = proy_antes;
+        imp.dibujarEfecto3d = ef3d_antes;
         cfg.x_delta_original = dx; cfg.y_delta_original = dy;
         ctx.restore();
     }
