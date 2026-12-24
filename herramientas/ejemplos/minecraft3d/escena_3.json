@@ -1,0 +1,3842 @@
+{
+ "tipo": "escena",
+ "nombre": "Escena 3 — \"Tsss...\"",
+ "duracion": 8000,
+ "sonido": "no_lleva",
+ "tres_d": {
+  "zbuffer": true,
+  "cerca": 60,
+  "piso": 580,
+  "luz": {
+   "direccion": [
+    -0.55,
+    0.95,
+    0.5
+   ],
+   "color": "#fff4d9",
+   "intensidad": 0.62,
+   "ambiente": 0.54,
+   "cielo": "#8ecaff",
+   "suelo": "#6e5840"
+  },
+  "niebla": {
+   "color": "#dce8f5",
+   "desde": 2000,
+   "hasta": 4800,
+   "densidad": 0.84
+  }
+ },
+ "camara": {
+  "centro": [
+   650,
+   445
+  ],
+  "z": 180,
+  "giro_x": -6,
+  "claves": {
+   "x": [
+    [
+     0,
+     665,
+     "suave"
+    ],
+    [
+     2900,
+     680,
+     "suave"
+    ],
+    [
+     5400,
+     560,
+     "suave"
+    ],
+    [
+     8000,
+     380
+    ]
+   ],
+   "z": [
+    [
+     0,
+     120,
+     "suave"
+    ],
+    [
+     2900,
+     340,
+     "suave"
+    ],
+    [
+     5500,
+     180,
+     "suave"
+    ],
+    [
+     8000,
+     40
+    ]
+   ],
+   "giro_y": [
+    [
+     0,
+     -2,
+     "suave"
+    ],
+    [
+     2900,
+     0,
+     "suave"
+    ],
+    [
+     5500,
+     -4,
+     "suave"
+    ],
+    [
+     8000,
+     -7
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "nombre": "cielo",
+   "en": [
+    640,
+    580
+   ],
+   "z": 12000,
+   "sin_niebla": true,
+   "rect": [
+    -36000,
+    -24000,
+    36000,
+    14000
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -10000
+    ],
+    "a": [
+     0,
+     1200
+    ],
+    "colores": [
+     [
+      0,
+      "#3a78c9"
+     ],
+     [
+      0.65,
+      "#8ec4f0"
+     ],
+     [
+      1,
+      "#f2d6b3"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "sol_tarde",
+   "en": [
+    -340,
+    -40
+   ],
+   "z": 4800,
+   "sin_niebla": true,
+   "rect": [
+    -180,
+    -180,
+    180,
+    180
+   ],
+   "color": "#ffe39c",
+   "borde": "#ffe39c"
+  },
+  {
+   "nombre": "suelo_pasto",
+   "en": [
+    640,
+    580
+   ],
+   "z": -1800,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 7400,
+    "fondo": 6800,
+    "cuadros": 18,
+    "colores": [
+     "#5da832",
+     "#52982b"
+    ]
+   },
+   "color": "#5da832"
+  },
+  {
+   "nombre": "cueva3_fondo",
+   "en": [
+    770,
+    580
+   ],
+   "z": 730,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 288,
+    "alto": 268.8,
+    "fondo": 76.8
+   },
+   "color": "#24272c"
+  },
+  {
+   "nombre": "cueva3_lado_i",
+   "en": [
+    648.4,
+    580
+   ],
+   "z": 590,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 102.4,
+    "alto": 230.4,
+    "fondo": 204.8,
+    "caras": {
+     "arriba": "#5da832"
+    }
+   },
+   "color": "#7c8288",
+   "sombra3d": {
+    "opacidad": 0.32,
+    "desenfoque": 2
+   }
+  },
+  {
+   "nombre": "cueva3_lado_d",
+   "en": [
+    891.6,
+    580
+   ],
+   "z": 590,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 102.4,
+    "alto": 230.4,
+    "fondo": 204.8,
+    "caras": {
+     "arriba": "#5da832"
+    }
+   },
+   "color": "#7c8288",
+   "sombra3d": {
+    "opacidad": 0.32,
+    "desenfoque": 2
+   }
+  },
+  {
+   "nombre": "cueva3_dintel",
+   "en": [
+    770,
+    420
+   ],
+   "z": 590,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 345.6,
+    "alto": 102.4,
+    "fondo": 204.8,
+    "caras": {
+     "arriba": "#5da832"
+    }
+   },
+   "color": "#5e6369"
+  },
+  {
+   "nombre": "cueva3_cima",
+   "en": [
+    750,
+    317.6
+   ],
+   "z": 635,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 217.6,
+    "alto": 70.4,
+    "fondo": 153.6,
+    "caras": {
+     "arriba": "#5da832"
+    }
+   },
+   "color": "#8a603b"
+  },
+  {
+   "nombre": "cueva3_ant_i",
+   "en": [
+    702.8,
+    493.6
+   ],
+   "z": 492,
+   "rotacion": 16,
+   "partes": [
+    {
+     "nombre": "cueva3_ant_i_palo",
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 46,
+      "fondo": 12
+     },
+     "color": "#7a5229"
+    },
+    {
+     "nombre": "cueva3_ant_i_llama",
+     "en": [
+      0,
+      -46
+     ],
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 14,
+      "alto": 14,
+      "fondo": 14,
+      "caras": {
+       "arriba": "#fff7b0"
+      }
+     },
+     "color": "#ffd23f"
+    }
+   ]
+  },
+  {
+   "nombre": "cueva3_ant_d",
+   "en": [
+    837.2,
+    493.6
+   ],
+   "z": 492,
+   "rotacion": -16,
+   "partes": [
+    {
+     "nombre": "cueva3_ant_d_palo",
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 46,
+      "fondo": 12
+     },
+     "color": "#7a5229"
+    },
+    {
+     "nombre": "cueva3_ant_d_llama",
+     "en": [
+      0,
+      -46
+     ],
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 14,
+      "alto": 14,
+      "fondo": 14,
+      "caras": {
+       "arriba": "#fff7b0"
+      }
+     },
+     "color": "#ffd23f"
+    }
+   ]
+  },
+  {
+   "nombre": "arbol_e1",
+   "en": [
+    260,
+    580
+   ],
+   "z": 320,
+   "sombra3d": {
+    "opacidad": 0.34,
+    "desenfoque": 3
+   },
+   "partes": [
+    {
+     "nombre": "arbol_e1_tronco",
+     "solido": {
+      "tipo": "caja",
+      "ancho": 54.4,
+      "alto": 192,
+      "fondo": 54.4,
+      "caras": {
+       "arriba": "#9e7c52"
+      }
+     },
+     "color": "#6b4c2d"
+    },
+    {
+     "nombre": "arbol_e1_copa1",
+     "en": [
+      0,
+      -178
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 198.4,
+      "alto": 89.6,
+      "fondo": 198.4,
+      "caras": {
+       "arriba": "#3a7d28"
+      }
+     },
+     "color": "#2d641e"
+    },
+    {
+     "nombre": "arbol_e1_copa2",
+     "en": [
+      0,
+      -267.6
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 118.4,
+      "alto": 67.2,
+      "fondo": 118.4,
+      "caras": {
+       "arriba": "#499433"
+      }
+     },
+     "color": "#3a7d28"
+    }
+   ]
+  },
+  {
+   "nombre": "arbol_e2",
+   "en": [
+    1130,
+    580
+   ],
+   "z": 380,
+   "sombra3d": {
+    "opacidad": 0.34,
+    "desenfoque": 3
+   },
+   "partes": [
+    {
+     "nombre": "arbol_e2_tronco",
+     "solido": {
+      "tipo": "caja",
+      "ancho": 54.4,
+      "alto": 192,
+      "fondo": 54.4,
+      "caras": {
+       "arriba": "#9e7c52"
+      }
+     },
+     "color": "#6b4c2d"
+    },
+    {
+     "nombre": "arbol_e2_copa1",
+     "en": [
+      0,
+      -178
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 198.4,
+      "alto": 89.6,
+      "fondo": 198.4,
+      "caras": {
+       "arriba": "#3a7d28"
+      }
+     },
+     "color": "#2d641e"
+    },
+    {
+     "nombre": "arbol_e2_copa2",
+     "en": [
+      0,
+      -267.6
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 118.4,
+      "alto": 67.2,
+      "fondo": 118.4,
+      "caras": {
+       "arriba": "#499433"
+      }
+     },
+     "color": "#3a7d28"
+    }
+   ]
+  },
+  {
+   "nombre": "colina_e1",
+   "en": [
+    120,
+    580
+   ],
+   "z": 920,
+   "partes": [
+    {
+     "nombre": "colina_e1_tierra",
+     "solido": {
+      "tipo": "caja",
+      "ancho": 256,
+      "alto": 112,
+      "fondo": 256,
+      "caras": {
+       "abajo": "#724e2f"
+      }
+     },
+     "color": "#8a603b"
+    },
+    {
+     "nombre": "colina_e1_cesped",
+     "en": [
+      0,
+      -112
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 257,
+      "alto": 16,
+      "fondo": 257,
+      "caras": {
+       "arriba": "#5da832"
+      }
+     },
+     "color": "#52982b"
+    }
+   ]
+  },
+  {
+   "nombre": "nube_e1",
+   "en": [
+    520,
+    200
+   ],
+   "z": 1300,
+   "sin_niebla": true,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 260,
+    "alto": 28,
+    "fondo": 130,
+    "caras": {
+     "arriba": "#ffffff",
+     "abajo": "#e3eef8"
+    }
+   },
+   "color": "#f6faff"
+  },
+  {
+   "nombre": "crater",
+   "en": [
+    745,
+    581
+   ],
+   "z": 325,
+   "opacidad": 0,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5540,
+      0,
+      "mantener"
+     ],
+     [
+      5580,
+      1
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "crater_borde",
+     "solido": {
+      "tipo": "caja",
+      "ancho": 190,
+      "alto": 8,
+      "fondo": 190,
+      "caras": {
+       "arriba": "#3d332a"
+      }
+     },
+     "color": "#3d332a"
+    },
+    {
+     "nombre": "crater_hoyo",
+     "en": [
+      0,
+      -2
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 130,
+      "alto": 8,
+      "fondo": 130,
+      "caras": {
+       "arriba": "#191b1f"
+      }
+     },
+     "color": "#191b1f"
+    }
+   ]
+  },
+  {
+   "nombre": "diamante_3",
+   "en": [
+    575,
+    528
+   ],
+   "z": 265,
+   "sin_niebla": true,
+   "solido": {
+    "tipo": "malla",
+    "vertices": [
+     [
+      0,
+      -44,
+      0
+     ],
+     [
+      -20,
+      -22,
+      -20
+     ],
+     [
+      20,
+      -22,
+      -20
+     ],
+     [
+      20,
+      -22,
+      20
+     ],
+     [
+      -20,
+      -22,
+      20
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "caras": [
+     {
+      "p": [
+       1,
+       2,
+       0
+      ],
+      "color": "#7bf5ff"
+     },
+     {
+      "p": [
+       2,
+       3,
+       0
+      ],
+      "color": "#3ae8f5"
+     },
+     {
+      "p": [
+       3,
+       4,
+       0
+      ],
+      "color": "#7bf5ff"
+     },
+     {
+      "p": [
+       4,
+       1,
+       0
+      ],
+      "color": "#a6faff"
+     },
+     {
+      "p": [
+       2,
+       1,
+       5
+      ],
+      "color": "#1cc8dc"
+     },
+     {
+      "p": [
+       3,
+       2,
+       5
+      ],
+      "color": "#129eb5"
+     },
+     {
+      "p": [
+       4,
+       3,
+       5
+      ],
+      "color": "#1cc8dc"
+     },
+     {
+      "p": [
+       1,
+       4,
+       5
+      ],
+      "color": "#3ae8f5"
+     }
+    ]
+   },
+   "color": "#3ae8f5",
+   "claves": {
+    "rot_y": [
+     [
+      0,
+      0,
+      "lineal"
+     ],
+     [
+      8000,
+      540
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      5540,
+      1,
+      "mantener"
+     ],
+     [
+      5580,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "creeper",
+   "en": [
+    775,
+    580
+   ],
+   "z": 540,
+   "rot_y": -24,
+   "claves": {
+    "x": [
+     [
+      0,
+      805,
+      "suave"
+     ],
+     [
+      2900,
+      745,
+      "mantener"
+     ],
+     [
+      8000,
+      745
+     ]
+    ],
+    "z": [
+     [
+      0,
+      560,
+      "suave"
+     ],
+     [
+      2900,
+      325,
+      "mantener"
+     ],
+     [
+      8000,
+      325
+     ]
+    ],
+    "escala_x": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      3200,
+      1,
+      "elastico"
+     ],
+     [
+      4300,
+      1.24,
+      "elastico"
+     ],
+     [
+      5480,
+      1.56
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      3200,
+      1,
+      "elastico"
+     ],
+     [
+      4300,
+      1.18,
+      "elastico"
+     ],
+     [
+      5480,
+      1.48
+     ]
+    ],
+    "escala_z": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      3200,
+      1,
+      "elastico"
+     ],
+     [
+      4300,
+      1.28,
+      "elastico"
+     ],
+     [
+      5480,
+      1.65
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      5530,
+      1,
+      "mantener"
+     ],
+     [
+      5560,
+      0
+     ]
+    ]
+   },
+   "sombra3d": {
+    "opacidad": 0.36,
+    "desenfoque": 3
+   },
+   "partes": [
+    {
+     "nombre": "creeper_pa1",
+     "en": [
+      -9,
+      -24
+     ],
+     "z": -13,
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        0,
+        "suave"
+       ],
+       [
+        73,
+        17,
+        "suave"
+       ],
+       [
+        145,
+        24,
+        "suave"
+       ],
+       [
+        218,
+        17,
+        "suave"
+       ],
+       [
+        290,
+        0,
+        "suave"
+       ],
+       [
+        363,
+        -17,
+        "suave"
+       ],
+       [
+        435,
+        -24,
+        "suave"
+       ],
+       [
+        507,
+        -17,
+        "suave"
+       ],
+       [
+        580,
+        0,
+        "suave"
+       ],
+       [
+        653,
+        17,
+        "suave"
+       ],
+       [
+        725,
+        24,
+        "suave"
+       ],
+       [
+        798,
+        17,
+        "suave"
+       ],
+       [
+        870,
+        0,
+        "suave"
+       ],
+       [
+        943,
+        -17,
+        "suave"
+       ],
+       [
+        1015,
+        -24,
+        "suave"
+       ],
+       [
+        1088,
+        -17,
+        "suave"
+       ],
+       [
+        1160,
+        0,
+        "suave"
+       ],
+       [
+        1233,
+        17,
+        "suave"
+       ],
+       [
+        1305,
+        24,
+        "suave"
+       ],
+       [
+        1378,
+        17,
+        "suave"
+       ],
+       [
+        1450,
+        0,
+        "suave"
+       ],
+       [
+        1523,
+        -17,
+        "suave"
+       ],
+       [
+        1595,
+        -24,
+        "suave"
+       ],
+       [
+        1667,
+        -17,
+        "suave"
+       ],
+       [
+        1740,
+        0,
+        "suave"
+       ],
+       [
+        1813,
+        17,
+        "suave"
+       ],
+       [
+        1885,
+        24,
+        "suave"
+       ],
+       [
+        1958,
+        17,
+        "suave"
+       ],
+       [
+        2030,
+        0,
+        "suave"
+       ],
+       [
+        2103,
+        -17,
+        "suave"
+       ],
+       [
+        2175,
+        -24,
+        "suave"
+       ],
+       [
+        2248,
+        -17,
+        "suave"
+       ],
+       [
+        2320,
+        0,
+        "suave"
+       ],
+       [
+        2393,
+        17,
+        "suave"
+       ],
+       [
+        2465,
+        24,
+        "suave"
+       ],
+       [
+        2538,
+        17,
+        "suave"
+       ],
+       [
+        2610,
+        0,
+        "suave"
+       ],
+       [
+        2683,
+        -17,
+        "suave"
+       ],
+       [
+        2755,
+        -24,
+        "suave"
+       ],
+       [
+        2828,
+        -17,
+        "suave"
+       ],
+       [
+        2900,
+        0,
+        "suave"
+       ],
+       [
+        8000,
+        0
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "creeper_pa1_b",
+       "en": [
+        0,
+        24
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 24,
+        "fondo": 15
+       },
+       "color": "#3c8a33"
+      }
+     ]
+    },
+    {
+     "nombre": "creeper_pa2",
+     "en": [
+      9,
+      -24
+     ],
+     "z": 13,
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        0,
+        "suave"
+       ],
+       [
+        73,
+        17,
+        "suave"
+       ],
+       [
+        145,
+        24,
+        "suave"
+       ],
+       [
+        218,
+        17,
+        "suave"
+       ],
+       [
+        290,
+        0,
+        "suave"
+       ],
+       [
+        363,
+        -17,
+        "suave"
+       ],
+       [
+        435,
+        -24,
+        "suave"
+       ],
+       [
+        507,
+        -17,
+        "suave"
+       ],
+       [
+        580,
+        0,
+        "suave"
+       ],
+       [
+        653,
+        17,
+        "suave"
+       ],
+       [
+        725,
+        24,
+        "suave"
+       ],
+       [
+        798,
+        17,
+        "suave"
+       ],
+       [
+        870,
+        0,
+        "suave"
+       ],
+       [
+        943,
+        -17,
+        "suave"
+       ],
+       [
+        1015,
+        -24,
+        "suave"
+       ],
+       [
+        1088,
+        -17,
+        "suave"
+       ],
+       [
+        1160,
+        0,
+        "suave"
+       ],
+       [
+        1233,
+        17,
+        "suave"
+       ],
+       [
+        1305,
+        24,
+        "suave"
+       ],
+       [
+        1378,
+        17,
+        "suave"
+       ],
+       [
+        1450,
+        0,
+        "suave"
+       ],
+       [
+        1523,
+        -17,
+        "suave"
+       ],
+       [
+        1595,
+        -24,
+        "suave"
+       ],
+       [
+        1667,
+        -17,
+        "suave"
+       ],
+       [
+        1740,
+        0,
+        "suave"
+       ],
+       [
+        1813,
+        17,
+        "suave"
+       ],
+       [
+        1885,
+        24,
+        "suave"
+       ],
+       [
+        1958,
+        17,
+        "suave"
+       ],
+       [
+        2030,
+        0,
+        "suave"
+       ],
+       [
+        2103,
+        -17,
+        "suave"
+       ],
+       [
+        2175,
+        -24,
+        "suave"
+       ],
+       [
+        2248,
+        -17,
+        "suave"
+       ],
+       [
+        2320,
+        0,
+        "suave"
+       ],
+       [
+        2393,
+        17,
+        "suave"
+       ],
+       [
+        2465,
+        24,
+        "suave"
+       ],
+       [
+        2538,
+        17,
+        "suave"
+       ],
+       [
+        2610,
+        0,
+        "suave"
+       ],
+       [
+        2683,
+        -17,
+        "suave"
+       ],
+       [
+        2755,
+        -24,
+        "suave"
+       ],
+       [
+        2828,
+        -17,
+        "suave"
+       ],
+       [
+        2900,
+        0,
+        "suave"
+       ],
+       [
+        8000,
+        0
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "creeper_pa2_b",
+       "en": [
+        0,
+        24
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 24,
+        "fondo": 15
+       },
+       "color": "#3c8a33"
+      }
+     ]
+    },
+    {
+     "nombre": "creeper_pb1",
+     "en": [
+      9,
+      -24
+     ],
+     "z": -13,
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        0,
+        "suave"
+       ],
+       [
+        73,
+        -17,
+        "suave"
+       ],
+       [
+        145,
+        -24,
+        "suave"
+       ],
+       [
+        218,
+        -17,
+        "suave"
+       ],
+       [
+        290,
+        0,
+        "suave"
+       ],
+       [
+        363,
+        17,
+        "suave"
+       ],
+       [
+        435,
+        24,
+        "suave"
+       ],
+       [
+        507,
+        17,
+        "suave"
+       ],
+       [
+        580,
+        0,
+        "suave"
+       ],
+       [
+        653,
+        -17,
+        "suave"
+       ],
+       [
+        725,
+        -24,
+        "suave"
+       ],
+       [
+        798,
+        -17,
+        "suave"
+       ],
+       [
+        870,
+        0,
+        "suave"
+       ],
+       [
+        943,
+        17,
+        "suave"
+       ],
+       [
+        1015,
+        24,
+        "suave"
+       ],
+       [
+        1088,
+        17,
+        "suave"
+       ],
+       [
+        1160,
+        0,
+        "suave"
+       ],
+       [
+        1233,
+        -17,
+        "suave"
+       ],
+       [
+        1305,
+        -24,
+        "suave"
+       ],
+       [
+        1378,
+        -17,
+        "suave"
+       ],
+       [
+        1450,
+        0,
+        "suave"
+       ],
+       [
+        1523,
+        17,
+        "suave"
+       ],
+       [
+        1595,
+        24,
+        "suave"
+       ],
+       [
+        1667,
+        17,
+        "suave"
+       ],
+       [
+        1740,
+        0,
+        "suave"
+       ],
+       [
+        1813,
+        -17,
+        "suave"
+       ],
+       [
+        1885,
+        -24,
+        "suave"
+       ],
+       [
+        1958,
+        -17,
+        "suave"
+       ],
+       [
+        2030,
+        0,
+        "suave"
+       ],
+       [
+        2103,
+        17,
+        "suave"
+       ],
+       [
+        2175,
+        24,
+        "suave"
+       ],
+       [
+        2248,
+        17,
+        "suave"
+       ],
+       [
+        2320,
+        0,
+        "suave"
+       ],
+       [
+        2393,
+        -17,
+        "suave"
+       ],
+       [
+        2465,
+        -24,
+        "suave"
+       ],
+       [
+        2538,
+        -17,
+        "suave"
+       ],
+       [
+        2610,
+        0,
+        "suave"
+       ],
+       [
+        2683,
+        17,
+        "suave"
+       ],
+       [
+        2755,
+        24,
+        "suave"
+       ],
+       [
+        2828,
+        17,
+        "suave"
+       ],
+       [
+        2900,
+        0,
+        "suave"
+       ],
+       [
+        8000,
+        0
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "creeper_pb1_b",
+       "en": [
+        0,
+        24
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 24,
+        "fondo": 15
+       },
+       "color": "#4ea843"
+      }
+     ]
+    },
+    {
+     "nombre": "creeper_pb2",
+     "en": [
+      -9,
+      -24
+     ],
+     "z": 13,
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        0,
+        "suave"
+       ],
+       [
+        73,
+        -17,
+        "suave"
+       ],
+       [
+        145,
+        -24,
+        "suave"
+       ],
+       [
+        218,
+        -17,
+        "suave"
+       ],
+       [
+        290,
+        0,
+        "suave"
+       ],
+       [
+        363,
+        17,
+        "suave"
+       ],
+       [
+        435,
+        24,
+        "suave"
+       ],
+       [
+        507,
+        17,
+        "suave"
+       ],
+       [
+        580,
+        0,
+        "suave"
+       ],
+       [
+        653,
+        -17,
+        "suave"
+       ],
+       [
+        725,
+        -24,
+        "suave"
+       ],
+       [
+        798,
+        -17,
+        "suave"
+       ],
+       [
+        870,
+        0,
+        "suave"
+       ],
+       [
+        943,
+        17,
+        "suave"
+       ],
+       [
+        1015,
+        24,
+        "suave"
+       ],
+       [
+        1088,
+        17,
+        "suave"
+       ],
+       [
+        1160,
+        0,
+        "suave"
+       ],
+       [
+        1233,
+        -17,
+        "suave"
+       ],
+       [
+        1305,
+        -24,
+        "suave"
+       ],
+       [
+        1378,
+        -17,
+        "suave"
+       ],
+       [
+        1450,
+        0,
+        "suave"
+       ],
+       [
+        1523,
+        17,
+        "suave"
+       ],
+       [
+        1595,
+        24,
+        "suave"
+       ],
+       [
+        1667,
+        17,
+        "suave"
+       ],
+       [
+        1740,
+        0,
+        "suave"
+       ],
+       [
+        1813,
+        -17,
+        "suave"
+       ],
+       [
+        1885,
+        -24,
+        "suave"
+       ],
+       [
+        1958,
+        -17,
+        "suave"
+       ],
+       [
+        2030,
+        0,
+        "suave"
+       ],
+       [
+        2103,
+        17,
+        "suave"
+       ],
+       [
+        2175,
+        24,
+        "suave"
+       ],
+       [
+        2248,
+        17,
+        "suave"
+       ],
+       [
+        2320,
+        0,
+        "suave"
+       ],
+       [
+        2393,
+        -17,
+        "suave"
+       ],
+       [
+        2465,
+        -24,
+        "suave"
+       ],
+       [
+        2538,
+        -17,
+        "suave"
+       ],
+       [
+        2610,
+        0,
+        "suave"
+       ],
+       [
+        2683,
+        17,
+        "suave"
+       ],
+       [
+        2755,
+        24,
+        "suave"
+       ],
+       [
+        2828,
+        17,
+        "suave"
+       ],
+       [
+        2900,
+        0,
+        "suave"
+       ],
+       [
+        8000,
+        0
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "creeper_pb2_b",
+       "en": [
+        0,
+        24
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 24,
+        "fondo": 15
+       },
+       "color": "#4ea843"
+      }
+     ]
+    },
+    {
+     "nombre": "creeper_cuerpo",
+     "en": [
+      0,
+      -24
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 34,
+      "alto": 54,
+      "fondo": 20,
+      "caras": {
+       "frente": "#62bf56",
+       "izquierda": "#3c8a33",
+       "derecha": "#3c8a33"
+      }
+     },
+     "color": "#4ea843"
+    },
+    {
+     "nombre": "creeper_cab",
+     "en": [
+      0,
+      -78
+     ],
+     "partes": [
+      {
+       "nombre": "creeper_cab_b",
+       "solido": {
+        "tipo": "caja",
+        "ancho": 38,
+        "alto": 38,
+        "fondo": 38,
+        "caras": {
+         "arriba": "#68c75c",
+         "frente": "#62bf56"
+        }
+       },
+       "color": "#4ea843"
+      },
+      {
+       "nombre": "creeper_ojo_i",
+       "en": [
+        -9,
+        -20
+       ],
+       "z": -19.6,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 9,
+        "alto": 9,
+        "fondo": 2
+       },
+       "color": "#121512"
+      },
+      {
+       "nombre": "creeper_ojo_d",
+       "en": [
+        9,
+        -20
+       ],
+       "z": -19.6,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 9,
+        "alto": 9,
+        "fondo": 2
+       },
+       "color": "#121512"
+      },
+      {
+       "nombre": "creeper_nariz",
+       "en": [
+        0,
+        -13
+       ],
+       "z": -19.6,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 8,
+        "alto": 7,
+        "fondo": 2
+       },
+       "color": "#121512"
+      },
+      {
+       "nombre": "creeper_boca_m",
+       "en": [
+        0,
+        -8
+       ],
+       "z": -19.6,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 18,
+        "alto": 6,
+        "fondo": 2
+       },
+       "color": "#121512"
+      },
+      {
+       "nombre": "creeper_boca_i",
+       "en": [
+        -7,
+        -2
+       ],
+       "z": -19.6,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 5,
+        "alto": 8,
+        "fondo": 2
+       },
+       "color": "#121512"
+      },
+      {
+       "nombre": "creeper_boca_d",
+       "en": [
+        7,
+        -2
+       ],
+       "z": -19.6,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 5,
+        "alto": 8,
+        "fondo": 2
+       },
+       "color": "#121512"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "flash_explosion",
+   "en": [
+    745,
+    532
+   ],
+   "z": 325,
+   "sin_niebla": true,
+   "solido": {
+    "tipo": "esfera",
+    "radio": 52,
+    "divisiones": 8
+   },
+   "color": "#ffe96b",
+   "opacidad": 0,
+   "escala": 0.4,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      5520,
+      0,
+      "mantener"
+     ],
+     [
+      5555,
+      0.92,
+      "salir"
+     ],
+     [
+      5880,
+      0
+     ]
+    ],
+    "escala_x": [
+     [
+      5520,
+      0.4,
+      "salir"
+     ],
+     [
+      5850,
+      1.9
+     ]
+    ],
+    "escala_y": [
+     [
+      5520,
+      0.4,
+      "salir"
+     ],
+     [
+      5850,
+      1.9
+     ]
+    ],
+    "escala_z": [
+     [
+      5520,
+      0.4,
+      "salir"
+     ],
+     [
+      5850,
+      1.9
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "steve",
+   "en": [
+    625,
+    580
+   ],
+   "z": 285,
+   "rot_y": -65,
+   "claves": {
+    "rot_y": [
+     [
+      0,
+      -65,
+      "mantener"
+     ],
+     [
+      2900,
+      -65,
+      "rebasar"
+     ],
+     [
+      3320,
+      85,
+      "mantener"
+     ],
+     [
+      3650,
+      85,
+      "rebasar"
+     ],
+     [
+      3950,
+      -72
+     ]
+    ],
+    "x": [
+     [
+      0,
+      625,
+      "mantener"
+     ],
+     [
+      3850,
+      625,
+      "entrar"
+     ],
+     [
+      6800,
+      160,
+      "salir"
+     ],
+     [
+      8000,
+      100
+     ]
+    ],
+    "z": [
+     [
+      0,
+      285,
+      "mantener"
+     ],
+     [
+      3850,
+      285,
+      "entrar"
+     ],
+     [
+      6800,
+      -100,
+      "salir"
+     ],
+     [
+      8000,
+      -140
+     ]
+    ],
+    "y": [
+     [
+      0,
+      580,
+      "mantener"
+     ],
+     [
+      3000,
+      580,
+      "salir"
+     ],
+     [
+      3220,
+      518,
+      "rebote"
+     ],
+     [
+      3620,
+      580,
+      "mantener"
+     ],
+     [
+      4200,
+      570
+     ],
+     [
+      4500,
+      580
+     ],
+     [
+      4800,
+      570
+     ],
+     [
+      5100,
+      580
+     ],
+     [
+      5400,
+      570
+     ],
+     [
+      5700,
+      580
+     ],
+     [
+      6000,
+      570
+     ],
+     [
+      6300,
+      580
+     ],
+     [
+      8000,
+      580
+     ]
+    ]
+   },
+   "sombra3d": {
+    "opacidad": 0.36,
+    "desenfoque": 3
+   },
+   "partes": [
+    {
+     "nombre": "steve_pizq",
+     "en": [
+      -9,
+      -46
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        0,
+        "mantener"
+       ],
+       [
+        3800,
+        0,
+        "suave"
+       ],
+       [
+        3868,
+        30,
+        "suave"
+       ],
+       [
+        3936,
+        42,
+        "suave"
+       ],
+       [
+        4004,
+        30,
+        "suave"
+       ],
+       [
+        4071,
+        0,
+        "suave"
+       ],
+       [
+        4139,
+        -30,
+        "suave"
+       ],
+       [
+        4207,
+        -42,
+        "suave"
+       ],
+       [
+        4275,
+        -30,
+        "suave"
+       ],
+       [
+        4343,
+        0,
+        "suave"
+       ],
+       [
+        4411,
+        30,
+        "suave"
+       ],
+       [
+        4479,
+        42,
+        "suave"
+       ],
+       [
+        4546,
+        30,
+        "suave"
+       ],
+       [
+        4614,
+        0,
+        "suave"
+       ],
+       [
+        4682,
+        -30,
+        "suave"
+       ],
+       [
+        4750,
+        -42,
+        "suave"
+       ],
+       [
+        4818,
+        -30,
+        "suave"
+       ],
+       [
+        4886,
+        0,
+        "suave"
+       ],
+       [
+        4954,
+        30,
+        "suave"
+       ],
+       [
+        5021,
+        42,
+        "suave"
+       ],
+       [
+        5089,
+        30,
+        "suave"
+       ],
+       [
+        5157,
+        0,
+        "suave"
+       ],
+       [
+        5225,
+        -30,
+        "suave"
+       ],
+       [
+        5293,
+        -42,
+        "suave"
+       ],
+       [
+        5361,
+        -30,
+        "suave"
+       ],
+       [
+        5429,
+        0,
+        "suave"
+       ],
+       [
+        5496,
+        30,
+        "suave"
+       ],
+       [
+        5564,
+        42,
+        "suave"
+       ],
+       [
+        5632,
+        30,
+        "suave"
+       ],
+       [
+        5700,
+        0,
+        "suave"
+       ],
+       [
+        5768,
+        -30,
+        "suave"
+       ],
+       [
+        5836,
+        -42,
+        "suave"
+       ],
+       [
+        5904,
+        -30,
+        "suave"
+       ],
+       [
+        5971,
+        0,
+        "suave"
+       ],
+       [
+        6039,
+        30,
+        "suave"
+       ],
+       [
+        6107,
+        42,
+        "suave"
+       ],
+       [
+        6175,
+        30,
+        "suave"
+       ],
+       [
+        6243,
+        0,
+        "suave"
+       ],
+       [
+        6311,
+        -30,
+        "suave"
+       ],
+       [
+        6379,
+        -42,
+        "suave"
+       ],
+       [
+        6446,
+        -30,
+        "suave"
+       ],
+       [
+        6514,
+        0,
+        "suave"
+       ],
+       [
+        6582,
+        30,
+        "suave"
+       ],
+       [
+        6650,
+        42,
+        "suave"
+       ],
+       [
+        6718,
+        30,
+        "suave"
+       ],
+       [
+        6786,
+        0,
+        "suave"
+       ],
+       [
+        6854,
+        -30,
+        "suave"
+       ],
+       [
+        6921,
+        -42,
+        "suave"
+       ],
+       [
+        6989,
+        -30,
+        "suave"
+       ],
+       [
+        7057,
+        0,
+        "suave"
+       ],
+       [
+        7125,
+        30,
+        "suave"
+       ],
+       [
+        7193,
+        42,
+        "suave"
+       ],
+       [
+        7261,
+        30,
+        "suave"
+       ],
+       [
+        7329,
+        0,
+        "suave"
+       ],
+       [
+        7396,
+        -30,
+        "suave"
+       ],
+       [
+        7464,
+        -42,
+        "suave"
+       ],
+       [
+        7532,
+        -30,
+        "suave"
+       ],
+       [
+        7600,
+        0,
+        "suave"
+       ],
+       [
+        8000,
+        0
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "steve_pizq_b",
+       "en": [
+        0,
+        46
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 17,
+        "alto": 46,
+        "fondo": 17,
+        "caras": {
+         "abajo": "#3b3b42"
+        }
+       },
+       "color": "#354a9c"
+      }
+     ]
+    },
+    {
+     "nombre": "steve_pder",
+     "en": [
+      9,
+      -46
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        0,
+        "mantener"
+       ],
+       [
+        3800,
+        0,
+        "suave"
+       ],
+       [
+        3868,
+        -30,
+        "suave"
+       ],
+       [
+        3936,
+        -42,
+        "suave"
+       ],
+       [
+        4004,
+        -30,
+        "suave"
+       ],
+       [
+        4071,
+        0,
+        "suave"
+       ],
+       [
+        4139,
+        30,
+        "suave"
+       ],
+       [
+        4207,
+        42,
+        "suave"
+       ],
+       [
+        4275,
+        30,
+        "suave"
+       ],
+       [
+        4343,
+        0,
+        "suave"
+       ],
+       [
+        4411,
+        -30,
+        "suave"
+       ],
+       [
+        4479,
+        -42,
+        "suave"
+       ],
+       [
+        4546,
+        -30,
+        "suave"
+       ],
+       [
+        4614,
+        0,
+        "suave"
+       ],
+       [
+        4682,
+        30,
+        "suave"
+       ],
+       [
+        4750,
+        42,
+        "suave"
+       ],
+       [
+        4818,
+        30,
+        "suave"
+       ],
+       [
+        4886,
+        0,
+        "suave"
+       ],
+       [
+        4954,
+        -30,
+        "suave"
+       ],
+       [
+        5021,
+        -42,
+        "suave"
+       ],
+       [
+        5089,
+        -30,
+        "suave"
+       ],
+       [
+        5157,
+        0,
+        "suave"
+       ],
+       [
+        5225,
+        30,
+        "suave"
+       ],
+       [
+        5293,
+        42,
+        "suave"
+       ],
+       [
+        5361,
+        30,
+        "suave"
+       ],
+       [
+        5429,
+        0,
+        "suave"
+       ],
+       [
+        5496,
+        -30,
+        "suave"
+       ],
+       [
+        5564,
+        -42,
+        "suave"
+       ],
+       [
+        5632,
+        -30,
+        "suave"
+       ],
+       [
+        5700,
+        0,
+        "suave"
+       ],
+       [
+        5768,
+        30,
+        "suave"
+       ],
+       [
+        5836,
+        42,
+        "suave"
+       ],
+       [
+        5904,
+        30,
+        "suave"
+       ],
+       [
+        5971,
+        0,
+        "suave"
+       ],
+       [
+        6039,
+        -30,
+        "suave"
+       ],
+       [
+        6107,
+        -42,
+        "suave"
+       ],
+       [
+        6175,
+        -30,
+        "suave"
+       ],
+       [
+        6243,
+        0,
+        "suave"
+       ],
+       [
+        6311,
+        30,
+        "suave"
+       ],
+       [
+        6379,
+        42,
+        "suave"
+       ],
+       [
+        6446,
+        30,
+        "suave"
+       ],
+       [
+        6514,
+        0,
+        "suave"
+       ],
+       [
+        6582,
+        -30,
+        "suave"
+       ],
+       [
+        6650,
+        -42,
+        "suave"
+       ],
+       [
+        6718,
+        -30,
+        "suave"
+       ],
+       [
+        6786,
+        0,
+        "suave"
+       ],
+       [
+        6854,
+        30,
+        "suave"
+       ],
+       [
+        6921,
+        42,
+        "suave"
+       ],
+       [
+        6989,
+        30,
+        "suave"
+       ],
+       [
+        7057,
+        0,
+        "suave"
+       ],
+       [
+        7125,
+        -30,
+        "suave"
+       ],
+       [
+        7193,
+        -42,
+        "suave"
+       ],
+       [
+        7261,
+        -30,
+        "suave"
+       ],
+       [
+        7329,
+        0,
+        "suave"
+       ],
+       [
+        7396,
+        30,
+        "suave"
+       ],
+       [
+        7464,
+        42,
+        "suave"
+       ],
+       [
+        7532,
+        30,
+        "suave"
+       ],
+       [
+        7600,
+        0,
+        "suave"
+       ],
+       [
+        8000,
+        0
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "steve_pder_b",
+       "en": [
+        0,
+        46
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 17,
+        "alto": 46,
+        "fondo": 17,
+        "caras": {
+         "abajo": "#3b3b42"
+        }
+       },
+       "color": "#2d4088"
+      }
+     ]
+    },
+    {
+     "nombre": "steve_torso",
+     "en": [
+      0,
+      -46
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 36,
+      "alto": 46,
+      "fondo": 19,
+      "caras": {
+       "arriba": "#1e8899"
+      }
+     },
+     "color": "#249eb0"
+    },
+    {
+     "nombre": "steve_cab",
+     "en": [
+      0,
+      -92
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "partes": [
+      {
+       "nombre": "steve_cab_base",
+       "solido": {
+        "tipo": "caja",
+        "ancho": 34,
+        "alto": 34,
+        "fondo": 34,
+        "caras": {
+         "arriba": "#4a301e",
+         "atras": "#4a301e"
+        }
+       },
+       "color": "#d9a077"
+      },
+      {
+       "nombre": "steve_pelo_top",
+       "en": [
+        0,
+        -28
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 36,
+        "alto": 8,
+        "fondo": 36
+       },
+       "color": "#4a301e"
+      },
+      {
+       "nombre": "steve_ojo_i_b",
+       "en": [
+        -9,
+        -15
+       ],
+       "z": -17.5,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 8,
+        "alto": 5,
+        "fondo": 2
+       },
+       "color": "#ffffff"
+      },
+      {
+       "nombre": "steve_ojo_i_p",
+       "en": [
+        -7,
+        -15
+       ],
+       "z": -18.2,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 4,
+        "alto": 5,
+        "fondo": 2
+       },
+       "color": "#2b3a8c"
+      },
+      {
+       "nombre": "steve_ojo_d_b",
+       "en": [
+        9,
+        -15
+       ],
+       "z": -17.5,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 8,
+        "alto": 5,
+        "fondo": 2
+       },
+       "color": "#ffffff"
+      },
+      {
+       "nombre": "steve_ojo_d_p",
+       "en": [
+        7,
+        -15
+       ],
+       "z": -18.2,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 4,
+        "alto": 5,
+        "fondo": 2
+       },
+       "color": "#2b3a8c"
+      },
+      {
+       "nombre": "steve_boca",
+       "en": [
+        0,
+        -6
+       ],
+       "z": -17.5,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 12,
+        "alto": 4,
+        "fondo": 2
+       },
+       "color": "#8c573c"
+      }
+     ]
+    },
+    {
+     "nombre": "steve_bizq",
+     "en": [
+      -26,
+      -88
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        15,
+        "mantener"
+       ],
+       [
+        3000,
+        15,
+        "salir"
+       ],
+       [
+        3250,
+        145,
+        "suave"
+       ],
+       [
+        3750,
+        135,
+        "suave"
+       ],
+       [
+        3850,
+        0,
+        "suave"
+       ],
+       [
+        3917,
+        -31,
+        "suave"
+       ],
+       [
+        3984,
+        -44,
+        "suave"
+       ],
+       [
+        4051,
+        -31,
+        "suave"
+       ],
+       [
+        4118,
+        0,
+        "suave"
+       ],
+       [
+        4185,
+        31,
+        "suave"
+       ],
+       [
+        4252,
+        44,
+        "suave"
+       ],
+       [
+        4319,
+        31,
+        "suave"
+       ],
+       [
+        4386,
+        0,
+        "suave"
+       ],
+       [
+        4453,
+        -31,
+        "suave"
+       ],
+       [
+        4520,
+        -44,
+        "suave"
+       ],
+       [
+        4587,
+        -31,
+        "suave"
+       ],
+       [
+        4654,
+        0,
+        "suave"
+       ],
+       [
+        4721,
+        31,
+        "suave"
+       ],
+       [
+        4788,
+        44,
+        "suave"
+       ],
+       [
+        4854,
+        31,
+        "suave"
+       ],
+       [
+        4921,
+        0,
+        "suave"
+       ],
+       [
+        4988,
+        -31,
+        "suave"
+       ],
+       [
+        5055,
+        -44,
+        "suave"
+       ],
+       [
+        5122,
+        -31,
+        "suave"
+       ],
+       [
+        5189,
+        0,
+        "suave"
+       ],
+       [
+        5256,
+        31,
+        "suave"
+       ],
+       [
+        5323,
+        44,
+        "suave"
+       ],
+       [
+        5390,
+        31,
+        "suave"
+       ],
+       [
+        5457,
+        0,
+        "suave"
+       ],
+       [
+        5524,
+        -31,
+        "suave"
+       ],
+       [
+        5591,
+        -44,
+        "suave"
+       ],
+       [
+        5658,
+        -31,
+        "suave"
+       ],
+       [
+        5725,
+        0,
+        "suave"
+       ],
+       [
+        5792,
+        31,
+        "suave"
+       ],
+       [
+        5859,
+        44,
+        "suave"
+       ],
+       [
+        5926,
+        31,
+        "suave"
+       ],
+       [
+        5993,
+        0,
+        "suave"
+       ],
+       [
+        6060,
+        -31,
+        "suave"
+       ],
+       [
+        6127,
+        -44,
+        "suave"
+       ],
+       [
+        6194,
+        -31,
+        "suave"
+       ],
+       [
+        6261,
+        0,
+        "suave"
+       ],
+       [
+        6328,
+        31,
+        "suave"
+       ],
+       [
+        6395,
+        44,
+        "suave"
+       ],
+       [
+        6462,
+        31,
+        "suave"
+       ],
+       [
+        6529,
+        0,
+        "suave"
+       ],
+       [
+        6596,
+        -31,
+        "suave"
+       ],
+       [
+        6663,
+        -44,
+        "suave"
+       ],
+       [
+        6729,
+        -31,
+        "suave"
+       ],
+       [
+        6796,
+        0,
+        "suave"
+       ],
+       [
+        6863,
+        31,
+        "suave"
+       ],
+       [
+        6930,
+        44,
+        "suave"
+       ],
+       [
+        6997,
+        31,
+        "suave"
+       ],
+       [
+        7064,
+        0,
+        "suave"
+       ],
+       [
+        7131,
+        -31,
+        "suave"
+       ],
+       [
+        7198,
+        -44,
+        "suave"
+       ],
+       [
+        7265,
+        -31,
+        "suave"
+       ],
+       [
+        7332,
+        0,
+        "suave"
+       ],
+       [
+        7399,
+        31,
+        "suave"
+       ],
+       [
+        7466,
+        44,
+        "suave"
+       ],
+       [
+        7533,
+        31,
+        "suave"
+       ],
+       [
+        7600,
+        0,
+        "suave"
+       ],
+       [
+        8000,
+        0
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "steve_bizq_m",
+       "en": [
+        0,
+        16
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 18,
+        "fondo": 15
+       },
+       "color": "#249eb0"
+      },
+      {
+       "nombre": "steve_bizq_a",
+       "en": [
+        0,
+        42
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 26,
+        "fondo": 15
+       },
+       "color": "#d9a077"
+      }
+     ]
+    },
+    {
+     "nombre": "steve_bder",
+     "en": [
+      26,
+      -88
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        20,
+        "mantener"
+       ],
+       [
+        3000,
+        20,
+        "salir"
+       ],
+       [
+        3250,
+        145,
+        "suave"
+       ],
+       [
+        3750,
+        135,
+        "suave"
+       ],
+       [
+        3850,
+        0,
+        "suave"
+       ],
+       [
+        3917,
+        31,
+        "suave"
+       ],
+       [
+        3984,
+        44,
+        "suave"
+       ],
+       [
+        4051,
+        31,
+        "suave"
+       ],
+       [
+        4118,
+        0,
+        "suave"
+       ],
+       [
+        4185,
+        -31,
+        "suave"
+       ],
+       [
+        4252,
+        -44,
+        "suave"
+       ],
+       [
+        4319,
+        -31,
+        "suave"
+       ],
+       [
+        4386,
+        0,
+        "suave"
+       ],
+       [
+        4453,
+        31,
+        "suave"
+       ],
+       [
+        4520,
+        44,
+        "suave"
+       ],
+       [
+        4587,
+        31,
+        "suave"
+       ],
+       [
+        4654,
+        0,
+        "suave"
+       ],
+       [
+        4721,
+        -31,
+        "suave"
+       ],
+       [
+        4788,
+        -44,
+        "suave"
+       ],
+       [
+        4854,
+        -31,
+        "suave"
+       ],
+       [
+        4921,
+        0,
+        "suave"
+       ],
+       [
+        4988,
+        31,
+        "suave"
+       ],
+       [
+        5055,
+        44,
+        "suave"
+       ],
+       [
+        5122,
+        31,
+        "suave"
+       ],
+       [
+        5189,
+        0,
+        "suave"
+       ],
+       [
+        5256,
+        -31,
+        "suave"
+       ],
+       [
+        5323,
+        -44,
+        "suave"
+       ],
+       [
+        5390,
+        -31,
+        "suave"
+       ],
+       [
+        5457,
+        0,
+        "suave"
+       ],
+       [
+        5524,
+        31,
+        "suave"
+       ],
+       [
+        5591,
+        44,
+        "suave"
+       ],
+       [
+        5658,
+        31,
+        "suave"
+       ],
+       [
+        5725,
+        0,
+        "suave"
+       ],
+       [
+        5792,
+        -31,
+        "suave"
+       ],
+       [
+        5859,
+        -44,
+        "suave"
+       ],
+       [
+        5926,
+        -31,
+        "suave"
+       ],
+       [
+        5993,
+        0,
+        "suave"
+       ],
+       [
+        6060,
+        31,
+        "suave"
+       ],
+       [
+        6127,
+        44,
+        "suave"
+       ],
+       [
+        6194,
+        31,
+        "suave"
+       ],
+       [
+        6261,
+        0,
+        "suave"
+       ],
+       [
+        6328,
+        -31,
+        "suave"
+       ],
+       [
+        6395,
+        -44,
+        "suave"
+       ],
+       [
+        6462,
+        -31,
+        "suave"
+       ],
+       [
+        6529,
+        0,
+        "suave"
+       ],
+       [
+        6596,
+        31,
+        "suave"
+       ],
+       [
+        6663,
+        44,
+        "suave"
+       ],
+       [
+        6729,
+        31,
+        "suave"
+       ],
+       [
+        6796,
+        0,
+        "suave"
+       ],
+       [
+        6863,
+        -31,
+        "suave"
+       ],
+       [
+        6930,
+        -44,
+        "suave"
+       ],
+       [
+        6997,
+        -31,
+        "suave"
+       ],
+       [
+        7064,
+        0,
+        "suave"
+       ],
+       [
+        7131,
+        31,
+        "suave"
+       ],
+       [
+        7198,
+        44,
+        "suave"
+       ],
+       [
+        7265,
+        31,
+        "suave"
+       ],
+       [
+        7332,
+        0,
+        "suave"
+       ],
+       [
+        7399,
+        -31,
+        "suave"
+       ],
+       [
+        7466,
+        -44,
+        "suave"
+       ],
+       [
+        7533,
+        -31,
+        "suave"
+       ],
+       [
+        7600,
+        0,
+        "suave"
+       ],
+       [
+        8000,
+        0
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "steve_bder_m",
+       "en": [
+        0,
+        16
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 18,
+        "fondo": 15
+       },
+       "color": "#249eb0"
+      },
+      {
+       "nombre": "steve_bder_a",
+       "en": [
+        0,
+        42
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 26,
+        "fondo": 15
+       },
+       "color": "#d9a077"
+      },
+      {
+       "nombre": "steve_pico_m",
+       "en": [
+        0,
+        38
+       ],
+       "z": -26,
+       "rot_x": 78,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 7,
+        "alto": 56,
+        "fondo": 7
+       },
+       "color": "#7a5229"
+      },
+      {
+       "nombre": "steve_pico_c",
+       "en": [
+        0,
+        44
+       ],
+       "z": -56,
+       "sin_niebla": true,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 10,
+        "alto": 36,
+        "fondo": 12,
+        "caras": {
+         "arriba": "#9bf7ff"
+        }
+       },
+       "color": "#3ae8f5"
+      },
+      {
+       "nombre": "steve_pico_p1",
+       "en": [
+        0,
+        62
+       ],
+       "z": -48,
+       "sin_niebla": true,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 10,
+        "alto": 14,
+        "fondo": 12
+       },
+       "color": "#18b8cf"
+      },
+      {
+       "nombre": "steve_pico_p2",
+       "en": [
+        0,
+        26
+       ],
+       "z": -48,
+       "sin_niebla": true,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 10,
+        "alto": 14,
+        "fondo": 12
+       },
+       "color": "#18b8cf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "humo_exp",
+   "en": [
+    745,
+    525
+   ],
+   "z": 325,
+   "inicio": 5520,
+   "fin": 6280,
+   "tasa": 120,
+   "vida": 1950,
+   "velocidad": 185,
+   "angulo": -90,
+   "dispersion": 155,
+   "gravedad": -25,
+   "vel_z": 0,
+   "dispersion_z": 260,
+   "tam_ini": 46,
+   "tam_fin": 102,
+   "color_ini": "#f8f8f8",
+   "color_fin": "#4c515a",
+   "suave": "si",
+   "opacidad": 0.9
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "fuego_exp",
+   "en": [
+    745,
+    530
+   ],
+   "z": 320,
+   "inicio": 5510,
+   "fin": 5980,
+   "tasa": 220,
+   "vida": 880,
+   "velocidad": 270,
+   "angulo": -90,
+   "dispersion": 175,
+   "gravedad": 150,
+   "vel_z": -50,
+   "dispersion_z": 300,
+   "tam_ini": 38,
+   "tam_fin": 14,
+   "color_ini": "#fff475",
+   "color_fin": "#ff4800",
+   "suave": "si",
+   "opacidad": 0.98,
+   "mezcla": "suma",
+   "sin_niebla": true
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "escombros_exp",
+   "en": [
+    745,
+    550
+   ],
+   "z": 325,
+   "inicio": 5520,
+   "fin": 5880,
+   "tasa": 140,
+   "vida": 1550,
+   "velocidad": 295,
+   "angulo": -90,
+   "dispersion": 135,
+   "gravedad": 420,
+   "vel_z": -65,
+   "dispersion_z": 280,
+   "tam_ini": 20,
+   "tam_fin": 14,
+   "color_ini": "#724e2f",
+   "color_fin": "#4ea843",
+   "opacidad": 0.96
+  }
+ ],
+ "dialogos": [
+  {
+   "quien": "creeper",
+   "parte": "creeper_cab",
+   "texto": "Tssss...",
+   "desde": 2250,
+   "hasta": 3650,
+   "estilo": "pensamiento"
+  },
+  {
+   "quien": "steve",
+   "parte": "steve_cab",
+   "texto": "¡CORRE!",
+   "desde": 3750,
+   "hasta": 5250,
+   "estilo": "grito"
+  },
+  {
+   "quien": "steve",
+   "parte": "steve_cab",
+   "texto": "¡Por poco!",
+   "desde": 6250,
+   "hasta": 7850,
+   "estilo": "dialogo"
+  }
+ ]
+}

@@ -1,0 +1,1300 @@
+{
+ "tipo": "escena",
+ "nombre": "Escena 2 — El hallazgo",
+ "duracion": 7000,
+ "sonido": "no_lleva",
+ "tres_d": {
+  "zbuffer": true,
+  "cerca": 50,
+  "piso": 580,
+  "luz": {
+   "direccion": [
+    -0.35,
+    0.78,
+    0.72
+   ],
+   "color": "#ffe6bd",
+   "intensidad": 0.76,
+   "ambiente": 0.56,
+   "cielo": "#6f88b5",
+   "suelo": "#634c38"
+  },
+  "niebla": {
+   "color": "#1e2430",
+   "desde": 920,
+   "hasta": 2200,
+   "densidad": 0.65
+  }
+ },
+ "camara": {
+  "centro": [
+   650,
+   465
+  ],
+  "z": 860,
+  "giro_x": -4,
+  "claves": {
+   "x": [
+    [
+     0,
+     625,
+     "suave"
+    ],
+    [
+     4700,
+     655,
+     "suave"
+    ],
+    [
+     7000,
+     665
+    ]
+   ],
+   "z": [
+    [
+     0,
+     860,
+     "suave"
+    ],
+    [
+     4700,
+     960,
+     "suave"
+    ],
+    [
+     7000,
+     1020
+    ]
+   ],
+   "giro_y": [
+    [
+     0,
+     3,
+     "suave"
+    ],
+    [
+     7000,
+     -3
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "nombre": "fondo_oscuro",
+   "en": [
+    640,
+    580
+   ],
+   "z": 4500,
+   "sin_niebla": true,
+   "rect": [
+    -18000,
+    -14000,
+    18000,
+    14000
+   ],
+   "color": "#1d222b"
+  },
+  {
+   "nombre": "suelo_cueva",
+   "en": [
+    640,
+    580
+   ],
+   "z": -1800,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 4600,
+    "fondo": 4800,
+    "cuadros": 16,
+    "colores": [
+     "#7c8288",
+     "#5e6369"
+    ]
+   },
+   "color": "#7c8288"
+  },
+  {
+   "nombre": "pared_fondo",
+   "en": [
+    640,
+    580
+   ],
+   "z": 520,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 704,
+    "alto": 416,
+    "fondo": 89.6
+   },
+   "color": "#3d4147"
+  },
+  {
+   "nombre": "pared_izq",
+   "en": [
+    371.2,
+    580
+   ],
+   "z": 240,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 102.4,
+    "alto": 416,
+    "fondo": 640
+   },
+   "color": "#5e6369"
+  },
+  {
+   "nombre": "pared_der",
+   "en": [
+    908.8,
+    580
+   ],
+   "z": 240,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 102.4,
+    "alto": 416,
+    "fondo": 640
+   },
+   "color": "#5e6369"
+  },
+  {
+   "nombre": "techo_cueva",
+   "en": [
+    640,
+    247.2
+   ],
+   "z": 240,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 704,
+    "alto": 102.4,
+    "fondo": 640
+   },
+   "color": "#2f333a"
+  },
+  {
+   "nombre": "roca_extra1",
+   "en": [
+    480,
+    580
+   ],
+   "z": 380,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 83.2,
+    "alto": 76.8,
+    "fondo": 83.2
+   },
+   "color": "#7c8288"
+  },
+  {
+   "nombre": "roca_extra2",
+   "en": [
+    800,
+    580
+   ],
+   "z": 370,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 89.6,
+    "alto": 102.4,
+    "fondo": 83.2
+   },
+   "color": "#7c8288"
+  },
+  {
+   "nombre": "roca_fondo",
+   "en": [
+    665,
+    580
+   ],
+   "z": 415,
+   "solido": {
+    "tipo": "caja",
+    "ancho": 140.8,
+    "alto": 57.6,
+    "fondo": 64
+   },
+   "color": "#5e6369"
+  },
+  {
+   "nombre": "ant_c1",
+   "en": [
+    505.6,
+    458.4
+   ],
+   "z": 468,
+   "rotacion": 14,
+   "partes": [
+    {
+     "nombre": "ant_c1_palo",
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 46,
+      "fondo": 12
+     },
+     "color": "#7a5229"
+    },
+    {
+     "nombre": "ant_c1_llama",
+     "en": [
+      0,
+      -46
+     ],
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 14,
+      "alto": 14,
+      "fondo": 14,
+      "caras": {
+       "arriba": "#fff7b0"
+      }
+     },
+     "color": "#ffd23f"
+    }
+   ]
+  },
+  {
+   "nombre": "ant_c2",
+   "en": [
+    774.4,
+    458.4
+   ],
+   "z": 468,
+   "rotacion": -14,
+   "partes": [
+    {
+     "nombre": "ant_c2_palo",
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 46,
+      "fondo": 12
+     },
+     "color": "#7a5229"
+    },
+    {
+     "nombre": "ant_c2_llama",
+     "en": [
+      0,
+      -46
+     ],
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 14,
+      "alto": 14,
+      "fondo": 14,
+      "caras": {
+       "arriba": "#fff7b0"
+      }
+     },
+     "color": "#ffd23f"
+    }
+   ]
+  },
+  {
+   "nombre": "mena_diamante",
+   "en": [
+    692,
+    580
+   ],
+   "z": 260,
+   "sombra3d": {
+    "opacidad": 0.4,
+    "desenfoque": 2
+   },
+   "claves": {
+    "escala_z": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      1680,
+      1,
+      "salir"
+     ],
+     [
+      1740,
+      0.72,
+      "elastico"
+     ],
+     [
+      2100,
+      1,
+      "mantener"
+     ],
+     [
+      3180,
+      1,
+      "salir"
+     ],
+     [
+      3240,
+      0.68,
+      "elastico"
+     ],
+     [
+      3600,
+      1,
+      "mantener"
+     ],
+     [
+      4680,
+      1,
+      "salir"
+     ],
+     [
+      4740,
+      0.58
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      4740,
+      1,
+      "mantener"
+     ],
+     [
+      4760,
+      0
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "mena_diamante_roca",
+     "solido": {
+      "tipo": "caja",
+      "ancho": 64,
+      "alto": 64,
+      "fondo": 64,
+      "caras": {
+       "arriba": "#8c9299"
+      }
+     },
+     "color": "#7c8288"
+    },
+    {
+     "nombre": "mena_diamante_g1",
+     "en": [
+      -15,
+      -44
+     ],
+     "z": -30,
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 12,
+      "fondo": 12,
+      "caras": {
+       "arriba": "#9bf7ff"
+      }
+     },
+     "color": "#3ae8f5"
+    },
+    {
+     "nombre": "mena_diamante_g2",
+     "en": [
+      12,
+      -26
+     ],
+     "z": -30,
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 14,
+      "alto": 14,
+      "fondo": 14,
+      "caras": {
+       "arriba": "#9bf7ff"
+      }
+     },
+     "color": "#3ae8f5"
+    },
+    {
+     "nombre": "mena_diamante_g3",
+     "en": [
+      -8,
+      -14
+     ],
+     "z": -30,
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 10,
+      "alto": 10,
+      "fondo": 10,
+      "caras": {
+       "arriba": "#9bf7ff"
+      }
+     },
+     "color": "#3ae8f5"
+    },
+    {
+     "nombre": "mena_diamante_g4",
+     "en": [
+      16,
+      -48
+     ],
+     "z": -30,
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 10,
+      "alto": 10,
+      "fondo": 10,
+      "caras": {
+       "arriba": "#9bf7ff"
+      }
+     },
+     "color": "#3ae8f5"
+    },
+    {
+     "nombre": "mena_diamante_g5",
+     "en": [
+      -30,
+      -34
+     ],
+     "z": -8,
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 12,
+      "fondo": 12,
+      "caras": {
+       "arriba": "#9bf7ff"
+      }
+     },
+     "color": "#3ae8f5"
+    },
+    {
+     "nombre": "mena_diamante_g6",
+     "en": [
+      30,
+      -24
+     ],
+     "z": 6,
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 12,
+      "fondo": 12,
+      "caras": {
+       "arriba": "#9bf7ff"
+      }
+     },
+     "color": "#3ae8f5"
+    },
+    {
+     "nombre": "mena_diamante_g7",
+     "en": [
+      -6,
+      -62
+     ],
+     "z": -6,
+     "sin_niebla": true,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 12,
+      "fondo": 12,
+      "caras": {
+       "arriba": "#9bf7ff"
+      }
+     },
+     "color": "#3ae8f5"
+    }
+   ]
+  },
+  {
+   "nombre": "diamante_drop",
+   "en": [
+    692,
+    564
+   ],
+   "z": 260,
+   "sin_niebla": true,
+   "solido": {
+    "tipo": "malla",
+    "vertices": [
+     [
+      0,
+      -56,
+      0
+     ],
+     [
+      -26,
+      -28,
+      -26
+     ],
+     [
+      26,
+      -28,
+      -26
+     ],
+     [
+      26,
+      -28,
+      26
+     ],
+     [
+      -26,
+      -28,
+      26
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "caras": [
+     {
+      "p": [
+       1,
+       2,
+       0
+      ],
+      "color": "#7bf5ff"
+     },
+     {
+      "p": [
+       2,
+       3,
+       0
+      ],
+      "color": "#3ae8f5"
+     },
+     {
+      "p": [
+       3,
+       4,
+       0
+      ],
+      "color": "#7bf5ff"
+     },
+     {
+      "p": [
+       4,
+       1,
+       0
+      ],
+      "color": "#a6faff"
+     },
+     {
+      "p": [
+       2,
+       1,
+       5
+      ],
+      "color": "#1cc8dc"
+     },
+     {
+      "p": [
+       3,
+       2,
+       5
+      ],
+      "color": "#129eb5"
+     },
+     {
+      "p": [
+       4,
+       3,
+       5
+      ],
+      "color": "#1cc8dc"
+     },
+     {
+      "p": [
+       1,
+       4,
+       5
+      ],
+      "color": "#3ae8f5"
+     }
+    ]
+   },
+   "color": "#3ae8f5",
+   "opacidad": 0,
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0,
+      "mantener"
+     ],
+     [
+      4750,
+      0,
+      "mantener"
+     ],
+     [
+      4800,
+      1
+     ]
+    ],
+    "y": [
+     [
+      0,
+      570,
+      "mantener"
+     ],
+     [
+      4780,
+      570,
+      "elastico"
+     ],
+     [
+      5800,
+      514,
+      "suave"
+     ],
+     [
+      7000,
+      526
+     ]
+    ],
+    "rot_y": [
+     [
+      4780,
+      0,
+      "lineal"
+     ],
+     [
+      7000,
+      360
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "steve",
+   "en": [
+    598,
+    580
+   ],
+   "z": 250,
+   "rot_y": 72,
+   "claves": {
+    "rot_y": [
+     [
+      0,
+      72,
+      "mantener"
+     ],
+     [
+      4900,
+      72,
+      "rebasar"
+     ],
+     [
+      5650,
+      38
+     ]
+    ]
+   },
+   "sombra3d": {
+    "opacidad": 0.36,
+    "desenfoque": 3
+   },
+   "partes": [
+    {
+     "nombre": "steve_pizq",
+     "en": [
+      -9,
+      -46
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "partes": [
+      {
+       "nombre": "steve_pizq_b",
+       "en": [
+        0,
+        46
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 17,
+        "alto": 46,
+        "fondo": 17,
+        "caras": {
+         "abajo": "#3b3b42"
+        }
+       },
+       "color": "#354a9c"
+      }
+     ]
+    },
+    {
+     "nombre": "steve_pder",
+     "en": [
+      9,
+      -46
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "partes": [
+      {
+       "nombre": "steve_pder_b",
+       "en": [
+        0,
+        46
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 17,
+        "alto": 46,
+        "fondo": 17,
+        "caras": {
+         "abajo": "#3b3b42"
+        }
+       },
+       "color": "#2d4088"
+      }
+     ]
+    },
+    {
+     "nombre": "steve_torso",
+     "en": [
+      0,
+      -46
+     ],
+     "solido": {
+      "tipo": "caja",
+      "ancho": 36,
+      "alto": 46,
+      "fondo": 19,
+      "caras": {
+       "arriba": "#1e8899"
+      }
+     },
+     "color": "#249eb0"
+    },
+    {
+     "nombre": "steve_cab",
+     "en": [
+      0,
+      -92
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        -8,
+        "suave"
+       ],
+       [
+        4800,
+        -8,
+        "suave"
+       ],
+       [
+        5500,
+        8,
+        "suave"
+       ],
+       [
+        7000,
+        6
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "steve_cab_base",
+       "solido": {
+        "tipo": "caja",
+        "ancho": 34,
+        "alto": 34,
+        "fondo": 34,
+        "caras": {
+         "arriba": "#4a301e",
+         "atras": "#4a301e"
+        }
+       },
+       "color": "#d9a077"
+      },
+      {
+       "nombre": "steve_pelo_top",
+       "en": [
+        0,
+        -28
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 36,
+        "alto": 8,
+        "fondo": 36
+       },
+       "color": "#4a301e"
+      },
+      {
+       "nombre": "steve_ojo_i_b",
+       "en": [
+        -9,
+        -15
+       ],
+       "z": -17.5,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 8,
+        "alto": 5,
+        "fondo": 2
+       },
+       "color": "#ffffff"
+      },
+      {
+       "nombre": "steve_ojo_i_p",
+       "en": [
+        -7,
+        -15
+       ],
+       "z": -18.2,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 4,
+        "alto": 5,
+        "fondo": 2
+       },
+       "color": "#2b3a8c"
+      },
+      {
+       "nombre": "steve_ojo_d_b",
+       "en": [
+        9,
+        -15
+       ],
+       "z": -17.5,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 8,
+        "alto": 5,
+        "fondo": 2
+       },
+       "color": "#ffffff"
+      },
+      {
+       "nombre": "steve_ojo_d_p",
+       "en": [
+        7,
+        -15
+       ],
+       "z": -18.2,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 4,
+        "alto": 5,
+        "fondo": 2
+       },
+       "color": "#2b3a8c"
+      },
+      {
+       "nombre": "steve_boca",
+       "en": [
+        0,
+        -6
+       ],
+       "z": -17.5,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 12,
+        "alto": 4,
+        "fondo": 2
+       },
+       "color": "#8c573c"
+      }
+     ]
+    },
+    {
+     "nombre": "steve_bizq",
+     "en": [
+      -26,
+      -88
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        10,
+        "suave"
+       ],
+       [
+        1700,
+        -20,
+        "suave"
+       ],
+       [
+        3200,
+        -25,
+        "suave"
+       ],
+       [
+        4700,
+        -28,
+        "suave"
+       ],
+       [
+        5550,
+        115,
+        "elastico"
+       ],
+       [
+        7000,
+        100
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "steve_bizq_m",
+       "en": [
+        0,
+        16
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 18,
+        "fondo": 15
+       },
+       "color": "#249eb0"
+      },
+      {
+       "nombre": "steve_bizq_a",
+       "en": [
+        0,
+        42
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 26,
+        "fondo": 15
+       },
+       "color": "#d9a077"
+      }
+     ]
+    },
+    {
+     "nombre": "steve_bder",
+     "en": [
+      26,
+      -88
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "claves": {
+      "rot_x": [
+       [
+        0,
+        35,
+        "suave"
+       ],
+       [
+        1050,
+        138,
+        "rebasar"
+       ],
+       [
+        1700,
+        22,
+        "rebote"
+       ],
+       [
+        2550,
+        142,
+        "rebasar"
+       ],
+       [
+        3200,
+        22,
+        "rebote"
+       ],
+       [
+        4050,
+        146,
+        "rebasar"
+       ],
+       [
+        4700,
+        18,
+        "rebote"
+       ],
+       [
+        5450,
+        75,
+        "elastico"
+       ],
+       [
+        7000,
+        65
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "steve_bder_m",
+       "en": [
+        0,
+        16
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 18,
+        "fondo": 15
+       },
+       "color": "#249eb0"
+      },
+      {
+       "nombre": "steve_bder_a",
+       "en": [
+        0,
+        42
+       ],
+       "solido": {
+        "tipo": "caja",
+        "ancho": 15,
+        "alto": 26,
+        "fondo": 15
+       },
+       "color": "#d9a077"
+      },
+      {
+       "nombre": "steve_pico_m",
+       "en": [
+        0,
+        38
+       ],
+       "z": -26,
+       "rot_x": 78,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 7,
+        "alto": 56,
+        "fondo": 7
+       },
+       "color": "#7a5229"
+      },
+      {
+       "nombre": "steve_pico_c",
+       "en": [
+        0,
+        44
+       ],
+       "z": -56,
+       "sin_niebla": true,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 10,
+        "alto": 36,
+        "fondo": 12,
+        "caras": {
+         "arriba": "#9bf7ff"
+        }
+       },
+       "color": "#3ae8f5"
+      },
+      {
+       "nombre": "steve_pico_p1",
+       "en": [
+        0,
+        62
+       ],
+       "z": -48,
+       "sin_niebla": true,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 10,
+        "alto": 14,
+        "fondo": 12
+       },
+       "color": "#18b8cf"
+      },
+      {
+       "nombre": "steve_pico_p2",
+       "en": [
+        0,
+        26
+       ],
+       "z": -48,
+       "sin_niebla": true,
+       "solido": {
+        "tipo": "caja",
+        "ancho": 10,
+        "alto": 14,
+        "fondo": 12
+       },
+       "color": "#18b8cf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "chispas_g1",
+   "en": [
+    666,
+    542
+   ],
+   "z": 240,
+   "inicio": 1690,
+   "fin": 1850,
+   "tasa": 140,
+   "vida": 540,
+   "velocidad": 150,
+   "angulo": -135,
+   "dispersion": 100,
+   "gravedad": 260,
+   "vel_z": -80,
+   "dispersion_z": 160,
+   "tam_ini": 13,
+   "tam_fin": 5,
+   "color_ini": "#7bf5ff",
+   "color_fin": "#9aa3ad",
+   "opacidad": 0.96,
+   "sin_niebla": true
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "chispas_g2",
+   "en": [
+    666,
+    542
+   ],
+   "z": 240,
+   "inicio": 3190,
+   "fin": 3370,
+   "tasa": 160,
+   "vida": 580,
+   "velocidad": 175,
+   "angulo": -135,
+   "dispersion": 115,
+   "gravedad": 260,
+   "vel_z": -90,
+   "dispersion_z": 180,
+   "tam_ini": 15,
+   "tam_fin": 5,
+   "color_ini": "#3ae8f5",
+   "color_fin": "#8a929c",
+   "opacidad": 0.96,
+   "sin_niebla": true
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "estallido_mena",
+   "en": [
+    692,
+    546
+   ],
+   "z": 255,
+   "inicio": 4720,
+   "fin": 4980,
+   "tasa": 220,
+   "vida": 950,
+   "velocidad": 195,
+   "angulo": -90,
+   "dispersion": 160,
+   "gravedad": 320,
+   "vel_z": -60,
+   "dispersion_z": 230,
+   "tam_ini": 18,
+   "tam_fin": 7,
+   "color_ini": "#8df7ff",
+   "color_fin": "#6b727a",
+   "opacidad": 0.98,
+   "sin_niebla": true
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "llama_c1",
+   "en": [
+    513.6,
+    408.4
+   ],
+   "z": 465,
+   "inicio": 0,
+   "fin": 7000,
+   "tasa": 22,
+   "vida": 680,
+   "velocidad": 38,
+   "angulo": -90,
+   "dispersion": 32,
+   "tam_ini": 14,
+   "tam_fin": 5,
+   "color_ini": "#fff176",
+   "color_fin": "#ff5722",
+   "suave": "si",
+   "opacidad": 0.95,
+   "sin_niebla": true
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "llama_c2",
+   "en": [
+    766.4,
+    408.4
+   ],
+   "z": 465,
+   "inicio": 0,
+   "fin": 7000,
+   "tasa": 22,
+   "vida": 680,
+   "velocidad": 38,
+   "angulo": -90,
+   "dispersion": 32,
+   "tam_ini": 14,
+   "tam_fin": 5,
+   "color_ini": "#fff176",
+   "color_fin": "#ff5722",
+   "suave": "si",
+   "opacidad": 0.95,
+   "sin_niebla": true
+  }
+ ],
+ "dialogos": [
+  {
+   "quien": "steve",
+   "parte": "steve_cab",
+   "texto": "¡Diamante!",
+   "desde": 5050,
+   "hasta": 6850,
+   "estilo": "grito"
+  }
+ ]
+}
