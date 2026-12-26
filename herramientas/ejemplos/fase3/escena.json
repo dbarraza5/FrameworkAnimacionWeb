@@ -1,0 +1,1430 @@
+{
+ "tipo": "escena",
+ "nombre": "Fase 3 — El salto expresivo (2D: máscaras, sesgo, curvas y cámara)",
+ "duracion": 8000,
+ "profundidad": true,
+ "sonido": "no_lleva",
+ "camara": {
+  "centro": [
+   640,
+   360
+  ],
+  "sigue": {
+   "objeto": "personaje",
+   "suavizado": 280,
+   "desplazar": [
+    110,
+    -120
+   ],
+   "limites": [
+    0,
+    0,
+    2560,
+    720
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "nombre": "cielo",
+   "en": [
+    0,
+    0
+   ],
+   "plano": -30,
+   "paralaje": {
+    "factor": 0.85,
+    "centro": [
+     640,
+     360
+    ]
+   },
+   "rect": [
+    -400,
+    -100,
+    3000,
+    740
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     0
+    ],
+    "a": [
+     0,
+     620
+    ],
+    "colores": [
+     [
+      0,
+      "#6ec6ff"
+     ],
+     [
+      0.65,
+      "#cdeeff"
+     ],
+     [
+      1,
+      "#fff6e5"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "montanas",
+   "en": [
+    0,
+    560
+   ],
+   "plano": -20,
+   "paralaje": {
+    "factor": 0.5,
+    "centro": [
+     640,
+     360
+    ]
+   },
+   "poligono": [
+    [
+     -300,
+     120
+    ],
+    [
+     -300,
+     -110
+    ],
+    [
+     180,
+     -250
+    ],
+    [
+     540,
+     -130
+    ],
+    [
+     920,
+     -290
+    ],
+    [
+     1340,
+     -140
+    ],
+    [
+     1760,
+     -260
+    ],
+    [
+     2180,
+     -120
+    ],
+    [
+     2600,
+     -240
+    ],
+    [
+     3000,
+     -110
+    ],
+    [
+     3000,
+     120
+    ]
+   ],
+   "color": "#8fb8d6",
+   "borde": "#8fb8d6"
+  },
+  {
+   "nombre": "suelo",
+   "en": [
+    0,
+    590
+   ],
+   "plano": -10,
+   "rect": [
+    -100,
+    0,
+    2700,
+    200
+   ],
+   "color": "#7ec262",
+   "borde": "#7ec262",
+   "partes": [
+    {
+     "nombre": "baldosa_200",
+     "en": [
+      200,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    },
+    {
+     "nombre": "baldosa_420",
+     "en": [
+      420,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    },
+    {
+     "nombre": "baldosa_640",
+     "en": [
+      640,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    },
+    {
+     "nombre": "baldosa_860",
+     "en": [
+      860,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    },
+    {
+     "nombre": "baldosa_1080",
+     "en": [
+      1080,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    },
+    {
+     "nombre": "baldosa_1300",
+     "en": [
+      1300,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    },
+    {
+     "nombre": "baldosa_1520",
+     "en": [
+      1520,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    },
+    {
+     "nombre": "baldosa_1740",
+     "en": [
+      1740,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    },
+    {
+     "nombre": "baldosa_1960",
+     "en": [
+      1960,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    },
+    {
+     "nombre": "baldosa_2180",
+     "en": [
+      2180,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    },
+    {
+     "nombre": "baldosa_2400",
+     "en": [
+      2400,
+      12
+     ],
+     "rect": [
+      -45,
+      0,
+      45,
+      16
+     ],
+     "color": "#6ea854",
+     "borde": "#6ea854"
+    }
+   ]
+  },
+  {
+   "nombre": "arbol_viento_1",
+   "en": [
+    240,
+    590
+   ],
+   "plano": -5,
+   "claves": {
+    "sesgo_x": [
+     [
+      0,
+      -9,
+      "suave"
+     ],
+     [
+      2000,
+      10,
+      "suave"
+     ],
+     [
+      4000,
+      -9,
+      "suave"
+     ],
+     [
+      6000,
+      10,
+      "suave"
+     ],
+     [
+      8000,
+      -9
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "tronco_v_1",
+     "rect": [
+      -14,
+      -150,
+      14,
+      0
+     ],
+     "color": "#7f5539",
+     "borde": "#7f5539"
+    },
+    {
+     "nombre": "copa_v_1",
+     "en": [
+      0,
+      -195
+     ],
+     "circulo": {
+      "r": 68,
+      "lados": 24
+     },
+     "color": "#388659",
+     "borde": "#388659"
+    },
+    {
+     "nombre": "copa_luz_1",
+     "en": [
+      -16,
+      -212
+     ],
+     "circulo": {
+      "r": 40,
+      "lados": 20
+     },
+     "color": "#52b788",
+     "borde": "#52b788"
+    }
+   ]
+  },
+  {
+   "nombre": "arbol_viento_2",
+   "en": [
+    780,
+    590
+   ],
+   "plano": -5,
+   "claves": {
+    "sesgo_x": [
+     [
+      0,
+      9,
+      "suave"
+     ],
+     [
+      2000,
+      -10,
+      "suave"
+     ],
+     [
+      4000,
+      9,
+      "suave"
+     ],
+     [
+      6000,
+      -10,
+      "suave"
+     ],
+     [
+      8000,
+      9
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "tronco_v_2",
+     "rect": [
+      -14,
+      -150,
+      14,
+      0
+     ],
+     "color": "#7f5539",
+     "borde": "#7f5539"
+    },
+    {
+     "nombre": "copa_v_2",
+     "en": [
+      0,
+      -195
+     ],
+     "circulo": {
+      "r": 68,
+      "lados": 24
+     },
+     "color": "#388659",
+     "borde": "#388659"
+    },
+    {
+     "nombre": "copa_luz_2",
+     "en": [
+      -16,
+      -212
+     ],
+     "circulo": {
+      "r": 40,
+      "lados": 20
+     },
+     "color": "#52b788",
+     "borde": "#52b788"
+    }
+   ]
+  },
+  {
+   "nombre": "arbol_viento_3",
+   "en": [
+    1520,
+    590
+   ],
+   "plano": -5,
+   "claves": {
+    "sesgo_x": [
+     [
+      0,
+      -9,
+      "suave"
+     ],
+     [
+      2000,
+      10,
+      "suave"
+     ],
+     [
+      4000,
+      -9,
+      "suave"
+     ],
+     [
+      6000,
+      10,
+      "suave"
+     ],
+     [
+      8000,
+      -9
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "tronco_v_3",
+     "rect": [
+      -14,
+      -150,
+      14,
+      0
+     ],
+     "color": "#7f5539",
+     "borde": "#7f5539"
+    },
+    {
+     "nombre": "copa_v_3",
+     "en": [
+      0,
+      -195
+     ],
+     "circulo": {
+      "r": 68,
+      "lados": 24
+     },
+     "color": "#388659",
+     "borde": "#388659"
+    },
+    {
+     "nombre": "copa_luz_3",
+     "en": [
+      -16,
+      -212
+     ],
+     "circulo": {
+      "r": 40,
+      "lados": 20
+     },
+     "color": "#52b788",
+     "borde": "#52b788"
+    }
+   ]
+  },
+  {
+   "nombre": "arbol_viento_4",
+   "en": [
+    2320,
+    590
+   ],
+   "plano": -5,
+   "claves": {
+    "sesgo_x": [
+     [
+      0,
+      9,
+      "suave"
+     ],
+     [
+      2000,
+      -10,
+      "suave"
+     ],
+     [
+      4000,
+      9,
+      "suave"
+     ],
+     [
+      6000,
+      -10,
+      "suave"
+     ],
+     [
+      8000,
+      9
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "tronco_v_4",
+     "rect": [
+      -14,
+      -150,
+      14,
+      0
+     ],
+     "color": "#7f5539",
+     "borde": "#7f5539"
+    },
+    {
+     "nombre": "copa_v_4",
+     "en": [
+      0,
+      -195
+     ],
+     "circulo": {
+      "r": 68,
+      "lados": 24
+     },
+     "color": "#388659",
+     "borde": "#388659"
+    },
+    {
+     "nombre": "copa_luz_4",
+     "en": [
+      -16,
+      -212
+     ],
+     "circulo": {
+      "r": 40,
+      "lados": 20
+     },
+     "color": "#52b788",
+     "borde": "#52b788"
+    }
+   ]
+  },
+  {
+   "nombre": "tanque_liquido",
+   "en": [
+    1180,
+    590
+   ],
+   "plano": -2,
+   "partes": [
+    {
+     "nombre": "base_tanque",
+     "rect": [
+      -86,
+      -24,
+      86,
+      0
+     ],
+     "color": "#4a5568",
+     "borde": "#4a5568"
+    },
+    {
+     "nombre": "vidrio_mascara",
+     "en": [
+      0,
+      -144
+     ],
+     "circulo": {
+      "r": 92,
+      "lados": 32
+     },
+     "color": "#e2f5ff",
+     "borde": "#2b6cb0",
+     "recortar": true,
+     "partes": [
+      {
+       "nombre": "agua_ola",
+       "en": [
+        0,
+        28
+       ],
+       "poligono": [
+        [
+         -180,
+         110
+        ],
+        [
+         -180,
+         -10
+        ],
+        [
+         -110,
+         -28
+        ],
+        [
+         -35,
+         -6
+        ],
+        [
+         40,
+         -30
+        ],
+        [
+         115,
+         -8
+        ],
+        [
+         180,
+         -24
+        ],
+        [
+         180,
+         110
+        ]
+       ],
+       "color": "#00b4d8",
+       "borde": "#00b4d8",
+       "claves": {
+        "x": [
+         [
+          0,
+          -55,
+          "suave"
+         ],
+         [
+          2000,
+          55,
+          "suave"
+         ],
+         [
+          4000,
+          -55,
+          "suave"
+         ],
+         [
+          6000,
+          55,
+          "suave"
+         ],
+         [
+          8000,
+          -55
+         ]
+        ],
+        "y": [
+         [
+          0,
+          32,
+          "suave"
+         ],
+         [
+          1500,
+          14,
+          "suave"
+         ],
+         [
+          3000,
+          34,
+          "suave"
+         ],
+         [
+          4500,
+          12,
+          "suave"
+         ],
+         [
+          6000,
+          30,
+          "suave"
+         ],
+         [
+          8000,
+          24
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "burbuja_1",
+       "en": [
+        -26,
+        70
+       ],
+       "circulo": {
+        "r": 14,
+        "lados": 16
+       },
+       "color": "#90e0ef",
+       "borde": "#90e0ef",
+       "claves": {
+        "y": [
+         [
+          0,
+          75,
+          "lineal"
+         ],
+         [
+          2500,
+          -120,
+          "mantener"
+         ],
+         [
+          2550,
+          75,
+          "lineal"
+         ],
+         [
+          5200,
+          -120,
+          "mantener"
+         ],
+         [
+          5250,
+          75,
+          "lineal"
+         ],
+         [
+          8000,
+          -120
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "burbuja_2",
+       "en": [
+        30,
+        85
+       ],
+       "circulo": {
+        "r": 10,
+        "lados": 16
+       },
+       "color": "#caf0f8",
+       "borde": "#caf0f8",
+       "claves": {
+        "y": [
+         [
+          0,
+          95,
+          "lineal"
+         ],
+         [
+          3400,
+          -110,
+          "mantener"
+         ],
+         [
+          3450,
+          95,
+          "lineal"
+         ],
+         [
+          7000,
+          -110
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "nombre": "aro_vidrio",
+     "en": [
+      0,
+      -144
+     ],
+     "circulo": {
+      "r": 94,
+      "lados": 32
+     },
+     "color": "rgba(0,0,0,0)",
+     "borde": "#2b6cb0"
+    }
+   ]
+  },
+  {
+   "nombre": "casita_meta",
+   "en": [
+    2040,
+    590
+   ],
+   "plano": -2,
+   "partes": [
+    {
+     "nombre": "pared_casa",
+     "rect": [
+      -120,
+      -210,
+      120,
+      0
+     ],
+     "color": "#f4a261",
+     "borde": "#f4a261"
+    },
+    {
+     "nombre": "techo_casa",
+     "poligono": [
+      [
+       -145,
+       -205
+      ],
+      [
+       0,
+       -310
+      ],
+      [
+       145,
+       -205
+      ]
+     ],
+     "color": "#e76f51",
+     "borde": "#e76f51"
+    },
+    {
+     "nombre": "ventana_circular",
+     "en": [
+      0,
+      -115
+     ],
+     "circulo": {
+      "r": 48,
+      "lados": 28
+     },
+     "color": "#fff3b0",
+     "borde": "#6b4226",
+     "recortar": true,
+     "partes": [
+      {
+       "nombre": "cortina",
+       "en": [
+        0,
+        0
+       ],
+       "rect": [
+        -60,
+        -60,
+        60,
+        60
+       ],
+       "color": "#264653",
+       "borde": "#264653",
+       "sesgo_x": -10,
+       "claves": {
+        "x": [
+         [
+          0,
+          0,
+          "mantener"
+         ],
+         [
+          4800,
+          0,
+          "rebasar"
+         ],
+         [
+          6200,
+          78
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "nombre": "bandera_meta",
+     "en": [
+      0,
+      -310
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "escala": [
+      1,
+      0.1
+     ],
+     "opacidad": 0,
+     "claves": {
+      "opacidad": [
+       [
+        0,
+        0,
+        "mantener"
+       ],
+       [
+        5150,
+        0,
+        "mantener"
+       ],
+       [
+        5200,
+        1
+       ]
+      ],
+      "escala_y": [
+       [
+        0,
+        0.1,
+        "mantener"
+       ],
+       [
+        5200,
+        0.1,
+        "elastico"
+       ],
+       [
+        6600,
+        1
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "asta",
+       "rect": [
+        -3,
+        -95,
+        3,
+        0
+       ],
+       "color": "#2b2d42",
+       "borde": "#2b2d42"
+      },
+      {
+       "nombre": "banderin",
+       "poligono": [
+        [
+         3,
+         -95
+        ],
+        [
+         76,
+         -75
+        ],
+        [
+         3,
+         -55
+        ]
+       ],
+       "color": "#ef233c",
+       "borde": "#ef233c"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "personaje",
+   "en": [
+    360,
+    590
+   ],
+   "plano": 0,
+   "sombra": {
+    "angulo": 18,
+    "piso": 590,
+    "aplastar": 0.25,
+    "opacidad": 0.32,
+    "desenfoque": 4,
+    "color": "#1d3557"
+   },
+   "claves": {
+    "x": [
+     [
+      0,
+      360,
+      "mantener"
+     ],
+     [
+      1700,
+      360,
+      {
+       "bezier": [
+        0.22,
+        1,
+        0.36,
+        1
+       ]
+      }
+     ],
+     [
+      3500,
+      1020,
+      "rebasar"
+     ],
+     [
+      4200,
+      1020,
+      {
+       "bezier": [
+        0.33,
+        0,
+        0.2,
+        1
+       ]
+      }
+     ],
+     [
+      5600,
+      1860,
+      "rebasar"
+     ],
+     [
+      8000,
+      1860
+     ]
+    ],
+    "y": [
+     [
+      0,
+      180,
+      "rebote"
+     ],
+     [
+      1600,
+      590,
+      "mantener"
+     ],
+     [
+      4200,
+      590,
+      "salir"
+     ],
+     [
+      4750,
+      370,
+      "rebote"
+     ],
+     [
+      5600,
+      590,
+      "mantener"
+     ],
+     [
+      8000,
+      590
+     ]
+    ],
+    "sesgo_x": [
+     [
+      0,
+      0,
+      "suave"
+     ],
+     [
+      1700,
+      0,
+      "salir"
+     ],
+     [
+      2100,
+      -18,
+      "suave"
+     ],
+     [
+      3200,
+      -16,
+      "rebasar"
+     ],
+     [
+      3650,
+      14,
+      "elastico"
+     ],
+     [
+      4150,
+      0,
+      "salir"
+     ],
+     [
+      4500,
+      -20,
+      "suave"
+     ],
+     [
+      5450,
+      16,
+      "elastico"
+     ],
+     [
+      6200,
+      0,
+      "suave"
+     ],
+     [
+      8000,
+      0
+     ]
+    ],
+    "escala_y": [
+     [
+      0,
+      1,
+      "mantener"
+     ],
+     [
+      5600,
+      1,
+      "salir"
+     ],
+     [
+      5800,
+      0.72,
+      "elastico"
+     ],
+     [
+      6800,
+      1.05,
+      "suave"
+     ],
+     [
+      8000,
+      1
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "cuerpo_p",
+     "en": [
+      0,
+      -68
+     ],
+     "circulo": {
+      "r": 68,
+      "lados": 28
+     },
+     "color": "#ff595e",
+     "borde": "#ff595e"
+    },
+    {
+     "nombre": "brillo_p",
+     "en": [
+      -24,
+      -104
+     ],
+     "circulo": {
+      "r": 14,
+      "lados": 16
+     },
+     "color": "#ff9296",
+     "borde": "#ff9296"
+    },
+    {
+     "nombre": "ojo_izq",
+     "en": [
+      -16,
+      -78
+     ],
+     "circulo": {
+      "r": 18,
+      "lados": 20
+     },
+     "color": "#ffffff",
+     "borde": "#2b2d42",
+     "recortar": true,
+     "partes": [
+      {
+       "nombre": "pupila_izq",
+       "en": [
+        0,
+        0
+       ],
+       "circulo": {
+        "r": 9,
+        "lados": 16
+       },
+       "color": "#1d1e2c",
+       "borde": "#1d1e2c",
+       "claves": {
+        "x": [
+         [
+          0,
+          0,
+          "suave"
+         ],
+         [
+          1700,
+          12,
+          "suave"
+         ],
+         [
+          3600,
+          -10,
+          "suave"
+         ],
+         [
+          4200,
+          13,
+          "suave"
+         ],
+         [
+          5800,
+          0
+         ]
+        ],
+        "y": [
+         [
+          0,
+          10,
+          "suave"
+         ],
+         [
+          1500,
+          0,
+          "suave"
+         ],
+         [
+          4500,
+          -11,
+          "suave"
+         ],
+         [
+          5600,
+          0
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "nombre": "ojo_der",
+     "en": [
+      22,
+      -78
+     ],
+     "circulo": {
+      "r": 18,
+      "lados": 20
+     },
+     "color": "#ffffff",
+     "borde": "#2b2d42",
+     "recortar": true,
+     "partes": [
+      {
+       "nombre": "pupila_der",
+       "en": [
+        0,
+        0
+       ],
+       "circulo": {
+        "r": 9,
+        "lados": 16
+       },
+       "color": "#1d1e2c",
+       "borde": "#1d1e2c",
+       "claves": {
+        "x": [
+         [
+          0,
+          0,
+          "suave"
+         ],
+         [
+          1700,
+          12,
+          "suave"
+         ],
+         [
+          3600,
+          -10,
+          "suave"
+         ],
+         [
+          4200,
+          13,
+          "suave"
+         ],
+         [
+          5800,
+          0
+         ]
+        ],
+        "y": [
+         [
+          0,
+          10,
+          "suave"
+         ],
+         [
+          1500,
+          0,
+          "suave"
+         ],
+         [
+          4500,
+          -11,
+          "suave"
+         ],
+         [
+          5600,
+          0
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "nombre": "sonrisa",
+     "en": [
+      4,
+      -46
+     ],
+     "poligono": [
+      [
+       -18,
+       -4
+      ],
+      [
+       18,
+       -4
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       -12,
+       10
+      ]
+     ],
+     "color": "#2b2d42",
+     "borde": "#2b2d42"
+    }
+   ]
+  }
+ ],
+ "dialogos": [
+  {
+   "estilo": "texto",
+   "texto": "FASE 3 — MASCARAS (recortar) + SESGO + REBOTE/ELASTICO/REBASAR/BEZIER + CAMARA.SIGUE",
+   "en": {
+    "cuadro": "arriba-izquierda",
+    "desplazar": [
+     24,
+     22
+    ]
+   },
+   "tamano": 18,
+   "color": "#1d3557",
+   "fuente": "sans",
+   "velocidad": 0,
+   "entrada": 0,
+   "salida": 0,
+   "desde": 0,
+   "hasta": 8000
+  }
+ ]
+}

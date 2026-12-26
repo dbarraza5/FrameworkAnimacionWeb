@@ -18,12 +18,14 @@
 // Si un grupo esta dentro de varios grupos con transformacion, se componen: la del
 // ancestro mas externo se aplica por fuera.
 
-export const TRANSFORMACION_NEUTRA = Object.freeze({rotacion: 0, escala_x: 1, escala_y: 1, ancla_x: 0, ancla_y: 0});
+export const TRANSFORMACION_NEUTRA = Object.freeze({rotacion: 0, escala_x: 1, escala_y: 1, sesgo_x: 0, sesgo_y: 0, ancla_x: 0, ancla_y: 0});
 
 const num = (v, def) => {
     const n = parseFloat(v);
     return Number.isFinite(n) ? n : def;
 };
+const RAD = Math.PI / 180;
+const tanSesgo = (deg) => (deg ? Math.tan(Math.max(-85, Math.min(85, deg)) * RAD) : 0);
 
 // Normaliza (valores por defecto y numeros) una transformacion guardada.
 export function normalizarTransformacion(t) {
@@ -32,6 +34,8 @@ export function normalizarTransformacion(t) {
         rotacion: num(t.rotacion, 0),
         escala_x: num(t.escala_x, 1),
         escala_y: num(t.escala_y, 1),
+        sesgo_x: num(t.sesgo_x, 0),
+        sesgo_y: num(t.sesgo_y, 0),
         ancla_x: num(t.ancla_x, 0),
         ancla_y: num(t.ancla_y, 0),
         // traslacion extra (solo la usan los eslabones que arma cadenaTransformaciones para "sin_giro")
@@ -40,7 +44,7 @@ export function normalizarTransformacion(t) {
 }
 
 export function esNeutra(t) {
-    return !t || (t.rotacion === 0 && t.escala_x === 1 && t.escala_y === 1 && !t.tx && !t.ty);
+    return !t || (t.rotacion === 0 && t.escala_x === 1 && t.escala_y === 1 && !t.sesgo_x && !t.sesgo_y && !t.tx && !t.ty);
 }
 
 // Grupos con transformacion (no neutra) que afectan a `grupo`: el mismo y sus
@@ -78,19 +82,26 @@ export function anclaAbsoluta(eslabon) {
 }
 
 function aplicarUno(t, A, p) {
-    const rad = t.rotacion * Math.PI / 180;
+    const rad = t.rotacion * RAD;
     const c = Math.cos(rad), s = Math.sin(rad);
-    const dx = (p.x - A.x) * t.escala_x;
-    const dy = (p.y - A.y) * t.escala_y;
+    let dx = (p.x - A.x) * t.escala_x;
+    let dy = (p.y - A.y) * t.escala_y;
+    const kx = tanSesgo(t.sesgo_x), ky = tanSesgo(t.sesgo_y);
+    if (kx || ky) { const sx = dx + kx * dy; dy = ky * dx + dy; dx = sx; }
     return {x: A.x + dx * c - dy * s + (t.tx || 0), y: A.y + dx * s + dy * c + (t.ty || 0)};
 }
 
 function invertirUno(t, A, p) {
-    const rad = t.rotacion * Math.PI / 180;
+    const rad = t.rotacion * RAD;
     const c = Math.cos(rad), s = Math.sin(rad);
     const dx = p.x - (t.tx || 0) - A.x, dy = p.y - (t.ty || 0) - A.y;
-    const rx = dx * c + dy * s;      // rotar -angulo
-    const ry = -dx * s + dy * c;
+    let rx = dx * c + dy * s;      // rotar -angulo
+    let ry = -dx * s + dy * c;
+    const kx = tanSesgo(t.sesgo_x), ky = tanSesgo(t.sesgo_y);
+    if (kx || ky) {
+        const det = 1 - kx * ky;
+        if (Math.abs(det) > 1e-6) { const ux = (rx - kx * ry) / det; ry = (ry - ky * rx) / det; rx = ux; }
+    }
     return {
         x: A.x + (t.escala_x !== 0 ? rx / t.escala_x : 0),
         y: A.y + (t.escala_y !== 0 ? ry / t.escala_y : 0),
@@ -123,7 +134,9 @@ export function aplicarEnCanvas(ctx, cadena, ox = 0, oy = 0) {
         const ax = A.x + ox, ay = A.y + oy;
         if (eslabon.t.tx || eslabon.t.ty) ctx.translate(eslabon.t.tx || 0, eslabon.t.ty || 0);
         ctx.translate(ax, ay);
-        ctx.rotate(eslabon.t.rotacion * Math.PI / 180);
+        if (eslabon.t.rotacion) ctx.rotate(eslabon.t.rotacion * RAD);
+        const kx = tanSesgo(eslabon.t.sesgo_x), ky = tanSesgo(eslabon.t.sesgo_y);
+        if (kx || ky) ctx.transform(1, ky, kx, 1, 0, 0);
         ctx.scale(eslabon.t.escala_x, eslabon.t.escala_y);
         ctx.translate(-ax, -ay);
     }
@@ -136,9 +149,11 @@ export function aplicarEnCanvas(ctx, cadena, ox = 0, oy = 0) {
 export function transformarVector(t, v) {
     const n = normalizarTransformacion(t);
     if (!n || esNeutra(n)) return {x: v.x, y: v.y};
-    const rad = n.rotacion * Math.PI / 180;
+    const rad = n.rotacion * RAD;
     const c = Math.cos(rad), s = Math.sin(rad);
-    const dx = v.x * n.escala_x, dy = v.y * n.escala_y;
+    let dx = v.x * n.escala_x, dy = v.y * n.escala_y;
+    const kx = tanSesgo(n.sesgo_x), ky = tanSesgo(n.sesgo_y);
+    if (kx || ky) { const sx = dx + kx * dy; dy = ky * dx + dy; dx = sx; }
     return {x: dx * c - dy * s, y: dx * s + dy * c};
 }
 

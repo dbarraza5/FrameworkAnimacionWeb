@@ -16,7 +16,7 @@ import {efectoDefecto} from "../EditorEvento/Fisica";
 
 const CONOCIDOS = new Set(["sin_giro", "_id", "nombre", "nodo_padre", "visible", "color", "cx", "cy", "capa", "clases",
     "lista_figuras", "lista_pintado", "transformacion", "claves", "claves_bucle", "camara", "instancia",
-    "plano", "fisica", "efecto", "opacidad", "sonidos", "sonido_marca", "desenfoque", "mezcla", "forma_color", "ik", "inercia", "sombra", "tres_d", "paralaje"]);
+    "plano", "fisica", "efecto", "opacidad", "sonidos", "sonido_marca", "desenfoque", "mezcla", "recortar", "forma_color", "ik", "inercia", "sombra", "tres_d", "paralaje"]);
 
 // 3D proyectado (planeacion_3d.md): campos de grupo.tres_d que pasan tal cual al formato simple
 const CAMPOS_CAMARA_3D = ["z", "giro_x", "giro_y", "giro_z", "fov", "mira"];
@@ -24,10 +24,13 @@ function zDe(g, o) {
     const t = g.tres_d;
     if (!t) return;
     for (const k of ["z", "rot_x", "rot_y"]) if (typeof t[k] === "number" && t[k] !== 0) o[k] = t[k];
+    if (typeof t.escala_z === "number" && t.escala_z !== 1) o.escala_z = t.escala_z;
     for (const k of ["dorso", "cara"]) if (typeof t[k] === "string") o[k] = t[k];
-    // fase 4: piso y sombra sobre el piso
+    // fase 4: piso y sombra sobre el piso; Fase 1B: sin_niebla y contorno
     if (t.piso === true) o.piso = true;
     if (t.pantalla === true) o.pantalla = true;
+    if (t.sin_niebla === true) o.sin_niebla = true;
+    if (t.contorno !== undefined) o.contorno = typeof t.contorno === "object" ? {...t.contorno} : t.contorno;
     if (t.sombra && typeof t.sombra === "object") o.sombra3d = Object.keys(t.sombra).length ? {...t.sombra} : true;
     // fase 3: solido (la definicion guardada, con su color aparte)
     if (t.solido && typeof t.solido === "object") {
@@ -36,11 +39,12 @@ function zDe(g, o) {
         if (color && color !== "#888888") o.color = color;
     }
 }
-// escena.tres_d -> formato simple (las claves de la luz vuelven a [t, valor, interp])
+// escena.tres_d -> formato simple (las claves de la luz y la niebla vuelven a [t, valor, interp])
 function tresDSimple(t) {
     if (!Object.keys(t).length) return true;
     const r = JSON.parse(JSON.stringify(t));
     if (r.luz && r.luz.claves) for (const k of Object.keys(r.luz.claves)) r.luz.claves[k] = r.luz.claves[k].map((c) => (c.interp && c.interp !== "lineal" ? [c.t, c.v, c.interp] : [c.t, c.v]));
+    if (r.niebla && r.niebla.claves) for (const k of Object.keys(r.niebla.claves)) r.niebla.claves[k] = r.niebla.claves[k].map((c) => (c.interp && c.interp !== "lineal" ? [c.t, c.v, c.interp] : [c.t, c.v]));
     return r;
 }
 
@@ -115,7 +119,8 @@ const clavesSimple = (claves, ajuste) => {
         if (!Array.isArray(pista) || !pista.length) continue;
         r[prop] = pista.map((k) => {
             const v = ajuste ? ajuste(prop, k.v) : k.v;
-            return k.interp && k.interp !== "lineal" ? [k.t, v, k.interp] : [k.t, v];
+            const ip = k.interp && typeof k.interp === "object" ? JSON.parse(JSON.stringify(k.interp)) : k.interp;
+            return ip && ip !== "lineal" ? [k.t, v, ip] : [k.t, v];
         });
     }
     return Object.keys(r).length ? r : undefined;
@@ -155,6 +160,7 @@ function formaYComunes(g, p, avisos) {
 function estiloDe(g, p) {
     if (typeof g.desenfoque === "number") p.desenfoque = g.desenfoque;
     if (g.mezcla) p.mezcla = g.mezcla;
+    if (g.recortar === true) p.recortar = true;
     if (g.forma_color) p.forma_color = true;
     if (g.ik) p.ik = sinIds(g.ik);
     if (g.inercia) p.inercia = sinIds(g.inercia);
@@ -166,10 +172,12 @@ function transformacionParte(g, p) {
     if (t.rotacion) p.rotacion = t.rotacion;
     const sx = t.escala_x ?? 1, sy = t.escala_y ?? 1;
     if (sx !== 1 || sy !== 1) p.escala = sx === sy ? sx : [sx, sy];
+    if (t.sesgo_x) p.sesgo_x = t.sesgo_x;
+    if (t.sesgo_y) p.sesgo_y = t.sesgo_y;
     if (t.ancla_x || t.ancla_y) p.pivote = [t.ancla_x || 0, t.ancla_y || 0];
-    // una transformacion identidad sin claves de rotacion/escala no la crearia el compilador:
+    // una transformacion identidad sin claves de rotacion/escala/sesgo no la crearia el compilador:
     // se marca con escala 1 explicita para que la vuelta sea exacta
-    if (!p.rotacion && p.escala === undefined && !p.pivote && !(g.claves && ["rotacion", "escala_x", "escala_y"].some((k) => g.claves[k]))) p.escala = 1;
+    if (!p.rotacion && p.escala === undefined && !p.sesgo_x && !p.sesgo_y && !p.pivote && !(g.claves && ["rotacion", "escala_x", "escala_y", "sesgo_x", "sesgo_y"].some((k) => g.claves[k]))) p.escala = 1;
 }
 
 function parteDe(g, hijos, i, avisos) {
@@ -275,6 +283,11 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
             const cam = g.camara || {};
             if (cam.zoom !== undefined && cam.zoom !== 1) c.zoom = cam.zoom;
             if ((cam.ancho ?? 1280) !== 1280 || (cam.alto ?? 720) !== 720) c.tamano = [cam.ancho, cam.alto];
+            if (cam.sigue) {
+                const s = typeof cam.sigue === "string" ? {objeto: cam.sigue} : cam.sigue;
+                const ks = Object.keys(s);
+                c.sigue = ks.length === 1 && ks[0] === "objeto" ? s.objeto : JSON.parse(JSON.stringify(s));
+            }
             for (const k of CAMPOS_CAMARA_3D) if (g.tres_d && g.tres_d[k] !== undefined) c[k] = Array.isArray(g.tres_d[k]) ? [...g.tres_d[k]] : g.tres_d[k];
             const cl = clavesSimple(g.claves);
             if (cl) c.claves = cl;
@@ -330,6 +343,8 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
         if (Math.abs(sx) !== sy) o.escala = [Math.abs(sx), sy];
         else if (sy !== 1) o.escala = sy;
         if (t.rotacion) o.rotacion = t.rotacion;
+        if (t.sesgo_x) o.sesgo_x = t.sesgo_x;
+        if (t.sesgo_y) o.sesgo_y = t.sesgo_y;
         if (g.capa !== capa) o.capa = g.capa;
         if (g.plano) o.plano = g.plano;
         if (g.sombra) o.sombra = sinIds(g.sombra);

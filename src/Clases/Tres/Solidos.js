@@ -25,7 +25,7 @@
 //             la altura media) y roca {color, pendiente? (40 grados)}: las caras mas empinadas.
 //             alturaTerreno(def, x, z) da la altura de la superficie (para apoyar cosas encima).
 
-export const TIPOS_SOLIDO = ["caja", "cilindro", "esfera", "suelo", "extruir", "terreno"];
+export const TIPOS_SOLIDO = ["caja", "cilindro", "esfera", "suelo", "extruir", "terreno", "malla"];
 const r2 = (v) => Math.round(v * 100) / 100;
 const num = (v) => typeof v === "number" && Number.isFinite(v);
 
@@ -225,6 +225,44 @@ export function compilarSolido(def, color = "#888888") {
                 const f = cara(t, color, [0, -1, 0]);
                 f.c = colorDe(f.p);
                 caras.push(f);
+            }
+        }
+    } else if (def.tipo === "malla") {
+        // Fase 1B: malla 3D arbitraria {vertices: [[x,y,z]...], caras: [[i,j,k...] | {p: [...], color?}], doble_cara?, invertir?}
+        const vs = def.vertices, cs = def.caras;
+        const v3 = (v) => Array.isArray(v) && v.length === 3 && num(v[0]) && num(v[1]) && num(v[2]);
+        if (!Array.isArray(vs) || vs.length < 3 || !vs.every(v3)) {
+            errores.push("solido.vertices es una lista de al menos 3 puntos [x, y, z]");
+        }
+        if (!Array.isArray(cs) || !cs.length) {
+            errores.push("solido.caras es una lista de al menos 1 cara ([i, j, k...] o {p: [...], color?})");
+        }
+        if (def.doble_cara !== undefined && typeof def.doble_cara !== "boolean") {
+            errores.push("solido.doble_cara es true o false");
+        }
+        if (def.invertir !== undefined && typeof def.invertir !== "boolean") {
+            errores.push("solido.invertir es true o false");
+        }
+        if (!errores.length) {
+            const nV = vs.length;
+            const doble = def.doble_cara === true, inv = def.invertir === true;
+            for (let ci = 0; ci < cs.length; ci++) {
+                const item = cs[ci];
+                const esObj = item && typeof item === "object" && !Array.isArray(item);
+                const idxs = esObj ? item.p : item;
+                if (!Array.isArray(idxs) || idxs.length < 3 || !idxs.every((k) => Number.isInteger(k) && k >= 0 && k < nV)) {
+                    errores.push(`solido.caras[${ci}] necesita al menos 3 indices validos (0..${nV - 1})`);
+                    continue;
+                }
+                if (esObj && item.color !== undefined && typeof item.color !== "string") {
+                    errores.push(`solido.caras[${ci}].color es un color`);
+                    continue;
+                }
+                const c = (esObj && typeof item.color === "string") ? item.color : color;
+                const pts = idxs.map((k) => vs[k].map(r2));
+                const f = inv ? pts.slice().reverse() : pts;
+                caras.push({p: f, c});
+                if (doble) caras.push({p: f.slice().reverse(), c});
             }
         }
     }

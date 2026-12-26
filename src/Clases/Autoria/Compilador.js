@@ -13,8 +13,9 @@
 //   {nombre, en?: [x, y] (relativo al padre), capa?, color?, borde?, visible?, opacidad?,
 //    poligono?: [[x,y]...] | rect?: [x0,y0,x1,y1] | circulo?: r | {r, ry?, lados?} | elipse?: [rx, ry]
 //      | crudo?: {lista_figuras, lista_pintado} (figuras del editor tal cual), clases?: [..],
-//    pivote?: [x, y], rotacion?, escala?: n | [sx, sy],
+//    pivote?: [x, y], rotacion?, escala?: n | [sx, sy], sesgo_x?, sesgo_y?, recortar?: bool,
 //    claves?: {prop: [[t, v, interp?]...]}, bucle?: "repetir"|"ida_vuelta"|"continuar",
+//      (interp: lineal|suave|entrar|salir|mantener|rebote|elastico|rebasar|{bezier: [x1,y1,x2,y2]})
 //    giro?: {desde, hasta, ms, interp?, modo?}  (atajo: claves de rotacion en bucle)
 //    formas?: {clave: FORMA}  (morphing: formas de destino; claves.forma: [[t, "clave" | "", interp?]])
 //    inercia?: true | {rigidez?, amortiguacion?, fuerza?, limite?, punta?}  (movimiento secundario: pendulo con resorte)
@@ -26,7 +27,8 @@
 //    partes?: [PARTE...]}
 // ESCENA
 //   {tipo: "escena", nombre, duracion, profundidad?: bool, precision?: "decimal", gravedad?, eventos?: [...],
-//    camara?: {centro: [x,y], zoom?, tamano?: [w,h], claves?, bucle?, temblor?: {desde, hasta, amplitud?, entrada?, decae?} | [...], nombre?, capa?},
+//    camara?: {centro: [x,y], zoom?, tamano?: [w,h], sigue?: "<objeto>" | {objeto, suavizado?, desplazar?, limites?}, claves?, bucle?, temblor?: {desde, hasta, amplitud?, entrada?, decae?} | [...], nombre?, capa?},
+//    tres_d?: true | {cerca?, lejos?, piso?, zbuffer?, luz?: {..., cielo?, suelo?}, niebla?: {color?, desde?, hasta?, densidad?, claves?}, contorno?: true | {color?, grosor?, umbral?}},
 //    objetos: [OBJETO...], efectos?: [EFECTO...],
 //    fps_animacion?: 1..60  (stop-motion: las poses cambian a ese ritmo),
 //    estilo?: {paleta: [colores de oscuro a claro], tramado?: bayer2|bayer4|bayer8|ninguno, pixel?, contraste?, brillo?}  (filtro de imagen, Estilo.js),
@@ -65,7 +67,7 @@
 import {TIPOS_EFECTO, MODOS_FISICA, efectoDefecto} from "../EditorEvento/Fisica";
 import {expandirFacetas} from "./Facetas";
 import {normalizarEstilo} from "../EditorEvento/Estilo";
-import {PROPIEDADES, INTERPOLACIONES, MODOS_BUCLE, PISTA_FORMA, formasCompatibles, valorEn} from "../EditorEvento/Claves";
+import {PROPIEDADES, INTERPOLACIONES, MODOS_BUCLE, PISTA_FORMA, formasCompatibles, valorEn, puntosBezier} from "../EditorEvento/Claves";
 import {GENERADORES, expandirGenerador, claveTemblor} from "./Generadores";
 import {PISTA_PESO} from "../EditorEvento/Ik";
 import {prepararFormato} from "./Formatos";
@@ -83,12 +85,57 @@ const CAMPOS_CAMARA_3D = ["z", "giro_x", "giro_y", "giro_z", "fov"];
 const SOLO_CAMARA_3D = ["giro_x", "giro_y", "giro_z", "fov"];
 // z (profundidad) y, fase 2, rot_x / rot_y (giro 3D sobre el ancla), dorso y cara
 const VALORES_3D = {dorso: ["espejo", "oculto"], cara: ["frente", "atras"]};
-const CAMPOS_SOLIDO = ["tipo", "ancho", "alto", "fondo", "radio", "lados", "divisiones", "cuadros", "colores", "forma", "caras", "alturas", "picos", "ruido", "bandas", "roca"];
+const CAMPOS_SOLIDO = ["tipo", "ancho", "alto", "fondo", "radio", "lados", "divisiones", "cuadros", "colores", "forma", "caras", "alturas", "picos", "ruido", "bandas", "roca", "vertices", "doble_cara", "invertir"];
+function compilarContorno(v, E, donde) {
+    if (v === false) return false;
+    if (v === true) return true;
+    if (!v || typeof v !== "object" || Array.isArray(v)) { E.error(donde, "contorno es true, false o {color?, grosor?, umbral?}"); return undefined; }
+    const malos = Object.keys(v).filter((k) => !["color", "grosor", "umbral"].includes(k));
+    if (malos.length) E.error(donde, `contorno: campos desconocidos ${malos.join(", ")} (validos: color, grosor, umbral)`);
+    const r = {};
+    if (v.color !== undefined) { if (typeof v.color !== "string") E.error(donde, "contorno.color es un color"); else r.color = v.color; }
+    if (v.grosor !== undefined) { if (!num(v.grosor) || v.grosor <= 0) E.error(donde, "contorno.grosor es un numero mayor que 0"); else r.grosor = v.grosor; }
+    if (v.umbral !== undefined) { if (!num(v.umbral) || v.umbral < 0 || v.umbral > 180) E.error(donde, "contorno.umbral es un angulo de 0 a 180 grados"); else r.umbral = v.umbral; }
+    return Object.keys(r).length ? r : true;
+}
+function compilarNiebla(nb, E) {
+    const d = "escena › tres_d.niebla";
+    if (!nb || typeof nb !== "object" || Array.isArray(nb)) { E.error(d, "niebla es {color?, desde?, hasta?, densidad?, claves?}"); return null; }
+    const malos = Object.keys(nb).filter((k) => !["color", "desde", "hasta", "densidad", "claves"].includes(k));
+    if (malos.length) E.error(d, `campos desconocidos ${malos.join(", ")} (validos: color, desde, hasta, densidad, claves)`);
+    const r = {};
+    if (nb.color !== undefined) { if (typeof nb.color !== "string") E.error(d, "color es un color"); else r.color = nb.color; }
+    for (const k of ["desde", "hasta"]) if (nb[k] !== undefined) {
+        if (!num(nb[k]) || nb[k] < 0) E.error(d, `${k} es una distancia >= 0`);
+        else r[k] = nb[k];
+    }
+    if (r.desde !== undefined && r.hasta !== undefined && r.hasta <= r.desde) E.error(d, "hasta tiene que ser mayor que desde");
+    if (nb.densidad !== undefined) { if (!num(nb.densidad) || nb.densidad < 0 || nb.densidad > 1) E.error(d, "densidad va de 0 a 1"); else r.densidad = nb.densidad; }
+    if (nb.claves !== undefined) {
+        const cl = {};
+        for (const [k, lista] of Object.entries(nb.claves || {})) {
+            if (!["desde", "hasta", "densidad"].includes(k)) { E.error(d, `claves.${k}: solo desde, hasta o densidad`); continue; }
+            if (!Array.isArray(lista) || !lista.length) { E.error(d, `claves.${k} es una lista de [t, valor, interp?]`); continue; }
+            const pista = [];
+            for (const c of lista) {
+                if (!Array.isArray(c) || !num(c[0]) || !num(c[1])) { E.error(d, `clave de ${k} invalida: ${JSON.stringify(c)}`); continue; }
+                pista.push({t: Math.round(c[0]), v: c[1], interp: normalizarInterp(c[2], E, d)});
+            }
+            if (pista.length) cl[k] = pista.sort((a, b) => a.t - b.t);
+        }
+        if (Object.keys(cl).length) r.claves = cl;
+    }
+    return r;
+}
 function aplicarZ(g, p, E, donde) {
     const t = {};
     if (p.z !== undefined) {
         if (!num(p.z)) E.error(donde, "z es un numero (profundidad en 3D: + = mas lejos de la camara)");
         else if (p.z !== 0) t.z = p.z;
+    }
+    if (p.escala_z !== undefined) {
+        if (!num(p.escala_z)) E.error(donde, "escala_z es un numero (escala en profundidad Z)");
+        else if (p.escala_z !== 1) t.escala_z = p.escala_z;
     }
     for (const k of ["rot_x", "rot_y"]) if (p[k] !== undefined) {
         if (!num(p[k])) E.error(donde, `${k} es un numero (grados de giro 3D)`);
@@ -97,6 +144,14 @@ function aplicarZ(g, p, E, donde) {
     for (const k of Object.keys(VALORES_3D)) if (p[k] !== undefined) {
         if (!VALORES_3D[k].includes(p[k])) E.error(donde, `${k} es ${VALORES_3D[k].map((v) => `"${v}"`).join(" o ")}`);
         else t[k] = p[k];
+    }
+    if (p.sin_niebla !== undefined) {
+        if (typeof p.sin_niebla !== "boolean") E.error(donde, "sin_niebla es true o false");
+        else if (p.sin_niebla) t.sin_niebla = true;
+    }
+    if (p.contorno !== undefined) {
+        const c = compilarContorno(p.contorno, E, donde);
+        if (c !== undefined) t.contorno = c;
     }
     // pantalla: el objeto (y sus partes) no pasa por la camara 3D: rotulos, velos, rayas de VHS
     if (p.pantalla !== undefined) {
@@ -135,8 +190,12 @@ function compilarEscena3d(def, gcam, porNombre, grupos, E) {
     if (t !== true && (!t || typeof t !== "object" || Array.isArray(t))) { E.error("escena", "tres_d es true o {cerca?, lejos?}"); return null; }
     const r = {};
     if (t !== true) {
-        const malos = Object.keys(t).filter((k) => !["cerca", "lejos", "luz", "piso"].includes(k));
-        if (malos.length) E.error("escena", `tres_d: campos desconocidos ${malos.join(", ")} (validos: cerca, lejos, luz, piso; la camara 3D va en camara)`);
+        const malos = Object.keys(t).filter((k) => !["cerca", "lejos", "luz", "piso", "zbuffer", "niebla", "contorno"].includes(k));
+        if (malos.length) E.error("escena", `tres_d: campos desconocidos ${malos.join(", ")} (validos: cerca, lejos, luz, piso, zbuffer, niebla, contorno; la camara 3D va en camara)`);
+        if (t.zbuffer !== undefined) {
+            if (typeof t.zbuffer !== "boolean") E.error("escena", "tres_d.zbuffer es true o false");
+            else if (t.zbuffer) r.zbuffer = true;
+        }
         if (t.piso !== undefined) { if (!num(t.piso)) E.error("escena", "tres_d.piso es la altura (y) del piso donde caen las sombras 3D"); else r.piso = t.piso; }
         for (const k of ["cerca", "lejos"]) if (t[k] !== undefined) {
             if (!num(t[k]) || t[k] <= 0) E.error("escena", `tres_d.${k} es una distancia positiva`);
@@ -147,8 +206,16 @@ function compilarEscena3d(def, gcam, porNombre, grupos, E) {
             const luz = compilarLuz(t.luz, E);
             if (luz) r.luz = luz;
         }
+        if (t.niebla !== undefined) {
+            const nb = compilarNiebla(t.niebla, E);
+            if (nb) r.niebla = nb;
+        }
+        if (t.contorno !== undefined) {
+            const ct = compilarContorno(t.contorno, E, "escena › tres_d");
+            if (ct !== undefined && ct !== false) r.contorno = ct;
+        }
     }
-    avisarSolidosQueSeAtraviesan(grupos, E);
+    if (!r.zbuffer) avisarSolidosQueSeAtraviesan(grupos, E);
     // mira: el nombre de un objeto -> el nombre de su grupo
     const m = gcam.tres_d && gcam.tres_d.mira;
     if (typeof m === "string") {
@@ -172,10 +239,14 @@ function cajaSolido3d(g) {
     else if (s.tipo === "extruir" && Array.isArray(s.forma)) {
         const xs = s.forma.map((p) => p[0]), ys = s.forma.map((p) => p[1]);
         x0 = Math.min(...xs); x1 = Math.max(...xs); y0 = Math.min(...ys); y1 = Math.max(...ys); z0 = -s.fondo / 2; z1 = s.fondo / 2;
+    } else if (s.tipo === "malla" && Array.isArray(s.vertices) && s.vertices.length) {
+        const xs = s.vertices.map((p) => p[0]), ys = s.vertices.map((p) => p[1]), zs = s.vertices.map((p) => p[2]);
+        x0 = Math.min(...xs); x1 = Math.max(...xs); y0 = Math.min(...ys); y1 = Math.max(...ys); z0 = Math.min(...zs); z1 = Math.max(...zs);
     } else return null;
     const ex = Math.abs(num(t.escala_x) ? t.escala_x : 1), ey = Math.abs(num(t.escala_y) ? t.escala_y : 1);
+    const ez = Math.abs(num(g.tres_d.escala_z) ? g.tres_d.escala_z : ex);
     const px = g.cx + (t.ancla_x || 0), py = g.cy + (t.ancla_y || 0), pz = num(g.tres_d.z) ? g.tres_d.z : 0;
-    return {x0: px + x0 * ex, x1: px + x1 * ex, y0: py + y0 * ey, y1: py + y1 * ey, z0: pz + z0 * ex, z1: pz + z1 * ex};
+    return {x0: px + x0 * ex, x1: px + x1 * ex, y0: py + y0 * ey, y1: py + y1 * ey, z0: pz + z0 * ez, z1: pz + z1 * ez};
 }
 function avisarSolidosQueSeAtraviesan(grupos, E) {
     const cajas = grupos.filter((g) => g.nodo_padre === "root").map((g) => ({g, c: cajaSolido3d(g)})).filter((x) => x.c);
@@ -193,13 +264,14 @@ const vec3 = (v) => Array.isArray(v) && v.length === 3 && v.every(num);
 function compilarLuz(l, E) {
     const d = "escena › tres_d.luz";
     if (!l || typeof l !== "object" || Array.isArray(l)) { E.error(d, "luz es {direccion?: [x, y, z], color?, intensidad?, ambiente?, claves?}"); return null; }
-    const malos = Object.keys(l).filter((k) => !["direccion", "color", "intensidad", "ambiente", "claves", "cartones"].includes(k));
+    const malos = Object.keys(l).filter((k) => !["direccion", "color", "intensidad", "ambiente", "claves", "cartones", "cielo", "suelo"].includes(k));
     if (malos.length) E.error(d, `campos desconocidos ${malos.join(", ")}`);
     const r = {};
     // cartones: true -> la luz tambien oscurece los cartones (dibujos planos), no solo los solidos
     if (l.cartones !== undefined) { if (typeof l.cartones !== "boolean") E.error(d, "cartones es true o false"); else if (l.cartones) r.cartones = true; }
     if (l.direccion !== undefined) { if (!vec3(l.direccion) || l.direccion.every((v) => v === 0)) E.error(d, "direccion es [x, y, z] (hacia donde va la luz; y + = hacia abajo)"); else r.direccion = [...l.direccion]; }
     if (l.color !== undefined) { if (typeof l.color !== "string") E.error(d, "color es un color (\"#fff4e0\")"); else r.color = l.color; }
+    for (const k of ["cielo", "suelo"]) if (l[k] !== undefined) { if (typeof l[k] !== "string") E.error(d, `${k} es un color (luz hemisferica)`); else r[k] = l[k]; }
     for (const k of ["intensidad", "ambiente"]) if (l[k] !== undefined) { if (!num(l[k]) || l[k] < 0) E.error(d, `${k} es un numero >= 0`); else r[k] = l[k]; }
     if (l.claves !== undefined) {
         const cl = {};
@@ -209,8 +281,7 @@ function compilarLuz(l, E) {
             const pista = [];
             for (const c of lista) {
                 if (!Array.isArray(c) || !num(c[0]) || !(k === "direccion" ? vec3(c[1]) : num(c[1]))) { E.error(d, `clave de ${k} invalida: ${JSON.stringify(c)}`); continue; }
-                if (c[2] && !INTERPOLACIONES[c[2]]) E.error(d, `interpolacion "${c[2]}" desconocida`);
-                pista.push({t: Math.round(c[0]), v: k === "direccion" ? [...c[1]] : c[1], interp: c[2] || "lineal"});
+                pista.push({t: Math.round(c[0]), v: k === "direccion" ? [...c[1]] : c[1], interp: normalizarInterp(c[2], E, d)});
             }
             if (pista.length) cl[k] = pista.sort((a, b) => a.t - b.t);
         }
@@ -234,6 +305,19 @@ function camara3dDe(cam, gcam, E) {
     if (Object.keys(t).length) gcam.tres_d = t;
 }
 
+// Valida una interpolacion: nombre conocido o {bezier: [x1, y1, x2, y2]} / [x1, y1, x2, y2]
+function normalizarInterp(raw, E, donde) {
+    if (raw === undefined || raw === null) return "lineal";
+    if (typeof raw === "string") {
+        if (INTERPOLACIONES[raw]) return raw;
+        E.error(donde, `interpolacion "${raw}" desconocida (validas: ${Object.keys(INTERPOLACIONES).join(", ")}, o {bezier: [x1, y1, x2, y2]})`);
+        return "lineal";
+    }
+    const bz = puntosBezier(raw);
+    if (bz) return {bezier: [...bz]};
+    E.error(donde, `interpolacion invalida ${JSON.stringify(raw)} (validas: ${Object.keys(INTERPOLACIONES).join(", ")}, o {bezier: [x1, y1, x2, y2]} con x1 y x2 en 0..1)`);
+    return "lineal";
+}
 class Errores {
     constructor() { this.errores = []; this.avisos = []; }
     error(donde, msj) { this.errores.push(`${donde}: ${msj}`); }
@@ -308,8 +392,7 @@ function compilarClaves(claves, E, donde, ajuste) {
             if (esForma) {
                 if (!Array.isArray(k) || !num(k[0]) || typeof k[1] !== "string") { E.error(donde, `clave de forma invalida: ${JSON.stringify(k)} (se espera [t_ms, "nombre de la parte con la forma", interp?])`); continue; }
             } else if (!Array.isArray(k) || !num(k[0]) || !num(k[1])) { E.error(donde, `clave de ${prop} invalida: ${JSON.stringify(k)} (se espera [t_ms, valor, interp?])`); continue; }
-            const interp = k[2] || "lineal";
-            if (!INTERPOLACIONES[interp]) E.error(donde, `interpolacion "${interp}" desconocida (validas: ${Object.keys(INTERPOLACIONES).join(", ")})`);
+            const interp = normalizarInterp(k[2], E, donde);
             pista.push({t: Math.round(k[0]), v: ajuste && !esForma ? ajuste(prop, k[1]) : k[1], interp});
         }
         pista.sort((a, b) => a.t - b.t);
@@ -347,12 +430,18 @@ function aplicarComunes(g, p, E, donde) {
     }
     if (p.visible === false) g.visible = false;
     if (num(p.opacidad)) g.opacidad = Math.max(0, Math.min(1, p.opacidad));
-    const tieneT = p.pivote || num(p.rotacion) || p.escala !== undefined || p.giro || (p.claves && ["rotacion", "escala_x", "escala_y"].some((k) => p.claves[k]));
+    for (const sk of ["sesgo_x", "sesgo_y"]) {
+        if (p[sk] !== undefined && (!num(p[sk]) || p[sk] < -85 || p[sk] > 85)) E.error(donde, `${sk} es un angulo en grados entre -85 y 85`);
+    }
+    const tieneT = p.pivote || num(p.rotacion) || p.escala !== undefined || num(p.sesgo_x) || num(p.sesgo_y) || p.giro
+        || (p.claves && ["rotacion", "escala_x", "escala_y", "sesgo_x", "sesgo_y"].some((k) => p.claves[k]));
     if (tieneT) {
         const esc = Array.isArray(p.escala) ? p.escala : [p.escala ?? 1, p.escala ?? 1];
         const piv = p.pivote ? p.pivote : [0, 0];
         if (p.pivote && !par(p.pivote)) E.error(donde, "pivote es [x, y]");
         g.transformacion = {rotacion: num(p.rotacion) ? p.rotacion : 0, escala_x: esc[0], escala_y: esc[1],
+            ...(num(p.sesgo_x) && p.sesgo_x !== 0 ? {sesgo_x: p.sesgo_x} : {}),
+            ...(num(p.sesgo_y) && p.sesgo_y !== 0 ? {sesgo_y: p.sesgo_y} : {}),
             ancla_x: piv[0] || 0, ancla_y: piv[1] || 0};
     }
     let claves = compilarClaves(p.claves, E, donde);
@@ -428,6 +517,10 @@ function aplicarEstilo(g, p, E, donde) {
     if (p.mezcla !== undefined) {
         if (!MEZCLAS.includes(p.mezcla)) E.error(donde, `mezcla "${p.mezcla}" desconocida (validas: ${MEZCLAS.join(", ")})`);
         else if (p.mezcla !== "normal") g.mezcla = p.mezcla;
+    }
+    if (p.recortar !== undefined) {
+        if (typeof p.recortar !== "boolean") E.error(donde, "recortar es true o false (mascara de recorte para las partes hijas)");
+        else if (p.recortar) g.recortar = true;
     }
 }
 
@@ -872,9 +965,14 @@ function temblorSobreClaves(claves, centro, temblor) {
         const pista = propia.map(([t, v, interp]) => ({t, v, interp: interp || "lineal"})).sort((a, b) => a.t - b.t);
         const desde = temblor.desde, hasta = temblor.hasta;
         const fuera = propia.filter(([t]) => t < desde || t > hasta);
-        const dentro = sac[eje].filter(([t]) => t >= desde && t <= hasta).map(([t, v]) => [t, Math.round((valorEn(pista, t) + v - centro[i]) * 10) / 10, "lineal"]);
+        const dentro = sac[eje].filter(([t]) => t >= desde && t < hasta).map(([t, v]) => [t, Math.round((valorEn(pista, t) + v - centro[i]) * 10) / 10, "lineal"]);
+        // al terminar, la camara vuelve a su pista con la interpolacion de la clave que rige ese tramo: con "mantener"
+        // (cortes de plano) se queda quieta; antes la ultima clave del temblor era "lineal" y la camara se deslizaba
+        // hasta la clave siguiente (el proximo plano, a miles de px)
+        const rige = [...pista].reverse().find((k) => k.t <= hasta);
+        const fin = [hasta, Math.round(valorEn(pista, hasta) * 10) / 10, rige ? rige.interp : "lineal"];
         // la ultima clave antes del temblor sigue con su interpolacion hasta el comienzo del temblor
-        r[eje] = [...fuera, ...dentro].sort((a, b) => a[0] - b[0]).filter((k, j, l) => j === 0 || k[0] !== l[j - 1][0]);
+        r[eje] = [...fuera.filter(([t]) => t !== hasta), ...dentro, fin].sort((a, b) => a[0] - b[0]).filter((k, j, l) => j === 0 || k[0] !== l[j - 1][0]);
     });
     return r;
 }
@@ -963,7 +1061,7 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
                     const cp = {};
                     for (const parte of Object.keys(o.claves_partes)) {
                         const pistas = o.claves_partes[parte] || {};
-                        for (const prop of Object.keys(pistas)) if (!["rotacion", "escala_x", "escala_y", "opacidad", "peso"].includes(prop)) E.error(`${donde} › claves_partes.${parte}`, `propiedad desconocida "${prop}" (rotacion, escala_x, escala_y, opacidad, peso)`);
+                        for (const prop of Object.keys(pistas)) if (!["rotacion", "escala_x", "escala_y", "sesgo_x", "sesgo_y", "opacidad", "peso"].includes(prop)) E.error(`${donde} › claves_partes.${parte}`, `propiedad desconocida "${prop}" (rotacion, escala_x, escala_y, sesgo_x, sesgo_y, opacidad, peso)`);
                         const {peso, ...resto} = pistas, dd = `${donde} › claves_partes.${parte}`;
                         const cl = compilarClaves(resto, E, dd) || {};
                         if (peso) { const cw = compilarClaves({opacidad: peso}, E, dd + " › peso"); if (cw) cl.peso = cw.opacidad; }
@@ -985,7 +1083,12 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
             E.error(donde, "un objeto es una instancia (instancia: nombre del asset) o un dibujo (una forma y/o partes: [...])");
             return;
         }
+        for (const sk of ["sesgo_x", "sesgo_y"]) {
+            if (o[sk] !== undefined && (!num(o[sk]) || o[sk] < -85 || o[sk] > 85)) E.error(donde, `${sk} es un angulo en grados entre -85 y 85`);
+        }
         g.transformacion = {rotacion: num(o.rotacion) ? o.rotacion : 0, escala_x: (o.espejo ? -1 : 1) * esx, escala_y: esy,
+            ...(num(o.sesgo_x) && o.sesgo_x !== 0 ? {sesgo_x: o.sesgo_x} : {}),
+            ...(num(o.sesgo_y) && o.sesgo_y !== 0 ? {sesgo_y: o.sesgo_y} : {}),
             ancla_x: ancla[0], ancla_y: ancla[1]};
         if (num(o.plano) && o.plano !== 0) g.plano = o.plano;
         aplicarEstilo(g, o, E, donde);
@@ -1082,8 +1185,9 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
         if (!par(en)) E.error(donde, "en es [x, y]");
         const params = {...efectoDefecto(ef.tipo)};
         const validos = new Set(TIPOS_EFECTO[ef.tipo].params.map((p) => p[0]));
+        if (ef.tipo === "particulas") { validos.add("vel_z"); validos.add("dispersion_z"); }
         for (const k of Object.keys(ef)) {
-            if (["tipo", "nombre", "en", "claves", "repetir", "capa", "sonidos", "reacciones", "sonido", "z", "rot_x", "rot_y", "dorso", "cara", "reloj"].includes(k)) continue;
+            if (["tipo", "nombre", "en", "claves", "repetir", "capa", "sonidos", "reacciones", "sonido", "z", "rot_x", "rot_y", "dorso", "cara", "reloj", "sin_niebla"].includes(k)) continue;
             if (!validos.has(k)) E.aviso(donde, `parametro "${k}" no existe en ${ef.tipo} (se ignora); validos: ${[...validos].join(", ")}`);
             else params[k] = ef[k];
         }
@@ -1110,6 +1214,33 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
     validarFormas(grupos, E);
     validarIk(grupos, E);
     validarSombras(grupos, E);
+    // Fase 3: camara.sigue (seguimiento suave 2D de un objeto de la escena)
+    if (cam.sigue !== undefined) {
+        const s = typeof cam.sigue === "string" ? {objeto: cam.sigue} : cam.sigue;
+        if (!s || typeof s !== "object" || Array.isArray(s) || typeof s.objeto !== "string") {
+            E.error("camara", 'sigue es "<objeto>" o {objeto, suavizado?, desplazar?: [dx, dy], limites?: [x0, y0, x1, y1]}');
+        } else {
+            const malos = Object.keys(s).filter((k) => !["objeto", "suavizado", "desplazar", "limites"].includes(k));
+            if (malos.length) E.error("camara", `sigue: campos desconocidos ${malos.join(", ")} (validos: objeto, suavizado, desplazar, limites)`);
+            const obj = porNombre.get(s.objeto);
+            if (!obj) E.error("camara", `sigue: "${s.objeto}" no es un objeto de la escena`);
+            const r = {objeto: obj ? obj.nombre : s.objeto};
+            if (s.suavizado !== undefined) {
+                if (!num(s.suavizado) || s.suavizado < 0) E.error("camara", "sigue.suavizado es un numero >= 0 (ms)");
+                else if (s.suavizado > 0) r.suavizado = s.suavizado;
+            }
+            if (s.desplazar !== undefined) {
+                if (!par(s.desplazar)) E.error("camara", "sigue.desplazar es [dx, dy]");
+                else if (s.desplazar[0] || s.desplazar[1]) r.desplazar = [s.desplazar[0], s.desplazar[1]];
+            }
+            if (s.limites !== undefined) {
+                if (!Array.isArray(s.limites) || s.limites.length !== 4 || !s.limites.every(num) || s.limites[2] <= s.limites[0] || s.limites[3] <= s.limites[1]) {
+                    E.error("camara", "sigue.limites es [x0, y0, x1, y1] con x1 > x0 e y1 > y0");
+                } else r.limites = [...s.limites];
+            }
+            gcam.camara.sigue = r;
+        }
+    }
     const escena = {};
     if (def && def.profundidad) escena.orden_profundidad = true;
     const tres_d = compilarEscena3d(def, gcam, porNombre, grupos, E);

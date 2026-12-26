@@ -113,7 +113,7 @@ export function particulasEn(ef, posEn, t) {
         const edad = t - nace;
         if (edad < 0 || edad > vida) continue;
         const u = edad / vida, a = edad / 1000;
-        let x, y;
+        let x, y, z = 0;
         if (remolino) {
             const alto = num(ef.alto, 400), radio = num(ef.radio, 120);
             const h = Math.min(alto, num(ef.velocidad, 160) * a * (0.7 + 0.6 * azar(i, 1)));
@@ -121,14 +121,17 @@ export function particulasEn(ef, posEn, t) {
             const ang = azar(i, 3) * Math.PI * 2 + a * 7;
             x = Pt.x + Math.cos(ang) * rad;
             y = Pt.y - h + Math.sin(ang) * rad * 0.15;
+            z = (num(Pt.z, 0)) + Math.sin(ang) * rad;
         } else {
             const P0 = posEn(nace);
             const ang = (num(ef.angulo, -90) + (azar(i, 1) - 0.5) * num(ef.dispersion, 40)) * Math.PI / 180;
             const v = num(ef.velocidad, 160) * (0.6 + 0.8 * azar(i, 2));
             x = P0.x + Math.cos(ang) * v * a;
             y = P0.y + Math.sin(ang) * v * a + 0.5 * num(ef.gravedad, 0) * a * a;
+            const vz = num(ef.vel_z, 0) + (azar(i, 4) - 0.5) * num(ef.dispersion_z, 0);
+            z = num(P0.z, 0) + vz * a;
         }
-        r.push({x, y, tam: num(ef.tam_ini, 10) + (num(ef.tam_fin, 26) - num(ef.tam_ini, 10)) * u,
+        r.push({x, y, z, tam: num(ef.tam_ini, 10) + (num(ef.tam_fin, 26) - num(ef.tam_ini, 10)) * u,
             color: mezclarColor(ef.color_ini, ef.color_fin, u), alfa: (1 - u) * (1 - u) * num(ef.opacidad, 0.9) + 0.05});
     }
     return r;
