@@ -10,7 +10,9 @@ import {perfil} from "../rey/personajes.mjs";
 import {pon} from "../tornillo/personajes.mjs";
 import {tinta, cinta} from "../anime/dibujo.mjs";
 import {ik2} from "../comollegue/mundo.mjs";
-import {R, C, E, P, G, lin, rad2, curva, r1, T0, muestras, oscura, perfil as avionPerfil, sombras, K} from "./mundo.mjs";
+import {R, C, E, P, G, lin, rad2, curva, r1, T0, muestras, oscura, perfil as avionPerfil, sombras, K, LUZ} from "./mundo.mjs";
+import {sol, rayos, resplandor, nube, vineta, bordeLuz, sombraPiso} from "../comun/luz.mjs";
+import {personaLuz} from "../comun/persona_luz.mjs";
 
 const mezcla = (a, b, u) => { const h = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)), A = h(a), B = h(b);
     return "#" + A.map((v, i) => Math.round(v + (B[i] - v) * u).toString(16).padStart(2, "0")).join(""); };
@@ -19,7 +21,7 @@ const persona = (n, o, x, y, altoPx, extra = {}) => pon(perfil(n, o), x, y, {e: 
 
 // sombra de papel para todo menos los fondos grandes y lo que va pegado al piso
 const FONDO = /^(cielo|campo|pista|lago|papel|cuad|techo|tablero|visera|linea|valla|borde|marca|surco|capa_nubes|marco|perilla|terminal|planeo|ruta|limite|rio|vp|velo|.*_som$)/;
-export const sombrasLugar = (objs, dx = 7, dy = 9) => { const tiene = new Set(objs.map((o) => o.nombre)); return objs.flatMap((o) => (FONDO.test(o.nombre) || tiene.has(o.nombre + "_som") ? [o] : [{...oscura(o, 0.28), en: [(o.en || [0, 0])[0] + dx, (o.en || [0, 0])[1] + dy]}, o])); };
+export const sombrasLugar = (objs, dx = 7, dy = 9) => { if (LUZ) return objs; const tiene = new Set(objs.map((o) => o.nombre)); return objs.flatMap((o) => (FONDO.test(o.nombre) || tiene.has(o.nombre + "_som") ? [o] : [{...oscura(o, 0.28), en: [(o.en || [0, 0])[0] + dx, (o.en || [0, 0])[1] + dy]}, o])); };
 
 // ================================================================ paleta de la tarde (Montreal: dia claro, calido) y del atardecer (P2)
 export const TARDE = {...K, cieloAlto: "#5a7ab8", cielo: "#a8c4e0", horizonte: "#f4e4c8"};
@@ -37,7 +39,30 @@ export const ROPA = {
         {alto: 1.6, piel: "#d49a6c", pelo: "#2a1e1a", pelo_f: "rodete", saco: "#6a8ac8", pantalon: "#3a3440", falda: 0.1},
         {alto: 1.15, piel: "#f0c4a0", pelo: "#4a3424", saco: "#e8c040", pantalon: "#c84a3a", falda: 0.05}]};
 export const tecnico = (n, x, y, altoPx = 140) => persona(n, {...ROPA.tecnico, brazo_d: -160, brazo_i: -140}, x, y, altoPx);
-export const familia = (n, k, x, y, altoPx, extra = {}) => persona(n, {...ROPA.familia[k % ROPA.familia.length], ...(extra.o || {})}, x, y, altoPx * (ROPA.familia[k % 6].alto / 1.7), extra.pon || {});
+// PERSONAS EN LUZ (comun/persona_luz.mjs; mide 372 px a escala 1). El tecnico con mameluco naranja y gorra; el cargador de azul.
+export const ROPA_LUZ = {
+    tecnico: {piel: "#e2a882", pielSombra: "#a8706a", labios: "#a85a50", iris: "#3a2a1e", pelo: "#4a3424", peloLuz: "#8a6a4a", peloTipo: "corto",
+        ropa: "#ec7a2a", ropaSombra: "#9a4a3a", pantalon: "#d8682a", pantalonSombra: "#8a3e34", zapatos: "#2a2226", gorra: "#2e3a52", gorraSombra: "#1e2438"},
+    cargador: {piel: "#c88a62", pielSombra: "#8a5658", labios: "#8a4a44", iris: "#2a1a14", pelo: "#1e1a18", peloLuz: "#4a3a34", peloTipo: "corto",
+        ropa: "#3a6a9a", ropaSombra: "#24385a", pantalon: "#2e3a52", pantalonSombra: "#1e2438", zapatos: "#2a2226", gorra: "#e8a030", gorraSombra: "#9a5a2a"}};
+// donde queda la mano (puno) del brazo de adelante con el giro `rot` sumado al reposo (-3): hombro (-3,-266), mano (1,-141)
+export const manoLuz = (x, y, e, rot) => { const a = (rot - 3) * Math.PI / 180, dx = 4, dy = 125;
+    return [r1(x + e * (-3 + dx * Math.cos(a) - dy * Math.sin(a))), r1(y + e * (-266 + dx * Math.sin(a) + dy * Math.cos(a)))]; };
+// el tecnico levanta la varilla a la altura de los ojos y la lee; devuelve [sombra, figura] y la mano
+const LEE = -104;
+export const tecnicoLuz = (n, x, y, alto, d) => { const e = r1(alto / 372 * 1000) / 1000;
+    return {mano: manoLuz(x, y, e, LEE), objs: personaLuz(n, ROPA_LUZ.tecnico, {d, x, y, e, brazos: {del: {rot: LEE, puno: true}}, parpadeos: [900, 3100], borde: "#fff0d8"})}; };
+const familia0 = (n, k, x, y, altoPx, extra = {}) => persona(n, {...ROPA.familia[k % ROPA.familia.length], ...(extra.o || {})}, x, y, altoPx * (ROPA.familia[k % 6].alto / 1.7), extra.pon || {});
+// la misma familia en luz: los colores de ROPA.familia con su sombra (mezclada con morado oscuro, la luz del atardecer)
+const SOMBRA_LUZ = "#2a1a3a";
+const ropaLuzDe = (o) => ({piel: o.piel, pielSombra: mezcla(o.piel, SOMBRA_LUZ, 0.35), labios: mezcla(o.piel, "#8a2a3a", 0.4), iris: "#2a1a14",
+    pelo: o.pelo, peloLuz: mezcla(o.pelo, "#ffd0a0", 0.35), peloTipo: o.pelo_f ? "largo" : "corto",
+    ropa: o.saco, ropaSombra: mezcla(o.saco, SOMBRA_LUZ, 0.45), pantalon: o.pantalon, pantalonSombra: mezcla(o.pantalon, SOMBRA_LUZ, 0.45), zapatos: "#2a2226",
+    ...(o.sombrero === "gorra" ? {gorra: "#c83a2a", gorraSombra: "#7a2a2a"} : {})});
+// extra.d: duracion del plano (respiran y parpadean); extra.pon.espejo: mira a la izquierda
+export const familia = (n, k, x, y, altoPx, extra = {}) => { if (!LUZ) return familia0(n, k, x, y, altoPx, extra);
+    const o = {...ROPA.familia[k % ROPA.familia.length], ...(extra.o || {})}, alto = altoPx * (o.alto / 1.7);
+    return personaLuz(n, ropaLuzDe(o), {d: extra.d || 6000, x, y, e: r1(alto / 372 * 1000) / 1000, espejo: !!(extra.pon || {}).espejo, fase: k * 530 + x, parpadeos: [700 + (x % 9) * 300, 3900 + (x % 7) * 200]}); };
 
 // el chico en bicicleta (mira a la derecha; piso en y = 0; ~70 px de alto a escala 1). fase(t) en grados del pedal; claves si anim.
 export function chicoBici(n, {x, y, e = 1, ropa = "#3a7ac8", pelo = "#6a4a2a", bici = "#c83a2a", fase = null, dur = 3000, avanza = 0, espejo = false}) {
@@ -170,17 +195,25 @@ export function avionTierra(n, Q, {x, y, e}) {
 }
 // MONTREAL, de dia. "lejos": el 767 entero en la plataforma, el camion cisterna conectado al ala, el tecnico bajo el ala, la terminal y la torre.
 // "cerca": el mismo perfil a 1 m = 52 px: arriba el fuselaje con sus ventanas, el ala que baja, el motor y el tren; bajo el ala, el tecnico lee la varilla.
-export function montreal(plano = "lejos") {
+export function montreal(plano = "lejos", d = 5000) {
     const Q = TARDE, lejos = plano === "lejos";
     const e = lejos ? 1.06 : 4.5, PISO = lejos ? 840 : 1060;
     const x = lejos ? 356 : 360 - 55 * e, y = PISO - 94 * e;
-    const {S, objs: avion} = avionTierra("avion", Q, {x, y, e});
+    const {S, objs: avion0} = avionTierra("avion", Q, {x, y, e});
     const m = e * 12.9;                                   // px por metro
     // el tecnico parado bajo el ala, cerca de la punta; la varilla baja del borde de abajo del ala hasta sus manos
     const TL = lejos ? 118 : 90, tx = S([TL, 0])[0], bordeAla = S([TL, 30 + (TL + 60) / 220 * 34])[1];
-    const alto = 1.76 * m, mano = [tx + 0.17 * alto, PISO - 1.06 * alto];
+    const alto = 1.76 * m;
+    // en luz: el tecnico de persona_luz con la varilla en el puno (la varilla va ANTES que el, regla 46); la sombra del avion, borrosa
+    const tl = LUZ ? tecnicoLuz("tecnico", tx, PISO, alto, d) : null;
+    const mano = LUZ ? tl.mano : [tx + 0.17 * alto, PISO - 1.06 * alto];
+    const tecnicoObjs = () => (LUZ ? tl.objs : tecnico("tecnico", tx, PISO, alto));
+    const avion = LUZ ? avion0.map((o) => (o.nombre === "avion_som" ? {...o, desenfoque: lejos ? 4 : 14, color: "rgba(40,24,40,0.3)"} : o)) : avion0;
+    // el sol de la manana arriba a la izquierda (de ahi viene el filo de luz del avion)
+    const luzDia = LUZ ? [...sol("sol", 120, lejos ? 150 : 110, 40, {luz: "255,236,200", color: "#fff6dc", borde: "#ffe0a0", halo: 7, a: 0.55}),
+        G("rayos_dia", [0, 0], rayos("rayo", 120, lejos ? 150 : 110, d, "255,236,200", {k: 3, desde: 25, paso: 24}), {opacidad: 0.35})] : [];
     const fondo = [
-        cieloDe(Q, -100, PISO),
+        cieloDe(Q, -100, PISO), ...luzDia,
         R("pista", -400, PISO - (lejos ? 90 : 160), 1120, 1700, "#8e8a86", {degradado: lin([0, PISO - 160], [0, 1280], [[0, "#b4aea6"], [1, "#6e6a66"]])}),
         R("linea", -400, PISO + (lejos ? 150 : 120), 1120, PISO + (lejos ? 156 : 130), "#e8c040")];
     if (lejos) {
@@ -196,26 +229,38 @@ export function montreal(plano = "lejos") {
             calzo("pista_calzo1", nx - 6 * e - 3, PISO, 4, 1), calzo("pista_calzo2", mx0 - rp - 3, PISO, 5, 1), calzo("pista_calzo3", mx1 + rp + 3, PISO, 5, -1),
             cono("pista_cono1", S([-140, 0])[0], PISO + 6, 11), cono("pista_cono2", S([200, 0])[0], PISO + 4, 11), cono("pista_cono3", 24, PISO + 12, 11),
             ...carritos("carros", 70, PISO + 112, 15),
-            ...tecnico("tecnico", tx, PISO, alto), R("varilla", r1(mano[0]) - 1, r1(bordeAla), r1(mano[0]) + 1, r1(mano[1]) + 6, "#c8ccd2"),
+            ...(LUZ ? [R("varilla", r1(mano[0]) - 1, r1(bordeAla), r1(mano[0]) + 1, r1(mano[1]) + 6, "#c8ccd2"), ...tecnicoObjs()]
+                : [...tecnicoObjs(), R("varilla", r1(mano[0]) - 1, r1(bordeAla), r1(mano[0]) + 1, r1(mano[1]) + 6, "#c8ccd2")]),
             tinta("manguera", [S([140, 60]), [S([140, 60])[0] + 20, PISO - 6], [560, PISO + 14]], 2.5, "#1e1e22"),
+            ...(LUZ ? [sombraPiso("cisterna_sombra", 620, PISO + 30, 170, {opacidad: 0.4, desenfoque: 4})] : []),
             cisterna("cisterna", 612, PISO + 30, 0.24),
-            ...persona("cargador", {...ROPA.cargador, brazo_d: -60}, 500, PISO + 30, 1.7 * m, {espejo: true})];
+            ...(LUZ ? personaLuz("cargador", ROPA_LUZ.cargador, {d, x: 500, y: PISO + 30, e: r1(1.7 * m / 372 * 1000) / 1000, espejo: true, fase: 700, borde: "#fff0d8", brazos: {del: {rot: -40}}})
+                : persona("cargador", {...ROPA.cargador, brazo_d: -60}, 500, PISO + 30, 1.7 * m, {espejo: true})),
+            ...(LUZ ? [vineta("vin", 0.3)] : [])];
     }
     const [mx0] = S([6, 0]), [mx1] = S([23, 0]), rp = 7.5 * e;
     return [...fondo, ...juntas("pista_j", PISO - 160, 1280, {k: 5, abre: 1.4, horiz: [PISO + 60]}), ...avion,
         // calzos delante y detras de las ruedas del tren principal, y un cono al fondo
         calzo("pista_calzo1", mx0 - rp - 14, PISO, 20, 1), calzo("pista_calzo2", mx1 + rp + 14, PISO, 20, -1),
         cono("pista_cono1", 668, PISO - 30, 40),
-        ...tecnico("tecnico", tx, PISO, alto),
-        R("varilla", r1(mano[0]) - 3, r1(bordeAla) - 4, r1(mano[0]) + 3, r1(mano[1]) + 30, "#c8ccd2"), R("varilla_m", r1(mano[0]) - 4, r1(bordeAla) - 6, r1(mano[0]) + 4, r1(bordeAla) + 2, "#6a7078")];
+        ...(LUZ ? [] : tecnicoObjs()),
+        R("varilla", r1(mano[0]) - 3, r1(bordeAla) - 4, r1(mano[0]) + 3, r1(mano[1]) + 30, "#c8ccd2", LUZ ? {degradado: lin([r1(mano[0]) - 3, 0], [r1(mano[0]) + 3, 0], [[0, "#8a9098"], [0.5, "#f4f6f8"], [1, "#9aa0a8"]])} : {}),
+        R("varilla_m", r1(mano[0]) - 4, r1(bordeAla) - 6, r1(mano[0]) + 4, r1(bordeAla) + 2, "#6a7078"),
+        // en luz las marcas de la varilla (se lee como regla graduada) y el tecnico DESPUES, asi su puno queda encima
+        ...(LUZ ? [...Array.from({length: 7}, (_, i) => R(`varilla_mk${i}`, r1(mano[0]) - 3, r1(mano[1] - 8 - i * 9), r1(mano[0]), r1(mano[1] - 7 - i * 9), "#3a3e44")), ...tecnicoObjs(), vineta("vin", 0.32)] : [])];
 }
 
 // CABINA: desde atras de los pilotos. Las pantallas encendidas (cielo y tierra, rumbo, barras de motor) o apagadas; los tres relojes de respaldo siempre.
-export function cabina(estado = "encendida", Q = K) {
+// gestos (luz): {capitan: claves, copiloto: claves} de la cabeza de cada piloto (pivote en la nuca: rotacion, x)
+export function cabina(estado = "encendida", Q = K, {gestos = {}} = {}) {
     const on = estado === "encendida";
-    const pantalla = (n, x, y, tipo) => {
+    // en luz cada pantalla encendida tira su luz de color sobre el tablero (se apaga con ella: lleva el mismo prefijo)
+    const COLOR_P = {pfd: "90,160,255", nd: "80,230,140", eicas: "120,240,150"};
+    const brillo = (n, x, y, tipo) => (LUZ ? [resplandor(n + "_luz", x, y, 110, COLOR_P[tipo], 0.32)] : []);
+    const pantalla = (n, x, y, tipo) => [...pantalla0(n, x, y, tipo), ...(on ? brillo(n, x, y, tipo) : [])];
+    const pantalla0 = (n, x, y, tipo) => {
         const base = [R(n + "_m", x - 52, y - 52, x + 52, y + 52, "#2a2e34"), R(n + "_v", x - 46, y - 46, x + 46, y + 46, "#07090b")];
-        if (!on) return [...base, P(n + "_r", [[x - 40, y - 46], [x - 20, y - 46], [x - 44, y + 10], [x - 46, y - 10]], "rgba(255,255,255,0.06)")];
+        if (!on) return [...base, P(n + "_r", [[x - 40, y - 46], [x - 20, y - 46], [x - 44, y + 10], [x - 46, y - 10]], LUZ ? "rgba(255,200,170,0.1)" : "rgba(255,255,255,0.06)")];
         if (tipo === "pfd") return [...base, R(n + "_ci", x - 46, y - 46, x + 46, y, "#2a72c8"), R(n + "_ti", x - 46, y, x + 46, y + 46, "#8a5a2a"), R(n + "_ho", x - 46, y - 1, x + 46, y + 1, "#ffffff"),
             P(n + "_av", [[x - 22, y + 2], [x - 6, y + 2], [x, y + 8], [x + 6, y + 2], [x + 22, y + 2], [x + 22, y + 5], [x - 22, y + 5]], "#f4d03f")];
         if (tipo === "nd") return [...base, ...[18, 32].map((r, i) => P(`${n}_arc${i}`, cinta(Array.from({length: 13}, (_, k) => { const a = Math.PI * (1.15 + 0.7 * k / 12); return [x + r * 1.2 * Math.cos(a), y + 30 + r * 1.2 * Math.sin(a)]; }), () => 1), "#3ad06a")),
@@ -226,7 +271,7 @@ export function cabina(estado = "encendida", Q = K) {
     const reloj = (n, x, y) => [C(n + "_a", x, y, 26, "#3a3e44", 24), C(n + "_f", x, y, 21, "#0c0e10", 24), ...Array.from({length: 8}, (_, k) => R(`${n}_t${k}`, -1, -20, 1, -15, "#e8e8e8", {en: [x, y], rotacion: k * 45})),
         G(n + "_ag", [x, y], [P(n + "_agp", [[-1.5, 2], [0, -18], [1.5, 2]], "#f4f4f4")], {rotacion: 40}), C(n + "_c", x, y, 3, "#e8e8e8", 8)];
     // un piloto de espaldas: hombros de camisa blanca con charreteras, nuca, pelo y auriculares
-    const piloto = (n, x, pelo, canas) => [
+    const piloto0 = (n, x, pelo, canas) => [
         P(n + "_hom", curva([[x - 92, 960], [x - 80, 880], [x - 30, 862], [x + 30, 862], [x + 80, 880], [x + 92, 960]], 3), "#f2f0ea"),
         R(n + "_ch1", x - 84, 872, x - 50, 884, "#1a1e28", {rotacion: 8}), R(n + "_ch2", x + 50, 872, x + 84, 884, "#1a1e28", {rotacion: -8}),
         ...[0, 1].flatMap((k) => [R(`${n}_ga${k}`, x - 82, 875 + k * 4, x - 52, 876.5 + k * 4, "#d8b040", {rotacion: 8}), R(`${n}_gb${k}`, x + 52, 875 + k * 4, x + 82, 876.5 + k * 4, "#d8b040", {rotacion: -8})]),
@@ -234,13 +279,39 @@ export function cabina(estado = "encendida", Q = K) {
         E(n + "_ca", x, 790, 42, 52, canas || pelo),
         P(n + "_au", cinta(Array.from({length: 11}, (_, k) => { const a = Math.PI * (1 + k / 10); return [x + 46 * Math.cos(a), 786 + 50 * Math.sin(a)]; }), () => 3), "#2a2a2e"),
         E(n + "_o1", x - 44, 796, 10, 16, "#2a2a2e"), E(n + "_o2", x + 44, 796, 10, 16, "#2a2a2e")];
+    // en luz: a contraluz del parabrisas. La camisa clara arriba y en sombra abajo, el pelo con la luz arriba, la cabeza en
+    // su grupo (gira desde la nuca para los gestos) y un filo calido sobre la silueta
+    const piloto = (n, x, pelo, canas) => {
+        if (!LUZ) return piloto0(n, x, pelo, canas);
+        const p = canas || pelo, mz = (a, b, u) => mezcla(a, b, u);
+        const hom = P(n + "_hom", curva([[x - 92, 960], [x - 80, 880], [x - 30, 862], [x + 30, 862], [x + 80, 880], [x + 92, 960]], 3), "#f2f0ea",
+            {degradado: lin([0, 862], [0, 960], [[0, "#fff6ea"], [0.45, "#d8d0d0"], [1, "#8a8090"]])});
+        const ch = piloto0(n, x, pelo, canas).filter((o) => /_(ch\d|ga\d|gb\d)$/.test(o.nombre));
+        const cuello = R(n + "_cu", x - 20, 830, x + 20, 870, "#b07a68", {degradado: lin([0, 830], [0, 870], [[0, "#8a5a54"], [1, "#c08a70"]])});
+        const cab = G(n + "_cabeza", [0, 0], [
+            E(n + "_ca", x, 790, 42, 52, p, {degradado: lin([0, -52], [0, 52], [[0, mz(p, "#ffd8b0", 0.45)], [0.35, p], [1, mz(p, "#000000", 0.35)]])}),
+            P(n + "_au", cinta(Array.from({length: 11}, (_, k) => { const a = Math.PI * (1 + k / 10); return [x + 46 * Math.cos(a), 786 + 50 * Math.sin(a)]; }), () => 3), "#2a2a2e"),
+            E(n + "_o1", x - 44, 796, 10, 16, "#2a2a2e", {degradado: lin([0, -16], [0, 16], [[0, "#5a5a62"], [1, "#1e1e22"]])}),
+            E(n + "_o2", x + 44, 796, 10, 16, "#2a2a2e", {degradado: lin([0, -16], [0, 16], [[0, "#5a5a62"], [1, "#1e1e22"]])})],
+            {pivote: [x, 846], ...(gestos[n] ? {claves: gestos[n]} : {})});
+        // la cabeza va dentro de un grupo: en un objeto de primer nivel el pivote no queda en la nuca y la cabeza se iba lejos al girar
+        return [bordeLuz(G(n + "_sil", [0, 0], [hom, cab]), "#ffc890", [0, -3], {desenfoque: 2.2, opacidad: 0.8}), hom, ...ch, cuello, G(n + "_cabeza_o", [0, 0], [cab])];
+    };
+    // el parabrisas en luz: cielo de 4 tonos, el sol bajo en el pano izquierdo y nubes suaves (no bolitas: regla de la escena 1)
+    const parabrisas = () => {
+        if (!LUZ) return [cieloDe(Q, 120, 520),
+            ...[0, 1, 2].map((i) => G(`nube_cab${i}`, [120 + i * 230, 420 + (i % 2) * 20], [C(`ncb${i}a`, -40, 0, 30, Q.nube1, 16), C(`ncb${i}b`, 0, -14, 38, Q.nube1, 16), C(`ncb${i}c`, 42, 0, 28, Q.nube1, 16), R(`ncb${i}d`, -70, 0, 70, 22, Q.nube1)])),
+            R("capa_nubes", -100, 470, 820, 560, Q.nube2)];
+        return [R("cielo", -400, -400, 1120, 1700, Q.cielo, {degradado: lin([0, 120], [0, 540], [[0, Q.cieloAlto], [0.4, Q.cieloMedio], [0.78, Q.cielo], [1, Q.horizonte]])}),
+            ...sol("sol_cab", 262, 452, 24, {luz: "255,190,130", halo: 7, a: 0.7}),
+            ...[[110, 410, 260, 0.75], [470, 395, 300, 0.7], [690, 430, 220, 0.8]].map(([nx, ny, w, op], i) => nube(`nube_cab${i}`, nx, ny, w, Q.luzNube, Q.nube3, {desenfoque: 3, opacidad: op})),
+            R("capa_nubes", -100, 466, 820, 560, Q.nube2, {degradado: lin([0, 466], [0, 540], [[0, Q.nube1], [1, Q.nube3]])})];
+    };
     const asiento = (n, x) => [P(n, curva([[x - 110, 1300], [x - 104, 950], [x - 80, 912], [x + 80, 912], [x + 104, 950], [x + 110, 1300]], 3), "#3a3430", {degradado: lin([0, 912], [0, 1280], [[0, "#5a524c"], [1, "#2a2420"]])}),
         R(n + "_cos", x - 4, 930, x + 4, 1280, "#2a2420")];
     return [
         // el parabrisas: cielo y nubes del atardecer
-        cieloDe(Q, 120, 520),
-        ...[0, 1, 2].map((i) => G(`nube_cab${i}`, [120 + i * 230, 420 + (i % 2) * 20], [C(`ncb${i}a`, -40, 0, 30, Q.nube1, 16), C(`ncb${i}b`, 0, -14, 38, Q.nube1, 16), C(`ncb${i}c`, 42, 0, 28, Q.nube1, 16), R(`ncb${i}d`, -70, 0, 70, 22, Q.nube1)])),
-        R("capa_nubes", -100, 470, 820, 560, Q.nube2),
+        ...parabrisas(),
         // marcos del parabrisas (cuatro paños) y techo con el panel de arriba
         P("techo", curva([[-100, -100], [820, -100], [820, 160], [600, 210], [360, 220], [120, 210], [-100, 160]], 3), "#3e4248"),
         ...[[-100, 140, -20, 520], [160, 200, 176, 520], [352, 214, 368, 520], [544, 200, 560, 520], [740, 140, 820, 520]].map(([a, b, c, d], i) => R(`marco${i}`, a, b, c, d, "#2e3238")),
@@ -249,7 +320,10 @@ export function cabina(estado = "encendida", Q = K) {
         ...Array.from({length: 18}, (_, i) => R(`perilla${i}`, 140 + (i % 9) * 50, 40 + Math.floor(i / 9) * 50, 160 + (i % 9) * 50, 56 + Math.floor(i / 9) * 50, i % 4 ? "#5a5e66" : "#c8c8c0")),
         // el tablero: visera, panel con las seis pantallas y los tres relojes del centro
         P("visera", curva([[-100, 520], [820, 520], [820, 560], [360, 580], [-100, 560]], 3), "#1e2024"),
-        R("tablero", -100, 560, 820, 820, "#3a3e44"),
+        R("tablero", -100, 560, 820, 820, "#3a3e44", LUZ ? {degradado: lin([0, 560], [0, 820], [[0, "#4a4650"], [1, "#2a2a32"]])} : {}),
+        // la luz del atardecer que entra por el parabrisas y baña el techo y el tablero
+        ...(LUZ ? [resplandor("luz_parabrisas", 300, 470, 520, "255,170,120", 0.22), R("techo_luz", -100, 140, 820, 230, "rgba(0,0,0,0)", {mezcla: "suma",
+            degradado: lin([0, 230], [0, 140], [[0, "rgba(255,160,110,0.22)"], [1, "rgba(255,160,110,0)"]])})] : []),
         ...pantalla("p1", 80, 660, "pfd"), ...pantalla("p2", 200, 660, "nd"), ...pantalla("p3", 360, 650, "eicas"), ...pantalla("p4", 520, 660, "nd"), ...pantalla("p5", 640, 660, "pfd"),
         ...reloj("r1", 300, 770), ...reloj("r2", 360, 770), ...reloj("r3", 420, 770),
         R("piso_cab", -100, 820, 820, 1380, "#24262a"),
@@ -258,7 +332,8 @@ export function cabina(estado = "encendida", Q = K) {
         ...[0, 1].map((k) => G(`palanca${k}`, [340 + k * 40, 900], [R(`pal${k}a`, -5, -60, 5, 0, "#8a8e94"), R(`pal${k}b`, -14, -74, 14, -60, "#1e1e22")])),
         // los pilotos (capitan a la izquierda) y sus asientos
         ...piloto("capitan", 160, "#5a4a3a", "#9a9088"), ...piloto("copiloto", 560, "#2a1e16"),
-        ...asiento("asiento1", 160), ...asiento("asiento2", 560)];
+        ...asiento("asiento1", 160), ...asiento("asiento2", 560),
+        ...(LUZ ? [vineta("vin_cab", on ? 0.4 : 0.55)] : [])];
 }
 
 // MAPA de papel (esquematico): el sur del lago Winnipeg, Gimli en la costa oeste, Winnipeg al sur, el avion que viene del este y su circulo de planeo
@@ -290,8 +365,12 @@ export function gimliCostado(Q = K, {chicos = true, dur = 0, apartan = 0} = {}) 
     // dur > 0: los chicos pedalean (una vuelta cada 700 ms) y avanzan `apartan` px hacia la derecha y terminan en su lugar de siempre
     const ped = dur ? {fase: (t) => (t * 360 / 700) % 360, dur, avanza: apartan} : {};
     const arboles = Array.from({length: 14}, (_, i) => G(`arbol${i}`, [-60 + i * 62, 760], [C(`arb${i}a`, 0, -26, 30 + (i % 3) * 6, "#5a6a3a", 14), C(`arb${i}b`, 18, -18, 22, "#4a5a30", 12)], {escala: 0.8 + (i % 4) * 0.12}));
+    // luz: el sol bajo a la derecha (atardecer), sombras largas hacia la izquierda y el filo de luz en los chicos
+    const sp = (n, x, y, ancho) => sombraPiso(n, x, y, ancho, {dx: -0.22 * ancho, opacidad: 0.4, desenfoque: 4});
+    const conFilo = (o) => (LUZ ? [bordeLuz(o, "#ffd0a0", [1.5, -1], {desenfoque: 1, opacidad: 0.7}), o] : [o]);
+    const dd = dur || 6000;
     return [
-        cieloDe(Q, -100, 760),
+        cieloDe(Q, -100, 760), ...(LUZ ? [...sol("sol", 610, 730, 34, {luz: "255,190,130", halo: 7}), G("rayos", [0, 0], rayos("rayo", 610, 730, dd, "255,190,130", {desde: -165, paso: 26}), {opacidad: 0.4})] : []),
         P("lago_lejos", [[-200, 740], [920, 728], [920, 756], [-200, 760]], "#9ab0c8"),
         R("campo", -200, 756, 920, 1700, "#8a9a4a", {degradado: lin([0, 756], [0, 1280], [[0, "#a8a85a"], [1, "#6a7a3a"]])}),
         ...arboles,
@@ -304,6 +383,10 @@ export function gimliCostado(Q = K, {chicos = true, dur = 0, apartan = 0} = {}) 
         R("pista_drag", -200, 902, 920, 1000, "#5e5a56", {degradado: lin([0, 902], [0, 1000], [[0, "#6a6662"], [1, "#545050"]])}),
         ...Array.from({length: 9}, (_, i) => R(`marca${i}`, -160 + i * 120, 948, -100 + i * 120, 954, "#e8e4dc")),
         R("borde_pista", -200, 998, 920, 1004, "#e8e4dc"),
+        // luz: la bruma del horizonte a contraluz y las sombras de autos, casas rodantes y carpas
+        ...(LUZ ? [resplandor("bruma", 560, 780, 520, "255,200,150", 0.3),
+            sp("auto1_piso", 170, 944, 170), sp("auto2_piso", 520, 988, 180), sp("casa1_piso", 96, 1120, 300), sp("casa2_piso", 664, 1100, 280),
+            sp("carpa1_piso", 318, 1110, 140), sp("carpa2_piso", 452, 1130, 140), sp("auto3_piso", 250, 1200, 180)] : []),
         // en la pista: dos autos de carrera; del lado de aca, carpas, casas rodantes, mas autos y la gente mirando
         autoCarrera("auto1", 170, 944, {e: 0.92, color: "#c83a2a", num: 7}), autoCarrera("auto2", 520, 988, {e: 1.0, color: "#2a5aa8", franja: "#f4d03f", num: 23}),
         casaRodante("casa1", 96, 1120, {e: 1.15}), casaRodante("casa2", 664, 1100, {e: 1.05, color: "#e8dcc4", franja: "#3a6a8a", espejo: true}),
@@ -312,16 +395,19 @@ export function gimliCostado(Q = K, {chicos = true, dur = 0, apartan = 0} = {}) 
         sillaPlegable("campo_silla1", 532, 1162, 44), hielera("campo_hielera", 502, 1166, 44), sillaPlegable("campo_silla2", 196, 1128, 44, "#b8783a"),
         matafuego("campo_matafuego", 352, 1200, 44),
         autoCarrera("auto3", 250, 1200, {e: 1.0, color: "#2a8a4a", num: 14, espejo: true}),
-        ...[[40, 1170, 0], [80, 1176, 1], [118, 1182, 2], [560, 1190, 3], [600, 1196, 4], [640, 1200, 5], [420, 1210, 0]].flatMap(([x, y, k], i) => familia(`fam${i}`, k, x, y, 76, {pon: {espejo: i > 2 && i < 6}})),
-        ...(chicos ? [chicoBici("bici1", {x: 300 - apartan, y: 980, e: 0.62, ropa: "#e8c040", ...ped}), chicoBici("bici2", {x: 360 - apartan, y: 986, e: 0.62, ropa: "#3a7ac8", bici: "#2a8a4a", ...ped, ...(dur ? {fase: (t) => ((t + 200) * 360 / 700) % 360} : {})})] : [])];
+        ...[[40, 1170, 0], [80, 1176, 1], [118, 1182, 2], [560, 1190, 3], [600, 1196, 4], [640, 1200, 5], [420, 1210, 0]].flatMap(([x, y, k], i) => familia(`fam${i}`, k, x, y, 76, {d: dd, pon: {espejo: i > 2 && i < 6}})),
+        ...(chicos ? [...conFilo(chicoBici("bici1", {x: 300 - apartan, y: 980, e: 0.62, ropa: "#e8c040", ...ped})), ...conFilo(chicoBici("bici2", {x: 360 - apartan, y: 986, e: 0.62, ropa: "#3a7ac8", bici: "#2a8a4a", ...ped, ...(dur ? {fase: (t) => ((t + 200) * 360 / 700) % 360} : {})}))] : []),
+        ...(LUZ ? [vineta("vin", 0.35)] : [])];
 }
 
 // GIMLI DESDE EL AVION QUE LLEGA: la pista en perspectiva hacia el horizonte, con la valla al medio y la feria del lado izquierdo
 export function gimliLlegada(Q = K) {
     const HY = 520;
     const lado = (u, s) => [360 + s * (30 + 330 * u), HY + 760 * u];   // borde de la pista a la altura u (0 horizonte, 1 abajo)
+    // luz: el sol bajo sobre el horizonte, a la derecha, con su bruma; la pista brilla un poco hacia el fondo; vineta
+    const luz = LUZ ? {fin: [resplandor("bruma", 560, HY, 560, "255,200,150", 0.35), vineta("vin", 0.4)]} : {fin: []};
     return [
-        cieloDe(Q, -100, HY),
+        cieloDe(Q, -100, HY), ...(LUZ ? sol("sol", 600, HY - 40, 30, {luz: "255,190,130", halo: 8}) : []),
         R("campo", -200, HY, 920, 1700, "#8a9a4a", {degradado: lin([0, HY], [0, 1280], [[0, "#b0a860"], [1, "#5a6a30"]])}),
         ...Array.from({length: 6}, (_, i) => P(`surco${i}`, [[-200, HY + 40 + i * i * 22], [920, HY + 40 + i * i * 22], [920, HY + 48 + i * i * 26], [-200, HY + 48 + i * i * 26]], "rgba(60,70,30,0.18)")),
         P("lago", [[-200, HY - 6], [300, HY - 4], [320, HY], [-200, HY + 6]], "#9ab0c8"),
@@ -338,7 +424,7 @@ export function gimliLlegada(Q = K) {
         ...Array.from({length: 7}, (_, i) => { const u = Math.pow((i + 1) / 8, 1.5), [x, y] = lado(u, 1); return R(`marca${i}`, 360 + (x - 360) * 0.5 - 3 * u * 3, y - 24 * u, 360 + (x - 360) * 0.5 + 3 * u * 3, y, "#e8e4dc"); }),
         ...[[0.08, "#c83a2a"], [0.12, "#2a5aa8"], [0.18, "#2a8a4a"]].map(([u, c], i) => { const [x, y] = lado(u, -1); return R(`autito${i}`, x + 40 * u + 10, y - 8, x + 40 * u + 10 + 40 * u + 4, y, c); }),
         ...[0.05, 0.09, 0.14].map((u, i) => { const [x, y] = lado(u, -1); return P(`carpita${i}`, [[x - 30 - 60 * u, y], [x - 6 - 60 * u, y], [x - 18 - 60 * u, y - 12 - 30 * u]], i % 2 ? "#f4ece0" : "#c83a2a"); }),
-        ...[0.22, 0.26].map((u, i) => { const [x, y] = lado(u, -1); return C(`chico${i}`, x + 70 * u + 30, y - 4, 3 + 6 * u, "#e8c040", 8); })];
+        ...[0.22, 0.26].map((u, i) => { const [x, y] = lado(u, -1); return C(`chico${i}`, x + 70 * u + 30, y - 4, 3 + 6 * u, "#e8c040", 8); }), ...luz.fin];
 }
 
 // EL 767 EN GIMLI: motores 25 u mas arriba que en el dibujo de vuelo, para que con la nariz en el piso (-9,9 grados) los motores
@@ -350,13 +436,15 @@ export function avionGimli(n, Q, {px, py, e = 1, claves = {}, rotacion = 0, nari
     const [qx, qy] = GIMLI.pivote;
     const rueda = (k, cx, cy, r) => G(`${n}_ru${k}`, [cx, cy], [C(`${n}_ru${k}a`, 0, 0, r, "#1a1a1e", 18), C(`${n}_ru${k}b`, 0, 0, r * 0.45, "#9aa0a8", 12)]);
     const mueve = (l, d) => l.map(([t, v, i]) => [t, r1(v - d), ...(i ? [i] : [])]);
-    const cl = {...(claves.x ? {x: mueve(claves.x, e * qx)} : {}), ...(claves.y ? {y: mueve(claves.y, e * qy)} : {}), ...(claves.rotacion ? {rotacion: claves.rotacion} : {})};
+    // dentro del grupo el giro y la escala son sobre el pivote (el tren principal): el origen va en (px - qx, py - qy)
+    const cl = {...(claves.x ? {x: mueve(claves.x, qx)} : {}), ...(claves.y ? {y: mueve(claves.y, qy)} : {}), ...(claves.rotacion ? {rotacion: claves.rotacion} : {})};
     // el tren de nariz va DETRAS del fuselaje: plegado, se esconde en la panza y solo asoma la rueda (no se dibuja encima del avion)
-    return G(n, [px - e * qx, py - e * qy], [
+    // dentro de un grupo: un objeto de primer nivel ignora `pivote` y giraba sobre su origen (el tren se corria ~9 px al cabecear)
+    return G(n + "_o", [0, 0], [G(n, [px - qx, py - qy], [
         G(n + "_tn", [-249.5, 26], [R(`${n}_tn1`, -2.5, -2, 2.5, 44, "#6a7078"), rueda("n", 0, 44, 6)], {pivote: [0, 0], ...(Array.isArray(nariz) ? {claves: {rotacion: nariz}} : {rotacion: nariz})}),
         avionPerfil(n + "_p", Q, {x: 0, y: 0, e: 1, motorDy: GIMLI.motorDy, humo}),
         G(n + "_tp", [0, 0], [R(`${n}_tp1`, 11, 36, 17, 66, "#6a7078"), R(`${n}_tp2`, 2, 64, 28, 68, "#4a4e54"), rueda("p1", 6, 68.5, 7.5), rueda("p2", 23, 68.5, 7.5)])],
-        {escala: e, pivote: [qx, qy], ...(rotacion ? {rotacion} : {}), ...(Object.keys(cl).length ? {claves: cl} : {})});
+        {escala: e, pivote: [qx, qy], ...(rotacion ? {rotacion} : {}), ...(Object.keys(cl).length ? {claves: cl} : {})})]);
 }
 // un punto del avion (coordenadas del perfil) en el cuadro, con el avion girado `grados` sobre el tren principal puesto en (px, py)
 export const puntoGimli = ([lx, ly], {px, py, e = 1, grados = 0}) => {
@@ -366,16 +454,20 @@ export const puntoGimli = ([lx, ly], {px, py, e = 1, grados = 0}) => {
 
 // EL FINAL: el 767 apoyado sobre la nariz (tren principal abajo, el de nariz plegado), toboganes traseros empinados y la gente en el pasto.
 // (x, y): donde toca el tren principal.
-export function finalNariz(Q = K, {x = 390, y = 900, e = 1.0, gente = true} = {}) {
+export function finalNariz(Q = K, {x = 390, y = 900, e = 1.0, gente = true, d = 7000} = {}) {
     const G0 = {px: x, py: y, e, grados: GIMLI.cabeceo};
     const tobogan = (n, p) => { const [a, b] = puntoGimli(p, G0); return P(n, [[a - 6, b], [a + 6, b], [a + 66, y], [a + 46, y]], "#f4c030", {degradado: lin([a, b], [a + 56, y], [[0, "#f8d040"], [1, "#d8a020"]])}); };
+    // luz: el sol que se pone a la izquierda, detras del avion; su sombra larga y borrosa sobre la pista
+    const luz = LUZ ? [...sol("sol", 90, y - 70, 40, {luz: "255,190,130", halo: 7}), G("rayos", [0, 0], rayos("rayo", 90, y - 70, d, "255,190,130", {desde: -100, paso: 24}), {opacidad: 0.4})] : [];
     return [
-        cieloDe(Q, -100, 860),
+        cieloDe(Q, -100, 860), ...luz,
         R("campo", -200, y - 50, 920, 1700, "#8a9a4a", {degradado: lin([0, y - 50], [0, 1280], [[0, "#a8a85a"], [1, "#6a7a3a"]])}),
         R("pista", -200, y - 24, 920, y + 34, "#6a6662"),
         // la valla de la pista de carreras, a lo largo del medio: el tren principal quedo montado sobre ella (detras del avion)
         R("valla", -200, y - 12, 920, y - 2, "#d8d4cc"), ...Array.from({length: 24}, (_, i) => R(`valla_p${i}`, -190 + i * 48, y - 14, -186 + i * 48, y, "#c83a2a")),
+        ...(LUZ ? [sombraPiso("av_final_sombra", x - 40 * e, y + 26, 640 * e, {opacidad: 0.25, desenfoque: 10, dx: 60})] : []),
         avionGimli("av_final", Q, {px: x, py: y, e, rotacion: GIMLI.cabeceo, nariz: -80}),
         tobogan("tobogan1", [176, 4]), tobogan("tobogan2", [232, 2]),
-        ...(gente ? [[110, 0], [150, 1], [470, 3], [520, 4], [560, 0], [600, 2], [650, 5]].flatMap(([px, k], i) => familia(`pas${i}`, k, px, y + 130 + (i % 3) * 18, 70, {pon: {espejo: i < 2}})) : [])];
+        ...(gente ? [[110, 0], [150, 1], [470, 3], [520, 4], [560, 0], [600, 2], [650, 5]].flatMap(([px, k], i) => familia(`pas${i}`, k, px, y + 130 + (i % 3) * 18, 70, {d, pon: {espejo: i < 2}})) : []),
+        ...(LUZ ? [vineta("vin", 0.38)] : [])];
 }

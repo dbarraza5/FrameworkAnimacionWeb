@@ -10,13 +10,20 @@
 import fs from "fs"; import path from "path"; import {fileURLToPath} from "url";
 import {r1, T0, texto, sv} from "../enfield/base.mjs";
 import {montar} from "../cueva/montar.mjs";
-import {R, C, E, P, G, lin, rad2, curva, pista, sombras, giro, perfil, frente, bocanadas, cielo, nubes, nubesSueltas, franja, VARIANTES} from "./mundo.mjs";
+import {R, C, E, P, G, lin, rad2, curva, pista, sombras, giro, perfil, frente, bocanadas, cielo, nubes, nubesSueltas, franja, VARIANTES, LUZ} from "./mundo.mjs";
+import {sol, rayos, resplandor, vineta, turb, barrido} from "../comun/luz.mjs";
+// variante "vector con luz" (2026-12-24): sol con rayos, turbulencia, borde de luz y una nube que tapa el primer corte
+const esLuz = (K) => !!K.cieloMedio;
+const LUZ_SOL = "255,190,130";
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 
 const TA = 3500, TB = 2500, TC = 2600, TD = 4800, FIN = TA + TB + TC + TD;   // 13,4 s (TD era 3400: en la fase 7 se alargo para que entre la voz)
 const HUMO_A = 1800, PARA_B = [200, 2100], PARA_C = [500, 2300], BAJA_D = 300, INDICA = TA + TB + TC + 100;
 // ================================================================ planos
 function planoA(K) {
+    if (esLuz(K)) return (dur) => [cielo(K), ...sol("sol", 590, 770, 58, {luz: LUZ_SOL}), ...rayos("rayo", 590, 770, dur, LUZ_SOL), ...nubesSueltas(K, dur), ...nubes(K, dur),
+        perfil("av", K, {x: 318, y: 560, e: 0.9, claves: {y: pista(dur, (t) => r1(560 + 8 * turb(t))), x: pista(dur, (t) => r1(318 + 3 * turb(t, 4))), rotacion: pista(dur, (t) => r1(1.1 * turb(t + 200, 2) * 10) / 10)},
+            humo: bocanadas("hA", HUMO_A, -8, 60, 300, -20, dur)}), vineta("vin", 0.4), franja(), barrido("barr_a", dur, "entra", [K.nube1, K.nube2])];
     return (dur) => sombras([cielo(K), ...nubesSueltas(K, dur), ...nubes(K, dur),
         perfil("av", K, {x: 318, y: 560, e: 0.9, claves: {y: pista(dur, (t) => 560 + 5 * Math.sin(t / 500))},
             humo: bocanadas("hA", HUMO_A, -8, 60, 300, -20, dur)}), franja()]);
@@ -27,25 +34,28 @@ function planoB(K) {
         const f = pista(dur, giro(PARA_B[0], PARA_B[1], 9), 40);
         const aspas = G("bf_aspas", [0, 0], Array.from({length: 16}, (_, i) => G(`bf_a${i}`, [0, 0], [P(`bf_a${i}p`, curva([[-14, -30], [14, -30], [40, -270], [-6, -272]], 2), K.aspa,
             {degradado: lin([0, -30], [0, -270], [[0, K.fusLuz], [1, K.aspa]])})], {rotacion: i * 22.5})), {claves: {rotacion: f}});
-        return sombras([cielo(K), ...nubes(K, dur, 1080, 1.4),
+        return sombras([cielo(K), ...(esLuz(K) ? [resplandor("halo_b", 660, 980, 520, LUZ_SOL, 0.5)] : []), ...nubes(K, dur, 1080, 1.4),
             G("bf", [380, 600], [C("bf_cap", 0, 0, 330, K.motor, 48, {degradado: rad2(330, [[0, K.fusLuz], [0.85, K.motor], [1, K.alaSombra]])}),
                 C("bf_labio", 0, 0, 300, K.fusLuz, 48), C("bf_hueco", 0, 0, 286, K.ventana, 48), aspas,
                 C("bf_cono", 0, 0, 62, K.fusLuz, 32, {degradado: rad2(62, [[0, "#ffffff"], [1, K.alaSombra]])}), P("bf_esp", curva([[-6, -40], [10, -30], [4, 8], [-10, 0]], 2), K.ventana, {opacidad: 0.5})],
                 {escala_x: 0.92}),
-            ...bocanadas("hB", 0, 600, 740, 260, -40, dur, 6, "#6a6a6e"), franja()]);
+            ...bocanadas("hB", 0, 600, 740, 260, -40, dur, 6, "#6a6a6e"), franja(),
+            ...(esLuz(K) ? [vineta("vin", 0.45), barrido("barr_b", dur, "sale", [K.nube1, K.nube2])] : [])]);
     };
 }
 function planoC(K) {
-    return (dur) => sombras([cielo(K), ...nubes(K, dur, 960, 1.1),
+    return (dur) => sombras([cielo(K), ...(esLuz(K) ? sol("sol", 520, 880, 44, {luz: LUZ_SOL}) : []), ...nubes(K, dur, 960, 1.1),
         frente("fr", K, {x: 360, y: 600, e: 0.78, aspasI: [[0, 0]], aspasD: pista(dur, giro(PARA_C[0], PARA_C[1]), 40),
-            humo: bocanadas("hC", PARA_C[0], -150, 40, 0, -46, dur, 6)}), franja()]);
+            humo: bocanadas("hC", PARA_C[0], -150, 40, 0, -46, dur, 6)}), ...(esLuz(K) ? [vineta("vin", 0.4)] : []), franja()]);
 }
 function planoD(K) {
     const op = (t) => sv((t - 100) / 250);
-    return (dur) => [...sombras([cielo(K), ...nubesSueltas(K, dur), ...nubes(K, dur, 940, 0.9),
-        perfil("avd", K, {x: 380, y: 700, e: 0.62, claves: {rotacion: pista(dur, (t) => -5 * sv((t - BAJA_D) / 1600)), y: pista(dur, (t) => 700 + 50 * sv((t - BAJA_D) / dur))}}),
+    const tb = (t, s = 0) => (esLuzD ? turb(t, s) : 0);
+    let esLuzD = false;
+    return (dur) => { esLuzD = esLuz(K); return [...sombras([cielo(K), ...(esLuzD ? [...sol("sol", 190, 800, 52, {luz: LUZ_SOL}), ...rayos("rayo", 190, 800, dur, LUZ_SOL, {desde: -120})] : []), ...nubesSueltas(K, dur), ...nubes(K, dur, 940, 0.9),
+        perfil("avd", K, {x: 380, y: 700, e: 0.62, claves: {rotacion: pista(dur, (t) => r1((-5 * sv((t - BAJA_D) / 1600) + 0.9 * tb(t + 200, 2)) * 10) / 10), y: pista(dur, (t) => r1(700 + 50 * sv((t - BAJA_D) / dur) + 6 * tb(t)))}}),
         // el indicador de combustible: marco y vidrio (las rayas rojas son texto)
-        G("indicador", [360, 330], [R("ind_m", -170, -70, 170, 70, "#1a1c20"), R("ind_v", -150, -30, 150, 54, "#0a0c0e")], {claves: {opacidad: pista(dur, op)}}), franja()])];
+        G("indicador", [360, 330], [R("ind_m", -170, -70, 170, 70, "#1a1c20"), R("ind_v", -150, -30, 150, 54, "#0a0c0e")], {claves: {opacidad: pista(dur, op)}}), ...(esLuzD ? [vineta("vin", 0.4)] : []), franja()])]; };
 }
 
 // ================================================================ textos (tiempos absolutos de la escena)
@@ -71,7 +81,8 @@ function escena(clave) {
         {dur: TB, objs: planoB(K), de: [360, 640, 1.0], a: [360, 640, 1.08]},
         {dur: TC, objs: planoC(K), de: [360, 640, 1.0], a: [360, 640, 1.05]},
         {dur: TD, objs: planoD(K), de: [360, 640, 1.0], a: [360, 660, 1.0]}];
-    const {escena: e} = montar(V.nombre, planos, {dialogos: (p, t, k) => (k ? [] : textos()), estilo: {papel: {intensidad: 0.08, fibras: 0.45, escala: 1}}});
+    const {escena: e} = montar(V.nombre, planos, {dialogos: (p, t, k) => (k ? [] : textos()), estilo: esLuz(K) ? {contraste: 1.05, brillo: 0.02} : {papel: {intensidad: 0.08, fibras: 0.45, escala: 1}}});
+    if (esLuz(K)) e.camara.temblor = [{desde: 0, hasta: FIN, amplitud: 1.3, entrada: 300, decae: false}];
     return e;
 }
 for (const k of Object.keys(VARIANTES)) {

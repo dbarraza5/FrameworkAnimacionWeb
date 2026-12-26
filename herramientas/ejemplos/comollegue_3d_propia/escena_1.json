@@ -1,0 +1,2212 @@
+{
+ "tipo": "escena",
+ "nombre": "1. Gancho y caos (3D)",
+ "duracion": 16000,
+ "precision": "decimal",
+ "sonido": "no_lleva",
+ "tres_d": {
+  "cerca": 60,
+  "piso": 820,
+  "luz": {
+   "color": "#fff8ed",
+   "intensidad": 0.78,
+   "ambiente": 0.48,
+   "direccion": [
+    0.55,
+    0.75,
+    0.45
+   ]
+  }
+ },
+ "camara": {
+  "tamano": [
+   720,
+   1280
+  ],
+  "centro": [
+   360,
+   670
+  ],
+  "mira": [
+   360,
+   685,
+   900
+  ],
+  "temblor": {
+   "desde": 7000,
+   "hasta": 16000,
+   "amplitud": 5,
+   "decae": false
+  },
+  "claves": {
+   "x": [
+    [
+     0,
+     360
+    ],
+    [
+     3400,
+     360,
+     "suave"
+    ],
+    [
+     6600,
+     140,
+     "suave"
+    ],
+    [
+     11500,
+     220,
+     "suave"
+    ],
+    [
+     13200,
+     450,
+     "suave"
+    ],
+    [
+     16000,
+     490
+    ]
+   ],
+   "y": [
+    [
+     0,
+     672
+    ],
+    [
+     3400,
+     672,
+     "suave"
+    ],
+    [
+     6600,
+     590,
+     "suave"
+    ],
+    [
+     12000,
+     590,
+     "suave"
+    ],
+    [
+     13500,
+     570,
+     "suave"
+    ],
+    [
+     16000,
+     570
+    ]
+   ],
+   "z": [
+    [
+     0,
+     1574
+    ],
+    [
+     3400,
+     1574,
+     "suave"
+    ],
+    [
+     6600,
+     1069,
+     "suave"
+    ],
+    [
+     11800,
+     1029,
+     "suave"
+    ],
+    [
+     13500,
+     849,
+     "suave"
+    ],
+    [
+     16000,
+     849
+    ]
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "nombre": "cielo_parque",
+   "en": [
+    360,
+    820
+   ],
+   "z": 22000,
+   "rect": [
+    -35000,
+    -38000,
+    35000,
+    4000
+   ],
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -24000
+    ],
+    "a": [
+     0,
+     0
+    ],
+    "colores": [
+     [
+      0,
+      "#3b82d6"
+     ],
+     [
+      0.55,
+      "#87c2f5"
+     ],
+     [
+      1,
+      "#dceefa"
+     ]
+    ]
+   },
+   "borde": "rgba(0,0,0,0)"
+  },
+  {
+   "nombre": "pasto_parque",
+   "en": [
+    360,
+    821
+   ],
+   "z": -1200,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 4600,
+    "fondo": 5200,
+    "cuadros": 12,
+    "colores": [
+     "#5b9e47",
+     "#508f3e"
+    ]
+   },
+   "color": "#5b9e47"
+  },
+  {
+   "nombre": "vereda_parque",
+   "en": [
+    360,
+    820
+   ],
+   "z": -400,
+   "solido": {
+    "tipo": "suelo",
+    "ancho": 2600,
+    "fondo": 1290,
+    "cuadros": 8,
+    "colores": [
+     "#c2c0b8",
+     "#b3b1a8"
+    ]
+   },
+   "color": "#c2c0b8"
+  },
+  {
+   "nombre": "arbol_p1",
+   "en": [
+    100,
+    820
+   ],
+   "z": 1380,
+   "sombra3d": {
+    "opacidad": 0.28,
+    "desenfoque": 2
+   },
+   "partes": [
+    {
+     "nombre": "arbol_p1_tr",
+     "en": [
+      0,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 20,
+      "alto": 209,
+      "lados": 10
+     },
+     "color": "#6e4a2e"
+    },
+    {
+     "nombre": "arbol_p1_c1",
+     "en": [
+      0,
+      -193
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 84,
+      "divisiones": 10
+     },
+     "color": "#448a3e"
+    },
+    {
+     "nombre": "arbol_p1_c2",
+     "en": [
+      40,
+      -215
+     ],
+     "z": -11,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 59,
+      "divisiones": 10
+     },
+     "color": "#529e4b"
+    },
+    {
+     "nombre": "arbol_p1_c3",
+     "en": [
+      -37,
+      -209
+     ],
+     "z": 13,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 57,
+      "divisiones": 10
+     },
+     "color": "#3a7834"
+    }
+   ]
+  },
+  {
+   "nombre": "arbol_p2",
+   "en": [
+    640,
+    820
+   ],
+   "z": 1440,
+   "sombra3d": {
+    "opacidad": 0.28,
+    "desenfoque": 2
+   },
+   "partes": [
+    {
+     "nombre": "arbol_p2_tr",
+     "en": [
+      0,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 21,
+      "alto": 218,
+      "lados": 10
+     },
+     "color": "#6e4a2e"
+    },
+    {
+     "nombre": "arbol_p2_c1",
+     "en": [
+      0,
+      -201
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 87,
+      "divisiones": 10
+     },
+     "color": "#448a3e"
+    },
+    {
+     "nombre": "arbol_p2_c2",
+     "en": [
+      41,
+      -224
+     ],
+     "z": -12,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 62,
+      "divisiones": 10
+     },
+     "color": "#529e4b"
+    },
+    {
+     "nombre": "arbol_p2_c3",
+     "en": [
+      -39,
+      -218
+     ],
+     "z": 14,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 60,
+      "divisiones": 10
+     },
+     "color": "#3a7834"
+    }
+   ]
+  },
+  {
+   "nombre": "arbol_p3",
+   "en": [
+    380,
+    820
+   ],
+   "z": 1780,
+   "sombra3d": {
+    "opacidad": 0.28,
+    "desenfoque": 2
+   },
+   "partes": [
+    {
+     "nombre": "arbol_p3_tr",
+     "en": [
+      0,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 23,
+      "alto": 238,
+      "lados": 10
+     },
+     "color": "#6e4a2e"
+    },
+    {
+     "nombre": "arbol_p3_c1",
+     "en": [
+      0,
+      -219
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 95,
+      "divisiones": 10
+     },
+     "color": "#448a3e"
+    },
+    {
+     "nombre": "arbol_p3_c2",
+     "en": [
+      45,
+      -244
+     ],
+     "z": -13,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 68,
+      "divisiones": 10
+     },
+     "color": "#529e4b"
+    },
+    {
+     "nombre": "arbol_p3_c3",
+     "en": [
+      -43,
+      -238
+     ],
+     "z": 15,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 65,
+      "divisiones": 10
+     },
+     "color": "#3a7834"
+    }
+   ]
+  },
+  {
+   "nombre": "banca_parque",
+   "en": [
+    180,
+    820
+   ],
+   "z": 1180,
+   "rot_y": -12,
+   "sombra3d": {
+    "opacidad": 0.28,
+    "desenfoque": 2
+   },
+   "partes": [
+    {
+     "nombre": "banca_parque_p1",
+     "en": [
+      -55,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 10,
+      "alto": 42,
+      "fondo": 42
+     },
+     "color": "#3c4047"
+    },
+    {
+     "nombre": "banca_parque_p2",
+     "en": [
+      55,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 10,
+      "alto": 42,
+      "fondo": 42
+     },
+     "color": "#3c4047"
+    },
+    {
+     "nombre": "banca_parque_as",
+     "en": [
+      0,
+      -42
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 136,
+      "alto": 10,
+      "fondo": 44,
+      "caras": {
+       "arriba": "#b57f4c"
+      }
+     },
+     "color": "#9c6b3e"
+    },
+    {
+     "nombre": "banca_parque_res",
+     "en": [
+      0,
+      -52
+     ],
+     "z": 18,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 136,
+      "alto": 44,
+      "fondo": 8
+     },
+     "color": "#8c5f35"
+    }
+   ]
+  },
+  {
+   "nombre": "nino_cuerpo",
+   "en": [
+    360,
+    820
+   ],
+   "z": 944,
+   "sombra3d": {
+    "opacidad": 0.34,
+    "desenfoque": 2
+   },
+   "claves": {
+    "z": [
+     [
+      0,
+      944
+     ],
+     [
+      9600,
+      944,
+      "lineal"
+     ],
+     [
+      10000,
+      954,
+      "suave"
+     ],
+     [
+      10400,
+      944,
+      "suave"
+     ],
+     [
+      10800,
+      954,
+      "suave"
+     ],
+     [
+      11200,
+      944,
+      "suave"
+     ],
+     [
+      11600,
+      954,
+      "suave"
+     ],
+     [
+      12000,
+      944,
+      "suave"
+     ],
+     [
+      16000,
+      944
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "nino_zap_i",
+     "en": [
+      -12,
+      0
+     ],
+     "z": -4,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 14,
+      "alto": 10,
+      "fondo": 22,
+      "caras": {
+       "arriba": "#ffffff"
+      }
+     },
+     "color": "#2e3645"
+    },
+    {
+     "nombre": "nino_zap_d",
+     "en": [
+      12,
+      0
+     ],
+     "z": -4,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 14,
+      "alto": 10,
+      "fondo": 22,
+      "caras": {
+       "arriba": "#ffffff"
+      }
+     },
+     "color": "#2e3645"
+    },
+    {
+     "nombre": "nino_pie_i",
+     "en": [
+      -12,
+      -10
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 7,
+      "alto": 54,
+      "lados": 10
+     },
+     "color": "#325288"
+    },
+    {
+     "nombre": "nino_pie_d",
+     "en": [
+      12,
+      -10
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 7,
+      "alto": 54,
+      "lados": 10
+     },
+     "color": "#325288"
+    },
+    {
+     "nombre": "nino_torso",
+     "en": [
+      0,
+      -64
+     ],
+     "z": -8,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 36,
+      "alto": 58,
+      "fondo": 22,
+      "caras": {
+       "arriba": "#f58545"
+      }
+     },
+     "color": "#e86f2c",
+     "rot_x": 12
+    },
+    {
+     "nombre": "nino_bra_i",
+     "en": [
+      -21,
+      -112
+     ],
+     "z": -18,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 10,
+      "alto": 10,
+      "fondo": 34
+     },
+     "color": "#e86f2c"
+    },
+    {
+     "nombre": "nino_man_i",
+     "en": [
+      -21,
+      -107
+     ],
+     "z": -36,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 7,
+      "divisiones": 8
+     },
+     "color": "#f0b88e"
+    },
+    {
+     "nombre": "nino_bra_d",
+     "en": [
+      21,
+      -112
+     ],
+     "z": -18,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 10,
+      "alto": 10,
+      "fondo": 34
+     },
+     "color": "#e86f2c"
+    },
+    {
+     "nombre": "nino_man_d",
+     "en": [
+      21,
+      -107
+     ],
+     "z": -36,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 7,
+      "divisiones": 8
+     },
+     "color": "#f0b88e"
+    },
+    {
+     "nombre": "nino_cuello",
+     "en": [
+      0,
+      -122
+     ],
+     "z": -26,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 8,
+      "alto": 16,
+      "lados": 10
+     },
+     "color": "#e3a67b"
+    }
+   ]
+  },
+  {
+   "nombre": "hombre_jala",
+   "en": [
+    412,
+    820
+   ],
+   "z": 1260,
+   "rot_y": -25,
+   "sombra3d": {
+    "opacidad": 0.32,
+    "desenfoque": 2
+   },
+   "claves": {
+    "z": [
+     [
+      0,
+      1420
+     ],
+     [
+      8600,
+      1420,
+      "lineal"
+     ],
+     [
+      9600,
+      1015,
+      "salir"
+     ],
+     [
+      10000,
+      1032,
+      "suave"
+     ],
+     [
+      10400,
+      1015,
+      "suave"
+     ],
+     [
+      10800,
+      1032,
+      "suave"
+     ],
+     [
+      11200,
+      1015,
+      "suave"
+     ],
+     [
+      11600,
+      1032,
+      "suave"
+     ],
+     [
+      12000,
+      1015,
+      "suave"
+     ],
+     [
+      16000,
+      1015
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      8590,
+      0,
+      "mantener"
+     ],
+     [
+      8600,
+      1
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "hom_pi",
+     "en": [
+      -14,
+      0
+     ],
+     "z": 8,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 16,
+      "alto": 26,
+      "fondo": 34
+     },
+     "color": "#3a4559"
+    },
+    {
+     "nombre": "hom_pd",
+     "en": [
+      14,
+      0
+     ],
+     "z": 8,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 16,
+      "alto": 26,
+      "fondo": 34
+     },
+     "color": "#3a4559"
+    },
+    {
+     "nombre": "hom_torso",
+     "en": [
+      0,
+      -24
+     ],
+     "z": 16,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 46,
+      "alto": 56,
+      "fondo": 28,
+      "caras": {
+       "arriba": "#a65d3d"
+      }
+     },
+     "color": "#8f4e32",
+     "rot_x": -18
+    },
+    {
+     "nombre": "hom_cab",
+     "en": [
+      0,
+      -82
+     ],
+     "z": 22,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 19,
+      "divisiones": 12
+     },
+     "color": "#e6a97c"
+    },
+    {
+     "nombre": "hom_pelo",
+     "en": [
+      0,
+      -90
+     ],
+     "z": 26,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 19,
+      "divisiones": 10
+     },
+     "color": "#2b211b"
+    },
+    {
+     "nombre": "hom_bi",
+     "en": [
+      -18,
+      -32
+     ],
+     "z": -16,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 11,
+      "alto": 11,
+      "fondo": 56
+     },
+     "color": "#8f4e32"
+    },
+    {
+     "nombre": "hom_mi",
+     "en": [
+      -18,
+      -30
+     ],
+     "z": -44,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 6,
+      "divisiones": 8
+     },
+     "color": "#e6a97c"
+    },
+    {
+     "nombre": "hom_bd",
+     "en": [
+      18,
+      -32
+     ],
+     "z": -16,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 11,
+      "alto": 11,
+      "fondo": 56
+     },
+     "color": "#8f4e32"
+    },
+    {
+     "nombre": "hom_md",
+     "en": [
+      18,
+      -30
+     ],
+     "z": -44,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 6,
+      "divisiones": 8
+     },
+     "color": "#e6a97c"
+    }
+   ]
+  },
+  {
+   "nombre": "reja_izq",
+   "en": [
+    360,
+    820
+   ],
+   "z": 900,
+   "sombra3d": {
+    "opacidad": 0.22,
+    "desenfoque": 1
+   },
+   "partes": [
+    {
+     "nombre": "bar_i_0",
+     "en": [
+      -19,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_i_1",
+     "en": [
+      -57,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_i_2",
+     "en": [
+      -95,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_i_3",
+     "en": [
+      -133,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_i_4",
+     "en": [
+      -171,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_i_5",
+     "en": [
+      -209,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_i_6",
+     "en": [
+      -247,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_i_7",
+     "en": [
+      -285,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_i_8",
+     "en": [
+      -323,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_i_9",
+     "en": [
+      -361,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "poste_izq",
+     "en": [
+      -385,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 18,
+      "alto": 225,
+      "fondo": 18
+     },
+     "color": "#262b33"
+    }
+   ]
+  },
+  {
+   "nombre": "reja_der",
+   "en": [
+    360,
+    820
+   ],
+   "z": 900,
+   "sombra3d": {
+    "opacidad": 0.22,
+    "desenfoque": 1
+   },
+   "partes": [
+    {
+     "nombre": "bar_d_0",
+     "en": [
+      19,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_d_1",
+     "en": [
+      57,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_d_2",
+     "en": [
+      95,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_d_3",
+     "en": [
+      133,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_d_4",
+     "en": [
+      171,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_d_5",
+     "en": [
+      209,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_d_6",
+     "en": [
+      247,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_d_7",
+     "en": [
+      285,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_d_8",
+     "en": [
+      323,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "bar_d_9",
+     "en": [
+      361,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 4,
+      "alto": 215,
+      "lados": 8
+     },
+     "color": "#2f353d"
+    },
+    {
+     "nombre": "poste_der",
+     "en": [
+      385,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 18,
+      "alto": 225,
+      "fondo": 18
+     },
+     "color": "#262b33"
+    }
+   ]
+  },
+  {
+   "nombre": "reja_rieles",
+   "en": [
+    360,
+    820
+   ],
+   "z": 901,
+   "partes": [
+    {
+     "nombre": "riel_abajo",
+     "en": [
+      0,
+      -14
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 780,
+      "alto": 10,
+      "fondo": 10
+     },
+     "color": "#262b33"
+    },
+    {
+     "nombre": "riel_arriba",
+     "en": [
+      0,
+      -215
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 780,
+      "alto": 12,
+      "fondo": 12
+     },
+     "color": "#262b33"
+    }
+   ]
+  },
+  {
+   "nombre": "nino_cabeza",
+   "en": [
+    360,
+    820
+   ],
+   "z": 874,
+   "claves": {
+    "rot_y": [
+     [
+      0,
+      -6,
+      "suave"
+     ],
+     [
+      900,
+      8,
+      "suave"
+     ],
+     [
+      1800,
+      -8,
+      "suave"
+     ],
+     [
+      2700,
+      6,
+      "suave"
+     ],
+     [
+      3600,
+      -4,
+      "suave"
+     ],
+     [
+      7000,
+      0,
+      "suave"
+     ],
+     [
+      8000,
+      -10,
+      "suave"
+     ],
+     [
+      9000,
+      10,
+      "suave"
+     ],
+     [
+      10000,
+      -10,
+      "suave"
+     ],
+     [
+      12000,
+      14,
+      "suave"
+     ],
+     [
+      16000,
+      14
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "nino_craneo",
+     "en": [
+      0,
+      -122
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 23,
+      "divisiones": 14
+     },
+     "color": "#f0b88e"
+    },
+    {
+     "nombre": "nino_oreja_i",
+     "en": [
+      -22,
+      -144
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 5,
+      "divisiones": 8
+     },
+     "color": "#e6a97c"
+    },
+    {
+     "nombre": "nino_oreja_d",
+     "en": [
+      22,
+      -144
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 5,
+      "divisiones": 8
+     },
+     "color": "#e6a97c"
+    },
+    {
+     "nombre": "nino_pelo",
+     "en": [
+      0,
+      -132
+     ],
+     "z": 3,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 24,
+      "divisiones": 12
+     },
+     "color": "#472c1b"
+    },
+    {
+     "nombre": "nino_fleco",
+     "en": [
+      0,
+      -162
+     ],
+     "z": -14,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 34,
+      "alto": 8,
+      "fondo": 12
+     },
+     "color": "#472c1b"
+    },
+    {
+     "nombre": "nino_ojo_bi",
+     "en": [
+      -8,
+      -147
+     ],
+     "z": -21,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 5,
+      "divisiones": 8
+     },
+     "color": "#ffffff"
+    },
+    {
+     "nombre": "nino_ojo_bd",
+     "en": [
+      8,
+      -147
+     ],
+     "z": -21,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 5,
+      "divisiones": 8
+     },
+     "color": "#ffffff"
+    },
+    {
+     "nombre": "nino_pup_i",
+     "en": [
+      -8,
+      -147
+     ],
+     "z": -25,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 2.6,
+      "divisiones": 8
+     },
+     "color": "#1a1e26"
+    },
+    {
+     "nombre": "nino_pup_d",
+     "en": [
+      8,
+      -147
+     ],
+     "z": -25,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 2.6,
+      "divisiones": 8
+     },
+     "color": "#1a1e26"
+    },
+    {
+     "nombre": "nino_nariz",
+     "en": [
+      0,
+      -139
+     ],
+     "z": -23,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 2.5,
+      "divisiones": 8
+     },
+     "color": "#e3a67b"
+    },
+    {
+     "nombre": "nino_ceja_i",
+     "en": [
+      -9,
+      -157
+     ],
+     "z": -22,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 10,
+      "alto": 3,
+      "fondo": 4
+     },
+     "color": "#3b2314",
+     "rotacion": 18
+    },
+    {
+     "nombre": "nino_ceja_d",
+     "en": [
+      9,
+      -157
+     ],
+     "z": -22,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 10,
+      "alto": 3,
+      "fondo": 4
+     },
+     "color": "#3b2314",
+     "rotacion": -18
+    },
+    {
+     "nombre": "nino_boca",
+     "en": [
+      0,
+      -130
+     ],
+     "z": -22,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 11,
+      "alto": 8,
+      "fondo": 3
+     },
+     "color": "#3b1414"
+    }
+   ]
+  },
+  {
+   "nombre": "mujer_aceite",
+   "en": [
+    -60,
+    820
+   ],
+   "z": 856,
+   "rot_y": 72,
+   "sombra3d": {
+    "opacidad": 0.32,
+    "desenfoque": 2
+   },
+   "claves": {
+    "x": [
+     [
+      0,
+      -60
+     ],
+     [
+      7000,
+      -60,
+      "lineal"
+     ],
+     [
+      7900,
+      264,
+      "salir"
+     ],
+     [
+      8400,
+      272,
+      "suave"
+     ],
+     [
+      8900,
+      262,
+      "suave"
+     ],
+     [
+      9500,
+      272,
+      "suave"
+     ],
+     [
+      16000,
+      264
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      6990,
+      0,
+      "mantener"
+     ],
+     [
+      7000,
+      1
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "muj_pi",
+     "en": [
+      -10,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 8,
+      "alto": 86,
+      "lados": 10
+     },
+     "color": "#2c384a"
+    },
+    {
+     "nombre": "muj_pd",
+     "en": [
+      10,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 8,
+      "alto": 86,
+      "lados": 10
+     },
+     "color": "#2c384a"
+    },
+    {
+     "nombre": "muj_abrigo",
+     "en": [
+      0,
+      -86
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 44,
+      "alto": 84,
+      "fondo": 28,
+      "caras": {
+       "arriba": "#35a39c"
+      }
+     },
+     "color": "#2a8a84"
+    },
+    {
+     "nombre": "muj_cab",
+     "en": [
+      0,
+      -172
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 21,
+      "divisiones": 12
+     },
+     "color": "#ebb086"
+    },
+    {
+     "nombre": "muj_pelo",
+     "en": [
+      0,
+      -178
+     ],
+     "z": 5,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 22,
+      "divisiones": 10
+     },
+     "color": "#382214"
+    },
+    {
+     "nombre": "muj_rodete",
+     "en": [
+      0,
+      -196
+     ],
+     "z": 18,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 11,
+      "divisiones": 8
+     },
+     "color": "#382214"
+    },
+    {
+     "nombre": "muj_brazo",
+     "en": [
+      14,
+      -152
+     ],
+     "z": -22,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 12,
+      "fondo": 42
+     },
+     "color": "#2a8a84"
+    },
+    {
+     "nombre": "muj_mano",
+     "en": [
+      15,
+      -158
+     ],
+     "z": -44,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 7,
+      "divisiones": 8
+     },
+     "color": "#ebb086"
+    },
+    {
+     "nombre": "muj_botella",
+     "en": [
+      16,
+      -172
+     ],
+     "z": -52,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 9,
+      "alto": 32,
+      "lados": 10,
+      "caras": {
+       "arriba": "#d99b00"
+      }
+     },
+     "color": "#f2c12e",
+     "rot_x": 125
+    }
+   ]
+  },
+  {
+   "nombre": "bombero",
+   "en": [
+    880,
+    820
+   ],
+   "z": 838,
+   "rot_y": -58,
+   "sombra3d": {
+    "opacidad": 0.34,
+    "desenfoque": 2
+   },
+   "claves": {
+    "x": [
+     [
+      0,
+      880
+     ],
+     [
+      11800,
+      880,
+      "lineal"
+     ],
+     [
+      12800,
+      615,
+      "salir"
+     ],
+     [
+      16000,
+      615
+     ]
+    ],
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      11790,
+      0,
+      "mantener"
+     ],
+     [
+      11800,
+      1
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "bom_pi",
+     "en": [
+      -12,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 10,
+      "alto": 88,
+      "lados": 10
+     },
+     "color": "#1f2733"
+    },
+    {
+     "nombre": "bom_pd",
+     "en": [
+      12,
+      0
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 10,
+      "alto": 88,
+      "lados": 10
+     },
+     "color": "#1f2733"
+    },
+    {
+     "nombre": "bom_chaqueta",
+     "en": [
+      0,
+      -88
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 52,
+      "alto": 86,
+      "fondo": 32
+     },
+     "color": "#242c38"
+    },
+    {
+     "nombre": "bom_franja",
+     "en": [
+      0,
+      -110
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 54,
+      "alto": 12,
+      "fondo": 34
+     },
+     "color": "#f5d033"
+    },
+    {
+     "nombre": "bom_cab",
+     "en": [
+      0,
+      -176
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 21,
+      "divisiones": 12
+     },
+     "color": "#e8ad82"
+    },
+    {
+     "nombre": "bom_casco",
+     "en": [
+      0,
+      -184
+     ],
+     "z": 0,
+     "solido": {
+      "tipo": "esfera",
+      "radio": 24,
+      "divisiones": 12
+     },
+     "color": "#cc2929"
+    },
+    {
+     "nombre": "bom_visera",
+     "en": [
+      0,
+      -192
+     ],
+     "z": -16,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 36,
+      "alto": 7,
+      "fondo": 16
+     },
+     "color": "#cc2929"
+    },
+    {
+     "nombre": "bom_bi",
+     "en": [
+      -18,
+      -144
+     ],
+     "z": -22,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 12,
+      "fondo": 42
+     },
+     "color": "#242c38"
+    },
+    {
+     "nombre": "bom_bd",
+     "en": [
+      18,
+      -144
+     ],
+     "z": -22,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 12,
+      "alto": 12,
+      "fondo": 42
+     },
+     "color": "#242c38"
+    },
+    {
+     "nombre": "bom_sierra_cuerpo",
+     "en": [
+      0,
+      -148
+     ],
+     "z": -48,
+     "solido": {
+      "tipo": "caja",
+      "ancho": 24,
+      "alto": 24,
+      "fondo": 34,
+      "caras": {
+       "arriba": "#ff5c40"
+      }
+     },
+     "color": "#e03e24"
+    },
+    {
+     "nombre": "bom_disco",
+     "en": [
+      0,
+      -142
+     ],
+     "z": -74,
+     "solido": {
+      "tipo": "cilindro",
+      "radio": 24,
+      "alto": 5,
+      "lados": 16
+     },
+     "color": "#dce3eb",
+     "rotacion": 90
+    }
+   ]
+  },
+  {
+   "nombre": "velo_rojo_caos",
+   "pantalla": true,
+   "en": [
+    0,
+    0
+   ],
+   "plano": 8,
+   "rect": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "color": "#d93b2b",
+   "borde": "rgba(0,0,0,0)",
+   "mezcla": "multiplicar",
+   "claves": {
+    "opacidad": [
+     [
+      0,
+      0
+     ],
+     [
+      6950,
+      0,
+      "mantener"
+     ],
+     [
+      7100,
+      0.36
+     ],
+     [
+      16000,
+      0.36
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "banda_sub_1",
+   "pantalla": true,
+   "en": [
+    0,
+    0
+   ],
+   "plano": 9,
+   "rect": [
+    44,
+    922,
+    676,
+    1022
+   ],
+   "color": "rgba(10, 14, 22, 0.48)",
+   "borde": "rgba(0,0,0,0)"
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "particulas",
+   "nombre": "gotas_aceite",
+   "en": [
+    338,
+    636
+   ],
+   "z": 870,
+   "inicio": 7900,
+   "fin": 10200,
+   "tasa": 28,
+   "vida": 520,
+   "velocidad": 48,
+   "angulo": 72,
+   "dispersion": 28,
+   "gravedad": 420,
+   "tam_ini": 9,
+   "tam_fin": 5,
+   "color_ini": "#fff176",
+   "color_fin": "#ffb300"
+  },
+  {
+   "tipo": "particulas",
+   "nombre": "chispas_sierra",
+   "en": [
+    550,
+    676
+   ],
+   "z": 888,
+   "inicio": 12900,
+   "fin": 16000,
+   "tasa": 64,
+   "vida": 600,
+   "velocidad": 230,
+   "angulo": 135,
+   "dispersion": 100,
+   "gravedad": 360,
+   "tam_ini": 8,
+   "tam_fin": 3,
+   "color_ini": "#fff9c4",
+   "color_fin": "#ff6a00",
+   "mezcla": "suma"
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Todos intentaron\nsacarle la cabeza.",
+   "desde": 200,
+   "hasta": 3400,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "abajo-centro",
+    "desplazar": [
+     0,
+     -24
+    ]
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "sombra": "#000000"
+  },
+  {
+   "texto": "Nadie preguntó\ncómo la metió.",
+   "desde": 3600,
+   "hasta": 6850,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "abajo-centro",
+    "desplazar": [
+     0,
+     -24
+    ]
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "sombra": "#000000"
+  },
+  {
+   "texto": "Le echaron aceite,",
+   "desde": 7100,
+   "hasta": 9400,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "abajo-centro",
+    "desplazar": [
+     0,
+     -24
+    ]
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "sombra": "#000000"
+  },
+  {
+   "texto": "lo jalaron de los pies…",
+   "desde": 9500,
+   "hasta": 12000,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "abajo-centro",
+    "desplazar": [
+     0,
+     -24
+    ]
+   },
+   "tamano": 34,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "sombra": "#000000"
+  },
+  {
+   "texto": "y llamaron a los bomberos\npara cortar los fierros.",
+   "desde": 12200,
+   "hasta": 15800,
+   "estilo": "texto",
+   "en": {
+    "cuadro": "abajo-centro",
+    "desplazar": [
+     0,
+     -24
+    ]
+   },
+   "tamano": 33,
+   "color": "#ffffff",
+   "fuente": "sans",
+   "velocidad": 0,
+   "sombra": "#000000"
+  }
+ ]
+}

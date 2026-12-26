@@ -57,6 +57,20 @@ Si un efecto se repite muchas veces seguidas, conviene que sea suave.
   - **Cómo se arregló:** `herramientas/ejemplos/cueva/suave.mjs` genera las versiones "… suave".
 - **Cómo revisar:** medir la energía por bandas de cada WAV antes de subirlo. Lo que pasa de 3 kHz debería ser apenas unos pocos por ciento del total, salvo que el efecto tenga que ser agudo a propósito.
 
+### 66. La voz partida en trozos no repite ni corta sílabas
+
+Cuando una toma de voz se parte en trozos (uno por subtítulo), cada corte va en el **silencio real** entre dos palabras: el punto más bajo de la onda. No se corta por los tiempos de palabra con márgenes. Además:
+
+- un trozo termina exactamente donde empieza el siguiente, y nunca empieza antes de que termine el anterior: no se pisan;
+- si entre dos frases no hay silencio (el corte queda por encima de -45 dB porque el narrador habla de corrido), la segunda va pegada a la primera, sin hueco, igual que en la toma.
+
+- **Dónde pasó:** "El peor saltador", 2026-12-21 ("y y cambió"), y de nuevo en "Sin remitente", 2026-12-25 ("o o esperando" en 0:51, y la "o" en 0:18). La segunda vez, `remitente/voz.mjs` era una copia de `tornillo/voz.mjs`, que todavía cortaba con márgenes (`PRE = 40, POS = 120`).
+- **Cómo se arregló:** en `remitente/voz.mjs`, las funciones `silencio()` y `cortesDe()` ponen los recortes contiguos en el silencio, y las frases que se dicen de corrido van pegadas. Para una historia nueva, copiar una `voz.mjs` que ya corte en el silencio: `remitente`, `vuelo143`, `alcatraz` o `nutty`. Nunca copiar las de `tornillo`, `rey` o `cueva`.
+- **Cómo revisar:** antes de subir, para cada escena:
+  - listar los clips de voz (`t` y `recorte`): ningún recorte se superpone con otro de la misma toma, y ningún clip empieza antes de que termine el anterior;
+  - medir el nivel en cada corte: debe quedar por debajo de -45 dB, o ir pegado;
+  - escuchar las uniones de frases que empiezan con una sílaba corta ("o", "y", "a").
+
 ### 4. Un segmento que apunta hacia arriba invierte su dibujo: la cabeza debe tener la cara adelante y el pelo arriba
 
 Si una parte se dibuja "hacia abajo" desde su articulación y después se gira para que apunte hacia arriba (cuello → cabeza, cadera → torso), el giro de 180° invierte los dos ejes del dibujo. La barbilla queda arriba, el pelo abajo y la nariz atrás.
@@ -584,6 +598,80 @@ El tren de aterrizaje plegado, una pata recogida o un brazo detrás de la espald
 - **Cómo se arregló:** `avionGimli` (`vuelo143/lugares.mjs`) pone el tren de nariz antes que el perfil. Bajado se ve bajo la panza; plegado se esconde y solo asoma la rueda.
 - **Cómo revisar:** renderizar la pieza desplegada y plegada, y mirar qué tapa a qué.
 
+### 56. Un símbolo visual va solo en las escenas donde el usuario lo quiere
+
+Un símbolo que inventamos para la historia, como el hilo rojo, no se estira a todas las escenas. Va donde el usuario lo pide, y el resto se cuenta con acciones de los personajes.
+
+- **Dónde pasó:** Sin remitente, 2026-12-24. El hilo rojo aparecía en las escenas 1 a 5, y el usuario lo quiere solo en la 1 y la 2.
+- **Cómo revisar:** antes de dibujar, anotar en el plan en qué escenas va cada símbolo y comprobarlo en los cuadros.
+
+### 57. Los personajes son expresivos: la cara cuenta lo que sienten
+
+Cejas, ojos y boca cambian con la emoción: sonrisa grande, tristeza, sorpresa, ilusión. Una cara quieta y neutra en todas las escenas no sirve. Para las fábulas y reflexiones el usuario prefiere el diseño de personajes de "El tornillo" (`perfil()` de `rey/personajes.mjs`), antes que `comun/persona_luz.mjs`.
+
+- **Dónde pasó:** Sin remitente, 2026-12-24, escenas 1 a 7 con `persona_luz`. Al usuario no le gustó el diseño y lo encontró poco expresivo.
+- **Cómo revisar:** en cada escena, nombrar la emoción de cada personaje y mirar de cerca que la cara la muestre.
+
+### 58. Una metáfora visual se entiende sin explicarla
+
+Si para entender un objeto simbólico hace falta que la voz lo explique, no sirve. Hay que preferir una acción concreta de personas (alguien que extiende la mano esperando algo) antes que un objeto abstracto.
+
+- **Dónde pasó:** Sin remitente, 2026-12-24, escena 4. La balanza con la caja y el espejo unidos por el hilo no se entendía.
+- **Cómo revisar:** mirar la escena sin sonido y preguntarse si se entiende qué pasa.
+
+### 59. En una rueda con rayos, los huecos entre rayos son transparentes
+
+Entre los rayos se ve lo que hay detrás. No se rellena el interior de la rueda con un disco del color del fondo: la llanta es un aro, sin centro relleno.
+
+- **Dónde pasó:** Sin remitente, 2026-12-24, la bicicleta del niño (escena 6). `bicicleta()` en `remitente/mundo.mjs` tapaba el interior con un disco oscuro.
+- **Cómo revisar:** poner la rueda delante de algo claro (pasto, camino) y mirar que se vea entre los rayos.
+
+### 60. Quien observa está de frente, con la cara a la vista, mirando la acción
+
+Cuando el sentido de un plano es la reacción de alguien que mira (alegría, paz), esa persona va de frente o de tres cuartos, de modo que se le vea la cara entera, y con la mirada hacia lo que mira. No va de perfil.
+
+- **Dónde pasó:** Sin remitente, 2026-12-24, escena 6. Quien mira al niño estaba de perfil y no se le veía la emoción.
+- **Cómo revisar:** en el cuadro de la reacción, que se vean los dos ojos y la boca.
+
+### 61. Una escena alegre de niños va de día y con gente alrededor
+
+Un niño jugando o estrenando algo va en un lugar amigable: de día, con sol, otras familias, niños y movimiento. No va en una plaza de noche y vacía.
+
+- **Dónde pasó:** Sin remitente, 2026-12-24, escena 6. El niño en bicicleta iba en una plaza nocturna y solitaria.
+- **Cómo revisar:** que el lugar y la luz acompañen la emoción de la escena, no solo la paleta de la historia.
+
+### 62. Las piernas van detrás del tronco y de la falda o el vestido
+
+De perfil, las dos piernas se dibujan antes que el torso. La de adelante no tapa el borde de la remera, de la camisa ni del vestido: la tela cae por encima de la pierna.
+
+- **Dónde pasó:** Sin remitente, 2026-12-24, con el reparto actual. `perfil()` (`rey/personajes.mjs`) pone la pierna de adelante después del torso, y la pierna de la madre tapaba el vestido amarillo.
+- **Cómo se arregló:** `piernasAtras` en `remitente/papel.mjs` mueve la pierna de adelante justo detrás de la otra, antes del faldón y del torso.
+- **Cómo revisar:** de cerca, mirar el borde de abajo de la ropa: tiene que quedar encima de las dos piernas.
+
+### 63. Un objeto se pasa mano a mano, con los codos doblados
+
+Para dar o recibir algo, las personas están cerca (a un paso) y las manos de las dos se juntan sobre el objeto. El codo se dobla hacia abajo; no se estira el brazo entero como un palo. Quien sostiene algo lo tiene frente al pecho, con las dos manos.
+
+- **Dónde pasó:** Sin remitente, 2026-12-24. Los regalos pasaban de una persona a otra con los brazos rectos y estirados, y el objeto no estaba en las manos.
+- **Cómo se arregló:** en `remitente/papel.mjs`, el brazo con codo (`conCodo`) y la cinemática inversa (`alcanza`): `persP` recibe `alcanza_d` / `alcanza_i`, una función que da el punto donde va la mano. En `remitente/escenas.mjs`, `sostiene` (manos a los costados del objeto) y `pase` (el objeto va del pecho de uno al punto medio y al pecho del otro, y cada mano lo acompaña). Las personas se acercaron (unos 245 px entre ellas).
+- **Cómo revisar:** en los cuadros del pase, la mano de cada persona toca el objeto, los codos están doblados y nadie estira el brazo entero.
+
+### 64. Una cortina tiene que parecer tela
+
+Una cortina no es un tubo con degradado. Lleva pliegues verticales (franjas claras y oscuras), se junta en un lazo, abre abajo con un ruedo ondulado y cuelga de argollas en el barral. Con brisa, se mueve solo la parte de abajo y muy poco.
+
+- **Dónde pasó:** Sin remitente, escena 2 (0:10), 2026-12-24. Las cortinas eran un solo polígono con degradado y parecían tubos.
+- **Cómo se arregló:** `cortinas()` en `remitente/mundo.mjs`: 5 pliegues por cortina, lazo rojo con borla, ruedo en onda, argollas, y la parte de abajo gira 1,4° desde el lazo.
+- **Cómo revisar:** de cerca, ¿se ven pliegues que se juntan en el lazo y un ruedo con ondas? Si se ven rayas parejas (persiana), bajar el contraste.
+
+### 65. Las manos en primer plano son manos de verdad
+
+En un plano de cerca, una mano lleva manga con puño, muñeca, palma, dedos doblados y pulgar. Lo que sostiene se ve entre el pulgar y el índice. El brazo entra en diagonal desde un costado y del tamaño correcto: no un palo con una pelota. Hay que variar las personas (piel, mangas, un reloj, un niño, un billete). El fondo da el lugar y la hora: si la escena es de día, es de día.
+
+- **Dónde pasó:** Sin remitente, escena 6, plano del frasco, 2026-12-24. Las manos eran un rectángulo con un círculo, sobre un fondo negro vacío.
+- **Cómo se arregló:** `manoCerca()` y `fondoFrasco()` en `remitente/mundo.mjs`: la plaza de día desenfocada y una mesa con mantel. La etiqueta del frasco lleva una bicicleta. Cada moneda cae desde los dedos a la ranura.
+- **Cómo revisar:** en un cuadro grande, ¿se reconoce una mano que aprieta una moneda? ¿El brazo es más ancho que un palo? ¿El fondo dice dónde y cuándo pasa?
+
 ## Textos
 
 ### 10. El texto de un globo o cartel va centrado en él
@@ -603,3 +691,11 @@ Una etiqueta pegada a un dibujo (una medida, "45 m") tiene que entrar entera en 
 - **Dónde pasó:** "27 horas", 2026-12-17, las variaciones del cerro. La etiqueta "45 m" quedaba cortada en el borde derecho, y al moverla quedó encima de una sala de la cueva.
 - **Cómo se arregló:** la etiqueta va a la izquierda de la regla, calculada desde la posición de la regla (`MB.xr - 48`) y no con un número fijo.
 - **Cómo revisar:** con el zoom final de la cámara, mirar que ningún texto toque un borde y que no tape una pieza clave.
+
+### 55. Nada cruza todo el cuadro para tapar un corte
+
+No se usa una nube (u otra mancha) que pasa por encima de toda la escena para disimular el paso de un plano a otro. El usuario la ve como algo de otro escenario que se mete en la escena. Entre planos va un corte directo (o un fundido corto si hace falta).
+
+- **Dónde pasó:** Vuelo 143, 2026-12-24, escena 3 (de costado al avión de frente, 0:37 del capítulo). El `barrido` de `comun/luz.mjs` pasaba como una columna borrosa rosada que no tapaba todo y se notaba.
+- **Cómo se arregló:** se quitó el barrido de la escena 3; queda corte directo.
+- **Cómo revisar:** renderizar 0,5 s antes y después de cada corte entre planos y mirar que no cruce nada grande por delante de todo.

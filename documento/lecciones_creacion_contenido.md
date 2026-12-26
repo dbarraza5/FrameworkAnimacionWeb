@@ -54,9 +54,21 @@ Cada lección dice **qué pasó**, **la regla** y, cuando hace falta, **cómo co
 - **Manos que apuntan:** se dibuja el puño completo (los otros dedos doblados y el pulgar) y el índice hacia lo que se señala. Un dedo solo, saliendo de un puño liso, se leyó como el dedo del medio ("¿Qué es el dinero?").
 - **Un primer plano necesita un fondo que se lea como fondo:** por ejemplo, luces desenfocadas. Un lugar ampliado hasta no reconocerse confunde.
 - **El borde por defecto engrosa las partes finas.** Para líneas finas usar `borde: "rgba(0,0,0,0)"`.
+- **Estilo por defecto desde el 2026-12-23: "vector con luz".** El usuario sentía gastado el papel recortado y eligió este estilo entre tres pruebas (vector con luz, siluetas a contraluz y gráficos animados: `ejemplos/estilos/`). Usa lo que el motor ya traía y casi no usábamos:
+  - degradados en cada forma;
+  - resplandor con `mezcla: "suma"`;
+  - rayos de sol con `mezcla: "pantalla"`;
+  - capas a distinta profundidad, que corren y crecen a distinto ritmo y llevan `desenfoque` lejos y cerca;
+  - luz de borde a contraluz;
+  - vineta;
+  - una cámara que siempre se acerca un poco.
+
+  Sin textura de papel. Piezas en `comun/luz.mjs` y personas en `comun/persona_luz.mjs`.
 
 - **Los filtros de estilo del motor permiten probar arte sin redibujar.** Son estos: acuarela, cómic (semitono + contorno), grabado (líneas), tintas planas (paleta sin tramado + contorno), pixel art, duotono con tramado y película vieja (`pantalla`). Se aplican con `escena.estilo` sobre una escena ya hecha: `herramientas/ejemplos/nutty/prueba_arte.mjs` copia el gancho con siete estilos. Los valores de partida están en la cabecera de `src/Clases/EditorEvento/Estilo.js` y en `herramientas/ejemplos/arte/`.
 - **En escenas oscuras, los filtros de pocos tonos se comen el dibujo.** Con grabado y tintas planas, las capas de roca se juntaban en un solo tono. Hubo que subir el `brillo` (~0,2) y el `contraste` (1,4–1,6). La acuarela, en cambio, apaga las luces chicas (regla 28).
+
+- **"Como en otra historia" se refiere a la técnica, no a sus personajes.** En Sin remitente (2026-12-24), el usuario pidió "el diseño de la historia del tornillo". Reutilicé esos mismos personajes de época (vestidos largos, rodete, bigote, delantal) en una historia actual, y aclaró que quería el estilo de animación (papel recortado, caras expresivas). El reparto se diseña de nuevo para la época de cada historia.
 
 ## 4. Animación
 
@@ -108,6 +120,7 @@ Cada lección dice **qué pasó**, **la regla** y, cuando hace falta, **cómo co
 - **Antes de generar música, ofrecer música libre conocida.** En "El tornillo" el usuario prefirió un tema de Kevin MacLeod ("de esa que usan mucho en este tipo de videos") a gastar unos 1.900 créditos en el modelo de música. Mostrar varios temas en un HTML local para escucharlos (`<audio>` con la URL de incompetech, sin descargar) y bajar solo el elegido. Anotar el crédito CC BY en el plan.
 - **Un tema más corto que el video se alarga uniendo dos tramos con un fundido de 3 s** (ffmpeg `acrossfade`), de modo que el final real del tema caiga al final del video. Evitar unirlo justo donde el tema ya está terminando (sus silencios finales).
 - **Al cortar una toma larga de voz en frases, cortar en el silencio real, no por los tiempos de palabra con margen** ("El peor saltador", 2026-12-21). Con 0,15 s de margen después de la última palabra, el corte se llevaba el comienzo de la frase siguiente, y el usuario oyó "y y cambió", un "por" raro y "así" repetido. Además, los tiempos de palabra de ElevenLabs llegan unos 40 ms tarde. Buscar el punto más bajo de la forma de onda entre las dos palabras y comprobar el nivel en cada corte antes de subir.
+  - **Volvió a pasar en "Sin remitente"** (2026-12-25, "o o esperando"): `remitente/voz.mjs` se copió de `tornillo/voz.mjs`, que todavía cortaba con márgenes (40 ms antes y 120 ms después). Copiar siempre una `voz.mjs` que corte en el silencio (`vuelo143`, `alcatraz`, `nutty` o ahora `remitente`). Hay dos reglas más: los trozos no se pisan, y si entre dos frases no hay silencio real (más de -45 dB, habla seguida), la segunda va pegada a la primera, igual que en la toma.
 - **Mejor todavía: una toma por escena como un solo sonido, cortada solo donde una frase debe esperar a su imagen** ("La fuga de Alcatraz", 2026-12-21, `alcatraz/voz.mjs`). Los clips de la misma toma usan `recorte` seguidos; si quedan pegados (sin hueco), la unión no se oye aunque el corte caiga sobre sonido. Comparar la espera con la primera palabra de la frase, no con el corte.
 - **Transcribir (speech-to-text) es caro: unos 5,6 créditos por segundo** (2:30 de voz costó 845). Siempre con `estimate_only` primero y avisando al usuario. Sirve para revisar que la voz armada no repite ni corta palabras, pero para un control rápido alcanza con medir el nivel en cada corte.
 - **Medir el audio generado:** duración real (puede diferir de la pedida: 71 s en vez de 75), silencios (`ffmpeg silencedetect`) y nivel por tramos. Alinear con la animación usando esos datos, no el prompt.
@@ -137,6 +150,7 @@ Cada lección dice **qué pasó**, **la regla** y, cuando hace falta, **cómo co
 - **El MP4 que exporta el navegador puede no abrirse en Windows ni subirse a TikTok.** Si el navegador no tiene codificador AAC, el audio sale en Opus, y el H.264 de WebCodecs trae parámetros raros. Antes de publicar, recodificar con ffmpeg (en `chatterbox_container`): `ffmpeg -i in.mp4 -c:v libx264 -preset medium -crf 19 -profile:v high -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -movflags +faststart out.mp4`.
 - **Arreglado en el motor (2026-11-28):** `Mp4.js` ahora prefiere H.264 High (con el codificador de la tarjeta de video) antes que Baseline. Al terminar, el mensaje dice el formato ("H.264 High + AAC") y avisa si el audio salió en Opus, que pasa en navegadores sin AAC, como Opera. Si aparece ese aviso, exportar desde Chrome o Edge o convertir con ffmpeg.
 - **La exportación MP4 (WebCodecs) solo funciona en localhost o https.** El botón muestra el motivo cuando no está disponible.
+- **Exportar sin navegador** (2026-12-25, a pedido del usuario): `herramientas/exportar.sh`, todo dentro de Docker. Ya sale H.264 High + AAC, así que no hace falta recodificar.
 
 - **Nombres de escena repetidos entre proyectos:** `render.mjs` y `reporte.mjs` con un nombre toman la primera que encuentran, que puede ser de otra historia ("0. Galería" existe en "Trece" y en "27 horas"). Para revisar desde la base, usar el **id**.
 - **Cambiar una función compartida con otra historia** (por ejemplo `dePie` de `cueva/figuras.mjs`, que usa "27 horas"):

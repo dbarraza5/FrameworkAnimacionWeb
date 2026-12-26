@@ -78,6 +78,20 @@ Ejemplo entero para copiar: el Everest (`herramientas/ejemplos/everest/`: `mundo
   - `const E = estilos({fondo: /regex de capas grandes/})`, y después `E.<estilo>.partes(partes)` devuelve las partes vestidas.
   - Estilos: cartoon, papel, acuarela, antiguo, pizarra y plano.
   - Para filtros de imagen de toda la escena: `escena.estilo` (papel, acuarela, paleta con tramado...).
+- **`luz.mjs`** (estilo "vector con luz", el de las historias nuevas desde 2026-12-23; ejemplo: `ejemplos/estilos/generar.mjs`, escena 1):
+  - `capa(n, partes, dur, {vx, vy, z, centro, extra})`: profundidad. La capa corre `vx` px/s y crece `z` en el plano. Lo lejano lleva poco movimiento y `extra: {desenfoque}`; lo cercano, mucho movimiento y también desenfoque.
+  - `cielo`, `sol` (con halo), `resplandor` (`mezcla: "suma"`) y `rayos` (laten, `mezcla: "pantalla"`).
+  - `nube` (bolas con luz arriba), `rayas` (velocidad) y `vineta`.
+  - `bordeLuz(pieza, color, [dx, dy])`: filo encendido a contraluz. Es una copia de la pieza en un solo color, corrida hacia la luz y puesta detrás.
+  - `sombraPiso`: sombra suave bajo los pies.
+  - `turb(t, s)`: turbulencia (ondas lentas que no se repiten a la vista). `barrido(n, dur, "entra"|"sale", [claro, base])`: una nube borrosa tapa un corte entre planos. **No usarlo** (regla 55: el usuario lo vio como una nube de otro escenario que tapa toda la escena; además no cubre el cuadro entero).
+  - **Con el sol en el horizonte**, los `rayos` tapan medio cielo: van dentro de `G(..., {opacidad: 0.4})` (Vuelo 143, escenas 5 a 8).
+- **`persona_luz.mjs`:** `personaLuz(n, ropa, {dur, x, y, e, espejo, habla: [[a, b]], parpadeos: [t], viento, borde})` devuelve `[sombra, figura]`.
+  - La figura es una persona de perfil con formas curvas y degradado de atrás (sombra) hacia adelante (luz), con luz de borde.
+  - Se anima sola: respira, parpadea, mueve la boca en los tramos de `habla`, y el pelo largo y la bufanda se mueven con `viento`.
+  - Las paletas de ejemplo están en `ROPA_LUZ`. Prueba: `ejemplos/estilos/personajes.mjs`.
+  - **Gestos** (Vuelo 143, fase L2): `brazos: {del: {rot, puno}, tras: {rot, puno}}`. `rot` son grados sumados al reposo (número o función del tiempo; negativo = hacia adelante, gira desde el hombro), y `puno: true` cierra la mano. El objeto que agarra se dibuja antes que la persona (regla 46). `r.gorra` le pone gorra. Ejemplos: `tecnicoLuz` y `familia` en `vuelo143/lugares.mjs`.
+  - Caminar sigue pendiente.
 
 ## 1. Modelo en una página
 
@@ -316,6 +330,11 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
 
 6. Al terminar, comprobar que los documentos originales siguen iguales (cantidad de grupos, `countDocuments`).
 7. **Trampas del formato y de la autoría:**
+   - **`pivote` en un objeto de primer nivel** (Vuelo 143, fase L2, 2026-12-24): un objeto suelto de la escena **ignora `pivote`**: gira y escala sobre su origen (`en`). Probado: un cuadro en (320, 320) con `pivote: [320, 320]` y 45° terminó en (0, 452); el mismo dentro de un grupo giró en su lugar. Una cabeza que debía girar desde la nuca se fue ~150 px al rotar 8°. Lo que gira sobre un punto propio va **dentro** de un grupo: `G("x_o", [0, 0], [G("x", [0, 0], partes, {pivote, claves})])`. Ejemplo: `piloto` en `vuelo143/lugares.mjs`.
+   - **`subir` actualiza por nombre** (Sin remitente, 2026-12-24): si ya hay una escena con el mismo nombre en el proyecto, `autoria.mjs subir` la REEMPLAZA (con respaldo en `versiones_eventos`) y no hace caso de `--capitulo`. Para tener una versión aparte hay que cambiarle el nombre. Antes de re-subir, comprobar que el usuario no la editó: en el respaldo, `fecha_actualizacion` tiene que ser igual a `fecha_creacion`, o si no, descompilar y comparar.
+   - **Desenfoque y lugares lejanos** (Vuelo 143, escena 3, 2026-12-24; **corregido en el motor**): el desenfoque dibuja la figura lejos y deja solo su sombra borrosa. Con una distancia fija (20 000 px del lienzo), lo que quedaba justo a esa distancia a la derecha (las nubes de otro plano) se veía nítido dentro del cuadro, solo a ciertos tamaños (1080 de ancho sí, 180 no). `ImprimirAnimacion.pintarGrupoAnimacion` ahora calcula la distancia según la figura. **Revisar a tamaño de exportación:** un render chico puede no mostrar errores que dependen del tamaño del lienzo.
+   - **Resplandor dentro de un grupo con desenfoque** (Sin remitente, 2026-12-24): el desenfoque pinta cada figura con su color plano (la sombra borrosa no lleva degradado), así que un `resplandor` (círculo con degradado radial) dentro de un grupo borroso sale como un **disco lleno**. Las luces van fuera del grupo con desenfoque.
+   - **Degradado de un círculo o una elipse:** sus coordenadas son locales, desde el centro de la pieza (`lin([0, -ry], [0, ry], ...)`), no las del cuadro. Con las del cuadro, toda la pieza toma el primer color: las cabezas de los pilotos salieron claras, como calvas.
    - **Claves x/y de una PARTE:** si la parte tiene `en` (un círculo, por ejemplo), son su **posición** en el asset. Si es un polígono
      sin `en`, son un **desplazamiento**. Para animar algo pequeño que se mueve (vaho, chispas), usar polígonos sin `en`.
    - **La caja de una parte incluye a sus hijas invisibles** (opacidad 0). El globo que apunta a "cabeza" se corre si la cabeza tiene
@@ -490,5 +509,9 @@ Solo por la API: el editor no tiene controles para esto. Todo es opcional; sin `
   - **Usos:** franjas de rótulos, velos, rayas de VHS.
   - **Textos:** para letras pegadas a la pantalla, usar los textos de `dialogos` con `en: {cuadro: ...}`.
   - **Ejemplo:** `herramientas/ejemplos/tres_d/ballena/estilo/`.
-- **Video:** el MP4 sale de *Ver y exportar* en el editor, con el mismo dibujo que `render_memoria`. En Node no hay codificador de video: para revisar, usar GIF.
+- **Video:** el MP4 sale de *Ver y exportar* en el editor, o **sin navegador** con `bash herramientas/exportar.sh <id proyecto> "<capitulo>" <destino.mp4>` (desde Git Bash). El script usa el mismo motor, el mismo fundido de 300 ms entre escenas y la misma mezcla.
+  - Los cuadros se dibujan en 8 procesos en `frontend_container` (`exportar.mjs`); `chatterbox_container` mezcla el audio y codifica H.264 High + AAC (`exportar_mezcla.py`).
+  - Opciones de `exportar.mjs`: `--ancho`, `--fps`, `--fundido`, `--procesos`, `--desde` y `--hasta` (en ms, para probar un tramo).
+  - Tarda: en estilo vector con luz, unos 0,67 s por cuadro a 1080 (los desenfoques son lentos en Node), unos 45 minutos para 2:20. A 720 px va 2,2 veces más rápido.
+  - En Node el motor apaga `console.log`: para imprimir, usar `process.stdout.write`.
 - **Verificar:** `node herramientas/pruebas/render_memoria.mjs <carpeta> --t ... --hoja ...` y `reporte.mjs --carpeta`. Las cajas del reporte y de los globos ya son las proyectadas.

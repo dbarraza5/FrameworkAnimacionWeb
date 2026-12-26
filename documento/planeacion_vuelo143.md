@@ -300,3 +300,136 @@ Sale `musica/tema.wav` y un tramo por escena en `sonidos/musica_N.wav`, subidos 
 ## Cierre (2026-12-23)
 
 El usuario dio el proyecto por terminado después de la corrección de la música ("demos por finalizado el tema"). Las 8 escenas quedaron en el capítulo "Escenas", con voz, efectos y música (2:20). No se exportó. Si se retoma: exportar (fase 8).
+
+## Rehacer en "vector con luz" (desde 2026-12-24)
+
+El usuario eligió el estilo "vector con luz" (prueba en `ejemplos/estilos/`) y pidió rehacer este proyecto en ese estilo. Se mantienen el guion, los tiempos de cada escena y el audio (voz, efectos, música). Así el audio se vuelve a colocar con `voz.mjs` y `ambiente.mjs`, sin generar nada nuevo en ElevenLabs.
+
+**Cómo:** `mundo.mjs` tiene un interruptor de estilo. Por defecto usa luz; con `VUELO_PAPEL=1` vuelve el papel recortado.
+- **Lo que cambia en luz:** las piezas comunes cambian solas: paleta, cielo de 4 tonos, nubes con degradado y desenfoque por profundidad, el avión con luz de borde, sin sombras de papel y sin textura de papel.
+- **Por escena:** se agregan sol, rayos, turbulencia, barridos de nube y lo que cada plano necesite.
+
+**Revisión:** cada fase se revisa con GIF y hojas de cuadros, sin subir nada. Al final se suben las 8 escenas con los mismos nombres (el editor guarda respaldo) y antes se comprueba que nadie las haya editado.
+
+| # | Fase | Estado |
+|---|---|---|
+| L1 | Base del estilo en las piezas comunes + escena 1 (el gancho) terminada en luz | Aprobada (2026-12-24) |
+| L2 | Personas en luz con gestos (técnico, pilotos, el copiloto que señala) + escenas 2 a 4 | Aprobada (2026-12-24) |
+| L3 | Escenas 5 a 8 (la pista con familias y bicis, de costado, chispas, el final con tarjetas) | Hecha (2026-12-24); el usuario la revisa en el editor |
+| L4 | Revisión completa, audio recolocado y subida (reemplaza las escenas en papel, con respaldo) | Subida (2026-12-24), a revisar en el editor |
+
+### L1: resultado (2026-12-24)
+
+**Piezas comunes en luz** (`mundo.mjs`, interruptor `LUZ`):
+- paleta `VARIANTES.L`;
+- cielo de 4 tonos;
+- capas de nubes con bolas iluminadas arriba y desenfoque por profundidad (4, 2 y 0 px);
+- nubes sueltas grandes, translúcidas y borrosas;
+- `perfil` y `frente` con luz de borde arriba;
+- `sombras` y `sombrasLugar` sin la sombra de papel;
+- velo de subtítulos morado cálido;
+- filtro de escena `ESTILO_ESCENA` (contraste 1,05 en vez de papel).
+
+**Escena 1** (`gancho_papel.mjs`, variante L → `escena_l.json` → `escena1.json`). Mismos planos y tiempos (13,4 s), más:
+- sol con halo y rayos en el primer y el último plano;
+- turbulencia (`turb`);
+- nube que tapa el corte al ventilador;
+- resplandor detrás del motor;
+- viñeta;
+- pulso leve de cámara.
+
+`turb` y `barrido` quedaron en `comun/luz.mjs`. Validación: 0 errores.
+
+**Cambio en otras escenas:** las escenas 2 a 8 ya toman lo común (sin sombras de papel, nubes y cielo nuevos), pero todavía no se revisaron en luz: son las fases L2 y L3.
+
+### L2: resultado (2026-12-24)
+
+Mismos planos, textos y tiempos (escena 2: 19,9 s; escena 3: 16,9 s; escena 4: 13,7 s), así la voz sigue cayendo igual. Validación: 0 errores. El modo papel (`VUELO_PAPEL=1`) sigue generando lo de antes.
+
+**Personas** (`comun/persona_luz.mjs` y `lugares.mjs`):
+- `personaLuz` acepta `brazos` (giro desde el hombro, fijo o animado, y `puno` para agarrar) y `gorra`.
+- El técnico (mameluco naranja y gorra) levanta la varilla con el puño a la altura de los ojos; la varilla tiene marcas y se dibuja antes que él (regla 46). El cargador, de azul, en el plano lejano.
+- Los pilotos, a contraluz del parabrisas: camisa clara arriba y en sombra abajo, pelo con la luz arriba, un filo cálido sobre la silueta y la cabeza que gira desde la nuca.
+- **Gestos de la escena 4:** el capitán gira un poco la cabeza mientras se lo presenta. El copiloto mira al capitán, vuelve al frente y señala; el capitán lo mira y después mira hacia donde señala. El brazo que señala lleva degradado y filo de luz.
+
+**Lugares:**
+- Montreal de día, con sol arriba a la izquierda, rayos suaves, sombras borrosas y viñeta. En el plano cercano, la cámara termina más cerca del técnico.
+- La cabina:
+  - parabrisas con cielo de 4 tonos, el sol bajo detrás de las nubes y nubes suaves (no bolitas);
+  - la luz del atardecer en el techo y el tablero;
+  - cada pantalla encendida tira su luz de color y se apaga con ella;
+  - viñeta.
+- El mapa, bajo una lámpara de mesa, con viñeta. Gimli late con una luz verde.
+
+**Escena 2:**
+- **Panel:** vidrios con reflejo y una luz roja que titila con las rayas "— —".
+- **Balanza:** lámpara de taller, sombra en la mesa, brillo en el bidón y el visor que ilumina en verde y después en rojo.
+- **Tanques:** el líquido ilumina alrededor mientras sube, con la superficie clara y un reflejo en el vidrio.
+
+**Escena 3:**
+- **Alarmas:** los testigos tiran luz ámbar y roja.
+- **Avión de perfil:** sol con rayos, turbulencia y una nube que tapa el corte al plano de frente.
+- **Apagón:** las pantallas se apagan con su luz y los relojes de batería brillan.
+- **Turbina de emergencia:** resplandor y viñeta.
+- **Final:** sol bajo con rayos.
+- **Cámara:** tiembla con las alarmas y con la turbina; durante el planeo, quieta.
+
+**Trampas encontradas** (anotadas en la guía, sección 5.7):
+- En un objeto de primer nivel, el giro no usa `pivote`: la cabeza se iba lejos, así que va dentro de un grupo.
+- Los degradados de círculos y elipses van en coordenadas locales.
+
+### L3: resultado (2026-12-24)
+
+Mismos planos, textos y tiempos: escena 5, 11,6 s; escena 6, 13,4 s; escena 7, 14,6 s; escena 8, 36 s. Validación: 0 errores. El modo papel sigue generando.
+
+**En todas:** el sol bajo con halo y rayos tenues (al 40 %: con el sol en el horizonte tapaban medio cielo), bruma en el horizonte y viñeta.
+
+**Escena 5:**
+- El avión baja con turbulencia.
+- La cámara de a bordo tiembla en la llegada.
+- En Gimli de costado, la gente es `personaLuz`: las mismas familias, con los colores de antes y su sombra. Respiran y parpadean.
+- Los autos, las casas rodantes y las carpas tienen sombras largas, y los chicos en bici, filo de luz.
+
+**Escena 6:**
+- El avión de frente se sacude con turbulencia.
+- Las flechas de viento son suaves (borrosas y más transparentes).
+- La cámara tiembla mientras va ladeado.
+
+**Escena 7:**
+- Las chispas suman luz.
+- Una brasa titila donde la nariz roza el asfalto.
+- En el plano cercano, rayas de velocidad sobre la pista.
+- La cámara tiembla al tocar, más al reventar las gomas, y se calma al frenar.
+
+**Escena 8:**
+- El final sobre la nariz tiene el sol que se pone detrás, una sombra larga y la gente en luz.
+- Las tarjetas del informe tienen sombra suave y degradado.
+- El avión que se aleja lleva turbulencia.
+
+**Arreglos que también sirven para papel:**
+- **Nubes de la escena 8:** las nubes del segundo plano se veían sobre el pasto del primero (la capa medía ~9600 px hacia atrás, regla 23). Una capa con `antes` ahora queda invisible hasta que empieza su plano (`capa` en `mundo.mjs`).
+- **`avionGimli`:** giraba sobre su origen y no sobre el tren principal, porque un objeto de primer nivel ignora `pivote`. Ahora va dentro de un grupo y el tren queda en (px, py) al cabecear; las chispas caen justo en la nariz.
+
+### L4: resultado (2026-12-24)
+
+El usuario pidió seguir sin el GIF de la escena 8 y revisar todo en el editor.
+
+**Audio:** `voz.mjs` y `ambiente.mjs` se corrieron sobre las escenas en luz. Los sonidos, sus tiempos y los subtítulos quedaron idénticos a los de papel en las 8 escenas. No se gastaron créditos.
+
+**Antes de subir:** se descompilaron las 8 escenas de la base (lectura directa). Coincidían con lo último subido en objetos, partes, duración, sonidos y subtítulos, así que nadie las había editado.
+
+**Subida** (con el sí del usuario): llave temporal, `autoria.mjs subir` de los 8 `escenaN.audio.json` con los mismos nombres e ids, y la llave revocada.
+- Los respaldos de la versión en papel son la versión 7 (escenas 1 a 7) y la versión 8 (escena 8).
+- Se comprobó en la base que las escenas 2 y 7 tienen los objetos de luz y sus 10 sonidos.
+
+**Falta:** que el usuario las revise en el editor. Después, exportar.
+
+### Corrección después de L4 (2026-12-24)
+
+El usuario vio "una nube que pasa por encima de toda la escena" después de 0:31. Era el `barrido` de la escena 3 (de costado al avión de frente, 0:37 del capítulo): una columna borrosa que no tapaba todo el cuadro. Se quitó y queda corte directo (regla 55). Se revisaron las 8 escenas comparando cada cuadro con el dibujado solo con su lugar: ningún lugar entra en otro. Los generadores recortan además los subtítulos que se enciman (`sinEncimar` en `mundo.mjs`); lo subido ya no tenía encimados. Se subió solo la escena 3 (respaldo: versión 8), con 353 objetos, 16,9 s y 15 sonidos; la llave se revocó.
+
+La nube que el usuario seguía viendo (0:33–0:36, sobre los pilotos de la escena 3) era un error del motor: el desenfoque con distancia fija dibujaba nítidas las nubes de otros planos a 1080 de ancho. Se corrigió en `ImprimirAnimacion.js` (guía 5.7); visto en el reproductor del capítulo: limpio. Pruebas del motor: 157/157. La regresión visual de toda la base quedó sin terminar (se cortó para devolver el arreglo).
+
+### Exportado (2026-12-25)
+
+Con `herramientas/exportar.sh` (todo en Docker, sin navegador): `D:\projecto_animacion\sin_una_gota_vuelo143.mp4`, 2:19,5, 1080×1920 a 30 fps, H.264 High + AAC 48 kHz, 37 MB. Tardó unos 62 min (61 de cuadros). Falta que el usuario lo vea.

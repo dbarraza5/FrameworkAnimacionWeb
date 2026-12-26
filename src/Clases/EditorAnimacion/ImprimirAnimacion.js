@@ -602,9 +602,22 @@ class ImprimirAnimacion{
         // (contextos de prueba, como el del reporte, pueden no tener getTransform)
         const m = relleno && !this._silueta && this._desenfoque > 0 && typeof this.ctx.getTransform === "function" ? this.ctx.getTransform() : null;
         const blur = m && Number.isFinite(m.a) ? this._desenfoque : 0;
+        const contornos = grupo_elementos.map((elementos) => obtenerPuntosContorno(grupo_, elementos));
         if(blur){
-            const LEJOS = 20000;
             const esc = Math.sqrt(Math.abs(m.a * m.d - m.b * m.c)) || 1;
+            // LEJOS sale de la figura: con un numero fijo, lo que estaba justo LEJOS px a la derecha
+            // del cuadro (otro lugar de la escena) se veia nitido adentro (Vuelo 143, escena 3, 2026-12-24)
+            const dx = this.configuracion_lienzo.x_delta_original, dy = this.configuracion_lienzo.y_delta_original;
+            let x0 = Infinity, x1 = -Infinity;
+            for(const lista of contornos) for(const p of lista){
+                const X = m.a * (p.x + dx) + m.c * (p.y + dy) + m.e;
+                if(X < x0) x0 = X;
+                if(X > x1) x1 = X;
+            }
+            const margen = 3 * blur * esc;
+            const ancho = this.ctx.canvas && this.ctx.canvas.width;
+            if(!(x1 > -Infinity) || (ancho && (x0 > ancho + margen || x1 < -margen))) return;   // su sombra no cae en el lienzo
+            const LEJOS = Math.max(20000, Math.ceil(x1 + margen) + 100);
             this.ctx.save();
             this.ctx.setTransform(m.a, m.b, m.c, m.d, m.e - LEJOS, m.f);
             this.ctx.shadowColor = pintura.color;
@@ -617,8 +630,7 @@ class ImprimirAnimacion{
             : null;
 
         for (let i_elementos=0; i_elementos<grupo_elementos.length; i_elementos++){
-            const elementos = grupo_elementos[i_elementos];
-            const lista_puntos = obtenerPuntosContorno(grupo_, elementos);
+            const lista_puntos = contornos[i_elementos];
             //console.log(lista_puntos)
             this.ctx.beginPath();
             if(relleno){
