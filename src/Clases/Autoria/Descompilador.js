@@ -16,7 +16,7 @@ import {efectoDefecto} from "../EditorEvento/Fisica";
 
 const CONOCIDOS = new Set(["sin_giro", "_id", "nombre", "nodo_padre", "visible", "color", "cx", "cy", "capa", "clases",
     "lista_figuras", "lista_pintado", "transformacion", "claves", "claves_bucle", "camara", "instancia",
-    "plano", "fisica", "efecto", "opacidad", "sonidos", "sonido_marca", "desenfoque", "mezcla", "recortar", "forma_color", "ik", "inercia", "sombra", "tres_d", "paralaje"]);
+    "plano", "fisica", "efecto", "opacidad", "sonidos", "sonido_marca", "desenfoque", "mezcla", "recortar", "forma_color", "ik", "inercia", "agarre", "agarre_gira", "agarre_mezcla", "pies", "oscilar", "ruido", "parpadeo", "expresiones", "cinta", "expresion", "mirar_a", "mirar_ojos", "mirar_mezcla", "relampago", "clima", "distancia", "gestos", "estela", "estela_de", "sombra", "tres_d", "paralaje"]);
 
 // 3D proyectado (planeacion_3d.md): campos de grupo.tres_d que pasan tal cual al formato simple
 const CAMPOS_CAMARA_3D = ["z", "giro_x", "giro_y", "giro_z", "fov", "mira"];
@@ -89,14 +89,27 @@ function sinIds(o) {
 }
 
 // lista_figuras + lista_pintado -> puntos del poligono, o null si no es un poligono simple
+// (fase B de mejoras v2) con huecos: {pts, huecos: [pts...]} si el primer contorno es el de afuera
 function poligonoDe(g) {
     const figs = g.lista_figuras || [], pint = g.lista_pintado || [];
     if (!figs.length || pint.length !== 1 || pint[0].visible === false) return null;
     const conts = pint[0].elementos || [];
+    const porNombre = new Map(figs.map((f) => [f.nombre, f]));
+    if (pint[0].huecos && conts.length > 1) {
+        if (conts.reduce((s, c) => s + c.length, 0) !== figs.length) return null;
+        const todos = conts.map((c) => contornoDe(c, porNombre));
+        if (todos.some((x) => !x)) return null;
+        return {pts: todos[0], huecos: todos.slice(1)};
+    }
     if (conts.length !== 1) return null;
     const c = conts[0];
-    if (c.length !== figs.length || c.length < 3) return null;
-    const porNombre = new Map(figs.map((f) => [f.nombre, f]));
+    if (c.length !== figs.length) return null;
+    const pts = contornoDe(c, porNombre);
+    return pts ? {pts} : null;
+}
+
+function contornoDe(c, porNombre) {
+    if (c.length < 3) return null;
     const pts = [];
     for (const e of c) {
         const f = porNombre.get(e.nombre);
@@ -133,11 +146,13 @@ function avisarDesconocidos(g, avisos) {
 
 // Forma + comunes de un grupo -> campos de la PARTE (sin nombre/en/partes)
 function formaYComunes(g, p, avisos) {
-    const pts = poligonoDe(g);
+    const pol = poligonoDe(g), pts = pol && pol.pts;
     const pintado = (g.lista_pintado || [])[0];
     zDe(g, p);
     if (pts) {
         p.poligono = pts;
+        if (pol.huecos) p.huecos = pol.huecos;
+        if (pintado.suave) p.suave = true;
         p.color = pintado.color;
         // (con degradado, el compilador pone de borde el ultimo color del degradado)
         const dg = pintado.degradado, bordeDefecto = dg && Array.isArray(dg.colores) && dg.colores.length ? dg.colores[dg.colores.length - 1][1] : pintado.color;
@@ -164,6 +179,17 @@ function estiloDe(g, p) {
     if (g.forma_color) p.forma_color = true;
     if (g.ik) p.ik = sinIds(g.ik);
     if (g.inercia) p.inercia = sinIds(g.inercia);
+    // fase C de mejoras v2 (Organico.js)
+    for (const k of ["oscilar", "ruido", "parpadeo", "expresiones", "relampago", "gestos"]) if (g[k]) p[k] = sinIds(g[k]);
+    // fase E1: clima (sus figuras son las gotas del primer cuadro: se guarda solo el clima y el color)
+    if (g.clima) {
+        p.clima = sinIds(g.clima);
+        delete p.crudo; delete p.poligono; delete p.huecos; delete p.borde; delete p.degradado;
+        const pin = (g.lista_pintado || [])[0];
+        if (pin) { p.color = pin.color; if (pin.degradado) p.degradado = sinIds(pin.degradado); }
+        if (g.color && g.color !== p.color && !(pin && pin.degradado)) p.borde = g.color;
+    }
+    if (g.cinta) { p.cinta = sinIds(g.cinta); delete p.poligono; }   // (su poligono es provisorio: lo rehace el motor)
 }
 
 function transformacionParte(g, p) {
@@ -261,13 +287,14 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
     if (rxa) def.reacciones = rxa;
     if (esc.orden_profundidad) def.profundidad = true;
     if (esc.precision === "decimal") def.precision = "decimal";
+    if (esc.desenfoque === "capa") def.desenfoque = "capa";
     if (esc.fisica && typeof esc.fisica.gravedad === "number") def.gravedad = esc.fisica.gravedad;
     if ((esc.dialogos || []).length) def.dialogos = JSON.parse(JSON.stringify(esc.dialogos));
     if (esc.estilo) def.estilo = JSON.parse(JSON.stringify(esc.estilo));
     if (esc.fps_animacion) def.fps_animacion = esc.fps_animacion;
     if (esc.zona_segura) def.zona_segura = {...esc.zona_segura};
     if (esc.tres_d) def.tres_d = tresDSimple(esc.tres_d);
-    const otros = Object.keys(esc).filter((k) => !["tres_d", "orden_profundidad","fisica", "sonidos", "sonido_marca", "reacciones", "precision", "dialogos", "estilo", "fps_animacion", "zona_segura", "notas"].includes(k));   // (notas: correcciones del usuario, IA-6; no son parte del formato simple)
+    const otros = Object.keys(esc).filter((k) => !["tres_d", "orden_profundidad","fisica", "sonidos", "sonido_marca", "reacciones", "precision", "desenfoque", "dialogos", "estilo", "fps_animacion", "zona_segura", "notas", "foco"].includes(k));   // (notas: correcciones del usuario, IA-6; no son parte del formato simple)
     if (otros.length) avisos.push(`escena: campos que el formato simple no guarda: ${otros.join(", ")}`);
 
     const esHijo = (g) => (g.clases || []).includes("objeto_hijo");
@@ -293,6 +320,12 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
             if (cl) c.claves = cl;
             if (g.claves_bucle) c.bucle = g.claves_bucle;
             if ((hijos.get(g.nombre) || []).length) avisos.push(`${g.nombre}: la camara tiene hijos (se pierden)`);
+            // fase E1: profundidad de campo (escena.foco -> camara.foco)
+            if (esc.foco) {
+                const fo = esc.foco;
+                c.foco = {plano: Array.isArray(fo.plano) ? fo.plano.map((k) => (k.interp && k.interp !== "lineal" ? [k.t, k.v, k.interp] : [k.t, k.v])) : fo.plano,
+                    ...(fo.fuerza !== undefined ? {fuerza: fo.fuerza} : {}), ...(fo.max !== undefined ? {max: fo.max} : {})};
+            }
             def.camara = c;
             continue;
         }
@@ -310,10 +343,14 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
             capa++;
             continue;
         }
+        // fase E2: las copias de una estela salen solas al compilar (queda estela en el original)
+        if (g.estela_de) continue;
         // objeto: instancia o dibujo
         const t = g.transformacion || {rotacion: 0, escala_x: 1, escala_y: 1, ancla_x: 0, ancla_y: 0};
-        const ax = t.ancla_x || 0, ay = t.ancla_y || 0;
+        // (con pivote propio, fase B v2: los pies estan en g.pies y el ancla de la transformacion es el pivote)
+        const ax = g.pies ? g.pies[0] : t.ancla_x || 0, ay = g.pies ? g.pies[1] : t.ancla_y || 0;
         const o = {};
+        if (g.pies) o.pivote = [t.ancla_x || 0, t.ancla_y || 0];
         if (g.instancia) {
             const i = g.instancia;
             o.instancia = nombreAsset(i.id_eventos) || i.nombre;
@@ -347,6 +384,21 @@ export function descompilar(doc, nombreAsset = () => null, nombreSonido = () => 
         if (t.sesgo_y) o.sesgo_y = t.sesgo_y;
         if (g.capa !== capa) o.capa = g.capa;
         if (g.plano) o.plano = g.plano;
+        // fase A de mejoras v2: agarre
+        if (Array.isArray(g.agarre) && g.agarre.length) {
+            o.agarre = g.agarre.map((k) => (k.en ? [k.t, k.de, [k.en[0], k.en[1]]] : [k.t, k.de]));
+            if (g.agarre_gira) o.agarre_gira = true;
+            if (g.agarre_mezcla) o.agarre_mezcla = g.agarre_mezcla;
+        }
+        if (typeof g.distancia === "number") o.distancia = g.distancia;   // fase E1: camara.foco
+        if (g.estela) o.estela = sinIds(g.estela);   // fase E2
+        // fase C de mejoras v2: expresion y mirada
+        if (Array.isArray(g.expresion) && g.expresion.length) o.expresion = g.expresion.map((k) => (k.ms !== undefined ? [k.t, k.e, k.ms] : [k.t, k.e]));
+        if (Array.isArray(g.mirar_a) && g.mirar_a.length) {
+            o.mirar_a = g.mirar_a.map((k) => [k.t, Array.isArray(k.a) ? [k.a[0], k.a[1]] : k.a]);
+            if (g.mirar_ojos) o.mirar_ojos = sinIds(g.mirar_ojos);
+            if (g.mirar_mezcla !== undefined) o.mirar_mezcla = g.mirar_mezcla;
+        }
         if (g.sombra) o.sombra = sinIds(g.sombra);
         if (g.fisica) {
             const f = g.fisica, ks = Object.keys(f);

@@ -182,3 +182,5 @@ Cada lección dice **qué pasó**, **la regla** y, cuando hace falta, **cómo co
 7. ¿Rendericé con el filtro de estilo final puesto (acuarela, tramado...)? Sin él, las luces y los colores engañan.
 8. Si cambié una función compartida con otra historia, ¿comprobé que esa historia sale igual?
 9. ¿Revisé con el id, y no con el nombre, las escenas de la base?
+10. ¿Miré de cerca cada unión (lo que cuelga, se apoya o va enganchado) con `--zona objeto:<nombre>`, también en los extremos de un movimiento? Es un error que se repite mucho (regla 67).
+11. ¿Repasé el inventario de la guía (sección 0.1) al armar cada lugar y cada escena, y anoté en el plan qué recursos usa? Lo que no se usa tiene que ser una decisión, no un olvido.

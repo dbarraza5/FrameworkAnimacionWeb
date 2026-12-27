@@ -33,6 +33,8 @@ Ejemplo entero para copiar: el Everest (`herramientas/ejemplos/everest/`: `mundo
    `generar.mjs` los viste y escribe `asset_NN.json`, además de galerías ("0. Galería de personajes", "0. Galería de lugares") para revisar.
    **Los assets nuevos se agregan al final de la lista**, así no cambia la numeración de los que ya están subidos.
 6. **Escenas** (`escenas.mjs`): una función por escena que escribe `escena_N.json`.
+   - **Antes de diseñar cada lugar y cada escena, repasar el inventario (sección 0.1)** y anotar en el plan qué recursos usa cada
+     escena (clima, luz, foco, cámara, gestos, transiciones...). Lo que no se usa tiene que ser una decisión, no un olvido.
    - Cada lugar está en el mismo mundo, separado por `LUGAR` (4000 px): `L(k) = 360 + k·LUGAR`.
    - Cámara con `camaraPlanos` (cortes secos entre planos).
    - Textos con `narrador` y con `estilo: "texto"`.
@@ -56,6 +58,35 @@ Ejemplo entero para copiar: el Everest (`herramientas/ejemplos/everest/`: `mundo
 10. **Cerrar la fase:** revocar la llave y anotar el resultado en el plan. Al final, el usuario exporta el MP4 con *Ver y exportar* a
     1080×1920. Si no se abre en Windows o TikTok, recodificar con ffmpeg (ver lecciones, sección 7).
 11. **Entregar:** qué se creó, cómo verlo y **qué no se probó**.
+
+## 0.1 Inventario: lo que hay para armar un escenario
+
+Repasarlo **al planear cada lugar y cada escena** (paso 6 de la receta), y otra vez al revisar. Los detalles de cada cosa están más
+abajo en esta guía (buscar el nombre).
+
+- **Lugar y fondo:** `comun/luz.mjs` (`cielo`, `sol` con halo, `resplandor`, `rayos`, `nube`, `vineta`, `bordeLuz`, `sombraPiso`,
+  `barrido`), degradados lineales y radiales, `suave` (contornos sin picos), `huecos` (ventanas, marcos), `paralaje` y capas de
+  profundidad, `sombra` proyectada, 3D proyectado (`tres_d`) y los estilos de `comun/estilos.mjs`.
+- **Ambiente:** `clima` (lluvia en capas con salpicaduras, nieve, polvo), `relampago`, titileo (`ruido` en la opacidad de un
+  resplandor), partículas (`explosion`, `tornado`, `viento`, `particulas`), `mezcla` (suma, pantalla) y `desenfoque` (con
+  `desenfoque: "capa"` en la escena).
+- **Profundidad de campo:** `distancia` en cada objeto + `camara.foco` (con el plano animado se pasa el foco de una cosa a otra).
+- **Personajes:** `conAcciones`, `cinta` (brazos y piernas sin cortes), `expresiones` + `expresion`, `mirar_a`, `parpadeo`,
+  `oscilar` / `ruido` (respirar, mecerse), `inercia` (pelo, bufanda, cola), `ik`, `agarre` (pasar objetos de mano en mano),
+  `gestos` (anticipación, estirar, aterrizar, asentarse), `pasos` (caminar, mirar, tomar, soltar) y **movimientos reales**
+  (`movimiento/`: `aplicarGesto` con el catálogo y `cuerpo` con esqueleto).
+- **Movimiento:** claves con interpolaciones (`suave`, `salir`, `entrar`, `rebote`, `elastico`, `rebasar`, bezier), `claves.capa`
+  (pasar por delante o por detrás), `estela` (lo rápido), `pivote` en objetos, física.
+- **Cámara:** `camaraPlanos` (cortes), `camara.movimientos` (acercar, alejar, paneo, grúa), `camara.mano`, `camara.temblor`,
+  `camara.sigue`, zoom.
+- **Imagen de la escena (`estilo`):** `color` (sepia de un recuerdo, frío de tormenta, cálido de amanecer, animable), `pelicula`
+  (grano, viñeta, rayas), `transiciones` (iris, barrido, fundido; para unir escenas), `resplandor`, `papel`, `acuarela`,
+  `semitono`, `contorno`, `pantalla` y paletas con tramado.
+- **Texto y sonido:** narrador, globos, `estilo: "texto"` (letreros en la escena), sonidos de la escena y `reacciones` de objetos.
+
+**Regla: el catálogo de movimientos reales crece a medida que se necesita.** No se descargan gestos por adelantado: cuando una
+escena pide uno que no está en `herramientas/movimiento/gestos/`, se busca en la base de CMU, se pide permiso para descargarlo
+(nombre, origen y tamaño) y se suma al catálogo (ver "Movimientos reales").
 
 ## Piezas comunes (`herramientas/ejemplos/comun/`)
 
@@ -209,7 +240,18 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
     - Pies que no patinan: el objetivo del pie apoyado tiene claves constantes. Si se baja la cadera, las rodillas se doblan solas.
     - `ik_peso` (0..1) pasa de claves a IK.
     - Que la cadera quede algo más baja que la pierna estirada; si no, el pie se despega.
-    - Ejemplo: `herramientas/ejemplos/ik/`.
+    - `ik.suave` (0..1, por ejemplo 0.9): desde esa fracción del largo el brazo se estira cada vez menos y no queda recto de golpe cuando el objetivo se aleja.
+    - **Úsalo antes de programar codos a mano** (en "Sin remitente" se hizo `conCodo` a mano sin necesidad). También funciona con personajes dibujados en la escena: el objetivo puede ser un objeto vacío de la escena con claves.
+    - Con `ik_peso` en 0 el brazo vuelve a sus claves (o a su rotación guardada); desde la fase A de mejoras v2 ya no queda en la última pose de la IK.
+    - Ejemplo: `herramientas/ejemplos/ik/` y, con dos personajes, `herramientas/ejemplos/mejoras_v2/fase_a/`.
+  - **Agarre** (fase A de mejoras v2, `Agarre.js`): en un objeto de la escena, `agarre: [[t, "<mano>" | null, [dx, dy]?], ...]` hace que lo sostenga esa mano desde t. Sirve para pasar cosas de mano en mano sin calcular ninguna coordenada.
+    - La mano es una parte de un dibujo de la escena o `"<instancia>::<parte>"`. `null` lo suelta: vuelve a sus claves o a su `en` (la mesa).
+    - El punto del objeto que queda en la mano es su `ancla`. `[dx, dy]` lo corre desde el origen de la mano, en los ejes del dibujo (no gira con el antebrazo).
+    - `agarre_gira: true` suma el giro de la mano (y el desfase gira con ella). `agarre_mezcla: ms` hace suave el cambio de mano y la llegada a la mesa.
+    - Se calcula después de las claves, la IK y las instancias. Solo depende del instante, así que sirve para exportar en paralelo.
+  - **Capa animable** (fase A de mejoras v2): `claves.capa: [[t, capa], ...]` cambia el orden entre hermanos en ese instante (siempre salta, no se interpola). Para pasar algo por detrás del cuerpo (el regalo a la espalda, la barra del salto), sin partirlo en dos.
+    - Conviene poner `capa` explícita a los objetos que se cruzan, para saber qué número usar. Con `profundidad: true` en la escena, la capa solo decide cuando los pies están a la misma altura.
+    - Cambiar la capa cuando el objeto **no** se superpone con el cuerpo: si no, salta de delante a detrás de golpe.
   - **Inercia** (fase 3): en una parte con `pivote` donde se sujeta, `inercia: {rigidez, amortiguacion, limite, fuerza}`. Sirve para pelo, colas, bufandas, orejas, antenas y carteles.
     - Las cadenas se arman con segmentos anidados, cada uno con su pivote.
     - **No** se le ponen claves a lo que cuelga: reacciona solo al movimiento con claves de la escena y de sus padres.
@@ -279,7 +321,40 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
   - **Interpolaciones expresivas (Fase 3):** además de `lineal`, `suave`, `entrar`, `salir` y `mantener`, las claves aceptan `rebote`, `elastico`, `rebasar` (*overshoot*) y curvas cúbicas `{bezier: [x1, y1, x2, y2]}` (con `x1`, `x2` en `0..1`).
   - **Cámara 2D con seguimiento suave (`camara.sigue`, Fase 3):** `sigue: "<objeto>"` o `{objeto, suavizado? (ms), desplazar?: [dx, dy], limites?: [x0, y0, x1, y1]}`. Sigue al objeto de forma determinista (funciona igual al saltar en la línea de tiempo o exportar), compatible con `paralaje`. Ejemplo completo de Fase 3: `herramientas/ejemplos/fase3/generar.mjs`.
   - **Resumen completo de mejoras 3D/2D (Fases 1A–3):** ver [`documento/mejoras_motor_3d_2d.md`](mejoras_motor_3d_2d.md).
-  - **`desenfoque: px`** (luces, sombras suaves, niebla, fondo fuera de foco) y **`mezcla`**: `suma` o `pantalla` para brillos y luz, `multiplicar` para sombras, además de `superponer`, `aclarar` y `oscurecer`. Se heredan a las partes hijas y sirven también en instancias. Con desenfoque, el relleno sale de color plano (el degradado se ignora).
+  - **`desenfoque: px`** (luces, sombras suaves, niebla, fondo fuera de foco) y **`mezcla`**: `suma` o `pantalla` para brillos y luz, `multiplicar` para sombras, además de `superponer`, `aclarar` y `oscurecer`. Se heredan a las partes hijas y sirven también en instancias. Con el desenfoque de siempre, el relleno sale de color plano (el degradado se ignora).
+  - **`desenfoque: "capa"` en la escena** (fase B de mejoras v2, **recomendado en historias nuevas**): cada grupo que empieza a desenfocarse se dibuja entero, con sus partes, en un lienzo aparte a resolución reducida, y se desenfoca de verdad. Conserva los degradados (los resplandores y las luces lejanas ya no salen como discos planos) y es más rápido al exportar (en Vuelo 143, escena 3: 3,3 s contra 2,3 s por 3 cuadros). El tamaño del desenfoque es el mismo. Sin el campo, todo queda como antes. Ejemplo: `herramientas/ejemplos/mejoras_v2/fase_b/`.
+  - **`huecos`** (fase B de mejoras v2): en una parte o un objeto con forma, `huecos: [[[x, y], ...] | {rect | circulo | elipse | poligono, en?}, ...]` agrega contornos interiores que dejan ver lo de atrás (aros de ruedas, marcos, ventanas, arcos). Una máscara (`recortar`) con huecos también recorta con huecos.
+  - **`suave: true`** (fase B de mejoras v2): el contorno se dibuja curvo por los puntos medios de sus lados (pasa cerca de los puntos, sin picos). Nubes, arbustos, copas de árboles y manchas con pocos puntos (regla 50).
+  - **`pivote` en un objeto de la escena** (fase B de mejoras v2): gira y escala sobre ese punto (un farol que se mece colgado de su gancho) y no sobre sus pies (`ancla`), que siguen sirviendo para `en`, las claves x / y, el orden por profundidad y las sombras.
+  - **Personajes expresivos y movimiento orgánico** (fase C de mejoras v2, `Organico.js`; ejemplo: `herramientas/ejemplos/mejoras_v2/fase_c/`). Todo depende solo del instante, así que se exporta igual en paralelo:
+    - **`oscilar: {prop, amp, periodo, fase?}`** y **`ruido: {prop, amp, frecuencia?, semilla?}`** (uno o una lista), en partes y objetos: se SUMAN a lo que digan las claves. `prop`: `x`, `y`, `rotacion`, `escala`, `escala_x`, `escala_y`, `sesgo_x`, `sesgo_y`, `opacidad`. Respirar (`escala_y` 0.014 sobre el borde de abajo del torso), mecer flores o carteles, aleteo (`escala_x` de un ala), temblor de mano o cámara en mano. **Reemplazan a las claves horneadas cada 50 ms** (el documento pesa cientos de veces menos).
+    - **`parpadeo: {cada?, duracion?, semilla?, cerrado?}`** en el ojo (con `pivote` en su centro): lo aplasta a ratos, en momentos que varían con la semilla. Los dos ojos con la MISMA semilla (parpadean juntos).
+    - **`expresiones`** en cada parte de la cara: `{"<nombre>": "<forma>" | {forma?, x?, y?, rotacion?, escala_x?, escala_y?, opacidad?}}` (`x`, `y` y `rotacion` se suman; escalas y opacidad multiplican; la forma es una de sus `formas`, con los mismos puntos). El objeto (dibujo o instancia) elige con **`expresion: [[t, "<nombre>" | null, ms?]]`** (null = neutra; ms: lo que tarda el paso, 200). Ejemplo: boca `{sorpresa: "o", feliz: "sonrisa"}`, cejas `{sorpresa: {y: -8}}`, ojos `{feliz: {escala_y: 0.72}}`, mejillas `{feliz: {opacidad: 2.2}}`.
+    - **`mirar_a: [[t, "<objeto>" | "<instancia>::<parte>" | [x, y] | null]]`** + **`mirar_ojos: {"<pupila>": radio_px}`** (+ `mirar_mezcla`, 250 ms) en el objeto: las pupilas se corren hacia lo que mira, hasta su radio. Pupila + radio caben dentro del blanco del ojo.
+    - **`cinta: {puntos: ["<grupo>" | ["<grupo>", [dx, dy]], ...], grosor: g | [g0, g1, g2?]}`** en una parte SIN forma: el motor dibuja en cada cuadro una banda suave entre 2 o 3 articulaciones (hombro, codo, mano), con el codo redondeado y tapas redondas. Brazos y piernas sin cortes al doblar (reglas 8, 9 y 51). Lleva `color` / `degradado` / `borde`. Las articulaciones son partes encadenadas (`hombro > codo > mano`) con `pivote: [0, 0]` y claves de rotación; **no** las escondas con `visible: false` (escondería también a la mano): dales una forma mínima transparente. La mano va en un grupo dibujado DESPUÉS de la manga, y nace dentro de su puño (regla 67).
+    - Un péndulo que cuelga (`inercia`, la bufanda) no reacciona a un salto vertical: para que rebote, el cuerpo tiene que moverse de costado o girar.
+  - **Efectos de ambiente** (fase E1 de mejoras v2, `Ambiente.js`; ejemplo: `herramientas/ejemplos/mejoras_v2/fase_e/`). También dependen solo del instante:
+    - **`clima: {tipo: "lluvia" | "nieve" | "polvo", cantidad?, zona?: [x0, y0, x1, y1], velocidad?, largo?, grosor?, viento?, semilla?, densidad?, piso?, salpicar?}`** en una parte (u objeto) sin forma, con `color` y `opacidad`: el motor dibuja las gotas, copos o motas en cada cuadro. Profundidad = varias capas: lejos (finas, lentas, poca opacidad, detrás), medio y cerca (gruesas, rápidas, delante de todo). `piso` + `salpicar` (capa) hacen salpicaduras donde cae la lluvia.
+    - **`relampago: [[t, intensidad], …]`** en una parte: destello doble que se SUMA a su opacidad. Úsalo en un cielo claro con `mezcla: "suma"` detrás de la carpa o los edificios (los recorta) y en un velo delante de todo con poca intensidad (0.1–0.2), y un respingo del personaje unos 100 ms después. Más de 0.7 en el cielo lava todo el cuadro.
+    - **Titileo de una lámpara:** `ruido` sobre `opacidad` (y un poco de `escala`) en su resplandor.
+    - **Profundidad de campo:** `distancia` en cada objeto (0 = en foco; negativo = delante) + **`camara.foco: {plano: n | [[t, n, interp?], …], fuerza? (4), max? (14)}`** en la escena, con `desenfoque: "capa"`. Desenfoque extra = fuerza·|distancia − plano|, hasta max. Animando `plano` se pasa el foco de un objeto a otro.
+    - **`estilo.color: {saturacion? (1), temperatura? (-1 frío … 1 cálido), tinte?: "#hex", fuerza?}`** (animable en las claves del estilo): da el color de la escena. Con `color` también se aplican `brillo` y `contraste`.
+    - Las patas que nacen dentro del cuerpo van en una capa por DEBAJO del cuerpo; si van encima, su borde de arriba se ve como un rectángulo sobre la panza.
+  - **Cine** (fase E2 de mejoras v2; ejemplo: `herramientas/ejemplos/mejoras_v2/fase_e2/`):
+    - **`gestos: [{tipo, t, duracion?, fuerza?}]`** en un objeto o parte (con `pivote` donde apoya; en un objeto, los pies): principios de animación sin escribir claves de escala. `anticipacion` (se aplasta antes de t y suelta en t), `estirar` (se estira justo después de t: al despegar o al caer rápido), `aterrizar` (se aplasta al tocar el piso en t y rebota hasta quedar quieto), `asentarse` (`prop`, `amp`: lo que sigue moviéndose al detenerse, como una antena, un pelo o una cola). Un salto: `anticipacion` + `estirar` en el despegue y `aterrizar` en la llegada, con claves `y` "salir" al subir y "entrar" al bajar.
+    - **`estela: true | {copias?, paso?, opacidad?, desenfoque?}`** en un objeto sin padre: desenfoque de movimiento. Al compilar se ponen debajo copias suyas con las claves atrasadas; quieto no se ven. Para lo rápido: una pelota, un golpe, un avión.
+    - **`camara.movimientos: [{tipo: acercar | alejar | paneo | grua, desde, hasta, a?, zoom?, arco?, curva?}]`**: se vuelven claves de la cámara ("suave" por defecto). `grua` va por un arco (`arco` px). Se pueden juntar (`alejar` + `grua` en el mismo tramo).
+    - **`camara.mano: true | {amplitud?, velocidad?, desde?, hasta?, semilla?}`**: cámara en mano, un vaivén lento que se suma al resto. 3 a 6 px alcanzan.
+    - **`estilo.pelicula: {grano?, vineta?, parpadeo?, rayas?, polvo?}`**: textura de cine, siempre suave (grano 0.05, rayas 0.1 como máximo).
+    - **`estilo.transiciones: [{tipo: iris | barrido | fundido, sentido: abre | cierra, desde, hasta, centro?: [fx, fy], direccion?, color?, borde?}]`**: van encima de todo. "cierra" deja tapado hasta la siguiente; si la primera es "abre", la escena empieza tapada. Para unir dos escenas, la primera cierra y la siguiente abre (en el iris, sobre el personaje).
+    - La sombra de un personaje que salta no es una parte suya: es un objeto aparte que sigue su `x`, se queda en el suelo (`claves.capa` si pasa detrás de algo) y se achica y aclara cuando él sube.
+  - **Movimientos reales** (fase F de mejoras v2, `herramientas/movimiento/`; ejemplo: `herramientas/ejemplos/mejoras_v2/fase_f/`): gestos sacados de captura de movimiento de personas (base de CMU) para saludar, sentarse, saltar...
+    - **Catálogo:** `herramientas/movimiento/gestos/<nombre>.json` (hoy: `saludar` de frente, `sentarse` y `saltar` de perfil). Cada uno guarda de qué grabación salió y su licencia.
+    - **Cuerpo con esqueleto:** `cuerpo(n, {vista, en, alto, ropa, prefijo})` (`movimiento/cuerpo.mjs`): pelvis > torso > cabeza / hombro > codo > mano y pelvis > cadera > rodilla > tobillo, con brazos y piernas en cinta. Un personaje propio sirve si sus partes se llaman igual (o con `partes` para renombrar) y cuelgan igual: brazos y piernas hacia abajo en reposo, torso y cabeza hacia arriba.
+    - **Usarlo en un generador:** `aplicarGesto(objeto, cargarGesto("sentarse"), {desde, alto, raizEn: "pelvis", pies: piesCuerpo(alto), prefijo?, lado?, intensidad?, velocidad?, mezcla?, partes?})`. `raizEn` mueve la pelvis con la cadera del actor y `pies` corrige su altura para que el pie apoyado toque el piso (si no, el cuerpo dibujado, con otras proporciones, flota o se hunde). Entra y sale suave desde la pose que tenga.
+    - **De frente las piernas pueden salir cruzadas** (el actor no estaba justo de frente): usar solo del torso para arriba (`partes: {cadera_i: null, ...}`). De perfil se lee mejor todo el cuerpo.
+    - **El catálogo crece cuando una historia lo necesita** (regla del usuario, 2026-12-26): nada de descargar por adelantado.
+    - **Agregar un gesto:** buscarlo en el índice de la base (`cmu-mocap-index-text.txt` del repositorio una-dinosauria/cmu-mocap), **pedir permiso para descargarlo** (nombre, origen y tamaño) a `herramientas/movimiento/fuentes/` (fuera del repositorio), mirarlo con `node herramientas/movimiento/revisar.mjs <bvh> --vista perfil --cada 0.25 --hoja /tmp/x.png` para elegir el tramo (el cuadro 0 de CMU es una pose de calibración en T), sumarlo en `GESTOS` de `catalogo.mjs` y correr `node herramientas/movimiento/catalogo.mjs <nombre>`.
   - **Partículas:** `suave: "si"` (bordes difusos), `opacidad` (máxima, 0.9 por defecto) y `mezcla: "suma" | "pantalla"`. Con `suave` y `suma` la niebla y el fuego dejan de verse como manchas.
     - **Rendimiento (optimizado en Fase 2):** las partículas `suave: "si"` ahora usan un caché acotado de sprites pre-renderizados (`drawImage` en lugar de `createRadialGradient` por partícula en cada cuadro), las sombras 2D/3D reutilizan un pool de lienzos offscreen con caja ajustada al área de sombra y `obtenerPuntosContorno` usa un índice `Map` cacheado por `WeakMap`. Aun así, con cientos de partículas conviene probar la fluidez en el navegador.
     - **Lluvia:** las partículas son puntos redondos y no se leen como lluvia. Conviene usar trazos finos inclinados que caen en bucle, cada uno desfasado (`lluviaTrazos` en `ejemplos/bobbie/escenas.mjs`).
@@ -338,7 +413,8 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
    - **`pivote` en un objeto de primer nivel** (Vuelo 143, fase L2, 2026-12-24): un objeto suelto de la escena **ignora `pivote`**: gira y escala sobre su origen (`en`). Probado: un cuadro en (320, 320) con `pivote: [320, 320]` y 45° terminó en (0, 452); el mismo dentro de un grupo giró en su lugar. Una cabeza que debía girar desde la nuca se fue ~150 px al rotar 8°. Lo que gira sobre un punto propio va **dentro** de un grupo: `G("x_o", [0, 0], [G("x", [0, 0], partes, {pivote, claves})])`. Ejemplo: `piloto` en `vuelo143/lugares.mjs`.
    - **`subir` actualiza por nombre** (Sin remitente, 2026-12-24): si ya hay una escena con el mismo nombre en el proyecto, `autoria.mjs subir` la REEMPLAZA (con respaldo en `versiones_eventos`) y no hace caso de `--capitulo`. Para tener una versión aparte hay que cambiarle el nombre. Antes de re-subir, comprobar que el usuario no la editó: en el respaldo, `fecha_actualizacion` tiene que ser igual a `fecha_creacion`, o si no, descompilar y comparar.
    - **Desenfoque y lugares lejanos** (Vuelo 143, escena 3, 2026-12-24; **corregido en el motor**): el desenfoque dibuja la figura lejos y deja solo su sombra borrosa. Con una distancia fija (20 000 px del lienzo), lo que quedaba justo a esa distancia a la derecha (las nubes de otro plano) se veía nítido dentro del cuadro, solo a ciertos tamaños (1080 de ancho sí, 180 no). `ImprimirAnimacion.pintarGrupoAnimacion` ahora calcula la distancia según la figura. **Revisar a tamaño de exportación:** un render chico puede no mostrar errores que dependen del tamaño del lienzo.
-   - **Resplandor dentro de un grupo con desenfoque** (Sin remitente, 2026-12-24): el desenfoque pinta cada figura con su color plano (la sombra borrosa no lleva degradado), así que un `resplandor` (círculo con degradado radial) dentro de un grupo borroso sale como un **disco lleno**. Las luces van fuera del grupo con desenfoque.
+   - **Resplandor dentro de un grupo con desenfoque** (Sin remitente, 2026-12-24): el desenfoque pinta cada figura con su color plano (la sombra borrosa no lleva degradado), así que un `resplandor` (círculo con degradado radial) dentro de un grupo borroso sale como un **disco lleno**. Las luces van fuera del grupo con desenfoque. **Desde la fase B de mejoras v2 se evita con `desenfoque: "capa"` en la escena.**
+   - **Campos nuevos del pintado en el backend** (fase B de mejoras v2, 2026-12-26): `lista_pintado` tiene su propio esquema en `backend/modelo/Animacion.js`; `huecos` y `suave` se descartaban en silencio hasta agregarlos ahí. **Después de subir algo con un campo nuevo, mirarlo en Mongo**, también los campos anidados.
    - **Degradado de un círculo o una elipse:** sus coordenadas son locales, desde el centro de la pieza (`lin([0, -ry], [0, ry], ...)`), no las del cuadro. Con las del cuadro, toda la pieza toma el primer color: las cabezas de los pilotos salieron claras, como calvas.
    - **Claves x/y de una PARTE:** si la parte tiene `en` (un círculo, por ejemplo), son su **posición** en el asset. Si es un polígono
      sin `en`, son un **desplazamiento**. Para animar algo pequeño que se mueve (vaho, chispas), usar polígonos sin `en`.

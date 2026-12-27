@@ -16,6 +16,10 @@ export {GestionEvento, estadisticasCacheSprites} from "./src/Clases/EditorEvento
 export {estadisticasPoolLienzos} from "./src/Clases/EditorAnimacion/ImprimirAnimacion.js";
 export * as Fisica from "./src/Clases/EditorEvento/Fisica.js";
 export * as Claves from "./src/Clases/EditorEvento/Claves.js";
+export * as Ik from "./src/Clases/EditorEvento/Ik.js";
+export * as Agarre from "./src/Clases/EditorEvento/Agarre.js";
+export * as Organico from "./src/Clases/EditorEvento/Organico.js";
+export * as Ambiente from "./src/Clases/EditorEvento/Ambiente.js";
 export * as Compilador from "./src/Clases/Autoria/Compilador.js";
 export * as Render from "./src/Clases/Autoria/Render.js";
 export * as Dialogos from "./src/Clases/EditorEvento/Dialogos.js";

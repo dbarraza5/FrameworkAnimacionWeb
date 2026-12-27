@@ -21,6 +21,21 @@
 //     acuarela: {desplazar: 3, escala: 18, velocidad: 0.3, lavado: 1.5, borde: 0.5, transparencia: 0.12},
 //     // --- pantalla CRT (fase 9): va al final de todo ---
 //     pantalla: {barrido: 0.3, curvatura: 0.1, aberracion: 1.5, ruido: 0.04, vineta: 0.4, parpadeo: 0.03},
+//     // --- color de la escena (fase E1 de mejoras v2): sepia para un recuerdo, frio para una tormenta ---
+//     color: {saturacion: 1, temperatura: 0, tinte: "#c8a070", fuerza: 0.6},
+//       (saturacion 0 = blanco y negro; temperatura -1 frio .. 1 calido; tinte + fuerza: tine la imagen por su luz.
+//        Con color, y sin paleta, tambien cuentan brillo y contraste.)  Animables: saturacion, temperatura, tinte (fuerza).
+//     // --- textura de cine (fase E2 de mejoras v2): siempre suave ---
+//     pelicula: {grano: 0.06, vineta: 0.3, parpadeo: 0.03, rayas: 0.2, polvo: 0.2, semilla: 1},
+//       (grano que cambia a 24 cuadros por segundo, bordes oscuros, luz que tiembla apenas, rayas verticales y motas
+//        de polvo que aparecen un cuadro y se van)
+//     // --- transiciones dentro de la escena (fase E2): al final de todo, tapan la imagen con un color ---
+//     transiciones: [{tipo: "iris", sentido: "abre", desde: 0, hasta: 900, centro: [0.5, 0.55]},
+//                    {tipo: "barrido", sentido: "cierra", desde: 9000, hasta: 9600, direccion: "derecha"}],
+//       (iris: circulo que se cierra o se abre sobre centro [fx, fy] del cuadro (0..1); barrido: un borde que cruza
+//        el cuadro hacia direccion (derecha, izquierda, arriba, abajo); fundido: todo a la vez. "cierra" deja la
+//        imagen tapada hasta la transicion siguiente; si la primera es "abre", la escena empieza tapada.
+//        color ("#000000"), borde: px de borde suave (8). Para unir dos escenas: la primera cierra, la segunda abre.)
 //     // --- animar el estilo (fase 5: game boy) ---   (claves.estatica anima pantalla.ruido)
 //     claves: {brillo: [[0, -0.3], [11000, 0.2, "suave"]], contraste: [...]},
 //   }
@@ -39,7 +54,7 @@
 // Todos los tamanos van en pixeles de un video de 720 de ancho (se escalan con la salida).
 
 // propiedades del estilo que se pueden animar con estilo.claves (t en ms de la escena)
-export const ANIMABLES = ["brillo", "contraste", "estatica"];   // estatica: el ruido de estilo.pantalla
+export const ANIMABLES = ["brillo", "contraste", "estatica", "saturacion", "temperatura", "tinte"];   // estatica: el ruido de estilo.pantalla; tinte: color.fuerza
 const SUAVE = (u) => u * u * (3 - 2 * u);
 function valorClaves(lista, t) {
     const l = [...lista].map((k) => [Number(k[0]), Number(k[1]), k[2] || "lineal"]).sort((a, b) => a[0] - b[0]);
@@ -58,6 +73,7 @@ export function estiloEn(estilo, t) {
         if (!ANIMABLES.includes(prop) || !Array.isArray(estilo.claves[prop]) || !estilo.claves[prop].length) continue;
         const v = valorClaves(estilo.claves[prop], t);
         if (prop === "estatica") r.pantalla = {...(estilo.pantalla || {}), ruido: Math.max(0, Math.min(1, v))};
+        else if (prop === "saturacion" || prop === "temperatura" || prop === "tinte") r.color = {...(r.color || estilo.color || {}), [prop === "tinte" ? "fuerza" : prop]: v};
         else r[prop] = v;
     }
     return r;
@@ -174,6 +190,50 @@ export function normalizarEstilo(e) {
             if (!(pp[k] >= 0 && pp[k] <= max)) errores.push(`estilo.pantalla.${k}: de 0 a ${max}`);
         r.pantalla = pp;
     }
+    if (e.color !== undefined) {
+        const c = e.color || {};
+        if (typeof c !== "object" || Array.isArray(c)) errores.push("estilo.color es {saturacion?, temperatura?, tinte?, fuerza?}");
+        const cc = {saturacion: num(c.saturacion, 1), temperatura: num(c.temperatura, 0), fuerza: num(c.fuerza, c.tinte ? 0.5 : 0)};
+        if (c.tinte !== undefined) { if (!colorRgb(c.tinte)) errores.push("estilo.color.tinte: un color (#rrggbb)"); else cc.tinte = c.tinte; }
+        if (!(cc.saturacion >= 0 && cc.saturacion <= 3)) errores.push("estilo.color.saturacion: de 0 a 3 (1 = sin cambio, 0 = blanco y negro)");
+        if (!(cc.temperatura >= -1 && cc.temperatura <= 1)) errores.push("estilo.color.temperatura: de -1 (frio) a 1 (calido)");
+        if (!(cc.fuerza >= 0 && cc.fuerza <= 1)) errores.push("estilo.color.fuerza: de 0 a 1 (cuanto tine el tinte)");
+        r.color = cc;
+    }
+    if (e.pelicula !== undefined) {
+        const p = e.pelicula === true ? {} : (e.pelicula || {});
+        if (typeof p !== "object" || Array.isArray(p)) errores.push("estilo.pelicula es true o {grano?, vineta?, parpadeo?, rayas?, polvo?, semilla?}");
+        const malos = Object.keys(p).filter((k) => !CAMPOS_PELICULA.includes(k));
+        if (malos.length) errores.push(`estilo.pelicula: campos desconocidos ${malos.join(", ")} (validos: ${CAMPOS_PELICULA.join(", ")})`);
+        const pp = {grano: num(p.grano, 0.06), vineta: num(p.vineta, 0.3), parpadeo: num(p.parpadeo, 0.03), rayas: num(p.rayas, 0.2), polvo: num(p.polvo, 0.2), semilla: num(p.semilla, 1)};
+        for (const [k, max] of [["grano", 0.5], ["vineta", 1], ["parpadeo", 0.3], ["rayas", 1], ["polvo", 1]])
+            if (!(pp[k] >= 0 && pp[k] <= max)) errores.push(`estilo.pelicula.${k}: de 0 a ${max}`);
+        if (!Number.isFinite(pp.semilla)) errores.push("estilo.pelicula.semilla es un numero");
+        r.pelicula = pp;
+    }
+    if (e.transiciones !== undefined) {
+        const l = Array.isArray(e.transiciones) ? e.transiciones : [e.transiciones], ok = [];
+        l.forEach((tr, i) => {
+            const d = `estilo.transiciones[${i}]`;
+            if (!tr || typeof tr !== "object" || Array.isArray(tr)) { errores.push(`${d}: es {tipo, sentido, desde, hasta, centro?, direccion?, color?, borde?}`); return; }
+            const malos = Object.keys(tr).filter((k) => !CAMPOS_TRANSICION.includes(k));
+            if (malos.length) { errores.push(`${d}: campos desconocidos ${malos.join(", ")} (validos: ${CAMPOS_TRANSICION.join(", ")})`); return; }
+            if (!TIPOS_TRANSICION.includes(tr.tipo)) { errores.push(`${d}: tipo "${tr.tipo}" desconocido (validos: ${TIPOS_TRANSICION.join(", ")})`); return; }
+            if (tr.sentido !== "abre" && tr.sentido !== "cierra") { errores.push(`${d}: sentido es "abre" (destapa la imagen) o "cierra" (la tapa)`); return; }
+            const t0 = Number(tr.desde), t1 = Number(tr.hasta);
+            if (!Number.isFinite(t0) || !Number.isFinite(t1) || t1 <= t0) { errores.push(`${d}: desde y hasta son ms, con hasta > desde`); return; }
+            const c = tr.centro === undefined ? [0.5, 0.5] : tr.centro;
+            if (!Array.isArray(c) || c.length !== 2 || !c.every((v) => Number.isFinite(v) && v >= -0.5 && v <= 1.5)) { errores.push(`${d}: centro es [fx, fy], fracciones del cuadro (0..1; [0.5, 0.5] = el medio)`); return; }
+            const dir = tr.direccion === undefined ? "derecha" : tr.direccion;
+            if (!DIRECCIONES.includes(dir)) { errores.push(`${d}: direccion es ${DIRECCIONES.join(", ")}`); return; }
+            const color = tr.color === undefined ? "#000000" : tr.color;
+            if (!colorRgb(color)) { errores.push(`${d}: color es #rrggbb`); return; }
+            const borde = num(tr.borde, 8);
+            if (!(borde >= 0 && borde <= 400)) { errores.push(`${d}: borde es px de 0 a 400`); return; }
+            ok.push({tipo: tr.tipo, sentido: tr.sentido, desde: t0, hasta: t1, centro: [c[0], c[1]], direccion: dir, color, borde});
+        });
+        if (ok.length) r.transiciones = ok.sort((a, b) => a.desde - b.desde);
+    }
     if (e.claves !== undefined) {
         const cl = e.claves || {};
         if (typeof cl !== "object" || Array.isArray(cl)) errores.push("estilo.claves es {brillo?|contraste?: [[t, v, interp?]...]}");
@@ -187,7 +247,28 @@ export function normalizarEstilo(e) {
     return {estilo: errores.length ? null : r, errores};
 }
 
+const CAMPOS_PELICULA = ["grano", "vineta", "parpadeo", "rayas", "polvo", "semilla"];
+export const TIPOS_TRANSICION = ["iris", "barrido", "fundido"];
+const CAMPOS_TRANSICION = ["tipo", "sentido", "desde", "hasta", "centro", "direccion", "color", "borde"];
+const DIRECCIONES = ["derecha", "izquierda", "arriba", "abajo"];
+
 const luz = (d, i) => (0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]) / 255;
+
+// color de la escena (fase E1 de mejoras v2): brillo y contraste (solo sin paleta), saturacion, temperatura y tinte
+function ajustarColor(d, w, h, c, bc) {
+    const sat = c.saturacion, tem = c.temperatura, f = c.tinte ? c.fuerza : 0, ti = c.tinte ? colorRgb(c.tinte) : null;
+    const con = bc ? bc.contraste : 1, bri = bc ? bc.brillo : 0;
+    if (sat === 1 && !tem && !f && con === 1 && !bri) return;
+    const k = 1.1 / 255, cl = (v) => (v < 0 ? 0 : v > 255 ? 255 : v);
+    for (let i = 0, n = w * h * 4; i < n; i += 4) {
+        let r = d[i], g = d[i + 1], b = d[i + 2];
+        if (con !== 1 || bri) { r = ((r / 255 - 0.5) * con + 0.5 + bri) * 255; g = ((g / 255 - 0.5) * con + 0.5 + bri) * 255; b = ((b / 255 - 0.5) * con + 0.5 + bri) * 255; }
+        if (sat !== 1) { const L = 0.299 * r + 0.587 * g + 0.114 * b; r = L + (r - L) * sat; g = L + (g - L) * sat; b = L + (b - L) * sat; }
+        if (tem) { r += 32 * tem; g += 6 * tem; b -= 32 * tem; }
+        if (f) { const L = 0.299 * r + 0.587 * g + 0.114 * b; r += (L * ti[0] * k - r) * f; g += (L * ti[1] * k - g) * f; b += (L * ti[2] * k - b) * f; }
+        d[i] = cl(r); d[i + 1] = cl(g); d[i + 2] = cl(b);
+    }
+}
 
 // ---- textura de papel: ruido de valor (grano) + ruido estirado (fibras), fijo a la pantalla ----
 const hash2 = (x, y) => { let h = (x * 374761393 + y * 668265263) | 0; h = (h ^ (h >>> 13)) * 1274126177 | 0; return ((h ^ (h >>> 16)) >>> 0) / 4294967295; };
@@ -255,6 +336,87 @@ export function acuarela(d, w, h, ac, escala, t = 0) {
     if (ac.transparencia > 0) {
         const a = ac.transparencia;
         for (let i = 0; i < N * 4; i += 4) { d[i] = d[i] * (1 - a) + 250 * a; d[i + 1] = d[i + 1] * (1 - a) + 246 * a; d[i + 2] = d[i + 2] * (1 - a) + 236 * a; }
+    }
+}
+
+// ---- textura de cine (fase E2): grano a 24 cuadros/s, vineta, parpadeo de la luz, rayas y motas de polvo ----
+export function pelicula(d, w, h, p, escala, t = 0) {
+    const cuadro = Math.floor(t / (1000 / 24)), s = Math.round(p.semilla * 7919);
+    const al = (a, b) => hash2(a + s, b + cuadro * 977);
+    const luzF = 1 + p.parpadeo * (al(3, 5) - 0.5) * 2;
+    const celda = Math.max(1, Math.round(1.4 * escala));
+    const g = p.grano * 255 * 1.4, v = p.vineta;
+    // rayas de este cuadro: x, ancho, cuanto aclaran
+    const rayas = [];
+    for (let k = 0; k < 3; k++) if (al(11 + k, 17) < p.rayas * 0.45) rayas.push([al(13 + k, 19) * w, Math.max(1, escala * (0.6 + al(15 + k, 23))), 40 + 50 * al(17 + k, 29)]);
+    for (let y = 0; y < h; y++) {
+        const ny = (y / h) * 2 - 1, cy = Math.floor(y / celda);
+        for (let x = 0; x < w; x++) {
+            const i = (y * w + x) * 4, nx = (x / w) * 2 - 1;
+            let m = luzF;
+            if (v) m *= 1 - v * Math.pow(Math.min(1, (nx * nx + ny * ny) / 2), 1.3);
+            const n = g ? (hash2(Math.floor(x / celda) + cuadro * 131 + s, cy + cuadro * 71) - 0.5) * g : 0;
+            d[i] = Math.min(255, Math.max(0, d[i] * m + n)); d[i + 1] = Math.min(255, Math.max(0, d[i + 1] * m + n)); d[i + 2] = Math.min(255, Math.max(0, d[i + 2] * m + n));
+        }
+    }
+    for (const [rx, ra, rl] of rayas) {
+        const x0 = Math.max(0, Math.floor(rx - ra)), x1 = Math.min(w - 1, Math.ceil(rx + ra)), y0 = Math.floor(al(31, Math.round(rx)) * h * 0.4), y1 = h - Math.floor(al(37, Math.round(rx)) * h * 0.3);
+        for (let y = y0; y < y1; y++) for (let x = x0; x <= x1; x++) {
+            const i = (y * w + x) * 4, f = rl * Math.max(0, 1 - Math.abs(x - rx) / (ra + 0.5));
+            d[i] = Math.min(255, d[i] + f); d[i + 1] = Math.min(255, d[i + 1] + f); d[i + 2] = Math.min(255, d[i + 2] + f);
+        }
+    }
+    // motas: puntos oscuros (polvo) que duran un cuadro
+    const nm = Math.round(p.polvo * 8);
+    for (let k = 0; k < nm; k++) {
+        if (al(41 + k, 43) > 0.55) continue;
+        const mx = al(47 + k, 53) * w, my = al(59 + k, 61) * h, mr = escala * (0.8 + 2.2 * al(67 + k, 71));
+        for (let y = Math.max(0, Math.floor(my - mr)); y <= Math.min(h - 1, Math.ceil(my + mr)); y++)
+            for (let x = Math.max(0, Math.floor(mx - mr)); x <= Math.min(w - 1, Math.ceil(mx + mr)); x++) {
+                const q = 1 - Math.hypot(x - mx, y - my) / mr;
+                if (q <= 0) continue;
+                const i = (y * w + x) * 4, f = 1 - 0.7 * Math.min(1, q * 2);
+                d[i] *= f; d[i + 1] *= f; d[i + 2] *= f;
+            }
+    }
+}
+
+// ---- transiciones (fase E2): cuanto tapa en t (0 = nada, 1 = todo) y la mascara de cada tipo ----
+export function transicionEn(lista, t) {
+    if (!lista || !lista.length) return null;
+    let act = null;
+    for (const tr of lista) if (tr.desde <= t) act = tr;
+    if (!act) return lista[0].sentido === "abre" ? {tr: lista[0], a: 1} : null;
+    const u = Math.max(0, Math.min(1, (t - act.desde) / (act.hasta - act.desde))), e = u * u * (3 - 2 * u);
+    const a = act.sentido === "cierra" ? e : 1 - e;
+    return a > 0 ? {tr: act, a} : null;
+}
+export function transicion(d, w, h, lista, escala, t) {
+    const est = transicionEn(lista, t);
+    if (!est) return;
+    const {tr, a} = est, col = colorRgb(tr.color), b = Math.max(0.5, tr.borde * escala);
+    const paso = (v) => (v <= -b / 2 ? 0 : v >= b / 2 ? 1 : (v + b / 2) / b);   // 0 -> 1 a lo largo del borde suave
+    let cubre;
+    if (tr.tipo === "fundido") cubre = () => a;
+    else if (tr.tipo === "iris") {
+        const cx = tr.centro[0] * w, cy = tr.centro[1] * h;
+        const rmax = Math.max(Math.hypot(cx, cy), Math.hypot(w - cx, cy), Math.hypot(cx, h - cy), Math.hypot(w - cx, h - cy)) + b;
+        const r = rmax * (1 - a);
+        if (a >= 1) cubre = () => 1;
+        else cubre = (x, y) => paso(Math.hypot(x - cx, y - cy) - r);
+    } else {
+        // barrido: el borde avanza hacia direccion; detras queda tapado (al cerrar) o destapado (al abrir)
+        const horiz = tr.direccion === "derecha" || tr.direccion === "izquierda", largo = (horiz ? w : h) + b;
+        const avance = (tr.sentido === "cierra" ? a : 1 - a) * largo - b / 2;
+        const coord = tr.direccion === "derecha" ? (x) => x : tr.direccion === "izquierda" ? (x) => w - x : tr.direccion === "abajo" ? (x, y) => y : (x, y) => h - y;
+        // al cerrar tapa lo que el borde ya cruzo; al abrir destapa lo que ya cruzo
+        cubre = tr.sentido === "cierra" ? (x, y) => 1 - paso(coord(x, y) - avance) : (x, y) => paso(coord(x, y) - avance);
+    }
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+        const c = cubre(x + 0.5, y + 0.5);
+        if (c <= 0) continue;
+        const i = (y * w + x) * 4;
+        d[i] += (col[0] - d[i]) * c; d[i + 1] += (col[1] - d[i + 1]) * c; d[i + 2] += (col[2] - d[i + 2]) * c;
     }
 }
 
@@ -451,6 +613,7 @@ export function aplicarEstilo(ctx, estilo, x = 0, y = 0, w = ctx.canvas.width, h
         const m = mapaPapel(w, h, e.papel, escala), k = e.papel.intensidad;
         for (let j = 0, i = 0; j < w * h; j++, i += 4) { const f = 1 + m[j] * k; d[i] = Math.min(255, d[i] * f); d[i + 1] = Math.min(255, d[i + 1] * f); d[i + 2] = Math.min(255, d[i + 2] * f); }
     }
+    if (e.color) ajustarColor(d, w, h, e.color, e.paleta ? null : {contraste: e.contraste, brillo: e.brillo});
     let puntos = null;
     if (e.tramado === "semitono") puntos = semitono(d, w, h, e, escala);
     else if (e.tramado === "lineas") tramarLineas(d, w, h, e, escala);
@@ -460,6 +623,7 @@ export function aplicarEstilo(ctx, estilo, x = 0, y = 0, w = ctx.canvas.width, h
         for (let k = 0, i = 0; k < w * h; k++, i += 4) if (borde[k]) { d[i] = c[0]; d[i + 1] = c[1]; d[i + 2] = c[2]; d[i + 3] = 255; }
     }
     if (e.pantalla && !puntos) pantalla(d, w, h, e.pantalla, escala, t);
+    if (!puntos) acabado(d, w, h, e, escala, t);
     ctx.putImageData(img, x, y);
     if (puntos) {
         // los puntos se dibujan con el ctx (circulos suaves), recortados a la region; el contorno va encima
@@ -476,6 +640,17 @@ export function aplicarEstilo(ctx, estilo, x = 0, y = 0, w = ctx.canvas.width, h
             for (let k = 0, i = 0; k < w * h; k++, i += 4) if (borde[k]) { d2[i] = c[0]; d2[i + 1] = c[1]; d2[i + 2] = c[2]; d2[i + 3] = 255; }
             ctx.putImageData(img2, x, y);
         }
+        if (e.pelicula || e.transiciones) {
+            const img3 = ctx.getImageData(x, y, w, h);
+            acabado(img3.data, w, h, e, escala, t);
+            ctx.putImageData(img3, x, y);
+        }
     }
     return true;
+}
+
+// lo ultimo del cuadro: textura de cine y transiciones (fase E2)
+function acabado(d, w, h, e, escala, t) {
+    if (e.pelicula) pelicula(d, w, h, e.pelicula, escala, t);
+    if (e.transiciones) transicion(d, w, h, e.transiciones, escala, t);
 }

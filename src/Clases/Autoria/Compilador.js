@@ -19,15 +19,42 @@
 //    giro?: {desde, hasta, ms, interp?, modo?}  (atajo: claves de rotacion en bucle)
 //    formas?: {clave: FORMA}  (morphing: formas de destino; claves.forma: [[t, "clave" | "", interp?]])
 //    inercia?: true | {rigidez?, amortiguacion?, fuerza?, limite?, punta?}  (movimiento secundario: pendulo con resorte)
-//    ik?: {hasta, punta: [x,y], objetivo, doblez?: 1|-1, orientar?}  (cinematica inversa de 2 huesos; claves.ik_peso 0..1)
+//    ik?: {hasta, punta: [x,y], objetivo, doblez?: 1|-1, orientar?, suave?: 0..1}  (cinematica inversa de 2 huesos; claves.ik_peso 0..1;
+//      suave: desde esa fraccion del largo el brazo se estira cada vez menos, no queda recto de golpe)
+//    claves.capa: [[t, capa]...]  (orden entre hermanos animable; siempre salta, sin interpolar)
+//    oscilar?: {prop, amp, periodo (ms), fase? (0..1)} | [...]  (seno sumado a la propiedad: respirar, mecer; fase C v2, Organico.js)
+//    ruido?: {prop, amp, frecuencia? (Hz), semilla?} | [...]  (ruido suave sumado: temblor, camara en mano)
+//      prop: x | y | rotacion | escala | escala_x | escala_y | sesgo_x | sesgo_y | opacidad
+//    parpadeo?: {cada? (ms, 3500), duracion? (ms, 160), semilla?, cerrado? (0.1)}  (aplasta escala_y sobre el pivote, a ratos)
+//    expresiones?: {"<nombre>": "<forma>" | {forma?, x?, y?, rotacion?, escala_x?, escala_y?, sesgo_x?, sesgo_y?, opacidad?}}
+//      (que hace esta parte en cada expresion; la elige el objeto con expresion: [[t, "<nombre>" | null, ms?]])
+//    cinta?: {puntos: ["<grupo>" | ["<grupo>", [dx, dy]], ...2 o 3], grosor: g | [g0, g1, g2?]}  (banda suave entre
+//      articulaciones, con tapas redondas: un brazo o una pierna sin cortes; reemplaza a la forma; lleva color/degradado)
+//    relampago?: [[t, intensidad?]...]  (destello doble sumado a la opacidad: una capa de luz; fase E1 v2, Ambiente.js)
+//    gestos?: [{tipo: anticipacion|estirar|aterrizar|asentarse, t, duracion?, fuerza?, prop?, amp?}]  (principios de animacion:
+//      se aplasta antes de t, se estira, se aplasta al caer y rebota, o sigue un poco al detenerse; sobre su pivote; fase E2 v2)
+//    clima?: {tipo: lluvia | nieve | polvo, cantidad?, zona?: [x0, y0, x1, y1], velocidad?, largo?, grosor?,
+//      viento?: grados | [[t, grados]...], densidad?: 0..1 | [[t, v]...], semilla?, piso?: y, salpicar?: n}
+//      (gotas, copos o motas que el motor rehace en cada cuadro; reemplaza a la forma; color, opacidad, mezcla y
+//      desenfoque de la parte; varias partes a distinta capa = capas de profundidad)
 //    colores?: {clave: "#color" | {color?, borde?, degradado?}}  (misma geometria, otro color: se interpola)
 //    degradado?: {tipo: "lineal", de, a, colores: [[pos, color]...]} | {tipo: "radial", centro, radio, colores}
+//    huecos?: [[[x, y]...] | {rect | circulo | elipse | poligono, en?}, ...]  (contornos interiores: se ve lo de atras; fase B v2)
+//    suave?: true  (el contorno se dibuja curvo por los puntos medios de sus lados: sin picos; fase B v2)
 //    desenfoque?: px, mezcla?: normal|suma|pantalla|multiplicar|superponer|aclarar|oscurecer  (se heredan)
 //    facetas?: {luz: [x, y, z] | luces: [[t, [x, y, z]]...], detalle?, relieve?, azar?, semilla?, sombra?, luzMax?}  (low poly: triangulos con luz por cara, Facetas.js)
 //    partes?: [PARTE...]}
 // ESCENA
 //   {tipo: "escena", nombre, duracion, profundidad?: bool, precision?: "decimal", gravedad?, eventos?: [...],
+//    desenfoque?: "capa" | "sombra"  (capa: cada grupo borroso se dibuja entero en un lienzo aparte y se desenfoca de
+//      verdad: conserva degradados y es mas rapido al exportar; sombra (por defecto): el metodo de siempre),
+//    camara.foco?: {plano: n | [[t, n, interp?]...], fuerza?: px por unidad (4), max?: px (14)}  (profundidad de campo:
+//      cada objeto con distancia: n se desenfoca segun |distancia - plano|; plano animable = cambio de foco; fase E1 v2)
 //    camara?: {centro: [x,y], zoom?, tamano?: [w,h], sigue?: "<objeto>" | {objeto, suavizado?, desplazar?, limites?}, claves?, bucle?, temblor?: {desde, hasta, amplitud?, entrada?, decae?} | [...], nombre?, capa?},
+//    camara.movimientos?: [{tipo: acercar|alejar|paneo|grua, desde, hasta, a?: [x, y], zoom?, arco?, curva?}]  (atajos -> claves; fase E2 v2)
+//    camara.mano?: true | {amplitud?: px, velocidad?, desde?, hasta?, semilla?}  (camara en mano: vaiven suave sumado; fase E2 v2)
+//    estilo.pelicula?: {grano?, vineta?, parpadeo?, rayas?, polvo?, semilla?}  (textura de cine; fase E2 v2)
+//    estilo.transiciones?: [{tipo: iris|barrido|fundido, sentido: abre|cierra, desde, hasta, centro?: [fx, fy], direccion?, color?, borde?}]  (fase E2 v2)
 //    tres_d?: true | {cerca?, lejos?, piso?, zbuffer?, luz?: {..., cielo?, suelo?}, niebla?: {color?, desde?, hasta?, densidad?, claves?}, contorno?: true | {color?, grosor?, umbral?}},
 //    objetos: [OBJETO...], efectos?: [EFECTO...],
 //    fps_animacion?: 1..60  (stop-motion: las poses cambian a ese ritmo),
@@ -47,6 +74,16 @@
 //   instancia: {instancia: "<nombre del asset>", nombre?, en: [x,y] (pies), ancla?: [x,y],
 //               escala?: n | [sx, sy], espejo?, rotacion?, plano?, capa?, borde?, fisica?: "fijo"|"rigido"|"desarmar"|{...},
 //               evento?, bucle?, desfase?, version?, opacidad?, visible?,
+//               pivote?: [x, y]  (gira y escala sobre ese punto y no sobre los pies (ancla); fase B v2),
+//               agarre?: [[t, "<mano>" | null, [dx, dy]?]...], agarre_gira?, agarre_mezcla?: ms  (la mano que lo sostiene cambia
+//                 con el tiempo; su ancla queda en la mano; null = lo suelta y vuelve a sus claves; Agarre.js),
+//               estela?: true | {copias?, paso?: ms, opacidad?, desenfoque?}  (desenfoque de movimiento: copias atrasadas y
+//                 transparentes debajo; en objetos sin padre; fase E2 v2, Estela.js),
+//               expresion?: [[t, "<nombre>" | null, ms?]...]  (expresion de la cara: cada parte con expresiones hace lo
+//                 suyo; null = neutra; ms: lo que tarda el paso, 200 por defecto; fase C v2),
+//               mirar_a?: [[t, "<objeto>" | "<instancia>::<parte>" | [x, y] | null]...], mirar_ojos: {"<parte>": radio_px},
+//                 mirar_mezcla?: ms  (las pupilas se corren hacia lo que mira, hasta su radio; null = al frente),
+//               distancia?: n  (para camara.foco: 0 = el plano del sujeto, mas = mas lejos, menos = mas cerca),
 //               acciones?: [[t, "<evento>", bucle?]...]  (desde t ms reproduce ese evento desde su comienzo; bucle por defecto true),
 //               claves_partes?: {"<parte>": {rotacion|escala_x|escala_y|opacidad: [[t, v, interp?]], peso?: [[t, 0..1]]}}  (claves de una parte del asset en esta instancia; t de la escena; peso mezcla con la animacion del asset),
 //               claves?: {x|y: [[t, v_pies, interp?]], ...}, repetir?,
@@ -70,6 +107,10 @@ import {normalizarEstilo} from "../EditorEvento/Estilo";
 import {PROPIEDADES, INTERPOLACIONES, MODOS_BUCLE, PISTA_FORMA, formasCompatibles, valorEn, puntosBezier} from "../EditorEvento/Claves";
 import {GENERADORES, expandirGenerador, claveTemblor} from "./Generadores";
 import {PISTA_PESO} from "../EditorEvento/Ik";
+import {PROPS_ORGANICAS, PUNTOS_CINTA, TIPOS_GESTO} from "../EditorEvento/Organico";
+import {expandirEstelas} from "./Estela";
+import {movimientosCamara, normalizarMano, claveMano} from "./Camara";
+import {TIPOS_CLIMA, contornosClima, figurasClima} from "../EditorEvento/Ambiente";
 import {prepararFormato} from "./Formatos";
 import {expandirPasos} from "./Pasos";
 import {prepararGrupos, limitesGrupos} from "../EditorAnimacion/Miniatura";
@@ -360,12 +401,12 @@ function puntosDeForma(p, E, donde) {
 }
 
 // Poligono cerrado: una RECTA por lado; el pintado recorre el PUNTO1 de cada recta.
-function figurasDePoligono(pts) {
+function figurasDePoligono(pts, prefijo = "") {
     const lista_figuras = [], contorno = [];
     pts.forEach((a, i) => {
         const b = pts[(i + 1) % pts.length];
         const cx = (a[0] + b[0]) / 2, cy = (a[1] + b[1]) / 2;
-        const nombre = "frec" + i;
+        const nombre = prefijo + "frec" + i;
         lista_figuras.push({nombre, tipo_figura: "RECTA",
             atributos: {x1: a[0] - cx, y1: a[1] - cy, x2: b[0] - cx, y2: b[1] - cy, cx, cy}});
         contorno.push({nombre, componente: "PUNTO1"});
@@ -392,7 +433,12 @@ function compilarClaves(claves, E, donde, ajuste) {
             if (esForma) {
                 if (!Array.isArray(k) || !num(k[0]) || typeof k[1] !== "string") { E.error(donde, `clave de forma invalida: ${JSON.stringify(k)} (se espera [t_ms, "nombre de la parte con la forma", interp?])`); continue; }
             } else if (!Array.isArray(k) || !num(k[0]) || !num(k[1])) { E.error(donde, `clave de ${prop} invalida: ${JSON.stringify(k)} (se espera [t_ms, valor, interp?])`); continue; }
-            const interp = normalizarInterp(k[2], E, donde);
+            let interp = normalizarInterp(k[2], E, donde);
+            // capa (fase A de mejoras v2): un orden no se interpola, salta en cada clave
+            if (PROPIEDADES[prop] && PROPIEDADES[prop].salta) {
+                if (k[2] !== undefined && k[2] !== "mantener") E.aviso(donde, `claves.${prop}: siempre salta (se ignora la interpolacion "${k[2]}")`);
+                interp = "mantener";
+            }
             pista.push({t: Math.round(k[0]), v: ajuste && !esForma ? ajuste(prop, k[1]) : k[1], interp});
         }
         pista.sort((a, b) => a.t - b.t);
@@ -421,12 +467,14 @@ function aplicarComunes(g, p, E, donde) {
             if (!p.pivote) E.aviso(donde, "inercia sin pivote: la parte cuelga de su origen (pone pivote: [x, y] donde se sujeta)");
         }
     }
+    compilarOrganico(g, p, E, donde);
     if (p.ik !== undefined) {                              // fase 2 de capacidades (se valida al final: validarIk)
         const k = p.ik;
         if (!k || typeof k !== "object" || typeof k.hasta !== "string" || typeof k.objetivo !== "string") E.error(donde, "ik es {hasta: \"<segundo hueso>\", punta: [x, y], objetivo: \"<grupo>\", doblez?: 1 | -1, orientar?: \"<grupo>\"}");
         else if (k.punta !== undefined && !par(k.punta)) E.error(donde, "ik.punta es [x, y] (en coordenadas del segundo hueso)");
         else if (k.doblez !== undefined && k.doblez !== 1 && k.doblez !== -1) E.error(donde, "ik.doblez es 1 o -1");
-        else g.ik = {hasta: k.hasta, punta: k.punta || [0, 0], objetivo: k.objetivo, ...(k.doblez ? {doblez: k.doblez} : {}), ...(k.orientar ? {orientar: k.orientar} : {})};
+        else if (k.suave !== undefined && !(num(k.suave) && k.suave > 0 && k.suave < 1)) E.error(donde, "ik.suave es un numero entre 0 y 1 (0.9: desde el 90 % del largo el brazo se estira cada vez menos)");
+        else g.ik = {hasta: k.hasta, punta: k.punta || [0, 0], objetivo: k.objetivo, ...(k.doblez ? {doblez: k.doblez} : {}), ...(k.orientar ? {orientar: k.orientar} : {}), ...(k.suave ? {suave: k.suave} : {})};
     }
     if (p.visible === false) g.visible = false;
     if (num(p.opacidad)) g.opacidad = Math.max(0, Math.min(1, p.opacidad));
@@ -561,6 +609,33 @@ function aplicarForma(g, p, E, donde) {
         const {lista_figuras, contorno} = figurasDePoligono(pts);
         g.lista_figuras = lista_figuras;
         g.lista_pintado = [{color: p.color || "#888888", visible: true, elementos: [contorno]}];
+        // fase B de mejoras v2: huecos (contornos interiores, relleno par-impar) y contorno suave
+        if (p.huecos !== undefined) {
+            const hs = Array.isArray(p.huecos) ? p.huecos : null;
+            if (!hs || !hs.length) E.error(donde, "huecos es una lista de contornos: [[x, y], ...] o {rect | circulo | elipse | poligono, en?}");
+            else hs.forEach((h, k) => {
+                const dd = `${donde} › huecos[${k}]`;
+                let hp = null;
+                if (Array.isArray(h)) {
+                    if (h.length >= 3 && h.every(par)) hp = h.map(([x, y]) => [x, y]);
+                    else E.error(dd, "un hueco necesita al menos 3 puntos [x, y]");
+                } else if (h && typeof h === "object") {
+                    const pp = puntosDeForma(h, E, dd), off = h.en === undefined ? [0, 0] : h.en;
+                    if (!par(off)) E.error(dd, "en es [x, y]");
+                    else if (pp) hp = pp.map(([x, y]) => [x + off[0], y + off[1]]);
+                    else E.error(dd, "un hueco es [[x, y], ...] o {rect | circulo | elipse | poligono, en?}");
+                } else E.error(dd, "un hueco es [[x, y], ...] o {rect | circulo | elipse | poligono, en?}");
+                if (!hp) return;
+                const hf = figurasDePoligono(hp, `h${k}_`);
+                g.lista_figuras.push(...hf.lista_figuras);
+                g.lista_pintado[0].elementos.push(hf.contorno);
+            });
+            if (g.lista_pintado[0].elementos.length > 1) g.lista_pintado[0].huecos = true;
+        }
+        if (p.suave !== undefined) {
+            if (typeof p.suave !== "boolean") E.error(donde, "suave es true o false (contorno curvo por los puntos medios)");
+            else if (p.suave) g.lista_pintado[0].suave = true;
+        }
         g.color = p.borde || p.color || "#2b2b2b";
         const dg = compilarDegradado(p.degradado, E, donde);
         if (dg) {
@@ -587,7 +662,15 @@ function compilarPartes(partes, padre, E, nombres, salida, prefijo) {
         const en = p.en === undefined ? [0, 0] : p.en;
         if (!par(en)) E.error(donde, "en es [x, y]");
         const g = grupoBase(p.nombre, padre, en[0] || 0, en[1] || 0, num(p.capa) ? p.capa : i);
-        if (!aplicarForma(g, p, E, donde) && !(p.partes && p.partes.length)) {
+        // fase C v2: una cinta se dibuja con un contorno que el motor rehace en cada cuadro (Organico.js);
+        // aca va uno provisorio con la misma cantidad de puntos
+        if (p.cinta !== undefined) {
+            if (FORMAS.some((f) => p[f] !== undefined) || p.crudo !== undefined) E.error(donde, "una cinta no lleva otra forma (poligono, rect...): su forma sale de sus puntos");
+            const prov = Array.from({length: PUNTOS_CINTA}, (_, k) => [Math.round(Math.cos(2 * Math.PI * k / PUNTOS_CINTA) * 60) / 10, Math.round(Math.sin(2 * Math.PI * k / PUNTOS_CINTA) * 60) / 10]);
+            p = {...p, poligono: prov};
+        }
+        if (p.clima !== undefined) compilarClima(g, p, E, donde);
+        else if (!aplicarForma(g, p, E, donde) && !(p.partes && p.partes.length)) {
             E.aviso(donde, "parte sin forma ni partes (no se dibuja nada)");
         }
         aplicarComunes(g, p, E, donde);
@@ -640,6 +723,246 @@ function compilarFormas(g, p, E, nombres, salida, donde) {
     if (conColor) g.forma_color = true;
     const pista = g.claves && g.claves[PISTA_FORMA];
     if (pista) for (const c of pista) if (c.v && c.v !== p.nombre && formas[c.v] !== undefined) c.v = `${p.nombre}${SEP_FORMA}${c.v}`;
+}
+
+// Fase C de mejoras v2 (Organico.js): oscilar, ruido, parpadeo, expresiones y cinta de una parte
+function compilarOrganico(g, p, E, donde) {
+    const props = (nombre, campos, req) => {
+        if (p[nombre] === undefined) return;
+        const l = Array.isArray(p[nombre]) ? p[nombre] : [p[nombre]];
+        const ok = [];
+        for (const o of l) {
+            if (!o || typeof o !== "object" || Array.isArray(o)) { E.error(donde, `${nombre} es {${campos.join(", ")}} o una lista de ellos`); continue; }
+            const malos = Object.keys(o).filter((k) => !campos.includes(k));
+            if (malos.length) { E.error(donde, `${nombre}: campos desconocidos ${malos.join(", ")} (validos: ${campos.join(", ")})`); continue; }
+            if (!PROPS_ORGANICAS.includes(o.prop)) { E.error(donde, `${nombre}.prop "${o.prop}" desconocida (validas: ${PROPS_ORGANICAS.join(", ")})`); continue; }
+            const malNum = campos.filter((k) => k !== "prop" && o[k] !== undefined && !num(o[k]));
+            if (malNum.length) { E.error(donde, `${nombre}: ${malNum.join(", ")} son numeros`); continue; }
+            if (req.some((k) => o[k] === undefined)) { E.error(donde, `${nombre} necesita ${req.join(" y ")}`); continue; }
+            if (nombre === "oscilar" && o.periodo <= 0) { E.error(donde, "oscilar.periodo (ms) tiene que ser mayor que 0"); continue; }
+            ok.push({...o});
+        }
+        if (ok.length) g[nombre] = ok.length === 1 ? ok[0] : ok;
+        if (ok.some((o) => ["rotacion", "escala", "escala_x", "escala_y", "sesgo_x", "sesgo_y"].includes(o.prop)) && !p.pivote) E.aviso(donde, `${nombre} gira o escala sin pivote: lo hace sobre el origen de la parte (pone pivote: [x, y])`);
+    };
+    props("oscilar", ["prop", "amp", "periodo", "fase"], ["amp", "periodo"]);
+    props("ruido", ["prop", "amp", "frecuencia", "semilla"], ["amp"]);
+    if (p.gestos !== undefined) {
+        const l = Array.isArray(p.gestos) ? p.gestos : [p.gestos], CAMPOS = ["tipo", "t", "duracion", "fuerza", "prop", "amp"], ok = [];
+        for (const o of l) {
+            if (!o || typeof o !== "object" || Array.isArray(o)) { E.error(donde, "gestos es [{tipo, t, duracion?, fuerza?}] (tipos: " + Object.keys(TIPOS_GESTO).join(", ") + ")"); continue; }
+            const malos = Object.keys(o).filter((k) => !CAMPOS.includes(k));
+            if (malos.length) { E.error(donde, `gestos: campos desconocidos ${malos.join(", ")} (validos: ${CAMPOS.join(", ")})`); continue; }
+            if (!TIPOS_GESTO[o.tipo]) { E.error(donde, `gesto "${o.tipo}" desconocido (validos: ${Object.keys(TIPOS_GESTO).join(", ")})`); continue; }
+            if (!num(o.t)) { E.error(donde, `gesto ${o.tipo}: falta t (ms; en la anticipacion, el instante en que suelta)`); continue; }
+            const malNum = ["duracion", "fuerza", "amp"].filter((k) => o[k] !== undefined && !num(o[k]));
+            if (malNum.length || (o.duracion !== undefined && o.duracion <= 0)) { E.error(donde, `gesto ${o.tipo}: duracion (ms, > 0), fuerza y amp son numeros`); continue; }
+            if (o.prop !== undefined && (o.tipo !== "asentarse" || !PROPS_ORGANICAS.includes(o.prop))) { E.error(donde, `gesto ${o.tipo}: prop solo va en asentarse (${PROPS_ORGANICAS.join(", ")})`); continue; }
+            ok.push({...o, t: Math.round(o.t)});
+        }
+        if (ok.length) {
+            g.gestos = ok.sort((a, b) => a.t - b.t);
+            if (!p.pivote && !p.ancla) E.aviso(donde, "gestos sin pivote: se aplasta y estira sobre el origen (en un objeto, sus pies; en una parte, pone pivote donde apoya)");
+        }
+    }
+    if (p.relampago !== undefined) {
+        const l = p.relampago;
+        if (!Array.isArray(l) || !l.length || !l.every((k) => (num(k) && k >= 0) || (Array.isArray(k) && num(k[0]) && (k[1] === undefined || num(k[1]))))) E.error(donde, "relampago es [[t, intensidad?], ...] (o [t, t, ...])");
+        else g.relampago = l.map((k) => (Array.isArray(k) ? (k[1] !== undefined ? [Math.round(k[0]), k[1]] : [Math.round(k[0])]) : [Math.round(k)])).sort((a, b) => a[0] - b[0]);
+    }
+    if (p.parpadeo !== undefined) {
+        const b = p.parpadeo === true ? {} : p.parpadeo;
+        const CAMPOS = ["cada", "duracion", "semilla", "cerrado"];
+        if (!b || typeof b !== "object" || Array.isArray(b)) E.error(donde, "parpadeo es true o {cada?: ms, duracion?: ms, semilla?, cerrado?: 0..1}");
+        else {
+            const malos = Object.keys(b).filter((k) => !CAMPOS.includes(k) || !num(b[k]));
+            if (malos.length) E.error(donde, `parpadeo: campos desconocidos o no numericos ${malos.join(", ")} (validos: ${CAMPOS.join(", ")})`);
+            else {
+                g.parpadeo = {...b};
+                if (!p.pivote) E.aviso(donde, "parpadeo sin pivote: el ojo se aplasta hacia su origen (pone pivote en el centro del ojo)");
+            }
+        }
+    }
+    if (p.expresiones !== undefined) {
+        const ex = p.expresiones, CAMPOS = ["forma", "x", "y", "rotacion", "escala_x", "escala_y", "sesgo_x", "sesgo_y", "opacidad"];
+        if (!ex || typeof ex !== "object" || Array.isArray(ex)) E.error(donde, "expresiones es {\"<nombre>\": \"<forma>\" | {forma?, x?, y?, rotacion?, escala_x?, escala_y?, opacidad?}}");
+        else {
+            const r = {};
+            for (const [nombre, v0] of Object.entries(ex)) {
+                const v = typeof v0 === "string" ? {forma: v0} : v0;
+                const dd = `${donde} › expresiones.${nombre}`;
+                if (!v || typeof v !== "object" || Array.isArray(v)) { E.error(dd, "se espera \"<forma>\" o {forma?, x?, y?, rotacion?, ...}"); continue; }
+                const malos = Object.keys(v).filter((k) => !CAMPOS.includes(k));
+                if (malos.length) { E.error(dd, `campos desconocidos ${malos.join(", ")} (validos: ${CAMPOS.join(", ")})`); continue; }
+                if (v.forma !== undefined && !(p.formas && p.formas[v.forma] !== undefined) && !(p.colores && p.colores[v.forma] !== undefined)
+                    && !(Array.isArray(p.partes) && p.partes.some((h) => h && h.nombre === `${p.nombre}${SEP_FORMA}${v.forma}`))) {   /* (o la parte oculta que deja el descompilador) */ E.error(dd, `la parte no tiene la forma "${v.forma}" (ponla en formas)`); continue; }
+                const malNum = CAMPOS.filter((k) => k !== "forma" && v[k] !== undefined && !num(v[k]));
+                if (malNum.length) { E.error(dd, `${malNum.join(", ")} son numeros`); continue; }
+                if ((v.escala_x !== undefined && v.escala_x === 0) || (v.escala_y !== undefined && v.escala_y === 0)) { E.error(dd, "una escala nunca es 0 (usa 0.05)"); continue; }
+                r[nombre] = {...v};
+            }
+            if (Object.keys(r).length) g.expresiones = r;
+            if (Object.values(r).some((v) => v.rotacion || v.escala_x !== undefined || v.escala_y !== undefined) && !p.pivote) E.aviso(donde, "expresiones que giran o escalan sin pivote: lo hacen sobre el origen de la parte");
+        }
+    }
+    if (p.cinta !== undefined) {
+        const c = p.cinta;
+        const punto = (x) => typeof x === "string" || (Array.isArray(x) && typeof x[0] === "string" && (x[1] === undefined || par(x[1])));
+        if (!c || typeof c !== "object" || !Array.isArray(c.puntos) || c.puntos.length < 2 || c.puntos.length > 3 || !c.puntos.every(punto)) E.error(donde, "cinta es {puntos: [\"<grupo>\" | [\"<grupo>\", [dx, dy]], ...] (2 o 3), grosor: g | [g0, g1, g2?]}");
+        else if (Object.keys(c).some((k) => !["puntos", "grosor"].includes(k))) E.error(donde, "cinta: campos validos puntos y grosor");
+        else {
+            const gr = c.grosor === undefined ? [12] : Array.isArray(c.grosor) ? c.grosor : [c.grosor];
+            if (!gr.length || gr.length > 3 || !gr.every((v) => num(v) && v > 0)) E.error(donde, "cinta.grosor es un numero (px) o [g0, g1, g2?], mayores que 0");
+            else g.cinta = {puntos: c.puntos.map((x) => (Array.isArray(x) ? (x[1] ? [x[0], [x[1][0], x[1][1]]] : x[0]) : x)), grosor: gr.length === 1 ? gr[0] : [...gr]};
+        }
+    }
+}
+
+// clima (fase E1 v2): valida y arma las figuras del primer cuadro (el motor las rehace en cada uno)
+const CAMPOS_CLIMA = ["tipo", "cantidad", "zona", "velocidad", "largo", "grosor", "viento", "densidad", "semilla", "piso", "salpicar"];
+function compilarClima(g, p, E, donde) {
+    const c = p.clima;
+    const claves = (v) => num(v) || (Array.isArray(v) && v.length && v.every((k) => Array.isArray(k) && num(k[0]) && num(k[1])));
+    if (!c || typeof c !== "object" || Array.isArray(c)) { E.error(donde, "clima es {tipo: lluvia | nieve | polvo, cantidad?, zona?, velocidad?, viento?, densidad?, ...}"); return; }
+    const malos = Object.keys(c).filter((k) => !CAMPOS_CLIMA.includes(k));
+    if (malos.length) { E.error(donde, `clima: campos desconocidos ${malos.join(", ")} (validos: ${CAMPOS_CLIMA.join(", ")})`); return; }
+    if (!TIPOS_CLIMA[c.tipo]) { E.error(donde, `clima.tipo "${c.tipo}" desconocido (validos: ${Object.keys(TIPOS_CLIMA).join(", ")})`); return; }
+    if (FORMAS.some((k) => p[k] !== undefined) || p.crudo !== undefined || p.cinta !== undefined) { E.error(donde, "una parte con clima no lleva otra forma: sus figuras son las gotas"); return; }
+    for (const k of ["velocidad", "largo", "grosor", "semilla", "piso", "salpicar"]) if (c[k] !== undefined && !num(c[k])) { E.error(donde, `clima.${k} es un numero`); return; }
+    if (c.cantidad !== undefined && !(Number.isInteger(c.cantidad) && c.cantidad >= 1 && c.cantidad <= 600)) { E.error(donde, "clima.cantidad es un entero de 1 a 600"); return; }
+    if (c.salpicar !== undefined && (c.piso === undefined || c.tipo !== "lluvia" || !(Number.isInteger(c.salpicar) && c.salpicar >= 0 && c.salpicar <= 100))) { E.error(donde, "clima.salpicar (un entero hasta 100) es de la lluvia y necesita piso"); return; }
+    if (c.zona !== undefined && !(Array.isArray(c.zona) && c.zona.length === 4 && c.zona.every(num) && c.zona[2] > c.zona[0] && c.zona[3] > c.zona[1])) { E.error(donde, "clima.zona es [x0, y0, x1, y1] (en coordenadas de la parte)"); return; }
+    for (const k of ["viento", "densidad"]) if (c[k] !== undefined && !claves(c[k])) { E.error(donde, `clima.${k} es un numero o [[t, valor], ...]`); return; }
+    g.clima = JSON.parse(JSON.stringify(c));
+    aplicarForma(g, {...p, poligono: [[0, 0], [1, 0], [0, 1]]}, E, donde);       // (color, borde, degradado de la parte)
+    const {lista_figuras, elementos} = figurasClima(contornosClima(g.clima, 0));
+    g.lista_figuras = lista_figuras;
+    g.lista_pintado[0].elementos = elementos;
+}
+
+// cintas: sus puntos son grupos del mismo dibujo / asset
+function validarCintas(grupos, E) {
+    const nombres = new Set(grupos.map((g) => g.nombre));
+    for (const g of grupos) {
+        if (!g.cinta || g._virtual) continue;
+        for (const x of g.cinta.puntos) {
+            const n = Array.isArray(x) ? x[0] : x;
+            if (!nombres.has(n)) E.error(g.nombre, `cinta: no existe el grupo "${n}" (los puntos son partes del mismo dibujo)`);
+            else if (n === g.nombre) E.error(g.nombre, "cinta: un punto no puede ser la misma cinta");
+        }
+    }
+}
+
+// expresion y mirada de un objeto (dibujo o instancia)
+function compilarCara(g, o, E, donde, miradas) {
+    if (o.expresion !== undefined) {
+        const l = o.expresion, salida = [];
+        if (!Array.isArray(l) || !l.length) E.error(donde, "expresion es [[t, \"<nombre>\" | null, ms?], ...]");
+        else for (const k of l) {
+            if (!Array.isArray(k) || !num(k[0]) || !(typeof k[1] === "string" || k[1] === null) || (k[2] !== undefined && !(num(k[2]) && k[2] >= 0))) { E.error(donde, `expresion: clave invalida ${JSON.stringify(k)} (se espera [t_ms, "<nombre>" | null, ms?])`); continue; }
+            salida.push({t: Math.round(k[0]), e: k[1] === "neutro" ? null : k[1], ...(k[2] !== undefined ? {ms: Math.round(k[2])} : {})});
+        }
+        salida.sort((a, b) => a.t - b.t);
+        for (let i = 1; i < salida.length; i++) if (salida[i].t === salida[i - 1].t) E.error(donde, `expresion: dos claves en t=${salida[i].t}`);
+        if (salida.length) g.expresion = salida;
+    }
+    if (o.mirar_a !== undefined) {
+        const l = o.mirar_a, salida = [];
+        const ok = (a) => a === null || typeof a === "string" || par(a);
+        if (!Array.isArray(l) || !l.length) E.error(donde, "mirar_a es [[t, \"<objeto>\" | [x, y] | null], ...]");
+        else for (const k of l) {
+            if (!Array.isArray(k) || !num(k[0]) || !ok(k[1])) { E.error(donde, `mirar_a: clave invalida ${JSON.stringify(k)} (se espera [t_ms, "<objeto>" | [x, y] | null])`); continue; }
+            salida.push({t: Math.round(k[0]), a: Array.isArray(k[1]) ? [k[1][0], k[1][1]] : k[1]});
+        }
+        salida.sort((a, b) => a.t - b.t);
+        const ojos = o.mirar_ojos;
+        if (!ojos || typeof ojos !== "object" || Array.isArray(ojos) || !Object.keys(ojos).length || !Object.values(ojos).every((r) => num(r) && r > 0)) E.error(donde, "mirar_a necesita mirar_ojos: {\"<parte>\": radio_px, ...} (las pupilas)");
+        else if (salida.length) {
+            g.mirar_a = salida;
+            g.mirar_ojos = {...ojos};
+            if (o.mirar_mezcla !== undefined) {
+                if (!(num(o.mirar_mezcla) && o.mirar_mezcla >= 0)) E.error(donde, "mirar_mezcla es un tiempo en ms (0 o mas)");
+                else g.mirar_mezcla = Math.round(o.mirar_mezcla);
+            }
+            miradas.push({g, donde});
+        }
+    } else if (o.mirar_ojos !== undefined || o.mirar_mezcla !== undefined) E.error(donde, "mirar_ojos y mirar_mezcla van con mirar_a");
+}
+
+// los ojos son partes del objeto y lo que mira existe
+function validarMiradas(miradas, grupos, porNombre, assetDe, E) {
+    if (!miradas.length) return;
+    const mapa = new Map(grupos.map((g) => [g.nombre, g]));
+    const dentroDe = (n, raiz) => { const vistos = new Set(); for (let x = mapa.get(n); x && !vistos.has(x.nombre); x = mapa.get(x.nodo_padre)) { if (x.nombre === raiz) return true; vistos.add(x.nombre); } return false; };
+    for (const {g, donde} of miradas) {
+        const a = g.instancia ? assetDe.get(g.nombre) : null;
+        for (const parte of Object.keys(g.mirar_ojos)) {
+            if (g.instancia) { if (a && Array.isArray(a.partes) && !a.partes.includes(parte)) E.error(donde, `mirar_ojos: el asset no tiene la parte "${parte}"`); }
+            else if (!dentroDe(parte, g.nombre) || parte === g.nombre) E.error(donde, `mirar_ojos: "${parte}" no es una parte de este objeto`);
+        }
+        for (const k of g.mirar_a) {
+            if (typeof k.a !== "string") continue;
+            if (k.a.includes(SEP_INSTANCIA)) {
+                const [obj, parte] = k.a.split(SEP_INSTANCIA);
+                const inst = porNombre.get(obj), ai = inst ? assetDe.get(inst.nombre) : null;
+                if (!ai) E.error(donde, `mirar_a en t=${k.t}: "${obj}" no es una instancia de la escena`);
+                else if (Array.isArray(ai.partes) && !ai.partes.includes(parte)) E.error(donde, `mirar_a en t=${k.t}: el asset no tiene la parte "${parte}"`);
+                else k.a = `${inst.nombre}${SEP_INSTANCIA}${parte}`;
+                continue;
+            }
+            const h = mapa.get(k.a) || porNombre.get(k.a);
+            if (!h) E.error(donde, `mirar_a en t=${k.t}: no existe "${k.a}"`);
+            else k.a = h.nombre;
+        }
+    }
+}
+
+// Agarre (fase A de mejoras v2; Agarre.js): [[t, "<mano>" | null, [dx, dy]?], ...]
+function compilarAgarre(g, o, E, donde, agarres) {
+    const lista = o.agarre;
+    if (!Array.isArray(lista) || !lista.length) { E.error(donde, "agarre es [[t, \"<grupo que lo sostiene>\" | null, [dx, dy]?], ...]"); return; }
+    const salida = [];
+    for (const k of lista) {
+        if (!Array.isArray(k) || !num(k[0]) || !(typeof k[1] === "string" || k[1] === null) || (k[2] !== undefined && !par(k[2]))) {
+            E.error(donde, `agarre: tramo invalido ${JSON.stringify(k)} (se espera [t_ms, "<grupo>" | null, [dx, dy]?])`); continue;
+        }
+        salida.push({t: Math.round(k[0]), de: k[1], ...(k[2] ? {en: [k[2][0], k[2][1]]} : {})});
+    }
+    salida.sort((a, b) => a.t - b.t);
+    for (let i = 1; i < salida.length; i++) if (salida[i].t === salida[i - 1].t) E.error(donde, `agarre: dos tramos en t=${salida[i].t}`);
+    if (o.agarre_gira !== undefined && typeof o.agarre_gira !== "boolean") E.error(donde, "agarre_gira es true o false");
+    if (o.agarre_mezcla !== undefined && !(num(o.agarre_mezcla) && o.agarre_mezcla >= 0)) E.error(donde, "agarre_mezcla es un tiempo en ms (0 o mas)");
+    if (!salida.length) return;
+    g.agarre = salida;
+    if (o.agarre_gira) g.agarre_gira = true;
+    if (num(o.agarre_mezcla) && o.agarre_mezcla > 0) g.agarre_mezcla = Math.round(o.agarre_mezcla);
+    if (o.padre !== undefined) E.aviso(donde, "agarre con padre: la mano manda mientras lo sostiene; suelto vuelve a seguir al padre");
+    agarres.push({g, donde});
+}
+
+// las manos de los agarres existen (un grupo de la escena o "<instancia>::<parte>") y no son el objeto ni algo suyo
+function validarAgarres(agarres, grupos, porNombre, assetDe, E) {
+    if (!agarres.length) return;
+    const mapa = new Map(grupos.map((g) => [g.nombre, g]));
+    const dentroDe = (n, raiz) => { const vistos = new Set(); for (let x = mapa.get(n); x && !vistos.has(x.nombre); x = mapa.get(x.nodo_padre)) { if (x.nombre === raiz) return true; vistos.add(x.nombre); } return false; };
+    for (const {g, donde} of agarres) {
+        for (const k of g.agarre) {
+            if (k.de === null) continue;
+            if (k.de.includes(SEP_INSTANCIA)) {
+                const [obj, parte] = k.de.split(SEP_INSTANCIA);
+                const inst = porNombre.get(obj), a = inst ? assetDe.get(inst.nombre) : null;
+                if (!a) E.error(donde, `agarre en t=${k.t}: "${obj}" no es una instancia de la escena (la mano "${k.de}")`);
+                else if (Array.isArray(a.partes) && !a.partes.includes(parte)) E.error(donde, `agarre en t=${k.t}: el asset "${inst.instancia.nombre}" no tiene la parte "${parte}"`);
+                else if (inst === g) E.error(donde, `agarre en t=${k.t}: un objeto no se sostiene a si mismo`);
+                else k.de = `${inst.nombre}${SEP_INSTANCIA}${parte}`;
+                continue;
+            }
+            const h = mapa.get(k.de) || porNombre.get(k.de);
+            if (!h) E.error(donde, `agarre en t=${k.t}: no existe el grupo "${k.de}" (una parte de un dibujo, un objeto o "<instancia>::<parte>")`);
+            else if (h === g || dentroDe(h.nombre, g.nombre)) E.error(donde, `agarre en t=${k.t}: "${k.de}" es el mismo objeto o una parte suya`);
+            else k.de = h.nombre;
+        }
+    }
 }
 
 // IK: el segundo hueso es hijo directo, el objetivo existe y no es parte de la cadena.
@@ -871,6 +1194,7 @@ export function compilarAsset(def, buscarSonido) {
     if (grupos.length === 1) E.error("asset", "no tiene partes");
     validarFormas(grupos, E);
     validarIk(grupos, E);
+    validarCintas(grupos, E);
     // sin duracion ni eventos: dura lo que tarden en cerrar todos sus bucles juntos (minimo comun multiplo), asi el
     // reinicio del asset no corta ninguno; si no hay bucles, o el multiplo es enorme, 1000 ms como antes
     const mcmBucles = def && !def.eventos && !num(def.duracion) ? mcm(periodosDeBucle(def.partes)) : 0;
@@ -956,8 +1280,7 @@ function compilarEnganches(enganches, grupos, E) {
 // YA tiene claves x / y, el temblor se SUMA a ese movimiento (antes las reemplazaba y la camara
 // quedaba quieta en el centro): fuera de la ventana del temblor quedan sus claves; dentro, cada
 // clave del temblor vale "donde va la camara en ese instante" + la sacudida.
-function temblorSobreClaves(claves, centro, temblor) {
-    const sac = claveTemblor(centro, temblor);
+function temblorSobreClaves(claves, centro, temblor, sac = claveTemblor(centro, temblor)) {
     const r = {...claves};
     [["x", 0], ["y", 1]].forEach(([eje, i]) => {
         const propia = claves[eje];
@@ -991,6 +1314,10 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
     ps.errores.forEach((x) => E.error("pasos", x));
     ps.avisos.forEach((x) => E.aviso("pasos", x));
     def = ps.def;
+    // fase E2 de mejoras v2: estela -> copias atrasadas del objeto (Estela.js)
+    const est = expandirEstelas(def && def.objetos);
+    est.errores.forEach((x) => E.error("estela", x));
+    if (est.copias.size) def = {...def, objetos: est.objetos};
     const S = new Sonidos(buscarSonido, E);
     if (!def || def.tipo !== "escena") E.error("escena", 'tipo debe ser "escena"');
     if (!def || !def.nombre) E.error("escena", "falta nombre");
@@ -999,7 +1326,7 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
     const grupos = [grupoDefault()];
     const nombres = new Set(["default"]);
     let capa = 1;
-    const padres = [], porNombre = new Map(), assetDe = new Map();   // assetDe: objeto -> datos de su asset (catalogo)
+    const padres = [], porNombre = new Map(), assetDe = new Map(), agarres = [], miradas = [];   // assetDe: objeto -> datos de su asset (catalogo)
     const unico = (base) => { let n = base, k = 2; while (nombres.has(n)) n = `${base}_${k++}`; nombres.add(n); return n; };
 
     // camara
@@ -1014,7 +1341,19 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
     // Fase A5: receta "temblor": {desde, hasta, amplitud?} -> claves de x / y de la camara
     // temblor: uno o una lista de {desde, hasta, amplitud?, entrada?, decae?, paso?} (si se pisan, se suman)
     const temblores = cam.temblor ? (Array.isArray(cam.temblor) ? cam.temblor : [cam.temblor]) : [];
-    const claves_cam = temblores.length ? temblores.reduce((cl, tb) => temblorSobreClaves(cl, centro, tb), cam.claves || {}) : cam.claves;
+    // fase E2 de mejoras v2: movimientos (acercar, alejar, paneo, grua) y camara en mano -> claves (Autoria/Camara.js)
+    let claves_base = cam.claves;
+    if (cam.movimientos !== undefined) {
+        const mv = movimientosCamara(cam.claves || {}, centro, num(cam.zoom) ? cam.zoom : 1, cam.movimientos);
+        mv.errores.forEach((x) => E.error("camara", x));
+        claves_base = mv.claves;
+    }
+    if (cam.mano !== undefined && cam.mano !== false) {
+        const {mano, error} = normalizarMano(cam.mano, dur || 0);
+        if (error) E.error("camara", error);
+        else claves_base = temblorSobreClaves(claves_base || {}, centro, {desde: mano.desde, hasta: mano.hasta}, claveMano(centro, mano));
+    }
+    const claves_cam = temblores.length ? temblores.reduce((cl, tb) => temblorSobreClaves(cl, centro, tb), claves_base || {}) : claves_base;
     if (temblores.some((tb) => !tb || !(num(tb.desde) && num(tb.hasta)) || tb.hasta <= tb.desde)) E.error("camara", "temblor es {desde, hasta, amplitud?, entrada?, decae?} en ms (o una lista de esos)");
     const ccam = compilarClaves(claves_cam, E, "camara");
     if (ccam) gcam.claves = ccam;
@@ -1070,12 +1409,13 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
                     if (Object.keys(cp).length) g.instancia.claves_partes = cp;
                 }
             }
-        } else if (o.partes || o.crudo !== undefined || o.solido !== undefined || FORMAS.some((f) => o[f] !== undefined)) {
+        } else if (o.partes || o.crudo !== undefined || o.solido !== undefined || o.clima !== undefined || FORMAS.some((f) => o[f] !== undefined)) {
             if (!o.nombre) { E.error(donde, "un objeto dibujado necesita nombre"); return; }
             if (nombres.has(o.nombre)) { E.error(donde, `nombre repetido "${o.nombre}"`); return; }
             nombres.add(o.nombre);
             g = grupoBase(o.nombre, "root", en[0] - ancla[0], en[1] - ancla[1], capa_o);
-            aplicarForma(g, o, E, donde);
+            if (o.clima !== undefined) compilarClima(g, o, E, donde);
+            else aplicarForma(g, o, E, donde);
             const hijos = [];
             compilarPartes(o.partes, o.nombre, E, nombres, hijos, donde + " › ");
             grupos.push(g, ...hijos);
@@ -1083,13 +1423,22 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
             E.error(donde, "un objeto es una instancia (instancia: nombre del asset) o un dibujo (una forma y/o partes: [...])");
             return;
         }
+        // fase C de mejoras v2: oscilar, ruido y parpadeo tambien en el objeto entero (cinta y expresiones son de partes)
+        if (o.cinta !== undefined || o.expresiones !== undefined) E.error(donde, "cinta y expresiones van en partes (el objeto elige la expresion con expresion: [...])");
+        else compilarOrganico(g, o, E, donde);
         for (const sk of ["sesgo_x", "sesgo_y"]) {
             if (o[sk] !== undefined && (!num(o[sk]) || o[sk] < -85 || o[sk] > 85)) E.error(donde, `${sk} es un angulo en grados entre -85 y 85`);
+        }
+        // fase B de mejoras v2: pivote propio (gira y escala sobre el, no sobre los pies); los pies quedan en g.pies
+        let piv = ancla;
+        if (o.pivote !== undefined) {
+            if (!par(o.pivote)) E.error(donde, "pivote es [x, y] (en las coordenadas del dibujo, como ancla)");
+            else if (o.pivote[0] !== ancla[0] || o.pivote[1] !== ancla[1]) { piv = o.pivote; g.pies = [ancla[0], ancla[1]]; }
         }
         g.transformacion = {rotacion: num(o.rotacion) ? o.rotacion : 0, escala_x: (o.espejo ? -1 : 1) * esx, escala_y: esy,
             ...(num(o.sesgo_x) && o.sesgo_x !== 0 ? {sesgo_x: o.sesgo_x} : {}),
             ...(num(o.sesgo_y) && o.sesgo_y !== 0 ? {sesgo_y: o.sesgo_y} : {}),
-            ancla_x: ancla[0], ancla_y: ancla[1]};
+            ancla_x: piv[0], ancla_y: piv[1]};
         if (num(o.plano) && o.plano !== 0) g.plano = o.plano;
         aplicarEstilo(g, o, E, donde);
         aplicarZ(g, o, E, donde);
@@ -1126,6 +1475,16 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
             else if (pz.centro !== undefined && !par(pz.centro)) E.error(donde, "paralaje.centro es [x, y] (en el dibujo)");
             else if (o.padre !== undefined) E.error(donde, "paralaje es de objetos sin padre (un hijo ya sigue a su padre)");
             else if (pz.factor > 0) g.paralaje = {factor: pz.factor, ...(pz.centro ? {centro: [pz.centro[0], pz.centro[1]]} : {})};
+        }
+        // fase A de mejoras v2: agarre (la mano que lo sostiene cambia con el tiempo; se valida al final)
+        if (o.agarre !== undefined) compilarAgarre(g, o, E, donde, agarres);
+        else if (o.agarre_gira !== undefined || o.agarre_mezcla !== undefined) E.error(donde, "agarre_gira y agarre_mezcla van con agarre");
+        // fase C de mejoras v2: expresion de la cara y mirada (se valida al final)
+        compilarCara(g, o, E, donde, miradas);
+        // fase E1 de mejoras v2: distancia al plano de foco (camara.foco)
+        if (o.distancia !== undefined) {
+            if (!num(o.distancia)) E.error(donde, "distancia es un numero (0 = el plano del sujeto; mas = mas lejos; menos = mas cerca)");
+            else g.distancia = o.distancia;
         }
         S.grupo(g, o, REACCIONES_VALIDAS.objeto, donde, dur);
         if (o.audio) {
@@ -1213,7 +1572,15 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
 
     validarFormas(grupos, E);
     validarIk(grupos, E);
+    validarAgarres(agarres, grupos, porNombre, assetDe, E);
+    validarMiradas(miradas, grupos, porNombre, assetDe, E);
+    validarCintas(grupos, E);
     validarSombras(grupos, E);
+    // fase E2: marca las copias de la estela y guarda la estela en el original (para el descompilador)
+    if (est.copias.size) for (const g of grupos) {
+        if (est.copias.has(g.nombre)) g.estela_de = est.copias.get(g.nombre);
+        if (est.estelas.has(g.nombre)) g.estela = est.estelas.get(g.nombre);
+    }
     // Fase 3: camara.sigue (seguimiento suave 2D de un objeto de la escena)
     if (cam.sigue !== undefined) {
         const s = typeof cam.sigue === "string" ? {objeto: cam.sigue} : cam.sigue;
@@ -1246,6 +1613,27 @@ export function compilarEscena(def, buscarAsset, buscarSonido, opciones = {}) {
     const tres_d = compilarEscena3d(def, gcam, porNombre, grupos, E);
     if (tres_d) escena.tres_d = tres_d;
     // precision de dibujo: "decimal" no redondea las coordenadas (figuras chicas con zoom o escala)
+    // fase B de mejoras v2: desenfoque real por capa (conserva degradados y exporta mas rapido)
+    // fase E1 de mejoras v2: profundidad de campo (camara.foco -> escena.foco; el motor desenfoca por distancia)
+    if (def && def.camara && def.camara.foco !== undefined) {
+        const fo = def.camara.foco, dd = "camara.foco";
+        const malos = fo && typeof fo === "object" && !Array.isArray(fo) ? Object.keys(fo).filter((k) => !["plano", "fuerza", "max"].includes(k)) : [];
+        if (!fo || typeof fo !== "object" || Array.isArray(fo)) E.error(dd, "foco es {plano: n | [[t, n, interp?]...], fuerza?, max?}");
+        else if (malos.length) E.error(dd, `campos desconocidos ${malos.join(", ")} (validos: plano, fuerza, max)`);
+        else if (fo.fuerza !== undefined && !(num(fo.fuerza) && fo.fuerza >= 0)) E.error(dd, "fuerza es px de desenfoque por unidad de distancia (0 o mas)");
+        else if (fo.max !== undefined && !(num(fo.max) && fo.max > 0)) E.error(dd, "max es el desenfoque maximo en px (mas de 0)");
+        else {
+            let plano = fo.plano === undefined ? 0 : fo.plano;
+            if (Array.isArray(plano)) { const cl = compilarClaves({opacidad: plano}, E, dd + ".plano"); plano = cl ? cl.opacidad : 0; }
+            else if (!num(plano)) { E.error(dd, "plano es un numero o [[t, n, interp?], ...]"); plano = 0; }
+            escena.foco = {plano, ...(fo.fuerza !== undefined ? {fuerza: fo.fuerza} : {}), ...(fo.max !== undefined ? {max: fo.max} : {})};
+            if (def.desenfoque !== "capa") E.aviso(dd, "con desenfoque: \"capa\" en la escena el cambio de foco conserva los degradados y exporta mas rapido");
+        }
+    }
+    if (def && def.desenfoque !== undefined) {
+        if (def.desenfoque === "capa") escena.desenfoque = "capa";
+        else if (def.desenfoque !== "sombra") E.error("escena", `desenfoque "${def.desenfoque}" desconocido (validos: capa, sombra)`);
+    }
     if (def && def.precision !== undefined) {
         if (def.precision === "decimal") escena.precision = "decimal";
         else if (def.precision !== "entera") E.error("escena", `precision "${def.precision}" desconocida (validas: decimal, entera)`);

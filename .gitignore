@@ -21,3 +21,6 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# fase F: grabaciones de captura de movimiento descargadas (solo se versionan los gestos convertidos)
+herramientas/movimiento/fuentes/

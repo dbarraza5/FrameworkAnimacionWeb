@@ -101,6 +101,74 @@ function lienzoTemporal(ctx, ranura = "sombra") {
     return o;
 }
 
+// Fase B de planeacion_mejoras_animacion.md: lienzo del pool con un tamano propio (la capa borrosa
+// se dibuja a resolucion reducida, solo en la caja que ocupa)
+function lienzoTamano(ctx, ranura, w, h) {
+    const c = ctx && ctx.canvas;
+    if (!c || w < 1 || h < 1) return null;
+    const esDom = typeof document !== "undefined" && !!document.createElement;
+    let entry = POOL_LIENZOS.get(ranura);
+    if (!entry || !(esDom || entry.ctor === c.constructor)) {
+        let o = null;
+        try { o = esDom ? document.createElement("canvas") : new c.constructor(w, h); } catch (e) { return null; }
+        if (!o) return null;
+        POOL_CREACIONES++;
+        entry = {canvas: o, ctx: o.getContext("2d"), ctor: c.constructor};
+        POOL_LIENZOS.set(ranura, entry);
+    }
+    const o = entry.canvas, octx = entry.ctx;
+    if (o.width < w || o.height < h) { o.width = Math.max(o.width, w); o.height = Math.max(o.height, h); }
+    octx.setTransform(1, 0, 0, 1, 0, 0);
+    octx.globalAlpha = 1;
+    octx.globalCompositeOperation = "source-over";
+    octx.shadowBlur = 0;
+    octx.clearRect(0, 0, w, h);
+    return entry;
+}
+
+// Desenfoque de caja de 3 pasadas (aproxima uno gaussiano de desvio `sigma` px) sobre una zona de
+// un lienzo, en alfa PREMULTIPLICADO (sin halos oscuros en los bordes transparentes). Determinista:
+// da lo mismo en el navegador y en node-canvas (el editor y la exportacion se ven igual).
+export function desenfocarZona(octx, w, h, sigma) {
+    if (!(sigma > 0.3) || w < 1 || h < 1) return;
+    const img = octx.getImageData(0, 0, w, h), d = img.data, n = w * h;
+    const r = Math.max(1, Math.round((Math.sqrt(4 * sigma * sigma + 1) - 1) / 2));
+    const A = new Float32Array(n * 4), B = new Float32Array(n * 4);
+    for (let i = 0; i < n; i++) {
+        const a = d[i * 4 + 3] / 255;
+        A[i * 4] = d[i * 4] * a; A[i * 4 + 1] = d[i * 4 + 1] * a; A[i * 4 + 2] = d[i * 4 + 2] * a; A[i * 4 + 3] = d[i * 4 + 3];
+    }
+    const k = 1 / (2 * r + 1);
+    // una pasada horizontal (de src a dst) con ventana deslizante; los bordes repiten transparente
+    const pasada = (src, dst, ancho, alto, paso, salto) => {
+        for (let fila = 0; fila < alto; fila++) {
+            const base = fila * salto;
+            for (let c = 0; c < 4; c++) {
+                let s = 0;
+                for (let j = -r; j <= r; j++) if (j >= 0 && j < ancho) s += src[(base + j * paso) * 4 + c];
+                for (let x = 0; x < ancho; x++) {
+                    dst[(base + x * paso) * 4 + c] = s * k;
+                    const sale = x - r, entra = x + r + 1;
+                    if (sale >= 0) s -= src[(base + sale * paso) * 4 + c];
+                    if (entra < ancho) s += src[(base + entra * paso) * 4 + c];
+                }
+            }
+        }
+    };
+    for (let p = 0; p < 3; p++) {
+        pasada(A, B, w, h, 1, w);        // horizontal: filas de w
+        pasada(B, A, h, w, w, 1);        // vertical: columnas de h (paso w)
+    }
+    for (let i = 0; i < n; i++) {
+        const a = A[i * 4 + 3];
+        if (a <= 0.01) { d[i * 4 + 3] = 0; continue; }
+        const inv = 255 / a;
+        d[i * 4] = Math.min(255, A[i * 4] * inv); d[i * 4 + 1] = Math.min(255, A[i * 4 + 1] * inv); d[i * 4 + 2] = Math.min(255, A[i * 4 + 2] * inv);
+        d[i * 4 + 3] = Math.min(255, a);
+    }
+    octx.putImageData(img, 0, 0);
+}
+
 function esDescendiente(g, raiz, mapa) {
     const vistos = new Set();
     for (let x = g; x && !vistos.has(x.nombre); x = x.nodo_padre && x.nodo_padre !== "root" ? mapa.get(x.nodo_padre) : null) {
@@ -211,7 +279,8 @@ class ImprimirAnimacion{
         // Transformacion de instancia (Fase 1): cada grupo se dibuja con la
         // transformacion de sus contenedores aplicada al canvas (ver
         // TransformacionInstancia.js). Sin transformaciones no cambia nada.
-        const mapa = mapaGrupos(lista_grupo_root);
+        // (dentro de una capa borrosa se dibuja una parte de la lista: el mapa es el de la lista entera)
+        const mapa = this._mapa_forzado || mapaGrupos(lista_grupo_root);
         const ox = !this.seccion_pintar ? this.configuracion_lienzo.x_delta_original : 0;
         const oy = !this.seccion_pintar ? this.configuracion_lienzo.y_delta_original : 0;
         // 3D proyectado: la proyeccion del cuadro (la pone el motor de la escena; null en 2D)
@@ -228,7 +297,7 @@ class ImprimirAnimacion{
         const plano = (g) => parseInt(g.plano, 10) || 0;
         const raiz = (g) => !g.nodo_padre || g.nodo_padre === "root";
         const turno_sombras = new Map();                    // indice -> objetos cuya sombra va antes de el
-        if(pintado){
+        if(pintado && !this._en_capa){
             lista_grupo_root.forEach((c, i_c) => {
                 if(!raiz(c) || !Array.isArray(c.sombra) || !c.sombra.length) return;
                 let ultimo_atras = -1;
@@ -288,7 +357,8 @@ class ImprimirAnimacion{
                 }
             }
             if(!tieneContorno){ ctx.restore(); return; }
-            ctx.clip();
+            // (una mascara con huecos recorta tambien con huecos)
+            if(pint.some((p) => p.huecos)) ctx.clip("evenodd"); else ctx.clip();
             // restaurar matriz base manteniendo la region de recorte activa para que cada hijo aplique su propia cadena
             ctx.setTransform(base.a, base.b, base.c, base.d, base.e, base.f);
             pila_recorte.push(grupo.nombre);
@@ -326,11 +396,26 @@ class ImprimirAnimacion{
                 continue;
             }
             const mezcla = heredado(grupo, mapa, "mezcla");
-            const modo = mezcla && mezcla !== "normal" && MODOS_MEZCLA[mezcla] ? MODOS_MEZCLA[mezcla] : null;
-            const desenfoque = Math.max(0, Number(heredado(grupo, mapa, "desenfoque")) || 0);
+            // dentro de una capa borrosa (fase B): sin mezcla ni desenfoque propios (los pone la capa al pegarse)
+            const modo = !this._en_capa && mezcla && mezcla !== "normal" && MODOS_MEZCLA[mezcla] ? MODOS_MEZCLA[mezcla] : null;
+            const desenfoque = this._en_capa ? 0 : Math.max(0, Number(heredado(grupo, mapa, "desenfoque")) || 0);
             // 3D proyectado (Tres/Proyeccion.js): lo que queda detras de la camara no se dibuja
             if(proy && proy.oculto(grupo)){
                 continue;
+            }
+            // Fase B de mejoras v2 (escena.desenfoque: "capa"): el grupo que empieza a desenfocarse se dibuja
+            // con todo lo suyo en un lienzo aparte, que se desenfoca entero (conserva degradados) y se pega
+            if(desenfoque > 0 && pintado && !proy && this.desenfoque_capa){
+                const padre = grupo.nodo_padre && grupo.nodo_padre !== "root" ? mapa.get(grupo.nodo_padre) : null;
+                const del_padre = padre ? Math.max(0, Number(heredado(padre, mapa, "desenfoque")) || 0) : 0;
+                if(del_padre !== desenfoque){
+                    let j = i + 1;
+                    while(j < lista_grupo_root.length && esDescendiente(lista_grupo_root[j], grupo.nombre, mapa)) j++;
+                    if(this.dibujarCapaBorrosa(lista_grupo_root.slice(i, j), mapa, grupo, desenfoque, modo, ox, oy)){
+                        i = j - 1;
+                        continue;
+                    }
+                }
             }
             // Fase 1A: particulas integradas en el orden de profundidad 3D
             if(proy && grupoEsEfecto(grupo)){
@@ -383,7 +468,7 @@ class ImprimirAnimacion{
             }
 
             // desenfocado: sin las lineas nitidas del contorno
-            const n_figuras = desenfoque > 0 && pintado ? 0 : grupo.lista_figuras.length;
+            const n_figuras = (desenfoque > 0 || this._en_capa) && pintado ? 0 : grupo.lista_figuras.length;
             for (let j = 0; j < n_figuras; j++) {
                 const figura = grupo.lista_figuras[j];
                 let seleccion = null;
@@ -921,7 +1006,8 @@ class ImprimirAnimacion{
         if(!base || !Number.isFinite(base.a)) return;          // (contextos de prueba, como el del reporte)
         const esc_vista = Math.sqrt(Math.abs(base.a * base.d - base.b * base.c)) || 1;
         const t = objeto.transformacion || {};
-        const pie = origenVisto(objeto, mapa, numS(t.ancla_x, 0), numS(t.ancla_y, 0));
+        const pies = Array.isArray(objeto.pies) ? objeto.pies : [t.ancla_x, t.ancla_y];      // (pivote propio: fase B v2)
+        const pie = origenVisto(objeto, mapa, numS(pies[0], 0), numS(pies[1], 0));
         for(const s of objeto.sombra){
             if(!s) continue;
             const P = numS(s.piso, pie.y);
@@ -1019,6 +1105,71 @@ class ImprimirAnimacion{
         }
     }
 
+    // Fase B de mejoras v2: capa borrosa. `sub`: el grupo y todos sus descendientes (seguidos en la lista).
+    // Se dibujan en un lienzo del pool a resolucion reducida (factor segun el desenfoque), solo en la caja
+    // que ocupan, se desenfoca de verdad (desenfocarZona) y se pega con la mezcla del grupo. Devuelve false
+    // si no se puede (contexto sin getTransform): entonces se dibuja como antes.
+    dibujarCapaBorrosa(sub, mapa, grupo, desenfoque, modo, ox, oy){
+        const ctx = this.ctx;
+        if(!ctx || typeof ctx.getTransform !== "function" || typeof ctx.getImageData !== "function") return false;
+        const m = ctx.getTransform();
+        if(!m || !Number.isFinite(m.a)) return false;
+        const cw = ctx.canvas && ctx.canvas.width, ch = ctx.canvas && ctx.canvas.height;
+        if(!cw || !ch) return false;
+        // desenfoque en pixeles del lienzo: el del dibujo por la escala de la vista y de la cadena del grupo
+        const cad = cadenaTransformaciones(grupo, mapa);
+        let k = Math.sqrt(Math.abs(m.a * m.d - m.b * m.c)) || 1;
+        for(const e of cad) k *= Math.sqrt(Math.abs((Number(e.t.escala_x) || 1) * (Number(e.t.escala_y) || 1)));
+        const sigma = desenfoque * k;
+        // caja (en pixeles del lienzo) de todo lo que se dibuja, mas 3 sigma
+        let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+        for(const g of sub){
+            if(!g.lista_pintado || !g.lista_pintado.length) continue;
+            const cg = cadenaTransformaciones(g, mapa);
+            for(const p of g.lista_pintado){
+                if(!p || p.visible === false) continue;
+                for(const el of p.elementos || []){
+                    for(const q of obtenerPuntosContorno(g, el)){
+                        const w = cg.length ? transformarPunto(cg, q) : q;
+                        const X = m.a * (w.x + ox) + m.c * (w.y + oy) + m.e, Y = m.b * (w.x + ox) + m.d * (w.y + oy) + m.f;
+                        if(X < x0) x0 = X; if(X > x1) x1 = X; if(Y < y0) y0 = Y; if(Y > y1) y1 = Y;
+                    }
+                }
+            }
+        }
+        if(!(x1 > -Infinity)) return true;                               // nada que dibujar
+        const margen = 3 * sigma + 2;
+        // (la zona sigue hasta un margen FUERA del lienzo: lo que queda justo afuera tambien entra en el
+        // promedio; si no, el borde del cuadro sale mas claro, como si alli terminara el dibujo)
+        x0 = Math.max(-Math.ceil(margen), Math.floor(x0 - margen)); y0 = Math.max(-Math.ceil(margen), Math.floor(y0 - margen));
+        x1 = Math.min(cw + Math.ceil(margen), Math.ceil(x1 + margen)); y1 = Math.min(ch + Math.ceil(margen), Math.ceil(y1 + margen));
+        if(x1 <= x0 || y1 <= y0 || x1 <= 0 || y1 <= 0 || x0 >= cw || y0 >= ch) return true;   // fuera del lienzo
+        // factor de reduccion: el desenfoque queda en >= 3 px del lienzo chico (mas grande = mas rapido)
+        const f = Math.max(1, Math.min(8, Math.floor(sigma / 3)));
+        const w = Math.ceil((x1 - x0) / f), h = Math.ceil((y1 - y0) / f);
+        const entrada = lienzoTamano(ctx, "capa_borrosa", w, h);
+        if(!entrada) return false;
+        const octx = entrada.ctx;
+        octx.setTransform(m.a / f, m.b / f, m.c / f, m.d / f, (m.e - x0) / f, (m.f - y0) / f);
+        const antes = {ctx: this.ctx, en_capa: this._en_capa, mapa: this._mapa_forzado, proy: this.proyeccion};
+        this.ctx = octx; this._en_capa = true; this._mapa_forzado = mapa; this.proyeccion = null;
+        try {
+            this.imprimirListaGrupos(sub, [], [], [], null, null, null, null, true);
+        } finally {
+            this.ctx = antes.ctx; this._en_capa = antes.en_capa; this._mapa_forzado = antes.mapa; this.proyeccion = antes.proy;
+        }
+        octx.setTransform(1, 0, 0, 1, 0, 0);
+        desenfocarZona(octx, w, h, sigma / f);
+        ctx.save();
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.globalAlpha = 1;
+        ctx.globalCompositeOperation = modo || "source-over";
+        ctx.imageSmoothingEnabled = true;
+        ctx.drawImage(entrada.canvas, 0, 0, w, h, x0, y0, w * f, h * f);
+        ctx.restore();
+        return true;
+    }
+
     pintarGrupoAnimacion(grupo_, pintura, relleno=false){
         const grupo_elementos = pintura.elementos
         // desenfoque (px del dibujo): la forma se dibuja muy lejos y queda solo su sombra
@@ -1052,6 +1203,36 @@ class ImprimirAnimacion{
         const avanzado = relleno && this._silueta ? this._silueta : relleno && pintura.degradado && !blur
             ? rellenoDe(this.ctx, pintura, (numPos(grupo_.cx_solid, grupo_) || 0) + this.configuracion_lienzo.x_delta_original, (numPos(grupo_.cy_solid, grupo_) || 0) + this.configuracion_lienzo.y_delta_original)
             : null;
+
+        // fase B de mejoras v2: huecos (todos los contornos en un solo trazo, relleno par-impar) y contorno
+        // suave (curvas cuadraticas por los puntos medios de cada lado: pasa cerca de los puntos, sin picos)
+        if(relleno && (pintura.huecos || pintura.suave)){
+            const dx = this.configuracion_lienzo.x_delta_original, dy = this.configuracion_lienzo.y_delta_original;
+            const ctx = this.ctx;
+            ctx.beginPath();
+            for(const lista of contornos){
+                let pts = lista.filter((q) => Number.isFinite(q.x) && Number.isFinite(q.y)).map((q) => ({x: q.x + dx, y: q.y + dy}));
+                if(pts.length > 2 && pts[0].x === pts[pts.length - 1].x && pts[0].y === pts[pts.length - 1].y) pts = pts.slice(0, -1);
+                if(pts.length < 3) continue;
+                if(pintura.suave){
+                    const n = pts.length, med = (a, b) => ({x: (a.x + b.x) / 2, y: (a.y + b.y) / 2});
+                    const ini = med(pts[n - 1], pts[0]);
+                    ctx.moveTo(ini.x, ini.y);
+                    for(let i = 0; i < n; i++){
+                        const fin = med(pts[i], pts[(i + 1) % n]);
+                        ctx.quadraticCurveTo(pts[i].x, pts[i].y, fin.x, fin.y);
+                    }
+                } else {
+                    ctx.moveTo(pts[0].x, pts[0].y);
+                    for(let i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x, pts[i].y);
+                }
+                ctx.closePath();
+            }
+            ctx.fillStyle = avanzado || pintura.color;
+            if(pintura.huecos) ctx.fill("evenodd"); else ctx.fill();
+            if(blur) ctx.restore();
+            return;
+        }
 
         for (let i_elementos=0; i_elementos<grupo_elementos.length; i_elementos++){
             const lista_puntos = contornos[i_elementos];

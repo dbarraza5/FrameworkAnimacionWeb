@@ -672,6 +672,16 @@ En un plano de cerca, una mano lleva manga con puño, muñeca, palma, dedos dobl
 - **Cómo se arregló:** `manoCerca()` y `fondoFrasco()` en `remitente/mundo.mjs`: la plaza de día desenfocada y una mesa con mantel. La etiqueta del frasco lleva una bicicleta. Cada moneda cae desde los dedos a la ranura.
 - **Cómo revisar:** en un cuadro grande, ¿se reconoce una mano que aprieta una moneda? ¿El brazo es más ancho que un palo? ¿El fondo dice dónde y cuándo pasa?
 
+### 67. Lo que cuelga o se une a otra pieza nace dentro de ella
+
+El extremo de algo que cuelga o va unido a otra pieza tiene que quedar **dentro** de esa pieza, en todo momento: un farol del brazo del poste, una lámpara del techo, un letrero de su cadena, una rama del tronco o un cable de su enchufe. Si queda un hueco, la pieza se ve flotando. El usuario dice que este error se repite mucho.
+
+- **Dónde pasó:** "Mejoras v2 (pruebas)", 2026-12-26, escena "Fase B — Bicicleta al atardecer". La cadena del farol empezaba unos 100 px por encima del brazo del poste: el farol quedaba suelto en el aire. Se había puesto con un `en` escrito a mano y no se calculó desde el brazo.
+- **Cómo se arregló:** el soporte se define una sola vez en una constante (`BRAZO`) y el punto de unión (`GANCHO`) sale de ella. El `en` y el `ancla` del objeto se calculan para que su punto de unión, que también es su `pivote`, caiga en el gancho. Así, al mecerse, gira sobre ese punto y no se despega. La cadena entra unos px dentro del brazo. Ver `herramientas/ejemplos/mejoras_v2/fase_b/generar.mjs`.
+- **Cómo revisar:**
+  - con `--zona objeto:<nombre>`, en varios tiempos (también en los extremos de un balanceo o una animación), mirar cada unión: no debe verse cielo ni fondo entre las dos piezas;
+  - nunca poner a mano la posición de algo que va unido: debe salir de la constante del soporte.
+
 ## Textos
 
 ### 10. El texto de un globo o cartel va centrado en él

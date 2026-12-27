@@ -11,6 +11,9 @@ import {limitesGrupos, prepararGrupos} from "../EditorAnimacion/Miniatura";
 import {normalizarTransformacion, transformarVector} from "../EditorAnimacion/TransformacionInstancia";
 import * as Claves from "./Claves";
 import {aplicarIk, tieneIk} from "./Ik";
+import {aplicarAgarre} from "./Agarre";
+import * as Organico from "./Organico";
+import * as Ambiente from "./Ambiente";
 import {aplicarInercia} from "./Inercia";
 import {clipsEscena} from "../Sonido/Pista";
 import {SimFisica, grupoEsEfecto, particulasEn, tiempoDeEfecto, TIPOS_EFECTO, efectoDefecto} from "./Fisica";
@@ -658,6 +661,7 @@ class GestionEvento{
         const pie = (g) => {
             const t = g.transformacion;
             const y0 = Number.isFinite(g.cy_solid) ? g.cy_solid : (parseFloat(g.cy) || 0);
+            if(Array.isArray(g.pies)) return y0 + (Number(g.pies[1]) || 0);      // pivote propio (fase B v2): los pies van aparte
             return y0 + (t && Number.isFinite(parseFloat(t.ancla_y)) ? parseFloat(t.ancla_y) : 0);
         };
         const capa = (g) => Number(g.capa) || 0;
@@ -1346,6 +1350,8 @@ class GestionEvento{
                 if(con_x) d.cx = Claves.valorObjeto(c, "x", t_ms, o.claves_bucle) + mov.x;
                 if(con_y) d.cy = Claves.valorObjeto(c, "y", t_ms, o.claves_bucle) + mov.y;
             }
+            // fase A de mejoras v2: orden de capas animable (claves "mantener": salta en cada clave)
+            if(Claves.tienePista(c, "capa")) d.capa = Claves.valorObjeto(c, "capa", t_ms, o.claves_bucle);
             if(Claves.tienePista(c, "opacidad")) d.opacidad = Math.max(0, Math.min(1, Claves.valorObjeto(c, "opacidad", t_ms, o.claves_bucle)));
             if(Claves.tienePista(c, "zoom") && o.camara) d.camara = {...o.camara, zoom: Math.max(0.05, Claves.valorObjeto(c, "zoom", t_ms, o.claves_bucle))};
             // 3D proyectado: z (objetos) y giro_x/y/z, fov (camara) van en tres_d
@@ -1385,6 +1391,47 @@ class GestionEvento{
             this.gestion_grupos.procesarPosicionFinalFiguras();
             aplicarIk(originales, this.gestion_grupos.grupos_figuras, t_ms);
         }
+    }
+
+    // Fase C de mejoras v2 (Organico.js). Solo en el motor de la escena (o del asset abierto solo):
+    // evaluarEn (un asset usado como instancia) no lo llama, asi lo calcula la escena con su reloj.
+    _organico(paso){
+        const originales = this.gestion_grupos_originales.grupos_figuras;
+        const t_ms = (this._t_escena || 0) * 1000;
+        const procesar = () => this.gestion_grupos.procesarPosicionFinalFiguras();
+        try {
+            if(paso === "clima"){
+                const dl = this.gestion_grupos.grupos_figuras;
+                const hay = originales.some((g) => g.clima) && Ambiente.aplicarClima(dl, t_ms);
+                if(this.escena && this.escena.foco) Ambiente.aplicarFoco(this.escena.foco, originales, dl, t_ms);
+                if(hay) procesar();
+                return;
+            }
+            if(paso === "cintas"){
+                if(originales.some((g) => g.cinta)) Organico.aplicarCintas(this.gestion_grupos.grupos_figuras, procesar);
+                return;
+            }
+            if(paso === "mirada"){
+                if(originales.some((g) => g.mirar_a)) Organico.aplicarMirada(originales, this.gestion_grupos.grupos_figuras, t_ms, procesar);
+                return;
+            }
+            const hay = paso === "reponer" ? originales.some(Organico.necesitaReponer)
+                : paso === "procedural" ? originales.some(Organico.tieneProcedural) : originales.some((g) => g.expresion);
+            if(!hay) return;
+            const dinamicos = new Map(this.gestion_grupos.grupos_figuras.map((g) => [g.nombre, g]));
+            if(paso === "reponer") Organico.reponer(originales, dinamicos);
+            else if(paso === "procedural") Organico.aplicarProcedural(originales, dinamicos, t_ms);
+            else Organico.aplicarExpresiones(originales, dinamicos, t_ms);
+        } catch (err) { console.error("organico", paso, err); }
+    }
+
+    // Agarre (Agarre.js): despues de claves, IK e instancias (las manos ya estan en su lugar).
+    _aplicarAgarre(t_ms){
+        const originales = this.gestion_grupos_originales.grupos_figuras;
+        if(!originales.some((g) => g.agarre)) return;
+        try {
+            aplicarAgarre(originales, this.gestion_grupos.grupos_figuras, t_ms, () => this.gestion_grupos.procesarPosicionFinalFiguras());
+        } catch (err) { console.error("agarre", err); }
     }
 
     // Inercia (Inercia.js): solo en el motor de la escena (o del asset abierto solo); el motor
@@ -1733,6 +1780,8 @@ class GestionEvento{
 
             this._volcarCuadro();
 
+            // fase C de mejoras v2: reposo de lo que suman procedural y expresiones (no se acumula)
+            this._organico("reponer");
             // Fase 7: fotogramas clave de propiedades de objeto
             this._aplicarClaves((this._t_escena || 0) * 1000);
             this._aplicarSeguimientoCamara((this._t_escena || 0) * 1000);
@@ -1742,8 +1791,24 @@ class GestionEvento{
             this.aplicarInstancias(this._t_escena || 0);
             this._aplicarPrecision();
 
+            // fase C de mejoras v2: expresiones y movimiento procedural (oscilar, ruido, parpadeo), en el
+            // reloj de la escena (tambien las partes de instancias)
+            this._organico("expresiones");
+            this._organico("procedural");
+
+            // fase A de mejoras v2: agarre (la mano que sostiene un objeto cambia con el tiempo)
+            this._aplicarAgarre((this._t_escena || 0) * 1000);
+
+            // fase C de mejoras v2: mirada (las pupilas siguen a un objeto)
+            this._organico("mirada");
+
             // fase 3 de capacidades: movimiento secundario (tambien de las partes de instancias)
             this._aplicarInercia((this._t_escena || 0) * 1000);
+
+            // fase C de mejoras v2: cintas (brazos y piernas como bandas suaves entre articulaciones)
+            this._organico("cintas");
+            // fase E1 de mejoras v2: clima (lluvia, nieve, polvo) y profundidad de campo
+            this._organico("clima");
 
             // Fase 9A: efectos y fisica de piezas (despues de claves e instancias)
             try { this.fisica.aplicar(this.tiempoActualMs()); } catch (err) { console.error("fisica", err); }
@@ -2170,6 +2235,8 @@ class GestionEvento{
             // 3D proyectado: proyeccion de este cuadro (null en escenas 2D)
             const proy = this.proyeccion3d(true);
             this.imprimir_animacion.proyeccion = proy;
+            // fase B de mejoras v2: desenfoque por capa (escena.desenfoque: "capa")
+            this.imprimir_animacion.desenfoque_capa = !!(this.escena && this.escena.desenfoque === "capa");
             const ef3d_antes = this.imprimir_animacion.dibujarEfecto3d;
             this.imprimir_animacion.dibujarEfecto3d = proy ? (c, g, ox, oy, p, rast) => this.dibujarEfectoEn3d(c, g, ox, oy, p, rast) : null;
             // Fase 8B: orden de dibujo con profundidad (por capa, o por plano y altura)

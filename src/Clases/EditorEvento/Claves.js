@@ -22,6 +22,8 @@ export const PROPIEDADES = {
     sesgo_x:  {etiqueta: "Sesgo X (°)", base: (g) => num(g.transformacion?.sesgo_x, 0)},
     sesgo_y:  {etiqueta: "Sesgo Y (°)", base: (g) => num(g.transformacion?.sesgo_y, 0)},
     opacidad: {etiqueta: "Opacidad",   base: (g) => num(g.opacidad, 1)},
+    // fase A de mejoras v2: orden entre hermanos; siempre salta (interpolacion "mantener")
+    capa:     {etiqueta: "Capa (orden)", base: (g) => num(g.capa, 0), salta: true},
     // 8A: solo la camara
     zoom:     {etiqueta: "Zoom",       base: (g) => num(g.camara?.zoom, 1)},
     // 3D proyectado (planeacion_3d.md): solo cuentan si la escena tiene escena.tres_d.

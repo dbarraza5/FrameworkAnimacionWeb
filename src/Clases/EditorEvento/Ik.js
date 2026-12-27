@@ -9,6 +9,8 @@
 //   - objetivo: cualquier grupo del documento; se usa su origen (y su rotacion para
 //     `orientar`). Normalmente una parte vacia con claves x / y.
 //   - doblez: hacia que lado se dobla la articulacion (1 o -1).
+//   - suave (0..1, opcional): desde esa fraccion del largo el brazo se estira cada vez menos
+//     (0.9 es un buen valor): no queda recto de golpe cuando el objetivo se aleja.
 //   - orientar: un hijo del segundo hueso (la mano, el pie) que toma la rotacion del
 //     objetivo, asi el pie queda plano aunque la pierna gire.
 // Claves opcionales en la parte: `ik_peso` (0..1) mezcla la rotacion de sus claves con la
@@ -32,12 +34,22 @@ export const tieneIk = (grupos) => grupos.some((g) => g.ik && g.ik.hasta && g.ik
 
 // Resuelve una cadena: rotaciones (grados) del primer y segundo hueso para que `punta`
 // llegue a `T`. S = hombro, E0 = codo y P0 = punta en reposo (mismo espacio que T).
-export function resolverDosHuesos(S, E0, P0, T, doblez = 1) {
+// suave (0..1, fase A de mejoras v2): desde esa fraccion del largo total el brazo se estira
+// cada vez menos y nunca queda recto de golpe (soft IK). Sin suave, igual que antes.
+export function distanciaSuave(dist, L, suave) {
+    if (!(suave > 0 && suave < 1)) return dist;
+    const da = suave * L, zona = L - da;
+    if (dist <= da) return dist;
+    return da + zona * (1 - Math.exp(-(dist - da) / zona));
+}
+
+export function resolverDosHuesos(S, E0, P0, T, doblez = 1, suave = 0) {
     const L1 = Math.hypot(E0.x - S.x, E0.y - S.y), L2 = Math.hypot(P0.x - E0.x, P0.y - E0.y);
     if (L1 < 1e-6 || L2 < 1e-6) return null;
     const a1 = Math.atan2(E0.y - S.y, E0.x - S.x), a2 = Math.atan2(P0.y - E0.y, P0.x - E0.x);
     const base = Math.atan2(T.y - S.y, T.x - S.x);
-    const d = Math.min(L1 + L2 - 1e-6, Math.max(Math.abs(L1 - L2) + 1e-6, Math.hypot(T.x - S.x, T.y - S.y)));
+    const dist = distanciaSuave(Math.hypot(T.x - S.x, T.y - S.y), L1 + L2, suave);
+    const d = Math.min(L1 + L2 - 1e-6, Math.max(Math.abs(L1 - L2) + 1e-6, dist));
     const alfa = Math.acos(Math.max(-1, Math.min(1, (L1 * L1 + d * d - L2 * L2) / (2 * L1 * d))));
     const t1 = base - (doblez < 0 ? -1 : 1) * alfa;
     const E = {x: S.x + L1 * Math.cos(t1), y: S.y + L1 * Math.sin(t1)};
@@ -63,8 +75,16 @@ export function aplicarIk(originales, dinamicos, t_ms) {
         const A = mapa.get(o.nombre), B = mapa.get(ik.hasta), T = mapa.get(ik.objetivo);
         if (!A || !B || !T || B.nodo_padre !== A.nombre) continue;
         const peso = Claves.tienePista(o.claves, PISTA_PESO) ? Math.max(0, Math.min(1, Claves.valorObjeto(o.claves, PISTA_PESO, t_ms, o.claves_bucle))) : 1;
-        if (peso <= 0) continue;
         const tA = base(A), tB = base(B);
+        if (peso <= 0) {
+            // sin IK: la rotacion de sus claves o la guardada, nunca la que dejo la IK en el cuadro anterior
+            // (fase A de mejoras v2: con ik_peso 0 y sin claves de rotacion el brazo quedaba estirado)
+            A.transformacion = tA;
+            B.transformacion = tB;
+            const C = ik.orientar ? mapa.get(ik.orientar) : null;
+            if (C && C.nodo_padre === B.nombre) C.transformacion = base(C);
+            continue;
+        }
         const punta = Array.isArray(ik.punta) ? ik.punta : [0, 0];
         const ax = Number(A.cx_solid) || 0, ay = Number(A.cy_solid) || 0, bx = Number(B.cx_solid) || 0, by = Number(B.cy_solid) || 0;
         const S = {x: ax + tA.ancla_x, y: ay + tA.ancla_y};
@@ -74,7 +94,7 @@ export function aplicarIk(originales, dinamicos, t_ms) {
         const Tw = transformarPunto(cadenaTransformaciones(T, mapa), {x: Number(T.cx_solid) || 0, y: Number(T.cy_solid) || 0});
         const padre = A.nodo_padre && A.nodo_padre !== "root" ? mapa.get(A.nodo_padre) : null;
         const Tp = padre ? destransformarPunto(cadenaTransformaciones(padre, mapa), Tw) : Tw;
-        const r = resolverDosHuesos(S, E0, P0, Tp, ik.doblez);
+        const r = resolverDosHuesos(S, E0, P0, Tp, ik.doblez, Number(ik.suave) || 0);
         if (!r) continue;
         const r1 = mezclarAngulo(tA.rotacion, r.r1, peso), r2 = mezclarAngulo(tB.rotacion, r.r2, peso);
         A.transformacion = {...tA, rotacion: r1};

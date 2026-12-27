@@ -1,0 +1,2177 @@
+{
+ "tipo": "escena",
+ "nombre": "Fase F — Saludar: a mano y con captura real",
+ "duracion": 3933,
+ "sonido": "no_lleva",
+ "camara": {
+  "centro": [
+   360,
+   640
+  ],
+  "tamano": [
+   720,
+   1280
+  ]
+ },
+ "objetos": [
+  {
+   "nombre": "pared",
+   "rect": [
+    -60,
+    -60,
+    780,
+    1040
+   ],
+   "color": "#d9cfc0",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 0,
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     0
+    ],
+    "a": [
+     0,
+     1040
+    ],
+    "colores": [
+     [
+      0,
+      "#cbbfae"
+     ],
+     [
+      1,
+      "#e6ddd0"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "zocalo",
+   "rect": [
+    -60,
+    1014,
+    780,
+    1040
+   ],
+   "color": "#a8957c",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 1
+  },
+  {
+   "nombre": "piso",
+   "rect": [
+    -60,
+    1040,
+    780,
+    1400
+   ],
+   "color": "#8a6a4c",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 1,
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     1040
+    ],
+    "a": [
+     0,
+     1300
+    ],
+    "colores": [
+     [
+      0,
+      "#9a7854"
+     ],
+     [
+      1,
+      "#5e4430"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "division",
+   "rect": [
+    357,
+    160,
+    363,
+    1010
+   ],
+   "color": "#b8aa96",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 1,
+   "opacidad": 0.6
+  },
+  {
+   "nombre": "sombra_a",
+   "en": [
+    200,
+    1044
+   ],
+   "elipse": [
+    70,
+    10
+   ],
+   "color": "rgba(40,24,10,0.25)",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 2
+  },
+  {
+   "nombre": "sombra_c",
+   "en": [
+    500,
+    1044
+   ],
+   "elipse": [
+    70,
+    10
+   ],
+   "color": "rgba(40,24,10,0.25)",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 2
+  },
+  {
+   "nombre": "a_mano",
+   "en": [
+    200,
+    1040
+   ],
+   "pivote": [
+    0,
+    0
+   ],
+   "capa": 20,
+   "partes": [
+    {
+     "nombre": "a_pierna_i",
+     "capa": 3,
+     "cinta": {
+      "puntos": [
+       "a_cadera_i",
+       "a_rodilla_i",
+       "a_tobillo_i"
+      ],
+      "grosor": [
+       32,
+       26,
+       20
+      ]
+     },
+     "color": "#2f3d60"
+    },
+    {
+     "nombre": "a_pierna_d",
+     "capa": 3,
+     "cinta": {
+      "puntos": [
+       "a_cadera_d",
+       "a_rodilla_d",
+       "a_tobillo_d"
+      ],
+      "grosor": [
+       32,
+       26,
+       20
+      ]
+     },
+     "color": "#2f3d60"
+    },
+    {
+     "nombre": "a_pelvis",
+     "en": [
+      0,
+      -218
+     ],
+     "circulo": {
+      "r": 0.5,
+      "lados": 6
+     },
+     "color": "rgba(0,0,0,0)",
+     "borde": "rgba(0,0,0,0)",
+     "pivote": [
+      0,
+      0
+     ],
+     "capa": 5,
+     "partes": [
+      {
+       "nombre": "a_cadera_i",
+       "en": [
+        22,
+        0
+       ],
+       "circulo": {
+        "r": 0.5,
+        "lados": 6
+       },
+       "color": "rgba(0,0,0,0)",
+       "borde": "rgba(0,0,0,0)",
+       "pivote": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "a_rodilla_i",
+         "en": [
+          0,
+          101
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "partes": [
+          {
+           "nombre": "a_tobillo_i",
+           "en": [
+            0,
+            101
+           ],
+           "circulo": {
+            "r": 0.5,
+            "lados": 6
+           },
+           "color": "rgba(0,0,0,0)",
+           "borde": "rgba(0,0,0,0)",
+           "pivote": [
+            0,
+            0
+           ],
+           "partes": [
+            {
+             "nombre": "a_pie_i",
+             "en": [
+              6,
+              8
+             ],
+             "elipse": [
+              17,
+              9
+             ],
+             "color": "#3a2418",
+             "borde": "rgba(0,0,0,0)",
+             "capa": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "a_cadera_d",
+       "en": [
+        -22,
+        0
+       ],
+       "circulo": {
+        "r": 0.5,
+        "lados": 6
+       },
+       "color": "rgba(0,0,0,0)",
+       "borde": "rgba(0,0,0,0)",
+       "pivote": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "a_rodilla_d",
+         "en": [
+          0,
+          101
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "partes": [
+          {
+           "nombre": "a_tobillo_d",
+           "en": [
+            0,
+            101
+           ],
+           "circulo": {
+            "r": 0.5,
+            "lados": 6
+           },
+           "color": "rgba(0,0,0,0)",
+           "borde": "rgba(0,0,0,0)",
+           "pivote": [
+            0,
+            0
+           ],
+           "partes": [
+            {
+             "nombre": "a_pie_d",
+             "en": [
+              -6,
+              8
+             ],
+             "elipse": [
+              17,
+              9
+             ],
+             "color": "#3a2418",
+             "borde": "rgba(0,0,0,0)",
+             "capa": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "a_cadera_forma",
+       "en": [
+        0,
+        -2
+       ],
+       "elipse": [
+        38,
+        22
+       ],
+       "color": "#2f3d60",
+       "borde": "rgba(0,0,0,0)",
+       "capa": 3
+      },
+      {
+       "nombre": "a_torso",
+       "en": [
+        0,
+        0
+       ],
+       "circulo": {
+        "r": 0.5,
+        "lados": 6
+       },
+       "color": "rgba(0,0,0,0)",
+       "borde": "rgba(0,0,0,0)",
+       "pivote": [
+        0,
+        0
+       ],
+       "capa": 4,
+       "partes": [
+        {
+         "nombre": "a_torso_forma",
+         "color": "#7a9a5a",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           -34,
+           12
+          ],
+          [
+           34,
+           12
+          ],
+          [
+           38,
+           -50
+          ],
+          [
+           46,
+           -104
+          ],
+          [
+           30,
+           -128
+          ],
+          [
+           -30,
+           -128
+          ],
+          [
+           -46,
+           -104
+          ],
+          [
+           -38,
+           -50
+          ]
+         ],
+         "capa": 3,
+         "suave": true,
+         "degradado": {
+          "tipo": "lineal",
+          "de": [
+           -40,
+           0
+          ],
+          "a": [
+           40,
+           0
+          ],
+          "colores": [
+           [
+            0,
+            "#56703e"
+           ],
+           [
+            0.6,
+            "#7a9a5a"
+           ],
+           [
+            1,
+            "#f0bc60"
+           ]
+          ]
+         }
+        },
+        {
+         "nombre": "a_hombro_i",
+         "en": [
+          46,
+          -112
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "capa": 8,
+         "partes": [
+          {
+           "nombre": "a_codo_i",
+           "en": [
+            0,
+            72
+           ],
+           "circulo": {
+            "r": 0.5,
+            "lados": 6
+           },
+           "color": "rgba(0,0,0,0)",
+           "borde": "rgba(0,0,0,0)",
+           "pivote": [
+            0,
+            0
+           ],
+           "partes": [
+            {
+             "nombre": "a_mano_i",
+             "en": [
+              0,
+              66
+             ],
+             "circulo": {
+              "r": 0.5,
+              "lados": 6
+             },
+             "color": "rgba(0,0,0,0)",
+             "borde": "rgba(0,0,0,0)",
+             "pivote": [
+              0,
+              0
+             ],
+             "partes": [
+              {
+               "nombre": "a_palma_i",
+               "en": [
+                0,
+                4
+               ],
+               "circulo": {
+                "r": 11,
+                "lados": 20
+               },
+               "color": "#e8b48c",
+               "borde": "rgba(0,0,0,0)",
+               "degradado": {
+                "tipo": "radial",
+                "centro": [
+                 0,
+                 0
+                ],
+                "radio": 12,
+                "colores": [
+                 [
+                  0,
+                  "#e8b48c"
+                 ],
+                 [
+                  1,
+                  "#c98d6a"
+                 ]
+                ]
+               }
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "nombre": "a_hombro_d",
+         "en": [
+          -46,
+          -112
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "capa": 8,
+         "partes": [
+          {
+           "nombre": "a_codo_d",
+           "en": [
+            0,
+            72
+           ],
+           "circulo": {
+            "r": 0.5,
+            "lados": 6
+           },
+           "color": "rgba(0,0,0,0)",
+           "borde": "rgba(0,0,0,0)",
+           "pivote": [
+            0,
+            0
+           ],
+           "partes": [
+            {
+             "nombre": "a_mano_d",
+             "en": [
+              0,
+              66
+             ],
+             "circulo": {
+              "r": 0.5,
+              "lados": 6
+             },
+             "color": "rgba(0,0,0,0)",
+             "borde": "rgba(0,0,0,0)",
+             "pivote": [
+              0,
+              0
+             ],
+             "partes": [
+              {
+               "nombre": "a_palma_d",
+               "en": [
+                0,
+                4
+               ],
+               "circulo": {
+                "r": 11,
+                "lados": 20
+               },
+               "color": "#e8b48c",
+               "borde": "rgba(0,0,0,0)",
+               "degradado": {
+                "tipo": "radial",
+                "centro": [
+                 0,
+                 0
+                ],
+                "radio": 12,
+                "colores": [
+                 [
+                  0,
+                  "#e8b48c"
+                 ],
+                 [
+                  1,
+                  "#c98d6a"
+                 ]
+                ]
+               }
+              }
+             ]
+            }
+           ],
+           "claves": {
+            "rotacion": [
+             [
+              700,
+              0
+             ],
+             [
+              1050,
+              10,
+              "suave"
+             ],
+             [
+              1300,
+              40,
+              "suave"
+             ],
+             [
+              1550,
+              0,
+              "suave"
+             ],
+             [
+              1800,
+              40,
+              "suave"
+             ],
+             [
+              2050,
+              0,
+              "suave"
+             ],
+             [
+              2300,
+              40,
+              "suave"
+             ],
+             [
+              2600,
+              10,
+              "suave"
+             ],
+             [
+              3000,
+              0,
+              "suave"
+             ]
+            ]
+           }
+          }
+         ],
+         "claves": {
+          "rotacion": [
+           [
+            700,
+            0
+           ],
+           [
+            1050,
+            150,
+            "suave"
+           ],
+           [
+            2600,
+            150
+           ],
+           [
+            3000,
+            0,
+            "suave"
+           ]
+          ]
+         }
+        },
+        {
+         "nombre": "a_cabeza",
+         "en": [
+          0,
+          -126
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "capa": 6,
+         "partes": [
+          {
+           "nombre": "a_cuello",
+           "rect": [
+            -7,
+            -14,
+            7,
+            4
+           ],
+           "color": "#c98d6a",
+           "borde": "rgba(0,0,0,0)",
+           "capa": 0
+          },
+          {
+           "nombre": "a_craneo",
+           "en": [
+            0,
+            -40
+           ],
+           "circulo": {
+            "r": 38,
+            "lados": 36
+           },
+           "color": "#e8b48c",
+           "borde": "rgba(0,0,0,0)",
+           "capa": 1,
+           "degradado": {
+            "tipo": "radial",
+            "centro": [
+             -10,
+             -14
+            ],
+            "radio": 46,
+            "colores": [
+             [
+              0,
+              "#f6cfb0"
+             ],
+             [
+              0.7,
+              "#e8b48c"
+             ],
+             [
+              1,
+              "#c98d6a"
+             ]
+            ]
+           }
+          },
+          {
+           "nombre": "a_pelo",
+           "color": "#3a2a20",
+           "borde": "rgba(0,0,0,0)",
+           "poligono": [
+            [
+             -40,
+             -44
+            ],
+            [
+             -36,
+             -70
+            ],
+            [
+             -14,
+             -82
+            ],
+            [
+             14,
+             -82
+            ],
+            [
+             36,
+             -70
+            ],
+            [
+             40,
+             -44
+            ],
+            [
+             28,
+             -60
+            ],
+            [
+             0,
+             -66
+            ],
+            [
+             -28,
+             -60
+            ]
+           ],
+           "capa": 2,
+           "suave": true
+          },
+          {
+           "nombre": "a_ojo_i",
+           "en": [
+            14,
+            -40
+           ],
+           "circulo": {
+            "r": 4,
+            "lados": 14
+           },
+           "color": "#22170f",
+           "borde": "rgba(0,0,0,0)",
+           "capa": 2
+          },
+          {
+           "nombre": "a_ojo_d",
+           "en": [
+            -14,
+            -40
+           ],
+           "circulo": {
+            "r": 4,
+            "lados": 14
+           },
+           "color": "#22170f",
+           "borde": "rgba(0,0,0,0)",
+           "capa": 2
+          },
+          {
+           "nombre": "a_boca",
+           "color": "#7a3a2a",
+           "borde": "rgba(0,0,0,0)",
+           "poligono": [
+            [
+             -8,
+             -22
+            ],
+            [
+             0,
+             -19
+            ],
+            [
+             8,
+             -22
+            ],
+            [
+             0,
+             -20.5
+            ]
+           ],
+           "capa": 2,
+           "suave": true
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "a_brazo_i",
+     "capa": 9,
+     "cinta": {
+      "puntos": [
+       "a_hombro_i",
+       "a_codo_i",
+       "a_mano_i"
+      ],
+      "grosor": [
+       24,
+       20,
+       16
+      ]
+     },
+     "color": "#7a9a5a",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -30,
+       0
+      ],
+      "a": [
+       30,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#56703e"
+       ],
+       [
+        1,
+        "#7a9a5a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "a_brazo_d",
+     "capa": 9,
+     "cinta": {
+      "puntos": [
+       "a_hombro_d",
+       "a_codo_d",
+       "a_mano_d"
+      ],
+      "grosor": [
+       24,
+       20,
+       16
+      ]
+     },
+     "color": "#7a9a5a",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -30,
+       0
+      ],
+      "a": [
+       30,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#56703e"
+       ],
+       [
+        1,
+        "#7a9a5a"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "captura",
+   "en": [
+    500,
+    1040
+   ],
+   "pivote": [
+    0,
+    0
+   ],
+   "capa": 20,
+   "partes": [
+    {
+     "nombre": "c_pierna_i",
+     "capa": 3,
+     "cinta": {
+      "puntos": [
+       "c_cadera_i",
+       "c_rodilla_i",
+       "c_tobillo_i"
+      ],
+      "grosor": [
+       32,
+       26,
+       20
+      ]
+     },
+     "color": "#2f3d60"
+    },
+    {
+     "nombre": "c_pierna_d",
+     "capa": 3,
+     "cinta": {
+      "puntos": [
+       "c_cadera_d",
+       "c_rodilla_d",
+       "c_tobillo_d"
+      ],
+      "grosor": [
+       32,
+       26,
+       20
+      ]
+     },
+     "color": "#2f3d60"
+    },
+    {
+     "nombre": "c_pelvis",
+     "en": [
+      0,
+      -218
+     ],
+     "circulo": {
+      "r": 0.5,
+      "lados": 6
+     },
+     "color": "rgba(0,0,0,0)",
+     "borde": "rgba(0,0,0,0)",
+     "pivote": [
+      0,
+      0
+     ],
+     "capa": 5,
+     "partes": [
+      {
+       "nombre": "c_cadera_i",
+       "en": [
+        22,
+        0
+       ],
+       "circulo": {
+        "r": 0.5,
+        "lados": 6
+       },
+       "color": "rgba(0,0,0,0)",
+       "borde": "rgba(0,0,0,0)",
+       "pivote": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "c_rodilla_i",
+         "en": [
+          0,
+          101
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "partes": [
+          {
+           "nombre": "c_tobillo_i",
+           "en": [
+            0,
+            101
+           ],
+           "circulo": {
+            "r": 0.5,
+            "lados": 6
+           },
+           "color": "rgba(0,0,0,0)",
+           "borde": "rgba(0,0,0,0)",
+           "pivote": [
+            0,
+            0
+           ],
+           "partes": [
+            {
+             "nombre": "c_pie_i",
+             "en": [
+              6,
+              8
+             ],
+             "elipse": [
+              17,
+              9
+             ],
+             "color": "#3a2418",
+             "borde": "rgba(0,0,0,0)",
+             "capa": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "c_cadera_d",
+       "en": [
+        -22,
+        0
+       ],
+       "circulo": {
+        "r": 0.5,
+        "lados": 6
+       },
+       "color": "rgba(0,0,0,0)",
+       "borde": "rgba(0,0,0,0)",
+       "pivote": [
+        0,
+        0
+       ],
+       "partes": [
+        {
+         "nombre": "c_rodilla_d",
+         "en": [
+          0,
+          101
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "partes": [
+          {
+           "nombre": "c_tobillo_d",
+           "en": [
+            0,
+            101
+           ],
+           "circulo": {
+            "r": 0.5,
+            "lados": 6
+           },
+           "color": "rgba(0,0,0,0)",
+           "borde": "rgba(0,0,0,0)",
+           "pivote": [
+            0,
+            0
+           ],
+           "partes": [
+            {
+             "nombre": "c_pie_d",
+             "en": [
+              -6,
+              8
+             ],
+             "elipse": [
+              17,
+              9
+             ],
+             "color": "#3a2418",
+             "borde": "rgba(0,0,0,0)",
+             "capa": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "c_cadera_forma",
+       "en": [
+        0,
+        -2
+       ],
+       "elipse": [
+        38,
+        22
+       ],
+       "color": "#2f3d60",
+       "borde": "rgba(0,0,0,0)",
+       "capa": 3
+      },
+      {
+       "nombre": "c_torso",
+       "en": [
+        0,
+        0
+       ],
+       "circulo": {
+        "r": 0.5,
+        "lados": 6
+       },
+       "color": "rgba(0,0,0,0)",
+       "borde": "rgba(0,0,0,0)",
+       "pivote": [
+        0,
+        0
+       ],
+       "capa": 4,
+       "partes": [
+        {
+         "nombre": "c_torso_forma",
+         "color": "#e0a03a",
+         "borde": "rgba(0,0,0,0)",
+         "poligono": [
+          [
+           -34,
+           12
+          ],
+          [
+           34,
+           12
+          ],
+          [
+           38,
+           -50
+          ],
+          [
+           46,
+           -104
+          ],
+          [
+           30,
+           -128
+          ],
+          [
+           -30,
+           -128
+          ],
+          [
+           -46,
+           -104
+          ],
+          [
+           -38,
+           -50
+          ]
+         ],
+         "capa": 3,
+         "suave": true,
+         "degradado": {
+          "tipo": "lineal",
+          "de": [
+           -40,
+           0
+          ],
+          "a": [
+           40,
+           0
+          ],
+          "colores": [
+           [
+            0,
+            "#b07624"
+           ],
+           [
+            0.6,
+            "#e0a03a"
+           ],
+           [
+            1,
+            "#f0bc60"
+           ]
+          ]
+         }
+        },
+        {
+         "nombre": "c_hombro_i",
+         "en": [
+          46,
+          -112
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "capa": 8,
+         "partes": [
+          {
+           "nombre": "c_codo_i",
+           "en": [
+            0,
+            72
+           ],
+           "circulo": {
+            "r": 0.5,
+            "lados": 6
+           },
+           "color": "rgba(0,0,0,0)",
+           "borde": "rgba(0,0,0,0)",
+           "pivote": [
+            0,
+            0
+           ],
+           "partes": [
+            {
+             "nombre": "c_mano_i",
+             "en": [
+              0,
+              66
+             ],
+             "circulo": {
+              "r": 0.5,
+              "lados": 6
+             },
+             "color": "rgba(0,0,0,0)",
+             "borde": "rgba(0,0,0,0)",
+             "pivote": [
+              0,
+              0
+             ],
+             "partes": [
+              {
+               "nombre": "c_palma_i",
+               "en": [
+                0,
+                4
+               ],
+               "circulo": {
+                "r": 11,
+                "lados": 20
+               },
+               "color": "#e8b48c",
+               "borde": "rgba(0,0,0,0)",
+               "degradado": {
+                "tipo": "radial",
+                "centro": [
+                 0,
+                 0
+                ],
+                "radio": 12,
+                "colores": [
+                 [
+                  0,
+                  "#e8b48c"
+                 ],
+                 [
+                  1,
+                  "#c98d6a"
+                 ]
+                ]
+               }
+              }
+             ]
+            }
+           ],
+           "claves": {
+            "rotacion": [
+             [
+              700,
+              0
+             ],
+             [
+              900,
+              -17.7
+             ],
+             [
+              1033,
+              -19.5
+             ],
+             [
+              1733,
+              -15.8
+             ],
+             [
+              2000,
+              -19.2
+             ],
+             [
+              2433,
+              -13.2
+             ],
+             [
+              2600,
+              -6
+             ],
+             [
+              3033,
+              -10,
+              "suave"
+             ],
+             [
+              3233,
+              0
+             ]
+            ]
+           }
+          }
+         ],
+         "claves": {
+          "rotacion": [
+           [
+            700,
+            0
+           ],
+           [
+            833,
+            -2.1
+           ],
+           [
+            900,
+            -5.1
+           ],
+           [
+            1100,
+            -8.8
+           ],
+           [
+            1767,
+            -6
+           ],
+           [
+            2633,
+            -7.6
+           ],
+           [
+            2800,
+            -4.9
+           ],
+           [
+            3033,
+            -6.9,
+            "suave"
+           ],
+           [
+            3233,
+            0
+           ]
+          ]
+         }
+        },
+        {
+         "nombre": "c_hombro_d",
+         "en": [
+          -46,
+          -112
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "capa": 8,
+         "partes": [
+          {
+           "nombre": "c_codo_d",
+           "en": [
+            0,
+            72
+           ],
+           "circulo": {
+            "r": 0.5,
+            "lados": 6
+           },
+           "color": "rgba(0,0,0,0)",
+           "borde": "rgba(0,0,0,0)",
+           "pivote": [
+            0,
+            0
+           ],
+           "partes": [
+            {
+             "nombre": "c_mano_d",
+             "en": [
+              0,
+              66
+             ],
+             "circulo": {
+              "r": 0.5,
+              "lados": 6
+             },
+             "color": "rgba(0,0,0,0)",
+             "borde": "rgba(0,0,0,0)",
+             "pivote": [
+              0,
+              0
+             ],
+             "partes": [
+              {
+               "nombre": "c_palma_d",
+               "en": [
+                0,
+                4
+               ],
+               "circulo": {
+                "r": 11,
+                "lados": 20
+               },
+               "color": "#e8b48c",
+               "borde": "rgba(0,0,0,0)",
+               "degradado": {
+                "tipo": "radial",
+                "centro": [
+                 0,
+                 0
+                ],
+                "radio": 12,
+                "colores": [
+                 [
+                  0,
+                  "#e8b48c"
+                 ],
+                 [
+                  1,
+                  "#c98d6a"
+                 ]
+                ]
+               }
+              }
+             ]
+            }
+           ],
+           "claves": {
+            "rotacion": [
+             [
+              700,
+              0
+             ],
+             [
+              733,
+              63.7
+             ],
+             [
+              800,
+              96.9
+             ],
+             [
+              833,
+              106
+             ],
+             [
+              867,
+              107.8
+             ],
+             [
+              900,
+              100.2
+             ],
+             [
+              933,
+              97.3
+             ],
+             [
+              967,
+              107.7
+             ],
+             [
+              1000,
+              110.6
+             ],
+             [
+              1033,
+              109.8
+             ],
+             [
+              1067,
+              100.2
+             ],
+             [
+              1100,
+              95.8
+             ],
+             [
+              1133,
+              99
+             ],
+             [
+              1167,
+              111.1
+             ],
+             [
+              1200,
+              118
+             ],
+             [
+              1233,
+              113.9
+             ],
+             [
+              1267,
+              102.5
+             ],
+             [
+              1300,
+              98.4
+             ],
+             [
+              1333,
+              104
+             ],
+             [
+              1367,
+              115.1
+             ],
+             [
+              1400,
+              120
+             ],
+             [
+              1467,
+              102.9
+             ],
+             [
+              1500,
+              100.5
+             ],
+             [
+              1567,
+              122.1
+             ],
+             [
+              1600,
+              126.3
+             ],
+             [
+              1667,
+              102.8
+             ],
+             [
+              1700,
+              97
+             ],
+             [
+              1733,
+              101.1
+             ],
+             [
+              1800,
+              131.6
+             ],
+             [
+              1833,
+              130.4
+             ],
+             [
+              1867,
+              115.6
+             ],
+             [
+              1900,
+              107.5
+             ],
+             [
+              1933,
+              110.9
+             ],
+             [
+              2000,
+              140.2
+             ],
+             [
+              2033,
+              145
+             ],
+             [
+              2133,
+              95.5
+             ],
+             [
+              2167,
+              83.4
+             ],
+             [
+              2267,
+              60.5
+             ],
+             [
+              2433,
+              -9.8
+             ],
+             [
+              2467,
+              -11.5
+             ],
+             [
+              2533,
+              -4.1
+             ],
+             [
+              2600,
+              -6.8
+             ],
+             [
+              2700,
+              -4
+             ],
+             [
+              2833,
+              -9.6
+             ],
+             [
+              3033,
+              -10.4,
+              "suave"
+             ],
+             [
+              3233,
+              0
+             ]
+            ]
+           }
+          }
+         ],
+         "claves": {
+          "rotacion": [
+           [
+            700,
+            0
+           ],
+           [
+            767,
+            23.9
+           ],
+           [
+            833,
+            71
+           ],
+           [
+            867,
+            82
+           ],
+           [
+            900,
+            79.3
+           ],
+           [
+            967,
+            79
+           ],
+           [
+            1000,
+            86.4
+           ],
+           [
+            1033,
+            87.7
+           ],
+           [
+            1067,
+            82.7
+           ],
+           [
+            1133,
+            79.4
+           ],
+           [
+            1233,
+            84.5
+           ],
+           [
+            1333,
+            76.8
+           ],
+           [
+            1400,
+            82.7
+           ],
+           [
+            1433,
+            81.9
+           ],
+           [
+            1533,
+            70.5
+           ],
+           [
+            1600,
+            78.4
+           ],
+           [
+            1633,
+            77.5
+           ],
+           [
+            1767,
+            66.8
+           ],
+           [
+            1833,
+            76.7
+           ],
+           [
+            1933,
+            65.1
+           ],
+           [
+            1967,
+            64.9
+           ],
+           [
+            2033,
+            73.9
+           ],
+           [
+            2167,
+            63.3
+           ],
+           [
+            2300,
+            31.9
+           ],
+           [
+            2367,
+            21.7
+           ],
+           [
+            2433,
+            23.8
+           ],
+           [
+            2533,
+            17.3
+           ],
+           [
+            3033,
+            17.7,
+            "suave"
+           ],
+           [
+            3233,
+            0
+           ]
+          ]
+         }
+        },
+        {
+         "nombre": "c_cabeza",
+         "en": [
+          0,
+          -126
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "capa": 6,
+         "partes": [
+          {
+           "nombre": "c_cuello",
+           "rect": [
+            -7,
+            -14,
+            7,
+            4
+           ],
+           "color": "#c98d6a",
+           "borde": "rgba(0,0,0,0)",
+           "capa": 0
+          },
+          {
+           "nombre": "c_craneo",
+           "en": [
+            0,
+            -40
+           ],
+           "circulo": {
+            "r": 38,
+            "lados": 36
+           },
+           "color": "#e8b48c",
+           "borde": "rgba(0,0,0,0)",
+           "capa": 1,
+           "degradado": {
+            "tipo": "radial",
+            "centro": [
+             -10,
+             -14
+            ],
+            "radio": 46,
+            "colores": [
+             [
+              0,
+              "#f6cfb0"
+             ],
+             [
+              0.7,
+              "#e8b48c"
+             ],
+             [
+              1,
+              "#c98d6a"
+             ]
+            ]
+           }
+          },
+          {
+           "nombre": "c_pelo",
+           "color": "#3a2a20",
+           "borde": "rgba(0,0,0,0)",
+           "poligono": [
+            [
+             -40,
+             -44
+            ],
+            [
+             -36,
+             -70
+            ],
+            [
+             -14,
+             -82
+            ],
+            [
+             14,
+             -82
+            ],
+            [
+             36,
+             -70
+            ],
+            [
+             40,
+             -44
+            ],
+            [
+             28,
+             -60
+            ],
+            [
+             0,
+             -66
+            ],
+            [
+             -28,
+             -60
+            ]
+           ],
+           "capa": 2,
+           "suave": true
+          },
+          {
+           "nombre": "c_ojo_i",
+           "en": [
+            14,
+            -40
+           ],
+           "circulo": {
+            "r": 4,
+            "lados": 14
+           },
+           "color": "#22170f",
+           "borde": "rgba(0,0,0,0)",
+           "capa": 2
+          },
+          {
+           "nombre": "c_ojo_d",
+           "en": [
+            -14,
+            -40
+           ],
+           "circulo": {
+            "r": 4,
+            "lados": 14
+           },
+           "color": "#22170f",
+           "borde": "rgba(0,0,0,0)",
+           "capa": 2
+          },
+          {
+           "nombre": "c_boca",
+           "color": "#7a3a2a",
+           "borde": "rgba(0,0,0,0)",
+           "poligono": [
+            [
+             -8,
+             -22
+            ],
+            [
+             0,
+             -19
+            ],
+            [
+             8,
+             -22
+            ],
+            [
+             0,
+             -20.5
+            ]
+           ],
+           "capa": 2,
+           "suave": true
+          }
+         ],
+         "claves": {
+          "rotacion": [
+           [
+            700,
+            0
+           ],
+           [
+            900,
+            -7
+           ],
+           [
+            967,
+            -9.8
+           ],
+           [
+            1400,
+            -8.2
+           ],
+           [
+            1900,
+            -11.5
+           ],
+           [
+            2233,
+            -7.9
+           ],
+           [
+            2433,
+            1.6
+           ],
+           [
+            2667,
+            -2.8
+           ],
+           [
+            3033,
+            -0.8,
+            "suave"
+           ],
+           [
+            3233,
+            0
+           ]
+          ]
+         }
+        }
+       ],
+       "claves": {
+        "rotacion": [
+         [
+          700,
+          0
+         ],
+         [
+          900,
+          1.2
+         ],
+         [
+          1900,
+          7.4
+         ],
+         [
+          2267,
+          4.4
+         ],
+         [
+          2533,
+          -4.4
+         ],
+         [
+          3033,
+          -1.1,
+          "suave"
+         ],
+         [
+          3233,
+          0
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "nombre": "c_brazo_i",
+     "capa": 9,
+     "cinta": {
+      "puntos": [
+       "c_hombro_i",
+       "c_codo_i",
+       "c_mano_i"
+      ],
+      "grosor": [
+       24,
+       20,
+       16
+      ]
+     },
+     "color": "#e0a03a",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -30,
+       0
+      ],
+      "a": [
+       30,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#b07624"
+       ],
+       [
+        1,
+        "#e0a03a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "c_brazo_d",
+     "capa": 9,
+     "cinta": {
+      "puntos": [
+       "c_hombro_d",
+       "c_codo_d",
+       "c_mano_d"
+      ],
+      "grosor": [
+       24,
+       20,
+       16
+      ]
+     },
+     "color": "#e0a03a",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -30,
+       0
+      ],
+      "a": [
+       30,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#b07624"
+       ],
+       [
+        1,
+        "#e0a03a"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "saludar · de frente",
+   "desde": 0,
+   "hasta": 3933,
+   "estilo": "narrador",
+   "posicion": "arriba",
+   "velocidad": 900
+  },
+  {
+   "texto": "a mano",
+   "desde": 0,
+   "hasta": 3933,
+   "estilo": "texto",
+   "en": [
+    200,
+    1150
+   ],
+   "tamano": 30,
+   "color": "#f4ead8",
+   "sombra": "#2a1c10",
+   "alinear": "centro",
+   "velocidad": 999
+  },
+  {
+   "texto": "captura real (CMU)",
+   "desde": 0,
+   "hasta": 3933,
+   "estilo": "texto",
+   "en": [
+    500,
+    1150
+   ],
+   "tamano": 30,
+   "color": "#f4ead8",
+   "sombra": "#2a1c10",
+   "alinear": "centro",
+   "velocidad": 999
+  }
+ ]
+}

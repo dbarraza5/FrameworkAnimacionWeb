@@ -1,0 +1,2396 @@
+{
+ "tipo": "escena",
+ "nombre": "Fase A — El regalo de mano en mano (IK, agarre y capas)",
+ "duracion": 12000,
+ "sonido": "no_lleva",
+ "camara": {
+  "centro": [
+   360,
+   640
+  ],
+  "tamano": [
+   720,
+   1280
+  ]
+ },
+ "objetos": [
+  {
+   "nombre": "pared",
+   "rect": [
+    -60,
+    -60,
+    780,
+    1010
+   ],
+   "color": "#e9c9a0",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     0
+    ],
+    "a": [
+     0,
+     1010
+    ],
+    "colores": [
+     [
+      0,
+      "#f4dcb6"
+     ],
+     [
+      1,
+      "#d8b088"
+     ]
+    ]
+   },
+   "capa": 0
+  },
+  {
+   "nombre": "ventana",
+   "rect": [
+    470,
+    180,
+    680,
+    520
+   ],
+   "color": "#bfe0f2",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     180
+    ],
+    "a": [
+     0,
+     520
+    ],
+    "colores": [
+     [
+      0,
+      "#dff1fb"
+     ],
+     [
+      1,
+      "#a9cfe6"
+     ]
+    ]
+   },
+   "capa": 0
+  },
+  {
+   "nombre": "ventana_marco_v",
+   "rect": [
+    571,
+    180,
+    579,
+    520
+   ],
+   "color": "#f8efe2",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 0
+  },
+  {
+   "nombre": "ventana_marco_h",
+   "rect": [
+    470,
+    346,
+    680,
+    354
+   ],
+   "color": "#f8efe2",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 0
+  },
+  {
+   "nombre": "luz_ventana",
+   "en": [
+    575,
+    360
+   ],
+   "circulo": {
+    "r": 380,
+    "lados": 40
+   },
+   "color": "rgb(255,236,200)",
+   "borde": "rgba(0,0,0,0)",
+   "mezcla": "suma",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 380,
+    "colores": [
+     [
+      0,
+      "rgba(255,236,200,0.45)"
+     ],
+     [
+      0.35,
+      "rgba(255,236,200,0.18)"
+     ],
+     [
+      1,
+      "rgba(255,236,200,0)"
+     ]
+    ]
+   },
+   "capa": 0
+  },
+  {
+   "nombre": "zocalo",
+   "rect": [
+    -60,
+    984,
+    780,
+    1010
+   ],
+   "color": "#b88a5e",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 0
+  },
+  {
+   "nombre": "piso",
+   "rect": [
+    -60,
+    1010,
+    780,
+    1400
+   ],
+   "color": "#a87450",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     1010
+    ],
+    "a": [
+     0,
+     1300
+    ],
+    "colores": [
+     [
+      0,
+      "#b98458"
+     ],
+     [
+      1,
+      "#7e5234"
+     ]
+    ]
+   },
+   "capa": 0
+  },
+  {
+   "nombre": "sombra_ana",
+   "en": [
+    228,
+    1014
+   ],
+   "circulo": {
+    "r": 85,
+    "lados": 32
+   },
+   "color": "#120a1e",
+   "borde": "rgba(0,0,0,0)",
+   "escala": [
+    1,
+    0.16
+   ],
+   "opacidad": 0.35,
+   "desenfoque": 6,
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 85,
+    "colores": [
+     [
+      0,
+      "#120a1e"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0)"
+     ]
+    ]
+   },
+   "capa": 1
+  },
+  {
+   "nombre": "sombra_beto",
+   "en": [
+    494,
+    1014
+   ],
+   "circulo": {
+    "r": 85,
+    "lados": 32
+   },
+   "color": "#120a1e",
+   "borde": "rgba(0,0,0,0)",
+   "escala": [
+    1,
+    0.16
+   ],
+   "opacidad": 0.35,
+   "desenfoque": 6,
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 85,
+    "colores": [
+     [
+      0,
+      "#120a1e"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0)"
+     ]
+    ]
+   },
+   "capa": 1
+  },
+  {
+   "nombre": "mesa",
+   "en": [
+    360,
+    0
+   ],
+   "partes": [
+    {
+     "nombre": "mesa_tapa",
+     "rect": [
+      -86,
+      858,
+      86,
+      872
+     ],
+     "color": "#8a5634",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       858
+      ],
+      "a": [
+       0,
+       872
+      ],
+      "colores": [
+       [
+        0,
+        "#b07448"
+       ],
+       [
+        1,
+        "#7a4a2a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "mesa_pata_i",
+     "rect": [
+      -74,
+      872,
+      -62,
+      1010
+     ],
+     "color": "#6e4226",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "mesa_pata_d",
+     "rect": [
+      62,
+      872,
+      74,
+      1010
+     ],
+     "color": "#6e4226",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ],
+   "capa": 8
+  },
+  {
+   "nombre": "ana_obj_a",
+   "en": [
+    0,
+    0
+   ],
+   "circulo": {
+    "r": 1
+   },
+   "color": "rgba(0,0,0,0)",
+   "opacidad": 0,
+   "capa": 1,
+   "claves": {
+    "x": [
+     [
+      0,
+      348
+     ],
+     [
+      700,
+      348,
+      "suave"
+     ],
+     [
+      2300,
+      408,
+      "suave"
+     ],
+     [
+      3000,
+      408,
+      "suave"
+     ],
+     [
+      3200,
+      408
+     ],
+     [
+      3900,
+      268,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      786
+     ],
+     [
+      700,
+      786,
+      "suave"
+     ],
+     [
+      2300,
+      768,
+      "suave"
+     ],
+     [
+      3000,
+      768,
+      "suave"
+     ],
+     [
+      3200,
+      768
+     ],
+     [
+      3900,
+      870,
+      "suave"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "ana_obj_b",
+   "en": [
+    0,
+    0
+   ],
+   "circulo": {
+    "r": 1
+   },
+   "color": "rgba(0,0,0,0)",
+   "opacidad": 0,
+   "capa": 1,
+   "claves": {
+    "x": [
+     [
+      0,
+      252
+     ],
+     [
+      700,
+      252,
+      "suave"
+     ],
+     [
+      2300,
+      312,
+      "suave"
+     ],
+     [
+      3000,
+      312,
+      "suave"
+     ],
+     [
+      3200,
+      312
+     ],
+     [
+      3900,
+      196,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      786
+     ],
+     [
+      700,
+      786,
+      "suave"
+     ],
+     [
+      2300,
+      768,
+      "suave"
+     ],
+     [
+      3000,
+      768,
+      "suave"
+     ],
+     [
+      3200,
+      768
+     ],
+     [
+      3900,
+      870,
+      "suave"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "beto_obj_a",
+   "en": [
+    0,
+    0
+   ],
+   "circulo": {
+    "r": 1
+   },
+   "color": "rgba(0,0,0,0)",
+   "opacidad": 0,
+   "capa": 1,
+   "claves": {
+    "x": [
+     [
+      0,
+      454
+     ],
+     [
+      1900,
+      454
+     ],
+     [
+      2850,
+      318,
+      "suave"
+     ],
+     [
+      3000,
+      318
+     ],
+     [
+      4400,
+      376,
+      "suave"
+     ],
+     [
+      5300,
+      330,
+      "suave"
+     ],
+     [
+      6700,
+      546,
+      "suave"
+     ],
+     [
+      7500,
+      546,
+      "suave"
+     ],
+     [
+      8700,
+      330,
+      "suave"
+     ],
+     [
+      9900,
+      318,
+      "suave"
+     ],
+     [
+      10300,
+      318
+     ],
+     [
+      10900,
+      454,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      870
+     ],
+     [
+      1900,
+      870
+     ],
+     [
+      2850,
+      726,
+      "suave"
+     ],
+     [
+      3000,
+      726
+     ],
+     [
+      4400,
+      736,
+      "suave"
+     ],
+     [
+      5300,
+      779,
+      "suave"
+     ],
+     [
+      6700,
+      832,
+      "suave"
+     ],
+     [
+      7500,
+      832,
+      "suave"
+     ],
+     [
+      8700,
+      779,
+      "suave"
+     ],
+     [
+      9900,
+      792,
+      "suave"
+     ],
+     [
+      10300,
+      792
+     ],
+     [
+      10900,
+      870,
+      "suave"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "beto_obj_b",
+   "en": [
+    0,
+    0
+   ],
+   "circulo": {
+    "r": 1
+   },
+   "color": "rgba(0,0,0,0)",
+   "opacidad": 0,
+   "capa": 1,
+   "claves": {
+    "x": [
+     [
+      0,
+      526
+     ],
+     [
+      1900,
+      526
+     ],
+     [
+      2850,
+      402,
+      "suave"
+     ],
+     [
+      3000,
+      402
+     ],
+     [
+      4400,
+      460,
+      "suave"
+     ],
+     [
+      5300,
+      414,
+      "suave"
+     ],
+     [
+      6700,
+      630,
+      "suave"
+     ],
+     [
+      7500,
+      630,
+      "suave"
+     ],
+     [
+      8700,
+      414,
+      "suave"
+     ],
+     [
+      9900,
+      402,
+      "suave"
+     ],
+     [
+      10300,
+      402
+     ],
+     [
+      10900,
+      526,
+      "suave"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      870
+     ],
+     [
+      1900,
+      870
+     ],
+     [
+      2850,
+      726,
+      "suave"
+     ],
+     [
+      3000,
+      726
+     ],
+     [
+      4400,
+      736,
+      "suave"
+     ],
+     [
+      5300,
+      779,
+      "suave"
+     ],
+     [
+      6700,
+      832,
+      "suave"
+     ],
+     [
+      7500,
+      832,
+      "suave"
+     ],
+     [
+      8700,
+      779,
+      "suave"
+     ],
+     [
+      9900,
+      792,
+      "suave"
+     ],
+     [
+      10300,
+      792
+     ],
+     [
+      10900,
+      870,
+      "suave"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "ana",
+   "en": [
+    228,
+    1010
+   ],
+   "partes": [
+    {
+     "nombre": "ana_pierna_i",
+     "color": "#2e3448",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -32,
+       -215
+      ],
+      [
+       -4,
+       -215
+      ],
+      [
+       -6,
+       -14
+      ],
+      [
+       -30,
+       -14
+      ]
+     ]
+    },
+    {
+     "nombre": "ana_pierna_d",
+     "color": "#384058",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       4,
+       -215
+      ],
+      [
+       32,
+       -215
+      ],
+      [
+       30,
+       -14
+      ],
+      [
+       6,
+       -14
+      ]
+     ]
+    },
+    {
+     "nombre": "ana_zap_i",
+     "color": "#3a2618",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -34,
+       -16
+      ],
+      [
+       -4,
+       -16
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       -36,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "ana_zap_d",
+     "color": "#3a2618",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       4,
+       -16
+      ],
+      [
+       34,
+       -16
+      ],
+      [
+       46,
+       0
+      ],
+      [
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "ana_brazo_a",
+     "capa": 2,
+     "pivote": [
+      36,
+      -345
+     ],
+     "poligono": [
+      [
+       22,
+       -356
+      ],
+      [
+       50,
+       -356
+      ],
+      [
+       48,
+       -248
+      ],
+      [
+       25,
+       -248
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       22,
+       0
+      ],
+      "a": [
+       50,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#2a5a84"
+       ],
+       [
+        1,
+        "#3f7fb0"
+       ]
+      ]
+     },
+     "ik": {
+      "hasta": "ana_antebrazo_a",
+      "punta": [
+       36,
+       -142
+      ],
+      "objetivo": "ana_obj_a",
+      "doblez": -1,
+      "suave": 0.9
+     },
+     "claves": {
+      "ik_peso": [
+       [
+        0,
+        1
+       ],
+       [
+        3200,
+        1
+       ],
+       [
+        3900,
+        0,
+        "suave"
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "ana_antebrazo_a",
+       "pivote": [
+        36,
+        -252
+       ],
+       "poligono": [
+        [
+         25,
+         -258
+        ],
+        [
+         47,
+         -258
+        ],
+        [
+         45,
+         -150
+        ],
+        [
+         27,
+         -150
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         25,
+         0
+        ],
+        "a": [
+         47,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#2a5a84"
+         ],
+         [
+          1,
+          "#3f7fb0"
+         ]
+        ]
+       },
+       "partes": [
+        {
+         "nombre": "ana_codo_a",
+         "en": [
+          36,
+          -252
+         ],
+         "circulo": {
+          "r": 12,
+          "lados": 16
+         },
+         "color": "#3f7fb0"
+        },
+        {
+         "nombre": "ana_mano_a",
+         "en": [
+          36,
+          -142
+         ],
+         "circulo": {
+          "r": 15,
+          "lados": 18
+         },
+         "degradado": {
+          "tipo": "radial",
+          "centro": [
+           0,
+           0
+          ],
+          "radio": 15,
+          "colores": [
+           [
+            0,
+            "#f1c4a0"
+           ],
+           [
+            1,
+            "#c98d6a"
+           ]
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "ana_torso",
+     "color": "#3f7fb0",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -44,
+       -358
+      ],
+      [
+       44,
+       -358
+      ],
+      [
+       38,
+       -205
+      ],
+      [
+       -38,
+       -205
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -44,
+       0
+      ],
+      "a": [
+       44,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#2a5a84"
+       ],
+       [
+        0.65,
+        "#3f7fb0"
+       ],
+       [
+        1,
+        "#3f7fb0"
+       ]
+      ]
+     },
+     "capa": 3
+    },
+    {
+     "nombre": "ana_cuello",
+     "color": "#c98d6a",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -10,
+       -372
+      ],
+      [
+       10,
+       -372
+      ],
+      [
+       10,
+       -354
+      ],
+      [
+       -10,
+       -354
+      ]
+     ],
+     "capa": 4
+    },
+    {
+     "nombre": "ana_cabeza",
+     "en": [
+      8,
+      -410
+     ],
+     "partes": [
+      {
+       "nombre": "ana_cara",
+       "en": [
+        0,
+        0
+       ],
+       "circulo": {
+        "r": 44,
+        "lados": 32
+       },
+       "color": "#f1c4a0",
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "radial",
+        "centro": [
+         0,
+         0
+        ],
+        "radio": 46,
+        "colores": [
+         [
+          0,
+          "#f1c4a0"
+         ],
+         [
+          0.75,
+          "#f1c4a0"
+         ],
+         [
+          1,
+          "#c98d6a"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "ana_pelo",
+       "color": "#4a2c1a",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -48,
+         8
+        ],
+        [
+         -50,
+         -22
+        ],
+        [
+         -36,
+         -46
+        ],
+        [
+         -8,
+         -56
+        ],
+        [
+         22,
+         -52
+        ],
+        [
+         44,
+         -34
+        ],
+        [
+         48,
+         -6
+        ],
+        [
+         40,
+         -14
+        ],
+        [
+         20,
+         -32
+        ],
+        [
+         -6,
+         -34
+        ],
+        [
+         -30,
+         -26
+        ],
+        [
+         -40,
+         -6
+        ],
+        [
+         -44,
+         30
+        ]
+       ]
+      },
+      {
+       "nombre": "ana_ojo1",
+       "en": [
+        8,
+        -6
+       ],
+       "circulo": {
+        "r": 5,
+        "lados": 12
+       },
+       "color": "#20160f",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ana_ojo2",
+       "en": [
+        26,
+        -6
+       ],
+       "circulo": {
+        "r": 5,
+        "lados": 12
+       },
+       "color": "#20160f",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ana_brillo1",
+       "en": [
+        9.6,
+        -7.6
+       ],
+       "circulo": {
+        "r": 1.6,
+        "lados": 8
+       },
+       "color": "#ffffff",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ana_brillo2",
+       "en": [
+        27.6,
+        -7.6
+       ],
+       "circulo": {
+        "r": 1.6,
+        "lados": 8
+       },
+       "color": "#ffffff",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "ana_boca",
+       "color": "#a2483c",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         10,
+         16
+        ],
+        [
+         26,
+         16
+        ],
+        [
+         18,
+         23
+        ]
+       ]
+      },
+      {
+       "nombre": "ana_mejilla",
+       "en": [
+        30,
+        8
+       ],
+       "circulo": {
+        "r": 7,
+        "lados": 12
+       },
+       "color": "rgba(230,110,100,0.35)",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "capa": 5
+    },
+    {
+     "nombre": "ana_brazo_b",
+     "capa": 6,
+     "pivote": [
+      -36,
+      -345
+     ],
+     "poligono": [
+      [
+       -50,
+       -356
+      ],
+      [
+       -22,
+       -356
+      ],
+      [
+       -24,
+       -248
+      ],
+      [
+       -47,
+       -248
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -50,
+       0
+      ],
+      "a": [
+       -22,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#2a5a84"
+       ],
+       [
+        1,
+        "#3f7fb0"
+       ]
+      ]
+     },
+     "ik": {
+      "hasta": "ana_antebrazo_b",
+      "punta": [
+       -36,
+       -142
+      ],
+      "objetivo": "ana_obj_b",
+      "doblez": 1,
+      "suave": 0.9
+     },
+     "claves": {
+      "ik_peso": [
+       [
+        0,
+        1
+       ],
+       [
+        3200,
+        1
+       ],
+       [
+        3900,
+        0,
+        "suave"
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "ana_antebrazo_b",
+       "pivote": [
+        -36,
+        -252
+       ],
+       "poligono": [
+        [
+         -47,
+         -258
+        ],
+        [
+         -25,
+         -258
+        ],
+        [
+         -27,
+         -150
+        ],
+        [
+         -45,
+         -150
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         -47,
+         0
+        ],
+        "a": [
+         -25,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#2a5a84"
+         ],
+         [
+          1,
+          "#3f7fb0"
+         ]
+        ]
+       },
+       "partes": [
+        {
+         "nombre": "ana_codo_b",
+         "en": [
+          -36,
+          -252
+         ],
+         "circulo": {
+          "r": 12,
+          "lados": 16
+         },
+         "color": "#3f7fb0"
+        },
+        {
+         "nombre": "ana_mano_b",
+         "en": [
+          -36,
+          -142
+         ],
+         "circulo": {
+          "r": 15,
+          "lados": 18
+         },
+         "degradado": {
+          "tipo": "radial",
+          "centro": [
+           0,
+           0
+          ],
+          "radio": 15,
+          "colores": [
+           [
+            0,
+            "#f1c4a0"
+           ],
+           [
+            1,
+            "#c98d6a"
+           ]
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ancla": [
+    0,
+    0
+   ],
+   "capa": 10
+  },
+  {
+   "nombre": "beto",
+   "en": [
+    494,
+    1010
+   ],
+   "partes": [
+    {
+     "nombre": "beto_pierna_i",
+     "color": "#2e3448",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -32,
+       -215
+      ],
+      [
+       -4,
+       -215
+      ],
+      [
+       -6,
+       -14
+      ],
+      [
+       -30,
+       -14
+      ]
+     ]
+    },
+    {
+     "nombre": "beto_pierna_d",
+     "color": "#384058",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       4,
+       -215
+      ],
+      [
+       32,
+       -215
+      ],
+      [
+       30,
+       -14
+      ],
+      [
+       6,
+       -14
+      ]
+     ]
+    },
+    {
+     "nombre": "beto_zap_i",
+     "color": "#3a2618",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -34,
+       -16
+      ],
+      [
+       -4,
+       -16
+      ],
+      [
+       -12,
+       0
+      ],
+      [
+       -36,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "beto_zap_d",
+     "color": "#3a2618",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       4,
+       -16
+      ],
+      [
+       34,
+       -16
+      ],
+      [
+       26,
+       0
+      ],
+      [
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "nombre": "beto_brazo_a",
+     "capa": 2,
+     "pivote": [
+      -36,
+      -345
+     ],
+     "poligono": [
+      [
+       -50,
+       -356
+      ],
+      [
+       -22,
+       -356
+      ],
+      [
+       -24,
+       -248
+      ],
+      [
+       -47,
+       -248
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -50,
+       0
+      ],
+      "a": [
+       -22,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#3c7044"
+       ],
+       [
+        1,
+        "#5c9a62"
+       ]
+      ]
+     },
+     "ik": {
+      "hasta": "beto_antebrazo_a",
+      "punta": [
+       -36,
+       -142
+      ],
+      "objetivo": "beto_obj_a",
+      "doblez": 1,
+      "suave": 0.9
+     },
+     "claves": {
+      "ik_peso": [
+       [
+        0,
+        0
+       ],
+       [
+        1900,
+        0
+       ],
+       [
+        2400,
+        1,
+        "suave"
+       ],
+       [
+        10300,
+        1
+       ],
+       [
+        11400,
+        0,
+        "suave"
+       ]
+      ],
+      "capa": [
+       [
+        0,
+        2
+       ],
+       [
+        5600,
+        1
+       ],
+       [
+        8700,
+        2
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "beto_antebrazo_a",
+       "pivote": [
+        -36,
+        -252
+       ],
+       "poligono": [
+        [
+         -47,
+         -258
+        ],
+        [
+         -25,
+         -258
+        ],
+        [
+         -27,
+         -150
+        ],
+        [
+         -45,
+         -150
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         -47,
+         0
+        ],
+        "a": [
+         -25,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#3c7044"
+         ],
+         [
+          1,
+          "#5c9a62"
+         ]
+        ]
+       },
+       "partes": [
+        {
+         "nombre": "beto_codo_a",
+         "en": [
+          -36,
+          -252
+         ],
+         "circulo": {
+          "r": 12,
+          "lados": 16
+         },
+         "color": "#5c9a62"
+        },
+        {
+         "nombre": "beto_mano_a",
+         "en": [
+          -36,
+          -142
+         ],
+         "circulo": {
+          "r": 15,
+          "lados": 18
+         },
+         "degradado": {
+          "tipo": "radial",
+          "centro": [
+           0,
+           0
+          ],
+          "radio": 15,
+          "colores": [
+           [
+            0,
+            "#c98e62"
+           ],
+           [
+            1,
+            "#8f5e3c"
+           ]
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "beto_torso",
+     "color": "#5c9a62",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -44,
+       -358
+      ],
+      [
+       44,
+       -358
+      ],
+      [
+       38,
+       -205
+      ],
+      [
+       -38,
+       -205
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       44,
+       0
+      ],
+      "a": [
+       -44,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#3c7044"
+       ],
+       [
+        0.65,
+        "#5c9a62"
+       ],
+       [
+        1,
+        "#5c9a62"
+       ]
+      ]
+     },
+     "capa": 3
+    },
+    {
+     "nombre": "beto_cuello",
+     "color": "#8f5e3c",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -10,
+       -372
+      ],
+      [
+       10,
+       -372
+      ],
+      [
+       10,
+       -354
+      ],
+      [
+       -10,
+       -354
+      ]
+     ],
+     "capa": 4
+    },
+    {
+     "nombre": "beto_cabeza",
+     "en": [
+      -8,
+      -410
+     ],
+     "partes": [
+      {
+       "nombre": "beto_cara",
+       "en": [
+        0,
+        0
+       ],
+       "circulo": {
+        "r": 44,
+        "lados": 32
+       },
+       "color": "#c98e62",
+       "borde": "rgba(0,0,0,0)",
+       "degradado": {
+        "tipo": "radial",
+        "centro": [
+         0,
+         0
+        ],
+        "radio": 46,
+        "colores": [
+         [
+          0,
+          "#c98e62"
+         ],
+         [
+          0.75,
+          "#c98e62"
+         ],
+         [
+          1,
+          "#8f5e3c"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "beto_pelo",
+       "color": "#1e1612",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -44,
+         -10
+        ],
+        [
+         -40,
+         -36
+        ],
+        [
+         -16,
+         -52
+        ],
+        [
+         14,
+         -52
+        ],
+        [
+         38,
+         -38
+        ],
+        [
+         46,
+         -14
+        ],
+        [
+         34,
+         -22
+        ],
+        [
+         10,
+         -36
+        ],
+        [
+         -14,
+         -34
+        ],
+        [
+         -34,
+         -22
+        ]
+       ]
+      },
+      {
+       "nombre": "beto_ojo1",
+       "en": [
+        -8,
+        -6
+       ],
+       "circulo": {
+        "r": 5,
+        "lados": 12
+       },
+       "color": "#20160f",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "beto_ojo2",
+       "en": [
+        -26,
+        -6
+       ],
+       "circulo": {
+        "r": 5,
+        "lados": 12
+       },
+       "color": "#20160f",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "beto_brillo1",
+       "en": [
+        -6.4,
+        -7.6
+       ],
+       "circulo": {
+        "r": 1.6,
+        "lados": 8
+       },
+       "color": "#ffffff",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "beto_brillo2",
+       "en": [
+        -24.4,
+        -7.6
+       ],
+       "circulo": {
+        "r": 1.6,
+        "lados": 8
+       },
+       "color": "#ffffff",
+       "borde": "rgba(0,0,0,0)"
+      },
+      {
+       "nombre": "beto_boca",
+       "color": "#a2483c",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -10,
+         16
+        ],
+        [
+         -26,
+         16
+        ],
+        [
+         -18,
+         23
+        ]
+       ]
+      },
+      {
+       "nombre": "beto_mejilla",
+       "en": [
+        -30,
+        8
+       ],
+       "circulo": {
+        "r": 7,
+        "lados": 12
+       },
+       "color": "rgba(230,110,100,0.35)",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ],
+     "capa": 5
+    },
+    {
+     "nombre": "beto_brazo_b",
+     "capa": 6,
+     "pivote": [
+      36,
+      -345
+     ],
+     "poligono": [
+      [
+       22,
+       -356
+      ],
+      [
+       50,
+       -356
+      ],
+      [
+       48,
+       -248
+      ],
+      [
+       25,
+       -248
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       22,
+       0
+      ],
+      "a": [
+       50,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#3c7044"
+       ],
+       [
+        1,
+        "#5c9a62"
+       ]
+      ]
+     },
+     "ik": {
+      "hasta": "beto_antebrazo_b",
+      "punta": [
+       36,
+       -142
+      ],
+      "objetivo": "beto_obj_b",
+      "doblez": 1,
+      "suave": 0.9
+     },
+     "claves": {
+      "ik_peso": [
+       [
+        0,
+        0
+       ],
+       [
+        1900,
+        0
+       ],
+       [
+        2400,
+        1,
+        "suave"
+       ],
+       [
+        10300,
+        1
+       ],
+       [
+        11400,
+        0,
+        "suave"
+       ]
+      ],
+      "capa": [
+       [
+        0,
+        6
+       ],
+       [
+        5600,
+        1.5
+       ],
+       [
+        8700,
+        6
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "beto_antebrazo_b",
+       "pivote": [
+        36,
+        -252
+       ],
+       "poligono": [
+        [
+         25,
+         -258
+        ],
+        [
+         47,
+         -258
+        ],
+        [
+         45,
+         -150
+        ],
+        [
+         27,
+         -150
+        ]
+       ],
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         25,
+         0
+        ],
+        "a": [
+         47,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#3c7044"
+         ],
+         [
+          1,
+          "#5c9a62"
+         ]
+        ]
+       },
+       "partes": [
+        {
+         "nombre": "beto_codo_b",
+         "en": [
+          36,
+          -252
+         ],
+         "circulo": {
+          "r": 12,
+          "lados": 16
+         },
+         "color": "#5c9a62"
+        },
+        {
+         "nombre": "beto_mano_b",
+         "en": [
+          36,
+          -142
+         ],
+         "circulo": {
+          "r": 15,
+          "lados": 18
+         },
+         "degradado": {
+          "tipo": "radial",
+          "centro": [
+           0,
+           0
+          ],
+          "radio": 15,
+          "colores": [
+           [
+            0,
+            "#c98e62"
+           ],
+           [
+            1,
+            "#8f5e3c"
+           ]
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ancla": [
+    0,
+    0
+   ],
+   "capa": 11
+  },
+  {
+   "nombre": "regalo",
+   "en": [
+    360,
+    818
+   ],
+   "ancla": [
+    0,
+    0
+   ],
+   "capa": 20,
+   "agarre": [
+    [
+     0,
+     "ana_mano_a",
+     [
+      -48,
+      -16
+     ]
+    ],
+    [
+     3000,
+     "beto_mano_a",
+     [
+      42,
+      26
+     ]
+    ],
+    [
+     10000,
+     null
+    ]
+   ],
+   "agarre_mezcla": 220,
+   "claves": {
+    "capa": [
+     [
+      0,
+      20
+     ],
+     [
+      5600,
+      9
+     ],
+     [
+      8700,
+      20
+     ]
+    ]
+   },
+   "partes": [
+    {
+     "nombre": "regalo_caja",
+     "rect": [
+      -46,
+      -40,
+      46,
+      40
+     ],
+     "color": "#c8323a",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -46,
+       -40
+      ],
+      "a": [
+       46,
+       40
+      ],
+      "colores": [
+       [
+        0,
+        "#e4505a"
+       ],
+       [
+        1,
+        "#9c1e2a"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "regalo_cinta_v",
+     "rect": [
+      -8,
+      -40,
+      8,
+      40
+     ],
+     "color": "#f2c95a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "regalo_cinta_h",
+     "rect": [
+      -46,
+      -7,
+      46,
+      7
+     ],
+     "color": "#e8b84a",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "regalo_lazo_i",
+     "color": "#f6d470",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       0,
+       -40
+      ],
+      [
+       -26,
+       -62
+      ],
+      [
+       -30,
+       -44
+      ]
+     ]
+    },
+    {
+     "nombre": "regalo_lazo_d",
+     "color": "#f6d470",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       0,
+       -40
+      ],
+      [
+       26,
+       -62
+      ],
+      [
+       30,
+       -44
+      ]
+     ]
+    },
+    {
+     "nombre": "regalo_nudo",
+     "en": [
+      0,
+      -41
+     ],
+     "circulo": {
+      "r": 7,
+      "lados": 14
+     },
+     "color": "#d9a83a",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  },
+  {
+   "nombre": "vineta",
+   "rect": [
+    -400,
+    -400,
+    1120,
+    1700
+   ],
+   "color": "rgba(0,0,0,0)",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     360,
+     640
+    ],
+    "radio": 900,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.6,
+      "rgba(0,0,0,0.08)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.35)"
+     ]
+    ]
+   },
+   "capa": 50
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "IK: los codos se doblan solos",
+   "desde": 300,
+   "hasta": 3000,
+   "estilo": "narrador",
+   "posicion": "arriba",
+   "velocidad": 90
+  },
+  {
+   "texto": "agarre: el regalo pasa de una mano a otra",
+   "desde": 3000,
+   "hasta": 4600,
+   "estilo": "narrador",
+   "posicion": "arriba",
+   "velocidad": 90
+  },
+  {
+   "texto": "capa animable: lo esconde detrás de la espalda",
+   "desde": 4800,
+   "hasta": 8900,
+   "estilo": "narrador",
+   "posicion": "arriba",
+   "velocidad": 90
+  },
+  {
+   "texto": "agarre null: lo suelta en la mesa",
+   "desde": 9200,
+   "hasta": 11800,
+   "estilo": "narrador",
+   "posicion": "arriba",
+   "velocidad": 90
+  }
+ ]
+}

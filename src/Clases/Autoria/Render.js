@@ -85,6 +85,9 @@ export function dibujarCuadro(m, ctx, w, h, t, {todo = false, fondo = "#ffffff",
     // 3D proyectado (planeacion_3d.md): proyeccion de este cuadro, null en escenas 2D
     const proy = m.proyeccion3d ? conIndice(() => m.proyeccion3d(true, r)) : null;
     imp.proyeccion = proy;
+    // fase B de mejoras v2: desenfoque por capa (escena.desenfoque: "capa")
+    const capa_antes = imp.desenfoque_capa;
+    imp.desenfoque_capa = !!(m.escena && m.escena.desenfoque === "capa");
     imp.dibujarEfecto3d = proy && m.dibujarEfectoEn3d ? (c, g, ox0, oy0, p, rast) => m.dibujarEfectoEn3d(c, g, ox0, oy0, p, rast) : null;
     try {
         conIndice(() => imp.imprimirListaGrupos(m.ordenDibujo(proy), [], [], [], null, null, null, null, true));
@@ -98,6 +101,7 @@ export function dibujarCuadro(m, ctx, w, h, t, {todo = false, fondo = "#ffffff",
         imp.ctx = ctx_antes;
         imp.atenuados = atenuados;
         imp.proyeccion = proy_antes;
+        imp.desenfoque_capa = capa_antes;
         imp.dibujarEfecto3d = ef3d_antes;
         cfg.x_delta_original = dx; cfg.y_delta_original = dy;
         ctx.restore();
