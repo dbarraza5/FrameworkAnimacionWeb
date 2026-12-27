@@ -83,6 +83,7 @@ abajo en esta guía (buscar el nombre).
   (grano, viñeta, rayas), `transiciones` (iris, barrido, fundido; para unir escenas), `resplandor`, `papel`, `acuarela`,
   `semitono`, `contorno`, `pantalla` y paletas con tramado.
 - **Texto y sonido:** narrador, globos, `estilo: "texto"` (letreros en la escena), sonidos de la escena y `reacciones` de objetos.
+- **Para revisar en el editor:** guías de encuadre 9:16 (zona segura y tercios) y la forma de onda del audio en la línea de tiempo.
 
 **Regla: el catálogo de movimientos reales crece a medida que se necesita.** No se descargan gestos por adelantado: cuando una
 escena pide uno que no está en `herramientas/movimiento/gestos/`, se busca en la base de CMU, se pide permiso para descargarlo
@@ -496,6 +497,8 @@ $H "npm run pruebas"                     # pruebas del compilador/descompilador 
   - **Textos sin `quien`:** quedan **pegados a la pantalla** (títulos, créditos, subtítulos). Su tamaño, `ancho` y `desplazar` van en px del video y se alinean según el lugar.
   - Usar `cuadro` para todo lo que depende del encuadre (sol, títulos, estrellas en las esquinas). Así no hay que recalcularlo en cada formato.
 - **Zona segura** (`zona_segura: {arriba, abajo, izquierda, derecha}` en fracción): por defecto 5 % en horizontal; en vertical 6 % a los lados, 12 % arriba y 20 % abajo.
+- **Guías en el editor (fase D de mejoras v2):** botón del teléfono en la barra (o *Ver → Guías de encuadre 9:16*). Muestra en el lienzo los tercios, la zona segura del vertical con la interfaz de las apps teñida y, si la escena es horizontal, un recorte 9:16 centrado. Solo se ven en el editor; no se guardan ni se exportan (`src/Clases/EditorEvento/Guias.js`).
+- **Forma de onda en la línea de tiempo (fase D):** si la escena tiene sonidos, la línea de tiempo suma una fila "♪ Audio" con la onda de todos los clips (voz, música, efectos; el más fuerte en cada punto) y una marca con el nombre donde empieza cada clip. Sirve para alinear cortes y gestos con la voz sin scripts (`src/Clases/Sonido/Onda.js`).
 - **Textos:** `vertical: "arriba" | "centro" | "abajo"` decide si el texto cuelga del punto, se centra o crece hacia arriba. Sin `vertical`, la primera línea queda centrada en `en`, como antes.
 
 ## Acciones de una instancia (planeacion_zorro_cuervo.md, fase 3)

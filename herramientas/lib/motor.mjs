@@ -32,6 +32,8 @@ export * as Generadores from "./src/Clases/Autoria/Generadores.js";
 export * as Descompilador from "./src/Clases/Autoria/Descompilador.js";
 export * as Pista from "./src/Clases/Sonido/Pista.js";
 export * as Seguimiento from "./src/Clases/Sonido/Seguimiento.js";
+export * as Onda from "./src/Clases/Sonido/Onda.js";
+export * as Guias from "./src/Clases/EditorEvento/Guias.js";
 export * as Tres from "./src/Clases/Tres/Proyeccion.js";
 export * as Solidos from "./src/Clases/Tres/Solidos.js";
 export * as Rasterizador from "./src/Clases/Tres/Rasterizador.js";

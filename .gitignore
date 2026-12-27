@@ -24,3 +24,6 @@ yarn-error.log*
 
 # fase F: grabaciones de captura de movimiento descargadas (solo se versionan los gestos convertidos)
 herramientas/movimiento/fuentes/
+
+# sonidos sintetizados de la prueba de la fase D (los rehace generar.mjs)
+herramientas/ejemplos/mejoras_v2/fase_d/sonidos/

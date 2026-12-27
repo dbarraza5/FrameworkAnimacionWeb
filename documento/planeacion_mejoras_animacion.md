@@ -25,9 +25,9 @@
 | **A** | Articulaciones e interacción | **IK de 2 huesos nativa (`ik`)**, **agarre / parentesco dinámico (`agarrado_por`)** y **orden de capas animable (`claves.capa`)** | **aprobada** (2026-12-26: la IK ya existía; nuevos `agarre`, `claves.capa` e `ik.suave`) |
 | **B** | Calidad visual y velocidad | **Desenfoque real en lienzo offscreen**, **polígonos con huecos (`huecos`, *even-odd*)**, **curvas Bézier cúbicas nativas** y **`pivote` en objetos raíz** | **aprobada** (2026-12-26: `desenfoque: "capa"`, `huecos`, `suave` y `pivote`) |
 | **C** | Personajes expresivos y movimiento orgánico | **Expresiones declarativas (`expresiones`) + mirada (`mirar_a`)**, **extremidades suaves (`cinta_entre`)**, **física secundaria (`resorte`)** y **osciladores/ciclos procedurales** | **aprobada** (2026-12-26: `expresiones`/`expresion`, `mirar_a`, `cinta`, `oscilar`, `ruido`, `parpadeo`; el resorte es `inercia`) |
-| **D** | Productividad en el editor visual | **Instancias por referencia real** (sin copiar geometría en cada escena), **guías de zona segura `9:16`** y **forma de onda / marcadores de audio** en la línea de tiempo | pendiente |
+| **D** | Productividad en el editor visual | **Instancias por referencia real** (sin copiar geometría en cada escena), **guías de zona segura `9:16`** y **forma de onda / marcadores de audio** en la línea de tiempo | **aprobada** (2026-12-26: las instancias ya existían; nuevas guías de encuadre y fila de audio con forma de onda) |
 | **E** | Efectos visuales y cinematográficos | **Clima** (`lluvia`, `nieve`, polvo), **luz animada** (relámpago, titileo, foco que sigue, día→noche), **profundidad de campo y cambio de foco**, **desenfoque de movimiento**, **color por escena**, **transiciones con intención**, **movimientos de cámara**, **principios de animación** y **textura de cine** | **E1 y E2 aprobadas** (2026-12-26: gestos, estela, movimientos de cámara, cámara en mano, película y transiciones) |
-| **F** | Biblioteca de movimientos reales | **Conversor de captura de movimiento (BVH) al esqueleto 2D** de los personajes y **catálogo de gestos** (`gesto: "saludar"`) con movimientos grabados de personas reales | **hecha, a revisar** (2026-12-26: lector BVH, conversor, catálogo de 3 gestos, cuerpo con esqueleto y pies en el piso) |
+| **F** | Biblioteca de movimientos reales | **Conversor de captura de movimiento (BVH) al esqueleto 2D** de los personajes y **catálogo de gestos** (`gesto: "saludar"`) con movimientos grabados de personas reales | **aprobada** (2026-12-26: lector BVH, conversor, catálogo de 3 gestos, cuerpo con esqueleto y pies en el piso) |
 
 ---
 
@@ -328,7 +328,7 @@
 - **Escenas de prueba** (proyecto "Mejoras v2 (pruebas)", capítulo "Fase E2 — Cine"): **"Fase E2 — Pip en el escenario (gestos, estela, cámara, película y transiciones)"** (`6b305161ce12f39f61c5047a`, 12 s) y la misma **sin efectos** (`6b305168ce12f39f61c508a9`). Generador: `herramientas/ejemplos/mejoras_v2/fase_e2/generar.mjs`. Pip es un personaje nuevo y original.
 - **No hecho en E2:** *dolly zoom*, *match cut* con medida de coincidencia, corte por un objeto que tapa la cámara (se arma con un objeto de la escena), destello de lente y foco de escenario que sigue a un personaje.
 
-### Fase F — hecha, a revisar (2026-12-26)
+### Fase F — aprobada (2026-12-26)
 
 - **Rama:** la misma `feature/mejoras-v2-fase-e` (solo herramientas: el motor no cambia, así que no hace falta regresión visual).
 - **Descargas (con permiso del usuario):** tres tomas de la base de CMU en BVH, copia de github.com/una-dinosauria/cmu-mocap: `141_16` "Wave Hello" (228 KB), `143_18` "Sit Down And Get Up" (558 KB) y `13_39` "jump" (261 KB). Quedan en `herramientas/movimiento/fuentes/`, en `.gitignore`. Licencia según el repositorio: uso libre también comercial, sin revender los datos; una copia en otro sitio dice no comercial (revisar antes de publicar).
@@ -341,4 +341,17 @@
 - **Cambio respecto del plan:** el gesto se aplica en el generador (`aplicarGesto`) y no en `pasos` del compilador, que también corre en el navegador y no puede leer el catálogo. En vez de Lia (piernas sin cadena y sin torso que gire) se usa un cuerpo nuevo con el esqueleto completo.
 - **Pruebas:** `herramientas/pruebas/movimiento.test.mjs` (5), con un BVH escrito a mano. Suite: 218 de 218.
 - **Escenas de prueba** (proyecto "Mejoras v2 (pruebas)", capítulo "Fase F — Movimientos reales"): **"Fase F — Saludar: a mano y con captura real"** (`6b305cd8ce12f39f61c50c61`), **"Fase F — Sentarse…"** (`6b305cdece12f39f61c51156`) y **"Fase F — Saltar…"** (`6b305ce7ce12f39f61c5164f`). Izquierda: a mano (camisa verde). Derecha: captura real (camisa mostaza).
+- **Revisión del usuario (2026-12-26):** "ya revise la fase F" / "ok aprobado" → **fase F aprobada**.
 - **No hecho:** gestos desde un video propio (MediaPipe), corrección del pie que resbala de costado (solo se corrige la altura) y gestos para personajes de 4 patas.
+
+### Fase D — aprobada (2026-12-26)
+
+- **Rama:** `feature/mejoras-v2-fase-d` (frontend y backend; el backend no cambia).
+- **1. Instancias por referencia:** ya existían (Fase 6 de capacidades): una instancia guarda `{id_eventos, version?, evento, bucle, desfase}` y el motor carga el asset al abrir la escena, en el editor (`GestionEvento._asset`), en `render.mjs` y en `exportar.mjs` (`cargadorAssets`). Las escenas de las historias siguen dibujando todo en su generador porque así se arman, no por falta del motor. No se tocó.
+- **2. Guías de encuadre** (`src/Clases/EditorEvento/Guias.js`): botón del teléfono en la barra del editor y *Ver → Guías de encuadre 9:16* (se recuerda en el diseño del editor). Tercios del marco, zona segura del vertical (la de la escena o la de `Formatos.js`) con la interfaz de las apps teñida y, en escenas horizontales, el recorte 9:16 centrado. Solo editor: no se guarda ni se exporta.
+- **3. Forma de onda** (`src/Clases/Sonido/Onda.js` + `TimelineCanvas`): fila "♪ Audio" sobre la fila de claves, con la onda de todos los clips de la escena (recorte, bucle, fin y volumen resueltos con `tramos()`, lo mismo que suena) y una marca con el nombre de cada clip; los nombres van en dos renglones para no pisarse. Los picos se calculan una vez por sonido (tramos de 10 ms). `EditorEvento` le pasa el motor de audio al de la escena (`motorAudio`).
+- **Pruebas:** `herramientas/pruebas/editor_d.test.mjs` (6). Suite: 224 de 224. El editor compila sin errores nuevos.
+- **Revisión propia:** primero (con otro Chrome conectado que no era el del PC) se dibujó con las mismas funciones un cuadro de "4. Los pilotos y Gimli" (cámara vertical 720×1280) con las guías y la fila de audio del `TimelineCanvas` (8 clips: voz, música, viento, marcador). Se corrigió que los nombres de clips cercanos se pisaban.
+- **Escenas de prueba** (proyecto "Mejoras v2 (pruebas)", capítulo "Fase D — Editor"; generador `herramientas/ejemplos/mejoras_v2/fase_d/generar.mjs`): **"Fase D — Pip con sonido (vertical)"** (`6b30683dbdb187643e442baf`: la escena de E2 con tambor, silbido, golpes, voz simulada y música alineados a los saltos; zona segura del vertical) y **"Fase D — Tormenta en horizontal"** (`6b30683ebdb187643e442fd7`: la de E1 con cámara 16:9, fondo extendido a los lados, lluvia y un trueno por relámpago; recorte 9:16). Los 7 sonidos ("Fase D: ...") se sintetizan en el generador, sin créditos; los WAV quedan fuera del repo. Revisadas en el editor (Chrome, localhost): guías y fila de audio correctas.
+- **Revisión del usuario (2026-12-26):** "ok listo" → **fase D aprobada**. Con esto quedan todas las fases del plan (A a F) aprobadas.
+- **No hecho:** la prueba de tamaño en MongoDB (no hay escenas nuevas por referencia) y la revisión en el navegador, que queda para el usuario.

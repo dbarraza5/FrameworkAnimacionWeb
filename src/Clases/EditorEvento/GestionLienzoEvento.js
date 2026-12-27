@@ -20,6 +20,7 @@ import ControlFlechaLienzo from "./ControlFlechaLienzo";
 import ControlZoomLienzo from "./ControlZoomLienzo";
 import ControlOscilatorioLienzo from "./ControlOscilatorioLienzo";
 import ControlObjetosLienzo from "./ControlObjetosLienzo";
+import {dibujarGuias} from "./Guias";
 import {aplicarEnCanvas, cadenaTransformaciones, destransformarPunto, mapaGrupos} from "../EditorAnimacion/TransformacionInstancia";
 
 // Etiqueta corta de un movimiento para el timeline: "1 · MRU", "2 · RotOsc"...
@@ -449,6 +450,13 @@ class GestionLienzoEvento{
         // 8A: fuera de lo que ve la camara, oscurecido (siempre un poco; en "Vista de
         // camara", casi negro: se ve como quedara el video)
         if(rect_camara) this.configuracion_lienzo.dibujarMascaraCamara(ctx);
+
+        // Fase D (mejoras v2): guias de encuadre (marco, recorte 9:16, zona segura y tercios); solo en el editor
+        if(this.configuracion_lienzo.mostrar_guias && this.configuracion_lienzo.documento){
+            const cl = this.configuracion_lienzo;
+            dibujarGuias(ctx, cl.documento, cl.x_delta_original, cl.y_delta_original, 1 / (cl.escala || 1),
+                this.eventos_.escena && this.eventos_.escena.zona_segura);
+        }
 
         // 3D proyectado (planeacion_3d.md, fase 4): aviso fijo; en el lienzo no se seleccionan ni
         // arrastran objetos (ControlObjetosLienzo), se eligen en la lista

@@ -1,3 +1,5 @@
+import {columnasOnda, marcadoresAudio, picosDe} from "../Sonido/Onda";
+
 const ALTO_EVENTO_=30;
 
 function dibujarTrianguloEquilatero(ctx, p, ejeX, ejeY) {
@@ -269,12 +271,14 @@ export default class TimelineCanvas {
             this._dibujarEvento(ev, idx);
         });
 
+        this._dibujarAudio();
         this._dibujarClaves();
         this.dibujarLineaTiempo();
         ctx.restore();
 
         this._dibujarPistas();
         this._dibujarEtiquetaClaves();
+        this._dibujarEtiquetaAudio();
     }
 
     // ---------------- Fase 7: fila de fotogramas clave ----------------
@@ -504,6 +508,93 @@ export default class TimelineCanvas {
 
     static portapapeles_claves = null;
 
+    // ---------------- Fase D (mejoras v2): fila de audio ----------------
+    // Forma de onda de todos los clips de la escena (voz, musica, efectos) en tiempo de escena,
+    // sobre la fila de claves, con una marca y el nombre del sonido donde empieza cada clip.
+    // El audio lo pone EditorEvento en el motor (motorAudio = MotorAudio); sin clips no hay fila.
+
+    static ALTO_FILA_AUDIO = 36;
+
+    _clipsAudio() {
+        const ev = this.eventoAnimacion, audio = ev && ev.motorAudio;
+        if (!audio || !ev.clipsAudio) return [];
+        const ahora = Date.now();
+        if (!this._cache_audio || ahora - this._cache_audio.en > 300 || this._cache_audio.motor !== ev) {
+            let clips = [];
+            try { clips = ev.clipsAudio(); } catch (e) { clips = []; }
+            this._cache_audio = {en: ahora, motor: ev, clips};
+        }
+        return this._cache_audio.clips;
+    }
+
+    _hayFilaAudio() {
+        return this._clipsAudio().length > 0;
+    }
+
+    _altoFilasInferiores() {
+        return (this._hayFilaClaves() ? TimelineCanvas.ALTO_FILA_CLAVES : 0) + (this._hayFilaAudio() ? TimelineCanvas.ALTO_FILA_AUDIO : 0);
+    }
+
+    _yFilaAudio() {
+        return this.alto_canvas - (this._hayFilaClaves() ? TimelineCanvas.ALTO_FILA_CLAVES : 0) - TimelineCanvas.ALTO_FILA_AUDIO;
+    }
+
+    _dibujarAudio() {
+        const clips = this._clipsAudio();
+        if (!clips.length) return;
+        const ctx = this.ctx, audio = this.eventoAnimacion.motorAudio;
+        const y = this._yFilaAudio(), h = TimelineCanvas.ALTO_FILA_AUDIO;
+        const ancho = Math.max(0, this.ancho_canvas - this._x0());
+        ctx.save();
+        ctx.fillStyle = '#1b2230';
+        ctx.fillRect(0, y, ancho, h);
+        ctx.strokeStyle = '#3c3f55';
+        ctx.beginPath(); ctx.moveTo(0, y + 0.5); ctx.lineTo(ancho, y + 0.5); ctx.stroke();
+        // eje: 100 px = 1 s (10 ms por pixel), como las claves
+        const t0 = (this.desplazamiento_x / 100 + this._origenEscena()) * 1000;
+        const col = columnasOnda(clips, (id) => picosDe(audio.buffer(id)), t0, 10, ancho);
+        const yc = y + h / 2 + 4, amp = (h - 14) / 2;
+        ctx.fillStyle = '#4fc3a1';
+        for (let px = 0; px < col.length; px++) {
+            const a = Math.max(col[px] > 0.003 ? 0.5 : 0, col[px] * amp);
+            if (a > 0) ctx.fillRect(px, yc - a, 1, 2 * a);
+        }
+        // marcas de inicio de cada clip con el nombre del sonido
+        // dos renglones de nombres (arriba y abajo de la fila); si los dos estan ocupados, solo la marca
+        ctx.font = '10px sans-serif';
+        ctx.textBaseline = 'top';
+        const libre = [-Infinity, -Infinity];
+        for (const m of marcadoresAudio(clips)) {
+            const x = (m.t / 1000 - this._origenEscena()) * 100 - this.desplazamiento_x;
+            if (x < -200 || x > ancho) continue;
+            ctx.fillStyle = '#9fe0cc';
+            ctx.fillRect(Math.round(x), y + 1, 1, h - 1);
+            const s = audio.sonidos && audio.sonidos.get(String(m.sonido));
+            const nombre = s && s.nombre ? s.nombre : String(m.sonido);
+            const w = Math.min(160, ctx.measureText ? ctx.measureText(nombre).width : nombre.length * 6);
+            const r = x + 3 >= libre[0] ? 0 : (x + 3 >= libre[1] ? 1 : -1);
+            if (r < 0) continue;
+            ctx.fillText(nombre, x + 3, r === 0 ? y + 2 : y + h - 13, 160);
+            libre[r] = x + 3 + w + 6;
+        }
+        ctx.restore();
+    }
+
+    _dibujarEtiquetaAudio() {
+        const x0 = this._x0();
+        if (!x0 || !this._hayFilaAudio()) return;
+        const ctx = this.ctx;
+        const y = this._yFilaAudio(), h = TimelineCanvas.ALTO_FILA_AUDIO;
+        ctx.save();
+        ctx.fillStyle = '#1b2230';
+        ctx.fillRect(0, y, x0 - 1, h);
+        ctx.fillStyle = '#4fc3a1';
+        ctx.font = '11px sans-serif';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(`♪ Audio (${this._clipsAudio().length})`, 10, y + h / 2, x0 - 18);
+        ctx.restore();
+    }
+
     // Ancho de la columna de pistas (0 si el panel es muy angosto).
     _x0() {
         return this.ancho_canvas >= 420 ? this.ancho_pistas : 0;
@@ -611,12 +702,12 @@ export default class TimelineCanvas {
         if(idx <= 3){
             const alto_rectangulo = num_elementos * this.alto_evento + (num_elementos - 1) * this.sep_entre_even;
             const segmento = alto_rectangulo / num_elementos;
-            return segmento * idx + (this.altura_timeline - (this._hayFilaClaves() ? TimelineCanvas.ALTO_FILA_CLAVES : 0) - alto_rectangulo) / 2;
+            return segmento * idx + (this.altura_timeline - this._altoFilasInferiores() - alto_rectangulo) / 2;
         } else {
             num_elementos = 4;
             const alto_rectangulo = num_elementos * this.alto_evento + (num_elementos - 1) * this.sep_entre_even;
             const segmento = alto_rectangulo / num_elementos;
-            const y_evento = segmento * 3 + (this.altura_timeline - (this._hayFilaClaves() ? TimelineCanvas.ALTO_FILA_CLAVES : 0) - alto_rectangulo) / 2;
+            const y_evento = segmento * 3 + (this.altura_timeline - this._altoFilasInferiores() - alto_rectangulo) / 2;
             return y_evento + (this.alto_evento + this.sep_entre_even) * (idx - 3);
         }
     }

@@ -309,7 +309,11 @@ function EditorEvento(props){
     useEffect(() => { refAudio.current.ponerSonidos(sonidos); }, [sonidos]);
     useEffect(() => {
         // el audio sigue al reloj de la escena (no tiene reloj propio)
-        const id = setInterval(() => refAudio.current.sincronizar(refEvento.current && refEvento.current.edicion), 100);
+        const id = setInterval(() => {
+            const m = refEvento.current && refEvento.current.edicion;
+            if (m) m.motorAudio = refAudio.current;   // Fase D: la linea de tiempo dibuja la forma de onda
+            refAudio.current.sincronizar(m);
+        }, 100);
         return () => { clearInterval(id); refAudio.current.detener(); };
     }, []);
 
@@ -786,6 +790,7 @@ function EditorEvento(props){
         const c = refLienzo.current.configuracion_lienzo;
         c.mostrar_grilla = layout.grilla !== false;
         c.mostrar_reglas = layout.reglas !== false;
+        c.mostrar_guias = layout.guias === true;          // Fase D: guias de encuadre 9:16
     }, [layout]);
     const redimensionar = (clave, delta, min, max) =>
         setLayout((l) => ({...l, [clave]: Math.min(max, Math.max(min, l[clave] + delta))}));
@@ -868,6 +873,8 @@ function EditorEvento(props){
                             <i className={`bi ${layout.grilla !== false ? "bi-check2" : "bi-dot"} me-2`}/>Cuadrícula</button></li>
                         <li><button className="dropdown-item" onClick={() => alternar("reglas")}>
                             <i className={`bi ${layout.reglas !== false ? "bi-check2" : "bi-dot"} me-2`}/>Reglas</button></li>
+                        <li><button className="dropdown-item" onClick={() => alternar("guias")} title="Marco del video, recorte 9:16, zona segura de Shorts / TikTok / Reels y tercios (no se exportan)">
+                            <i className={`bi ${layout.guias === true ? "bi-check2" : "bi-dot"} me-2`}/>Guías de encuadre 9:16</button></li>
                         <li><hr className="dropdown-divider"/></li>
                         <li><button className="dropdown-item" onClick={() => lienzoAccion("ajustar")}><i className="bi bi-arrows-fullscreen me-2"/>Ajustar a la vista</button></li>
                         <li><button className="dropdown-item" onClick={() => lienzoAccion("100")}><i className="bi bi-1-square me-2"/>Zoom 100 %</button></li>
@@ -897,6 +904,11 @@ function EditorEvento(props){
                         </button>
                     ))}
                 </div>
+                <button type="button" className={`btn btn-sm me-2 ${layout.guias === true ? "btn-secondary" : "btn-outline-secondary"}`}
+                        onClick={() => alternar("guias")} aria-pressed={layout.guias === true}
+                        title={`${layout.guias === true ? "Ocultar" : "Mostrar"}: guías de encuadre 9:16 (zona segura y tercios; no se exportan)`}>
+                    <i className="bi bi-phone"/>
+                </button>
                 <div className="btn-group btn-group-sm me-2" role="group" aria-label="Historial" data-version={versionHist}>
                     <button type="button" className="btn btn-outline-secondary" onClick={deshacer}
                             disabled={!(refHistorial.current && refHistorial.current.puedeDeshacer())} title="Deshacer (Ctrl+Z)">

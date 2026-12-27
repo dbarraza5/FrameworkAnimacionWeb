@@ -1,0 +1,1852 @@
+{
+ "tipo": "escena",
+ "duracion": 10000,
+ "desenfoque": "capa",
+ "nombre": "Fase D — Tormenta en horizontal",
+ "camara": {
+  "centro": [
+   360,
+   830
+  ],
+  "tamano": [
+   1280,
+   720
+  ],
+  "foco": {
+   "plano": [
+    [
+     0,
+     -1
+    ],
+    [
+     4600,
+     -1
+    ],
+    [
+     6600,
+     0,
+     "suave"
+    ]
+   ],
+   "fuerza": 4.5,
+   "max": 10
+  },
+  "zoom": 1.15
+ },
+ "estilo": {
+  "color": {
+   "temperatura": -0.35,
+   "saturacion": 0.85
+  },
+  "contraste": 1.06,
+  "brillo": -0.02
+ },
+ "objetos": [
+  {
+   "nombre": "cielo",
+   "rect": [
+    -520,
+    -60,
+    1240,
+    1100
+   ],
+   "color": "#121a34",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 0,
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -60
+    ],
+    "a": [
+     0,
+     1000
+    ],
+    "colores": [
+     [
+      0,
+      "#0a1024"
+     ],
+     [
+      0.6,
+      "#1c2644"
+     ],
+     [
+      1,
+      "#2e3654"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "cielo_rayo",
+   "rect": [
+    -520,
+    -60,
+    1240,
+    1000
+   ],
+   "color": "#b8c4ff",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 1,
+   "opacidad": 0.0001,
+   "mezcla": "suma",
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     -60
+    ],
+    "a": [
+     0,
+     900
+    ],
+    "colores": [
+     [
+      0,
+      "#cfd8ff"
+     ],
+     [
+      1,
+      "#5a6490"
+     ]
+    ]
+   },
+   "relampago": [
+    [
+     2500,
+     0.55
+    ],
+    [
+     8200,
+     0.65
+    ],
+    [
+     8460,
+     0.4
+    ]
+   ]
+  },
+  {
+   "nombre": "carpa",
+   "en": [
+    360,
+    900
+   ],
+   "capa": 2,
+   "distancia": 2.6,
+   "partes": [
+    {
+     "nombre": "carpa_tela",
+     "poligono": [
+      [
+       -330,
+       0
+      ],
+      [
+       -250,
+       -150
+      ],
+      [
+       -120,
+       -300
+      ],
+      [
+       0,
+       -360
+      ],
+      [
+       120,
+       -300
+      ],
+      [
+       250,
+       -150
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "suave": true,
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -360
+      ],
+      "a": [
+       0,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#3a2c44"
+       ],
+       [
+        1,
+        "#22202c"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "franja0",
+     "color": "#4a3040",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -200,
+       0
+      ],
+      [
+       -150,
+       0
+      ],
+      [
+       -8,
+       -330
+      ],
+      [
+       -20,
+       -335
+      ]
+     ],
+     "opacidad": 0.7
+    },
+    {
+     "nombre": "franja1",
+     "color": "#4a3040",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -80,
+       0
+      ],
+      [
+       -30,
+       0
+      ],
+      [
+       10,
+       -330
+      ],
+      [
+       -2,
+       -335
+      ]
+     ],
+     "opacidad": 0.7
+    },
+    {
+     "nombre": "franja2",
+     "color": "#4a3040",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       40,
+       0
+      ],
+      [
+       90,
+       0
+      ],
+      [
+       28,
+       -330
+      ],
+      [
+       16,
+       -335
+      ]
+     ],
+     "opacidad": 0.7
+    },
+    {
+     "nombre": "franja3",
+     "color": "#4a3040",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       160,
+       0
+      ],
+      [
+       210,
+       0
+      ],
+      [
+       46,
+       -330
+      ],
+      [
+       34,
+       -335
+      ]
+     ],
+     "opacidad": 0.7
+    },
+    {
+     "nombre": "mastil",
+     "rect": [
+      -4,
+      -420,
+      4,
+      -350
+     ],
+     "color": "#2a2430",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "bandera",
+     "color": "#6a3a40",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       4,
+       -420
+      ],
+      [
+       40,
+       -410
+      ],
+      [
+       4,
+       -398
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "cerca",
+   "en": [
+    0,
+    960
+   ],
+   "capa": 3,
+   "distancia": 1.4,
+   "partes": [
+    {
+     "nombre": "cerca_barra",
+     "rect": [
+      -520,
+      -40,
+      1240,
+      -32
+     ],
+     "color": "#3a3236",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cerca_poste0",
+     "rect": [
+      -40,
+      -70,
+      -30,
+      30
+     ],
+     "color": "#332c30",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cerca_poste1",
+     "rect": [
+      55,
+      -70,
+      65,
+      30
+     ],
+     "color": "#332c30",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cerca_poste2",
+     "rect": [
+      150,
+      -70,
+      160,
+      30
+     ],
+     "color": "#332c30",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cerca_poste3",
+     "rect": [
+      245,
+      -70,
+      255,
+      30
+     ],
+     "color": "#332c30",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cerca_poste4",
+     "rect": [
+      340,
+      -70,
+      350,
+      30
+     ],
+     "color": "#332c30",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cerca_poste5",
+     "rect": [
+      435,
+      -70,
+      445,
+      30
+     ],
+     "color": "#332c30",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cerca_poste6",
+     "rect": [
+      530,
+      -70,
+      540,
+      30
+     ],
+     "color": "#332c30",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cerca_poste7",
+     "rect": [
+      625,
+      -70,
+      635,
+      30
+     ],
+     "color": "#332c30",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cerca_poste8",
+     "rect": [
+      720,
+      -70,
+      730,
+      30
+     ],
+     "color": "#332c30",
+     "borde": "rgba(0,0,0,0)"
+    }
+   ]
+  },
+  {
+   "nombre": "barro",
+   "rect": [
+    -520,
+    960,
+    1240,
+    1400
+   ],
+   "color": "#2b2a30",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 4,
+   "degradado": {
+    "tipo": "lineal",
+    "de": [
+     0,
+     960
+    ],
+    "a": [
+     0,
+     1300
+    ],
+    "colores": [
+     [
+      0,
+      "#3a3840"
+     ],
+     [
+      1,
+      "#1a1a20"
+     ]
+    ]
+   }
+  },
+  {
+   "nombre": "charco",
+   "en": [
+    250,
+    1110
+   ],
+   "capa": 5,
+   "circulo": {
+    "r": 120,
+    "ry": 16,
+    "lados": 30
+   },
+   "color": "#3c4460",
+   "opacidad": 0.7
+  },
+  {
+   "nombre": "farol",
+   "en": [
+    90,
+    1000
+   ],
+   "capa": 8,
+   "distancia": 0.6,
+   "partes": [
+    {
+     "nombre": "farol_poste",
+     "rect": [
+      -5,
+      -380,
+      5,
+      0
+     ],
+     "color": "#1e1c22",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "farol_caja",
+     "rect": [
+      -16,
+      -420,
+      16,
+      -380
+     ],
+     "color": "#ffd890",
+     "borde": "rgba(0,0,0,0)",
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       0,
+       -420
+      ],
+      "a": [
+       0,
+       -380
+      ],
+      "colores": [
+       [
+        0,
+        "#fff0c8"
+       ],
+       [
+        1,
+        "#ffb860"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "farol_techo",
+     "color": "#1e1c22",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -22,
+       -420
+      ],
+      [
+       0,
+       -440
+      ],
+      [
+       22,
+       -420
+      ]
+     ]
+    },
+    {
+     "nombre": "farol_brillo",
+     "en": [
+      0,
+      -400
+     ],
+     "circulo": {
+      "r": 170,
+      "lados": 40
+     },
+     "color": "rgb(255,200,120)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma",
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 170,
+      "colores": [
+       [
+        0,
+        "rgba(255,200,120,0.55)"
+       ],
+       [
+        0.35,
+        "rgba(255,200,120,0.22)"
+       ],
+       [
+        1,
+        "rgba(255,200,120,0)"
+       ]
+      ]
+     },
+     "ruido": [
+      {
+       "prop": "opacidad",
+       "amp": 0.16,
+       "frecuencia": 6,
+       "semilla": 9
+      },
+      {
+       "prop": "escala",
+       "amp": 0.05,
+       "frecuencia": 3,
+       "semilla": 4
+      }
+     ],
+     "pivote": [
+      0,
+      -400
+     ]
+    },
+    {
+     "nombre": "farol_piso",
+     "en": [
+      0,
+      0
+     ],
+     "circulo": {
+      "r": 120,
+      "lados": 40
+     },
+     "color": "rgb(255,190,110)",
+     "borde": "rgba(0,0,0,0)",
+     "mezcla": "suma",
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 120,
+      "colores": [
+       [
+        0,
+        "rgba(255,190,110,0.25)"
+       ],
+       [
+        0.35,
+        "rgba(255,190,110,0.1)"
+       ],
+       [
+        1,
+        "rgba(255,190,110,0)"
+       ]
+      ]
+     },
+     "escala": [
+      1,
+      0.25
+     ],
+     "pivote": [
+      0,
+      0
+     ],
+     "ruido": {
+      "prop": "opacidad",
+      "amp": 0.08,
+      "frecuencia": 6,
+      "semilla": 9
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "tula",
+   "en": [
+    400,
+    1000
+   ],
+   "ancla": [
+    0,
+    0
+   ],
+   "capa": 20,
+   "distancia": 0,
+   "partes": [
+    {
+     "nombre": "pata_lejos_d",
+     "en": [
+      -62,
+      0
+     ],
+     "capa": 1,
+     "poligono": [
+      [
+       -32,
+       -190
+      ],
+      [
+       32,
+       -190
+      ],
+      [
+       33,
+       -60
+      ],
+      [
+       36,
+       -18
+      ],
+      [
+       34,
+       0
+      ],
+      [
+       -34,
+       0
+      ],
+      [
+       -36,
+       -18
+      ],
+      [
+       -33,
+       -60
+      ]
+     ],
+     "suave": true,
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -36,
+       0
+      ],
+      "a": [
+       36,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#5b6172"
+       ],
+       [
+        1,
+        "#454a58"
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "pata_lejos_d_una0",
+       "en": [
+        -18,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      },
+      {
+       "nombre": "pata_lejos_d_una1",
+       "en": [
+        0,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      },
+      {
+       "nombre": "pata_lejos_d_una2",
+       "en": [
+        18,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      }
+     ]
+    },
+    {
+     "nombre": "pata_lejos_t",
+     "en": [
+      118,
+      0
+     ],
+     "capa": 1,
+     "poligono": [
+      [
+       -32,
+       -190
+      ],
+      [
+       32,
+       -190
+      ],
+      [
+       33,
+       -60
+      ],
+      [
+       36,
+       -18
+      ],
+      [
+       34,
+       0
+      ],
+      [
+       -34,
+       0
+      ],
+      [
+       -36,
+       -18
+      ],
+      [
+       -33,
+       -60
+      ]
+     ],
+     "suave": true,
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -36,
+       0
+      ],
+      "a": [
+       36,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#5b6172"
+       ],
+       [
+        1,
+        "#454a58"
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "pata_lejos_t_una0",
+       "en": [
+        -18,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      },
+      {
+       "nombre": "pata_lejos_t_una1",
+       "en": [
+        0,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      },
+      {
+       "nombre": "pata_lejos_t_una2",
+       "en": [
+        18,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      }
+     ]
+    },
+    {
+     "nombre": "cola",
+     "en": [
+      168,
+      -268
+     ],
+     "capa": 2,
+     "pivote": [
+      0,
+      0
+     ],
+     "poligono": [
+      [
+       0,
+       -4
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       14,
+       60
+      ],
+      [
+       10,
+       78
+      ],
+      [
+       2,
+       76
+      ],
+      [
+       -2,
+       58
+      ]
+     ],
+     "suave": true,
+     "color": "#5b6172",
+     "oscilar": {
+      "prop": "rotacion",
+      "amp": 6,
+      "periodo": 2300
+     }
+    },
+    {
+     "nombre": "cuerpo",
+     "en": [
+      20,
+      -232
+     ],
+     "capa": 3,
+     "circulo": {
+      "r": 168,
+      "ry": 118,
+      "lados": 40
+     },
+     "degradado": {
+      "tipo": "radial",
+      "centro": [
+       0,
+       0
+      ],
+      "radio": 170,
+      "colores": [
+       [
+        0,
+        "#949bad"
+       ],
+       [
+        0.7,
+        "#7d8496"
+       ],
+       [
+        1,
+        "#5b6172"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "pata_d",
+     "en": [
+      -92,
+      0
+     ],
+     "capa": 2,
+     "poligono": [
+      [
+       -32,
+       -190
+      ],
+      [
+       32,
+       -190
+      ],
+      [
+       33,
+       -60
+      ],
+      [
+       36,
+       -18
+      ],
+      [
+       34,
+       0
+      ],
+      [
+       -34,
+       0
+      ],
+      [
+       -36,
+       -18
+      ],
+      [
+       -33,
+       -60
+      ]
+     ],
+     "suave": true,
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -36,
+       0
+      ],
+      "a": [
+       36,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#7d8496"
+       ],
+       [
+        1,
+        "#454a58"
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "pata_d_una0",
+       "en": [
+        -18,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      },
+      {
+       "nombre": "pata_d_una1",
+       "en": [
+        0,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      },
+      {
+       "nombre": "pata_d_una2",
+       "en": [
+        18,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      }
+     ]
+    },
+    {
+     "nombre": "pata_t",
+     "en": [
+      92,
+      0
+     ],
+     "capa": 2,
+     "poligono": [
+      [
+       -32,
+       -190
+      ],
+      [
+       32,
+       -190
+      ],
+      [
+       33,
+       -60
+      ],
+      [
+       36,
+       -18
+      ],
+      [
+       34,
+       0
+      ],
+      [
+       -34,
+       0
+      ],
+      [
+       -36,
+       -18
+      ],
+      [
+       -33,
+       -60
+      ]
+     ],
+     "suave": true,
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -36,
+       0
+      ],
+      "a": [
+       36,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#7d8496"
+       ],
+       [
+        1,
+        "#454a58"
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "pata_t_una0",
+       "en": [
+        -18,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      },
+      {
+       "nombre": "pata_t_una1",
+       "en": [
+        0,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      },
+      {
+       "nombre": "pata_t_una2",
+       "en": [
+        18,
+        -3
+       ],
+       "circulo": {
+        "r": 7,
+        "ry": 4,
+        "lados": 12
+       },
+       "color": "#b9b4a8",
+       "opacidad": 0.85
+      },
+      {
+       "nombre": "tobillo_tula",
+       "en": [
+        4,
+        -24
+       ],
+       "circulo": {
+        "r": 0.5,
+        "lados": 6
+       },
+       "color": "rgba(0,0,0,0)",
+       "borde": "rgba(0,0,0,0)"
+      }
+     ]
+    },
+    {
+     "nombre": "cabeza",
+     "en": [
+      -152,
+      -290
+     ],
+     "capa": 6,
+     "pivote": [
+      40,
+      20
+     ],
+     "claves": {
+      "rotacion": [
+       [
+        0,
+        0
+       ],
+       [
+        2500,
+        0
+       ],
+       [
+        2680,
+        -6,
+        "salir"
+       ],
+       [
+        3400,
+        0,
+        "suave"
+       ],
+       [
+        8200,
+        0
+       ],
+       [
+        8380,
+        -6,
+        "salir"
+       ],
+       [
+        9100,
+        0,
+        "suave"
+       ]
+      ]
+     },
+     "partes": [
+      {
+       "nombre": "craneo",
+       "circulo": {
+        "r": 82,
+        "lados": 36
+       },
+       "degradado": {
+        "tipo": "radial",
+        "centro": [
+         0,
+         0
+        ],
+        "radio": 84,
+        "colores": [
+         [
+          0,
+          "#9aa1b2"
+         ],
+         [
+          0.75,
+          "#7d8496"
+         ],
+         [
+          1,
+          "#5b6172"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "trompa_a",
+       "en": [
+        -52,
+        34
+       ],
+       "capa": 1,
+       "pivote": [
+        0,
+        0
+       ],
+       "circulo": {
+        "r": 0.5,
+        "lados": 6
+       },
+       "color": "rgba(0,0,0,0)",
+       "borde": "rgba(0,0,0,0)",
+       "oscilar": {
+        "prop": "rotacion",
+        "amp": 7,
+        "periodo": 3100
+       },
+       "partes": [
+        {
+         "nombre": "trompa_b",
+         "en": [
+          -18,
+          100
+         ],
+         "circulo": {
+          "r": 0.5,
+          "lados": 6
+         },
+         "color": "rgba(0,0,0,0)",
+         "borde": "rgba(0,0,0,0)",
+         "pivote": [
+          0,
+          0
+         ],
+         "oscilar": {
+          "prop": "rotacion",
+          "amp": 12,
+          "periodo": 3100,
+          "fase": 0.2
+         },
+         "partes": [
+          {
+           "nombre": "trompa_c",
+           "en": [
+            16,
+            86
+           ],
+           "circulo": {
+            "r": 0.5,
+            "lados": 6
+           },
+           "color": "rgba(0,0,0,0)",
+           "borde": "rgba(0,0,0,0)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nombre": "trompa",
+       "capa": 2,
+       "cinta": {
+        "puntos": [
+         "trompa_a",
+         "trompa_b",
+         "trompa_c"
+        ],
+        "grosor": [
+         58,
+         40,
+         28
+        ]
+       },
+       "color": "#7d8496",
+       "degradado": {
+        "tipo": "lineal",
+        "de": [
+         -90,
+         0
+        ],
+        "a": [
+         -20,
+         0
+        ],
+        "colores": [
+         [
+          0,
+          "#5b6172"
+         ],
+         [
+          1,
+          "#7d8496"
+         ]
+        ]
+       }
+      },
+      {
+       "nombre": "oreja",
+       "en": [
+        26,
+        -16
+       ],
+       "capa": 3,
+       "pivote": [
+        -10,
+        -50
+       ],
+       "poligono": [
+        [
+         -10,
+         -62
+        ],
+        [
+         36,
+         -56
+        ],
+        [
+         74,
+         -14
+        ],
+        [
+         76,
+         40
+        ],
+        [
+         52,
+         84
+        ],
+        [
+         10,
+         92
+        ],
+        [
+         -14,
+         50
+        ],
+        [
+         -20,
+         -10
+        ]
+       ],
+       "suave": true,
+       "degradado": {
+        "tipo": "radial",
+        "centro": [
+         0,
+         0
+        ],
+        "radio": 80,
+        "colores": [
+         [
+          0,
+          "#a3a9b8"
+         ],
+         [
+          1,
+          "#5b6172"
+         ]
+        ]
+       },
+       "oscilar": {
+        "prop": "rotacion",
+        "amp": 4,
+        "periodo": 2700
+       }
+      },
+      {
+       "nombre": "ojo_tula",
+       "en": [
+        -38,
+        -18
+       ],
+       "capa": 4,
+       "circulo": {
+        "r": 7,
+        "lados": 16
+       },
+       "color": "#1b1d24",
+       "pivote": [
+        0,
+        0
+       ],
+       "parpadeo": {
+        "cada": 3800,
+        "duracion": 180,
+        "semilla": 2
+       },
+       "partes": [
+        {
+         "nombre": "brillo_tula",
+         "en": [
+          2,
+          -2.5
+         ],
+         "circulo": {
+          "r": 2.2,
+          "lados": 10
+         },
+         "color": "#e8eefc",
+         "borde": "rgba(0,0,0,0)"
+        }
+       ]
+      },
+      {
+       "nombre": "ceja_tula",
+       "color": "#454a58",
+       "borde": "rgba(0,0,0,0)",
+       "poligono": [
+        [
+         -50,
+         -32
+        ],
+        [
+         -36,
+         -36
+        ],
+        [
+         -24,
+         -32
+        ],
+        [
+         -26,
+         -29
+        ],
+        [
+         -38,
+         -32
+        ],
+        [
+         -49,
+         -29
+        ]
+       ],
+       "capa": 4,
+       "suave": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "estaca",
+   "en": [
+    600,
+    1050
+   ],
+   "ancla": [
+    0,
+    0
+   ],
+   "capa": 30,
+   "distancia": -1,
+   "partes": [
+    {
+     "nombre": "palo",
+     "poligono": [
+      [
+       -13,
+       -96
+      ],
+      [
+       13,
+       -96
+      ],
+      [
+       15,
+       -10
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       -15,
+       -10
+      ]
+     ],
+     "degradado": {
+      "tipo": "lineal",
+      "de": [
+       -15,
+       0
+      ],
+      "a": [
+       15,
+       0
+      ],
+      "colores": [
+       [
+        0,
+        "#3a2a1c"
+       ],
+       [
+        0.5,
+        "#6a4e34"
+       ],
+       [
+        1,
+        "#2e2116"
+       ]
+      ]
+     }
+    },
+    {
+     "nombre": "tapa",
+     "color": "#7a5c40",
+     "borde": "rgba(0,0,0,0)",
+     "poligono": [
+      [
+       -15,
+       -100
+      ],
+      [
+       15,
+       -100
+      ],
+      [
+       13,
+       -90
+      ],
+      [
+       -13,
+       -90
+      ]
+     ]
+    },
+    {
+     "nombre": "nudo",
+     "en": [
+      0,
+      -78
+     ],
+     "circulo": {
+      "r": 0.5,
+      "lados": 6
+     },
+     "color": "rgba(0,0,0,0)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cuerda_medio",
+     "en": [
+      -50,
+      -54
+     ],
+     "circulo": {
+      "r": 0.5,
+      "lados": 6
+     },
+     "color": "rgba(0,0,0,0)",
+     "borde": "rgba(0,0,0,0)"
+    },
+    {
+     "nombre": "cuerda",
+     "capa": 2,
+     "cinta": {
+      "puntos": [
+       "tobillo_tula",
+       "cuerda_medio",
+       "nudo"
+      ],
+      "grosor": [
+       5,
+       4.5,
+       5
+      ]
+     },
+     "color": "#b8a27c"
+    },
+    {
+     "nombre": "lazo",
+     "en": [
+      0,
+      -78
+     ],
+     "circulo": {
+      "r": 9,
+      "lados": 16
+     },
+     "color": "#a8926c",
+     "borde": "rgba(0,0,0,0)",
+     "capa": 3
+    }
+   ]
+  },
+  {
+   "nombre": "lluvia_lejos",
+   "en": [
+    0,
+    0
+   ],
+   "capa": 3,
+   "distancia": 2,
+   "color": "#9aa8d0",
+   "opacidad": 0.35,
+   "clima": {
+    "tipo": "lluvia",
+    "cantidad": 335,
+    "zona": [
+     -520,
+     -60,
+     1240,
+     960
+    ],
+    "velocidad": 1100,
+    "largo": 22,
+    "grosor": 1.4,
+    "viento": 12,
+    "semilla": 11
+   }
+  },
+  {
+   "nombre": "lluvia_medio",
+   "en": [
+    0,
+    0
+   ],
+   "capa": 25,
+   "distancia": 0.2,
+   "color": "#c8d4f4",
+   "opacidad": 0.5,
+   "clima": {
+    "tipo": "lluvia",
+    "cantidad": 230,
+    "zona": [
+     -520,
+     -60,
+     1240,
+     1060
+    ],
+    "velocidad": 1500,
+    "largo": 36,
+    "grosor": 2,
+    "viento": 12,
+    "semilla": 23,
+    "piso": 1040,
+    "salpicar": 26
+   }
+  },
+  {
+   "nombre": "lluvia_cerca",
+   "en": [
+    0,
+    0
+   ],
+   "capa": 45,
+   "distancia": -1.6,
+   "color": "#dfe6ff",
+   "opacidad": 0.35,
+   "clima": {
+    "tipo": "lluvia",
+    "cantidad": 71,
+    "zona": [
+     -520,
+     -60,
+     1240,
+     1340
+    ],
+    "velocidad": 2100,
+    "largo": 70,
+    "grosor": 4,
+    "viento": 12,
+    "semilla": 37
+   }
+  },
+  {
+   "nombre": "rayo_luz",
+   "rect": [
+    -520,
+    -60,
+    1240,
+    1340
+   ],
+   "color": "#ffffff",
+   "borde": "rgba(0,0,0,0)",
+   "capa": 60,
+   "opacidad": 0.0001,
+   "mezcla": "suma",
+   "relampago": [
+    [
+     2500,
+     0.14
+    ],
+    [
+     8200,
+     0.16
+    ],
+    [
+     8460,
+     0.1
+    ]
+   ]
+  },
+  {
+   "nombre": "vineta",
+   "rect": [
+    -900,
+    -400,
+    1620,
+    1700
+   ],
+   "color": "rgba(0,0,0,0)",
+   "borde": "rgba(0,0,0,0)",
+   "degradado": {
+    "tipo": "radial",
+    "centro": [
+     360,
+     830
+    ],
+    "radio": 1000,
+    "colores": [
+     [
+      0,
+      "rgba(0,0,0,0)"
+     ],
+     [
+      0.6,
+      "rgba(0,0,0,0.08)"
+     ],
+     [
+      1,
+      "rgba(0,0,0,0.45)"
+     ]
+    ]
+   },
+   "capa": 70
+  }
+ ],
+ "dialogos": [
+  {
+   "texto": "Escena horizontal: el botón del teléfono muestra el recorte 9:16 (azul) y su zona segura",
+   "desde": 200,
+   "hasta": 4600,
+   "estilo": "narrador",
+   "posicion": "arriba",
+   "velocidad": 900
+  },
+  {
+   "texto": "Fila ♪ Audio: lluvia de fondo y un trueno en cada relámpago",
+   "desde": 4700,
+   "hasta": 9800,
+   "estilo": "narrador",
+   "posicion": "arriba",
+   "velocidad": 900
+  }
+ ],
+ "sonidos": [
+  {
+   "sonido": "Fase D: lluvia",
+   "t": 0,
+   "volumen": 0.8
+  },
+  {
+   "sonido": "Fase D: trueno",
+   "t": 2550,
+   "volumen": 1
+  },
+  {
+   "sonido": "Fase D: trueno",
+   "t": 8250,
+   "volumen": 0.85
+  }
+ ]
+}
